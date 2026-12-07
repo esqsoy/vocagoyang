@@ -1,3 +1,11 @@
+# 직검수 개선 161장 공개 배포 · 2026-12-08
+
+- 영신의 요청으로 [b243207](https://github.com/esqsoy/vocagoyang/commit/b243207)까지 main에 반영했다. FABLE 144장, 토익 7장, 토플 7장, GRE 3장. [최종 대조표](reviews/codex-20261208/APPLIED.md).
+- 배포 직전 대체어 22건과 diff 검사 통과. 구현 때 진행한 자동 완주와 세부 검사는 [작업 기록](WORK_LOG.md) 참조.
+- 05:12 KST 공개 인덱스와 게임 6개가 모두 HTTP 200이고 CRLF를 LF로 통일한 SHA-256이 배포 커밋과 일치했다. [공개 검증 결과](reviews/codex-20261208/public-release.json).
+
+---
+
 # FABLE 경쟁어 전수·발음 표기 정리 배포 · 2026-11-28
 
 - 커밋 [2c0ca95](https://github.com/esqsoy/vocagoyang/commit/2c0ca95)까지 origin/main에 fast-forward로 푸시했다(18e3c58 다음, 영신 "배포합시다").

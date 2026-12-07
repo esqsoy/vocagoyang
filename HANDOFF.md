@@ -4,7 +4,7 @@
 
 ## 2026-12-08 · Codex 직검수
 
-- 영신 승인으로 [직검수안](reviews/codex-20261208/README.md)을 구현했다. [161장 최종 전후 비교](reviews/codex-20261208/APPLIED.md). FABLE 4c89e9c, 시험 과정 5f148aa. codex/play-20261208 브랜치, 공개 배포 전.
+- 영신 승인으로 [직검수안](reviews/codex-20261208/README.md)을 구현했다. [161장 최종 전후 비교](reviews/codex-20261208/APPLIED.md). FABLE 4c89e9c, 시험 과정 5f148aa. main b243207 공개 배포 완료. [공개 HTML 7개 대조](reviews/codex-20261208/public-release.json).
 - Opus 7bba663의 68장은 이 브랜치에 합치지 않았다. 두 버전을 합칠 때 HTML은 원본 통합 후 재조립하고 복원 원장은 합치기 직전 DATA와 병합 결과를 기준으로 다시 만든다. 두 원장이 같은 출발점에서 갈라졌다.
 - 앞으로 직검수는 내용 개선까지 진행하고 근거와 변경 전후를 남긴다. 표제어 추가·삭제와 게임 방식 변경은 먼저 상의한다.
 
