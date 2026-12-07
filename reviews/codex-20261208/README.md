@@ -1,5 +1,9 @@
 # 보카고양 직검수 · 2026-12-08
 
+**후속 반영 완료**　[최종 161장 전후 비교](APPLIED.md) · [시험 과정 원장](exam-changes.json) · [FABLE 재실행](after-play.json) · [시험 과정 재실행](after-courses.json). 아래는 적용 전 보고서다. 기존 validate.py와 alternatives-repro.cjs는 d0c36a7에서 실행한다. 적용 후에는 `node pipeline/tests/content-20261208.test.cjs`로 검사한다.
+
+FABLE 제안 143장에 46세트 qualify 복습도 연동됐다. 47~50세트의 predictable, of, in contrast to, come into play, rule out, turn into는 길이 기준에 맞게 다듬었다. 토익에서는 designate·affiliate·projection에 빈칸 기준 안내를 적용했다. concession·safeguard·exclusion은 뜻이 갈리므로 상황을 구체화해 종전의 포괄적인 대체 안내를 거뒀다. 목표어를 입력해야 통과하는 규칙은 같다.
+
 **가장 먼저 고칠 것은 해설을 믿고 쓴 학생이 오답을 받는 15장이다.** 그다음은 빈칸을 채우기 전에는 뜻이 갈리거나, 채운 뒤에도 무엇을 말하는지 안 보이는 예문이다. 완주를 막는 문제는 이번 경로에서 발견하지 못했다.
 
 [51세트 예문·해설 전후 비교](EXAMPLES.md) · [FABLE 작업용 143장](review.json) · [토익·토플·GRE 추가 제안](EXAMS.md) · [15건의 판정 전후](repro.json)
