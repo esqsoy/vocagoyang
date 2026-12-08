@@ -2313,3 +2313,15 @@
 - 검증(새로 실행): deepcheck A6 16·A8 1(kinda)로 기준선 그대로, linecheck 0/0, exaudit 10장 그대로, 검사 53개 통과.
 - 배포: 하지 않음(브랜치만). 남은 일: 두기 89줄 가운데 톨킨이 메모한 것(publicity attention 허용 재검토 등)은 손대지 않았다.
 
+## 2026-12-08 · main(Codex 직검수) 합침, stand 예문·please 해석
+
+- 합침: Codex가 12-08 main에 낸 직검수 161장(b243207, 공개 배포됨)을 이 브랜치에 합쳤다(647f103). 두 쪽이 함께 고친 카드는 0(Codex 150·이쪽 73). 생성 HTML은 원본에서 다시 조립했고, 원장 `competitor-risk-20261128`은 main(89120a5) 기준으로 다시 만들어 `codex-content-20261208` 앞에 두었다. 검사 52개 통과(새 컨테이너라 이력 검사 2개는 `git fetch --unshallow` 뒤 통과).
+- 영신: "stand up에서 선생님 오시면 일어서 이거 뭐임 ㅋㅋㅋㅋ일제시댑니까 예문 바꿉시다 그리고 pls가 있는데 번역은 왜 이러함".
+  - stand ①(4세트): "Please stand up when the teacher comes." → "There were no seats, so we had to stand on the bus." / "자리가 없어서 버스에서 서서 가야 했어."(↔ sit 대비). 머레이가 쓰고 이솝이 블라인드 검산(높음): 다섯 칸 경쟁어 없음. 이솝 제안대로 해설에 "had to 뒤라 원형."을 더함(과거 문장이라 stood를 칠 수 있다). seats(8세트) 앞당김 1개는 해석이 풀어 주어 둠.
+  - please: FABLE 예문에 please가 든 140장을 모두 봤다. 20장이 맨 명령으로 옮겨져 있어 부탁 꼴(줘·주세요·-렴)로 고쳤다. '좀·제발·-렴'이 이미 있는 것은 두었다.
+  - PRINCIPLES 2-13(장면은 지금 학생의 생활, 말투는 해석에도) 새로 적음.
+- 변경: pipeline/out 13개·connections.json, 원장 `please-tone-20261208`(바뀐 카드 23, 기준 647f103), restore.cjs LAYERS, PRINCIPLES, HANDOFF.
+- 검증(새로 실행): deepcheck A8 1(kinda)·A6 16 그대로, 검사 52개 통과.
+- 공개본에서 발견: 25세트 deficit 새 예문(Codex 직검수 반영분)이 폰 4줄(linecheck overSentence 1, 한도 3). 영신 직검수 반영분이라 고치지 않고 대안만 냄.
+- 배포: 하지 않음(브랜치만). competitor-risk(11-28)와 함께 영신 배포 결정 대기.
+

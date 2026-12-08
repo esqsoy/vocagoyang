@@ -6,6 +6,9 @@
 
 - 영신 승인으로 [직검수안](reviews/codex-20261208/README.md)을 구현했다. [161장 최종 전후 비교](reviews/codex-20261208/APPLIED.md). FABLE 4c89e9c, 시험 과정 5f148aa. main b243207 공개 배포 완료. [공개 HTML 7개 대조](reviews/codex-20261208/public-release.json).
 - Opus 7bba663의 68장은 이 브랜치에 합치지 않았다. 두 버전을 합칠 때 HTML은 원본 통합 후 재조립하고 복원 원장은 합치기 직전 DATA와 병합 결과를 기준으로 다시 만든다. 두 원장이 같은 출발점에서 갈라졌다.
+- 12-08 머레이가 합침(647f103, 브랜치 `claude/brave-clarke-rixqvy`): 두 쪽이 함께 고친 카드 0, HTML은 원본에서 다시 조립, `competitor-risk-20261128`은 main(89120a5) 기준으로 다시 만들어 `codex-content-20261208` 앞에 둠. 검사 52개 통과. **미배포**.
+- 12-08 영신 지적으로 stand ① 예문(버스 자리)·please 해석 20장(원장 `please-tone-20261208`, PRINCIPLES 2-13): 브랜치, **미배포**.
+- 공개본에 걸린 것: 25세트 deficit 새 예문이 폰 4줄(linecheck overSentence 1, 한도 3). 영신 직검수 반영분이라 대안만 제안하고 고치지 않았다.
 - 앞으로 직검수는 내용 개선까지 진행하고 근거와 변경 전후를 남긴다. 표제어 추가·삭제와 게임 방식 변경은 먼저 상의한다.
 
 ## 2026-11-28 · 시리즈 총괄
