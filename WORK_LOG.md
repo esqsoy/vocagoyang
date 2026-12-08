@@ -2336,3 +2336,8 @@
 - 문서: UI_STANDARD 새 절, PRINCIPLES 0(넘겨받음·'내 답도 맞음'·키 하나 까닭), SHARED 표, SERIES, record-transfer README(그 밖 키), fix-report README.
 - 배포: 하지 않음(브랜치만).
 
+## 2026-12-08 · deficit 예문 3줄로, 배포
+
+- 영신: "1. 배포합시다 2. 좋습니다".
+- deficit ①(25세트): Codex 직검수 예문이 폰 4줄이었다(linecheck 한도 3). "A trade deficit means a country imports more than it exports." / "무역 적자는 한 나라가 수출보다 수입을 더 많이 한다는 뜻이야."로 줄였다. 머레이가 쓰고 이솝 블라인드 검산 통과(일곱 칸 경쟁어 없음, surplus·balance는 사실이 틀린 정당한 오답). 원장 `deficit-line-20261208`. linecheck 0/0.
+

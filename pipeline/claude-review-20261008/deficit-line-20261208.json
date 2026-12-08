@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-08",
+ "name": "deficit-line-20261208",
+ "status": "applied_locally_verified",
+ "authorization": "영신 26.12.08 \"좋습니다\"(deficit 예문을 3줄 안으로 줄이자는 제안)",
+ "summary": "25세트 deficit 예문이 폰 4줄(linecheck 한도 3)이라 정의문으로 줄임(이솝 블라인드 검산 통과)",
+ "snapshots": {
+  "DATA": {
+   "beforeHash": "73e40da8b4f7b3653bf6eaea1b31f698ec57f4da17f994230d6be00679e24b3e",
+   "afterHash": "a9eb76fd28df2c2b173f35c0dae142aa983e38dfb4ae31bdf120e19e3f766e34",
+   "changes": [
+    {
+     "path": [
+      25,
+      "exercises",
+      7,
+      "words",
+      12,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "A country has a trade {{BLANK}} when it spends more on imports than it earns from exports.",
+     "new": "A trade {{BLANK}} means a country imports more than it exports."
+    },
+    {
+     "path": [
+      25,
+      "exercises",
+      7,
+      "words",
+      12,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "수입에 쓴 돈이 수출로 번 돈보다 많으면 무역 적자가 나.",
+     "new": "무역 적자는 한 나라가 수출보다 수입을 더 많이 한다는 뜻이야."
+    }
+   ],
+   "keyOrders": []
+  }
+ },
+ "sourceSnapshots": {
+  "pipeline/out/set25.json": {
+   "beforeHash": "c6dfb854dcbb81355eb127a42d97c79c762126820a952ec03b67e600397eea2e",
+   "afterHash": "f3966cfe4922f07464a4d6d0440172796b7bc29f646784918c77f5066a43c28e"
+  }
+ },
+ "sourceChanges": {
+  "pipeline/out/set25.json": [
+   {
+    "path": [
+     7,
+     "words",
+     12,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "A country has a trade {{BLANK}} when it spends more on imports than it earns from exports.",
+    "new": "A trade {{BLANK}} means a country imports more than it exports."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     12,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "수입에 쓴 돈이 수출로 번 돈보다 많으면 무역 적자가 나.",
+    "new": "무역 적자는 한 나라가 수출보다 수입을 더 많이 한다는 뜻이야."
+   }
+  ]
+ },
+ "sourceKeyOrders": {
+  "pipeline/out/set25.json": []
+ }
+}
