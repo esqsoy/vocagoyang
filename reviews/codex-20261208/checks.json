@@ -1,0 +1,77 @@
+[
+  {
+    "cmd": "node pipeline/tests/keyboard.test.cjs",
+    "exit": 0,
+    "tail": "{\"hangulVisible\":true,\"imeEnterProtected\":true,\"compositionDoesNotAutoSubmit\":true,\"englishAndCopyInput\":true,\"focusRecovery\":true,\"nonGameFocusPreserved\":true,\"newCardLongerAcceptedAnswer\":true,\"legacyInputThresholdUnchanged\":true,\"aliasesScopedToCard\":true}\n"
+  },
+  {
+    "cmd": "node pipeline/tests/saved-cards.test.cjs",
+    "exit": 0,
+    "tail": "w\":\"isolated from curriculum progress\"},{\"course\":\"Exam vocagoyanggre.html\",\"cards\":1088,\"ids\":1088,\"exercises\":86,\"storage\":\"reference-only/reload/error checked\",\"review\":\"isolated from curriculum progress\"},{\"course\":\"Exam vocagoyangtoefl.html\",\"cards\":2258,\"ids\":2258,\"exercises\":135,\"storage\":\"reference-only/reload/error checked\",\"review\":\"isolated from curriculum progress\"}],\"passagePreservation\":true,\"distinctMeaningsAndReviews\":true,\"keyboardAndClick\":\"no grading/navigation side effects\"}\n"
+  },
+  {
+    "cmd": "node pipeline/tests/note-alternative.test.cjs",
+    "exit": 0,
+    "tail": "PASS vocagoyangfable.html: exam ← test\nPASS vocagoyangtoefl.html: capture ← collect\n"
+  },
+  {
+    "cmd": "node pipeline/tests/session.test.cjs",
+    "exit": 0,
+    "tail": "{\"sessions\":9360,\"exercises\":780,\"seeds\":12,\"firstOrders\":12,\"partialRetry\":\"passed\",\"allCardLimits\":\"exactly +1 second\",\"cardData\":\"0–45 logged usage corrections and the quickly/rapidly alias, removal of 0:10 and oh/yeah and Goyang million / April wedding / beach volleyball examples; remaining data hash verified\",\"scriptSyntax\":\"passed\",\"nonAdjacentRule\":\"passed except when no other headword remains\",\"existingProgressKeys\":614,\"newProgressKeys\":64,\"brandAndSentenceCasing\":\"passed\"}\n"
+  },
+  {
+    "cmd": "node pipeline/tests/record-transfer.test.cjs",
+    "exit": 0,
+    "tail": "record-transfer shared: rules OK, 보카고양 config OK\nrecord-transfer: 보카고양 keys OK\n"
+  },
+  {
+    "cmd": "node pipeline/tests/set-stamp.test.cjs",
+    "exit": 0,
+    "tail": "PASS set-stamp: 도장 해금·복습·B1/전체 엔딩·홈 우회 차단·구판 기록·미리보기·세트 대사\n"
+  },
+  {
+    "cmd": "node pipeline/tests/card-search.test.cjs",
+    "exit": 0,
+    "tail": "ination\":24,\"saveReloadAndFailure\":true,\"learningUnchanged\":true,\"composition\":true},{\"file\":\"vocagoyanggre.html\",\"cards\":1088,\"englishAndKorean\":true,\"pagination\":24,\"saveReloadAndFailure\":true,\"learningUnchanged\":true,\"composition\":true},{\"file\":\"vocagoyangtoefl.html\",\"cards\":2258,\"englishAndKorean\":true,\"pagination\":24,\"saveReloadAndFailure\":true,\"learningUnchanged\":true,\"composition\":true}],\"distinctSenses\":true,\"canonicalAndDisplayedHeadword\":true,\"originalMeaningAndPreviousPassages\":true}\n"
+  },
+  {
+    "cmd": "node pipeline/tests/spelling-variant.test.cjs",
+    "exit": 0,
+    "tail": "PASS spelling-variant: 단어별 -ise/-yse·띄어쓰기는 맞고 z/s 오자는 틀린다(세 교재), bus·in size 카드 실제 제출 경로\n"
+  },
+  {
+    "cmd": "node pipeline/tests/spacing.test.cjs",
+    "exit": 0,
+    "tail": "{\"wordBoundaries\":\"prompt, typing and copy mode\",\"explicitSpaces\":\"preserved without consuming slots\",\"spacelessAnswers\":\"accepted\",\"copyFeedback\":\"spaces and punctuation do not shift letters\",\"longAliases\":\"preserved\",\"IME\":\"protected\",\"responsiveRules\":\"word wrapping enabled\"}\n"
+  },
+  {
+    "cmd": "node reviews/codex-20261208/alternatives-repro.cjs",
+    "exit": 0,
+    "tail": "ke up for\"],\"answered\":true,\"errors\":1,\"copy\":true},\"proposed\":{\"parsed\":[\"make up\"],\"answered\":false,\"errors\":0,\"copy\":false}}\n{\"word\":\"reliability\",\"alternative\":\"consistency\",\"before\":{\"parsed\":[],\"answered\":true,\"errors\":1,\"copy\":true},\"proposed\":{\"parsed\":[\"consistency\"],\"answered\":false,\"errors\":0,\"copy\":false}}\n{\"word\":\"monitor\",\"alternative\":\"display\",\"before\":{\"parsed\":[],\"answered\":true,\"errors\":1,\"copy\":true},\"proposed\":{\"parsed\":[\"display\"],\"answered\":false,\"errors\":0,\"copy\":false}}\n"
+  },
+  {
+    "cmd": "python -X utf8 pipeline/ordercheck.py --list 2",
+    "exit": 0,
+    "tail": "구간    카드  앞당김1  앞당김2+\n0        234      41        0\n1-4      785     176        0\n5        151      14        0\n6-20    2474     279        0\n21-45   4194      47        0\n합계    7838     557        0\n자주 앞당겨지는 단어(처음 세트): noon(31) 8, wet(15) 5, factory(15) 4, hurry(16) 4, medicine(11) 4, store(7) 4, rude(19) 4, roof(14) 4, downtown(29) 4, ancient(13) 4, loud(17) 4, sky(10) 4, castle(18) 4, gate(14) 4, palace(18) 4, percent(23) 3, dream(8) 3, english(24) 3, shelf(17) 3, boss(24) 3\n"
+  },
+  {
+    "cmd": "python -X utf8 pipeline/exaudit.py",
+    "exit": 0,
+    "tail": "igits: 0 and 1.\n── 40세트 (1장)\n   deteriorate(1) ['eyesight'] │ After age 40, most people's eyesight starts to {{BLANK}}.\n── 42세트 (1장)\n   solely(1) ['nectar', 'pollen'] │ Bees feed almost {{BLANK}} on nectar and pollen.\n── 44세트 (1장)\n   span(1) ['mayflies'] │ Adult mayflies have a very short life {{BLANK}}: often just a day.\n\n기준 밖 단어 빈도순:\n   pianists ×1\n   volleyball ×1\n   fertile ×1\n   wreckage ×1\n   nickname ×1\n   hairstyles ×1\n   digits ×1\n   eyesight ×1\n   nectar ×1\n   pollen ×1\n   mayflies ×1\n"
+  },
+  {
+    "cmd": "node pipeline/test-answer-replay.cjs",
+    "exit": 0,
+    "tail": "PASS vocagoyangfable.html: answer tap/keyboard, IPA replay, no duplicate reward, copy, mute, and auto-advance.\nPASS vocagoyangksat2027.html: answer tap/keyboard, IPA replay, no duplicate reward, copy, mute, and auto-advance.\nPASS vocagoyangebs2027.html: answer tap/keyboard, IPA replay, no duplicate reward, copy, mute, and auto-advance.\nPASS vocagoyangtoeic.html: answer tap/keyboard, IPA replay, no duplicate reward, copy, mute, and auto-advance.\nPASS vocagoyanggre.html: answer tap/keyboard, IPA replay, no duplicate reward, copy, mute, and auto-advance.\nPASS vocagoyangtoefl.html: answer tap/keyboard, IPA replay, no duplicate reward, copy, mute, and auto-advance.\n"
+  },
+  {
+    "cmd": "node pipeline/pronunciation-audio/runtime.test.cjs",
+    "exit": 0,
+    "tail": "PASS pronunciation exceptions: exact sense lookup, lazy single-card preload, playing/ended gate, measured duration, native-cache isolation, bounded failures, replay/next/hidden cancellation, and null-run copy/review.\n"
+  },
+  {
+    "cmd": "python -B -X utf8 reviews/codex-20261208/validate.py",
+    "exit": 0,
+    "tail": "\n제안 143개, 걸린 것 0개\n"
+  }
+]
