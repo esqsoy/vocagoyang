@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | 기록 옮기기 | `pipeline/record-transfer/` | `merge.js` `runtime.js` `ui.html` `style.css` `build.cjs` `README.md` `test.cjs`(공통 검사). 실제 키 검사는 게임마다 따로(보카고양 `pipeline/tests/record-transfer.test.cjs`) | `config.json`(이름, 파일 표시 `app`, 저장 키 접두어, 옮기지 않을 키, 키 종류 패턴, 넣을 HTML) | `64d6d0e` (11.12 공통 검사 `test.cjs` 나눔. 화면 동작은 `69e8d5e`와 같다) | `69e8d5e` | `69e8d5e` |
 | 저장 키 검사 | `pipeline/storage-guard/` | `check.cjs` `test.cjs` `registry.json`(앞머리 장부, 본가가 고침) `README.md` | `config.json`(이름 `game`, 볼 HTML `targets`) | `a6affe7` (11.13 처음) | 아직 | 아직 |
-| 고칠 점 남기기 | `pipeline/fix-report/` | `runtime.js` `style.css` `build.cjs` `test.cjs`(공통 검사) `README.md`. 게임 흐름 검사는 게임마다(보카고양 `pipeline/tests/fix-report.test.cjs`) | `config.json`(게임 이름 `game`, 넣을 HTML `targets`(탄고고양 옛 꼴 `target`도 읽음), 저장 키 꼬리, 이상한 곳 종류 `kinds`) | `VERSION_TBD` (12.08 탄고고양 것을 넘겨받음: 여러 대상, 친 답 `typed`, `.grow2.has-fix`) | 11.28 먼저 만듦(넘겨받기 전 꼴) | 아직 |
+| 고칠 점 남기기 | `pipeline/fix-report/` | `runtime.js` `style.css` `build.cjs` `test.cjs`(공통 검사) `README.md`. 게임 흐름 검사는 게임마다(보카고양 `pipeline/tests/fix-report.test.cjs`) | `config.json`(게임 이름 `game`, 넣을 HTML `targets`(탄고고양 옛 꼴 `target`도 읽음), 저장 키 꼬리, 이상한 곳 종류 `kinds`) | `0f8eab1` (12.08 탄고고양 것을 넘겨받음: 여러 대상, 친 답 `typed`, `.grow2.has-fix`) | 11.28 먼저 만듦(넘겨받기 전 꼴) | 아직 |
 
 같은 주소(esqsoy.github.io)의 게임들은 저장 공간을 함께 쓴다. 저장 키 앞머리 장부와 규칙은 [storage-guard README](pipeline/storage-guard/README.md)에 있다. 새 게임 저장소를 만들 때 장부부터 본다.
 
