@@ -1,3 +1,19 @@
+# 고칠 점(⚑)·경쟁어 2차·stand/please·deficit 배포 · 2026-12-08
+
+- 영신 "배포합시다". 커밋 [80665c8](https://github.com/esqsoy/vocagoyang/commit/80665c8)까지 origin/main에 fast-forward로 푸시했다(89120a5 다음).
+- 포함:
+  - 고칠 점 남기기(⚑): 탄고고양 `pipeline/fix-report/`를 본가가 넘겨받아 여섯 교재에 넣음(0f8eab1).
+  - FABLE 경쟁어 2차 68장(원장 `competitor-risk-20261128`, Codex 직검수 위에 다시 쌓음).
+  - stand ① 예문과 please 해석 20장(원장 `please-tone-20261208`).
+  - deficit ① 예문 3줄로(원장 `deficit-line-20261208`).
+- 공개 주소의 일곱 HTML 해시가 80665c8 blob과 모두 같다(23:16 KST 확인). FABLE c256d74, 마더텅 11ad758, EBS b7531ae, 토익 ea809fb, 토플 6a2b0cf, GRE 0caaeb1, 인덱스 b4d6f45. Pages 실행 번호는 따로 보지 않았다.
+- 배포 전 검사(80665c8 내용으로 새로 실행): 57개 모두 통과. 테스트 43개, 빌더 `--check` 9개(fix-report 포함), 고칠 점 공통 검사, storage-guard 검사 2개, index-stats, sync.
+  - deepcheck A1·A2·A3·A5·A7 0, A6 16, A8 1(kinda). 기준 그대로다.
+  - linecheck 0/0. exaudit 9장.
+  - 고칠 점 화면은 Chromium 390px로 FABLE·마더텅만 봤다(오류·가로 넘침 없음). 실제 iPhone Safari는 보지 않았다.
+
+---
+
 # 직검수 개선 161장 공개 배포 · 2026-12-08
 
 - 영신의 요청으로 [b243207](https://github.com/esqsoy/vocagoyang/commit/b243207)까지 main에 반영했다. FABLE 144장, 토익 7장, 토플 7장, GRE 3장. [최종 대조표](reviews/codex-20261208/APPLIED.md).
