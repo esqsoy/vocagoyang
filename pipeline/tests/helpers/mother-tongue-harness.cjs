@@ -9,7 +9,7 @@ function harness(filename=path.join(root,'vocagoyangksat2027.html'),seed={},opti
   const e={id,className,tagName:'DIV',value:'',textContent:'',innerHTML:'',hidden:false,disabled:false,children:[],events:{},dataset:{},attributes:{},isConnected:true,
    style:{setProperty(k,v){this[k]=v;},getPropertyValue(k){return this[k]||'';},removeProperty(k){delete this[k];}},
    addEventListener(n,f){(this.events[n]??=[]).push(f);},removeEventListener(n,f){this.events[n]=(this.events[n]||[]).filter(v=>v!==f);},
-   appendChild(c){this.children.push(c);c.parentNode=this;return c;},append(...children){children.forEach(c=>this.appendChild(c));},
+   appendChild(c){this.children.push(c);c.parentNode=this;return c;},get firstChild(){return this.children[0]??null;},insertBefore(c,ref){const i=ref?this.children.indexOf(ref):-1;if(i<0)this.children.push(c);else this.children.splice(i,0,c);c.parentNode=this;return c;},select(){},append(...children){children.forEach(c=>this.appendChild(c));},
    removeChild(c){this.children=this.children.filter(x=>x!==c);c.parentNode=null;},remove(){this.parentNode?.removeChild(this);this.isConnected=false;},
    setAttribute(k,v){this.attributes[k]=String(v);},getAttribute(k){return this.attributes[k]??null;},removeAttribute(k){delete this.attributes[k];},
    focus(){if(!this.disabled){doc.activeElement=this;this.events.focus?.forEach(f=>f({target:this}));}},blur(){if(doc.activeElement===this)doc.activeElement=null;},setSelectionRange(a,b){this.selectionStart=a;this.selectionEnd=b;},
@@ -38,7 +38,7 @@ function harness(filename=path.join(root,'vocagoyangksat2027.html'),seed={},opti
   throw Error('Harness needs selector: '+q);
  }
  doc={activeElement:null,hidden:false,body,documentElement:element('html'),hasFocus:()=>true,querySelector:query,
-  getElementById:id=>els.get(id)||null,querySelectorAll:()=>[],createElement:tag=>{const e=element();e.tagName=tag.toUpperCase();return e;},
+  getElementById:id=>els.get(id)||null,querySelectorAll:()=>[],createElement:tag=>{const e=element();e.tagName=tag.toUpperCase();return e;},createTextNode:text=>{const e=element();e.tagName='#text';e.textContent=String(text);return e;},
   addEventListener:(n,f)=>(events['doc:'+n]??=[]).push(f),removeEventListener:(n,f)=>{events['doc:'+n]=(events['doc:'+n]||[]).filter(v=>v!==f);}};
  // Learning/layout tests use an immediately completed fake voice. Timing tests
  // opt into manualSpeech and explicitly drive start/end/error events.

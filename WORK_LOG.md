@@ -2325,3 +2325,14 @@
 - 공개본에서 발견: 25세트 deficit 새 예문(Codex 직검수 반영분)이 폰 4줄(linecheck overSentence 1, 한도 3). 영신 직검수 반영분이라 고치지 않고 대안만 냄.
 - 배포: 하지 않음(브랜치만). competitor-risk(11-28)와 함께 영신 배포 결정 대기.
 
+## 2026-12-08 · 고칠 점 남기기(⚑) 본가로 넘겨받아 여섯 교재에
+
+- 영신: "탄고고양참조해서 오류리포트 기능넣읍시다". 11-28 결정대로 탄고고양이 먼저 만든 `pipeline/fix-report/`를 본가가 넘겨받았다(같이 쓰는 파일은 이제 본가에서만 고친다).
+- 넘겨받으며 같이 쓰는 파일에 더한 것: `build.cjs` 여러 대상(`targets`, 옛 `target`도 읽음), `runtime.js` 학생이 친 답(`typed`: 창에 '내가 친 답', 글의 사람 줄 `[친 답: …]`, 기계 줄 다섯째 칸), `style.css`에 `.grow2.has-fix`. 공통 검사(test.cjs) 15개.
+- 보카고양 설정(머레이): 여섯 교재(FABLE·마더텅·EBS·토익·토플·GRE), 종류 '뜻 · 예문·해석 · 해설 · 발음 · 내 답도 맞음 · 기타', 저장 키 `goyang-fix-reports-v1` 하나를 같이 씀(어느 교재 홈에서든 한꺼번에 복사).
+- 게임 연결(교재 HTML): 단추 줄 '소리 · ⚑ 고칠 점 · 연습 선택', `openReveal`·`nextCard`·`renderHome`·`submit`(s.lastTyped)에 한 줄씩, 끝에 `FIX_REPORT_HOST`. FABLE·시험 엔진은 revealTimer·발음 뒤 넘어가기·탭/키 넘어가기를 멈추고 `armReveal`로 다시, 마더텅·EBS는 `cancelPendingAdvance`·`scheduleNext(1500)`. 창을 닫으면 따라쓰기 중엔 입력칸으로 돌아간다. 토플·GRE는 sync로 토익 엔진과 같게.
+- 검사 하네스(`pipeline/tests/helpers/mother-tongue-harness.cjs`)에 `insertBefore`·`firstChild`·`select`·`createTextNode`를 더했다. 새 검사 `pipeline/tests/fix-report.test.cjs`: 여섯 교재에서 답 전 꺼짐, 정답 뒤 켜짐, 누르면 60초 지나도 안 넘어감, 남기기(모아둔 카드 id·교재 이름), 남긴 표시, 닫으면 다시 넘어감, 틀린 답 뒤 켜짐·친 답 남김·따라쓰기 유지·입력칸으로 복귀, 홈 줄 위치(검색칸 밑, 모아둔 카드 앞), 복사하면 보낸 것으로.
+- 브라우저: Chromium 390px로 FABLE·마더텅을 열어 틀린 답 → ⚑ → '내 답도 맞음' → 남기기 → 홈 줄까지 봤다. 오류·가로 넘침 없음. 실제 iPhone Safari는 보지 않았다.
+- 문서: UI_STANDARD 새 절, PRINCIPLES 0(넘겨받음·'내 답도 맞음'·키 하나 까닭), SHARED 표, SERIES, record-transfer README(그 밖 키), fix-report README.
+- 배포: 하지 않음(브랜치만).
+
