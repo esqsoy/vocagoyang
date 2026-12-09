@@ -2375,3 +2375,6 @@
 - 시험 단어장 32장(정답이 변형 꼴): 톨킨 쓰기(토익 14·토플 12·GRE 1 새 문장, bound·stack은 -s 칸 밖) → 이솝 블라인드 검산(32장 일치, 해설 고침 3). 꼴 표시는 humanities·authorities·antiquities 3장뿐. 042b9c1.
 - 고전 예문 316장(FABLE 181·GRE 135): 톨킨·이솝 독립 판정(309장 일치, 갈린 7장은 '애매하면 보통'). 명문 FABLE 59·GRE 1만 출처 유지. 출처만 뗀 것 FABLE 78·GRE 71(0598221). 다시 쓴 것 FABLE 44(이솝 쓰기·톨킨 검산, 고침 3, 고양이 대사 3장 새로, 703797d)·GRE 60(톨킨 쓰기·이솝 검산, 고침 18, jibe·licence를 acceptedAnswers로). FABLE 원장 `classic-quote-20261210`(기준 6f9554a, 122장).
 - 검증(새로 실행): FABLE deepcheck A6 16·A8 1 그대로, linecheck 0/0(FABLE·토익·토플·GRE·MOTIF), ordercheck 앞당김 559→557·초과 0, exaudit 9→10(penguins 지식어), GRE A3 2 그대로·토익 A3 1→0, '표제어 꼴과 다르다' 0(네 책).
+- 꼴 표시 자리: 빈칸 옆은 긴 답(antiquities)에서 화면 밖으로 넘치고 마침표만 다음 줄로 가서 빈칸 바로 밑 가운데로 옮김(머레이, PRINCIPLES 2-14).
+- 배포: 71ba780을 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-10 05:38 KST). 전체 검사 58개 통과.
+- 남은 일: 영신 MOTIF 플레이 검수(✏️ 고칠 점), talent ↔ genius ② 해설 짝 맞출지(톨킨 제안, 지금은 뜻 줄로 갈려 둠).

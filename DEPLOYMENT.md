@@ -1,3 +1,15 @@
+# 빈칸 정답은 표제어 꼴·고전 예문은 명문만(전 단어장) · 2026-12-10
+
+- 영신 "그럼 이제 싹다 작업해버립시다". 커밋 [71ba780](https://github.com/esqsoy/vocagoyang/commit/71ba780)까지 origin/main에 fast-forward(1d01b33 다음).
+- 포함(WORK_LOG 12-10):
+  - 시험 단어장 엔진 꼴 표시(빈칸 밑 "(복수형)"), 조립 검사(정답이 표제어 꼴이 아니면 MOTIF 오류·다른 책 알림). PRINCIPLES 2-14 새로.
+  - MOTIF 책 밖 뜻 72장 다시 손질, 시험 단어장 변형 꼴 정답 32장, 고전 예문 FABLE 122장·GRE 131장(명문 FABLE 59·GRE 1만 출처 유지). FABLE 원장 `classic-quote-20261210`.
+- 공개 여덟 HTML 해시가 71ba780 blob과 모두 같다(12-10 05:38 KST 확인). 인덱스 71ed31c, FABLE 8a29edc, 마더텅 2b82b89, EBS 441665e, 토익 b544ad1, 토플 3ea10f6, GRE 58c5203, MOTIF e4c8ca0. 공개 MOTIF 페이지 153장·페이지 오류 없음.
+- 배포 전 검사(71ba780 내용으로 새로 실행): 58개 모두 통과. book --check, 네 시험 책 assemble --check verified, linecheck 0/0(FABLE·토익·토플·GRE·MOTIF), FABLE deepcheck A6 16·A8 1 그대로, ordercheck 초과 0, exaudit 10(penguins 지식어 1 늘어남).
+  - 화면: Chromium 390px로 꼴 표시 카드(get ⑨·humanity ①·antiquity ②)와 midday ①을 봤다. 실제 iPhone Safari는 보지 않았다.
+
+---
+
 # MOTIF cast 문장에 그물 그림 · 2026-12-10
 
 - 영신 "(그물처럼) 던져서 범위 안에 들게 하다 는 어때?" → 머레이 동의. 커밋 [ed34a20](https://github.com/esqsoy/vocagoyang/commit/ed34a20)까지 origin/main에 fast-forward(be01146 다음).

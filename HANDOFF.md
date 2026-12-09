@@ -6,7 +6,8 @@
 
 - 영신이 MOTIF를 플레이하다 정한 두 기준을 전 단어장에 적용했다(WORK_LOG 12-10). [PRINCIPLES 2-14](PRINCIPLES.md#2-14-빈칸-정답은-표제어-꼴-그대로)(빈칸 정답은 표제어 꼴, 부득이하면 빈칸 옆 "(복수형)"), [2-11](PRINCIPLES.md#2-11-소설-명문장)(명문만 출처).
   - MOTIF 72장, 시험 단어장 32장, 고전 예문 FABLE 122장·GRE 131장을 고쳤다. 쓰기와 블라인드 검산은 다른 팀원. FABLE 원장 `classic-quote-20261210`.
-  - 꼴 표시 카드는 MOTIF get ⑨, 토플 humanity ①·authority ②·antiquity ② 넷뿐.
+  - 꼴 표시 카드는 MOTIF get ⑨, 토플 humanity ①·authority ②·antiquity ② 넷뿐(빈칸 바로 밑).
+  - 12-10 배포(71ba780, 공개 해시 일치, [DEPLOYMENT](DEPLOYMENT.md)).
   - 남은 판단(머레이가 둔 것): talent ↔ genius ② 해설 짝, calmly의 coolly·sheer의 blind 경쟁어는 적지 않음. deference의 reverence는 1세트 reverence 해설과 맞춰 뺌.
 - MOTIF: 영신 플레이 검수 중(✏️ 고칠 점). cast는 "(그물처럼) 던져서 범위 안에 들게 하다"(12-10 배포).
 
