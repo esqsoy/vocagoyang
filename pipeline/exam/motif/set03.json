@@ -1,1 +1,819 @@
-[]
+[
+  {
+    "ex": 1,
+    "name": "charge",
+    "words": [
+      {
+        "en": "charge",
+        "ko": "① 요금",
+        "ex": "The bus is free of {{BLANK}}.",
+        "tr": "그 버스는 무료야.",
+        "c": "서비스에 내는 값. free of charge = 무료.",
+        "ipa": "tʃɑrdʒ",
+        "pos": "n.",
+        "word": "charge",
+        "fableSrc": {
+          "set": 8,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 9,
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게"
+      },
+      {
+        "en": "charge",
+        "ko": "② (요금을) 청구하다",
+        "ex": "They {{BLANK}}d me ten dollars for it.",
+        "tr": "그거 나한테 10달러 받더라.",
+        "c": "charge+사람+금액+for+물건.",
+        "ipa": "tʃɑrdʒ",
+        "pos": "v.",
+        "word": "charge",
+        "fableSrc": {
+          "set": 8,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 9,
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게 하다"
+      },
+      {
+        "en": "charge",
+        "ko": "③ 담당, 책임",
+        "ex": "Who is in {{BLANK}} of this class?",
+        "tr": "이 반은 누가 담당이야?",
+        "c": "in charge of는 ‘~을 담당하는’. take charge of는 ~을 맡다.",
+        "ipa": "tʃɑrdʒ",
+        "pos": "n.",
+        "word": "charge",
+        "fableSrc": {
+          "set": 8,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 9,
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게"
+      },
+      {
+        "en": "charge",
+        "ko": "④ 돌격하다, 돌진하다",
+        "ex": "The army {{BLANK}}d across the field.",
+        "tr": "군대가 들판을 가로질러 돌격했다.",
+        "ipa": "tʃɑrdʒ",
+        "pos": "v.",
+        "word": "charge",
+        "meow": "새벽마다 침대로 charge, 돌격한다고양. 밥 달라는 뜻이고양.",
+        "fableSrc": {
+          "set": 8,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 9,
+        "motifOut": true,
+        "motifLink": "역사 지식 · 이으려면 옛 무기 이야기가 있어야 한다"
+      },
+      {
+        "en": "charge",
+        "ko": "⑤ (배터리를) 충전하다",
+        "ex": "I need to {{BLANK}} my phone; it's almost dead.",
+        "tr": "폰 충전해야 돼, 거의 꺼지겠어.",
+        "c": "충전기는 charger, 완충은 fully charged.",
+        "ipa": "tʃɑrdʒ",
+        "pos": "v.",
+        "word": "charge",
+        "fableSrc": {
+          "set": 8,
+          "si": 5
+        },
+        "si": 5,
+        "sn": 9,
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "가득 채워"
+      },
+      {
+        "en": "charge",
+        "ko": "⑥ 혐의를 제기하다, 기소하다",
+        "ex": "Police {{BLANK}}d him with stealing a car.",
+        "tr": "경찰은 그에게 차를 훔친 혐의를 적용했어.",
+        "c": "charge A with B: A에게 B의 혐의를 제기하다.",
+        "ipa": "tʃɑrdʒ",
+        "pos": "v.",
+        "word": "charge",
+        "fableSrc": {
+          "set": 8,
+          "si": 6
+        },
+        "si": 6,
+        "sn": 9,
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게 하다"
+      },
+      {
+        "en": "charge",
+        "ko": "⑦ (일·임무를) 맡기다",
+        "ex": "Jem, I {{BLANK}} you with the care of her!",
+        "tr": "젬, 그 애 돌보는 건 너한테 맡길게!",
+        "ipa": "tʃɑrdʒ",
+        "pos": "v.",
+        "word": "charge",
+        "c": "개스켈 『메리 바턴』. 이 문장에는 burden도 들어간다.",
+        "si": 7,
+        "sn": 9,
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게 하다"
+      },
+      {
+        "en": "charge",
+        "ko": "⑧ 혐의, 고발",
+        "ex": "Then the {{BLANK}} against him will break down.",
+        "tr": "그럼 그의 혐의는 무너집니다.",
+        "ipa": "tʃɑrdʒ",
+        "pos": "n.",
+        "word": "charge",
+        "c": "도일 『셜록 홈스의 모험』. 고발 취하: drop the charges.",
+        "si": 8,
+        "sn": 9,
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게"
+      },
+      {
+        "en": "charge",
+        "ko": "⑨ (전기의) 전하, 충전",
+        "ex": "An electron carries a negative {{BLANK}}.",
+        "tr": "전자는 음(−)전하를 띤다.",
+        "ipa": "tʃɑrdʒ",
+        "pos": "n.",
+        "word": "charge",
+        "c": "양전하는 positive charge. on a full charge: 가득 충전해서.",
+        "si": 9,
+        "sn": 9,
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "가득 채워"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "name": "figure",
+    "words": [
+      {
+        "en": "figure",
+        "ko": "① 수치, 숫자",
+        "ex": "The job pays a six-{{BLANK}} salary.",
+        "tr": "그 일은 여섯 자리 액수의 연봉을 줘.",
+        "c": "six-figure salary는 한국의 ‘억대 연봉’ 같은 관용적 표현이다.",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "n.",
+        "word": "figure",
+        "fableSrc": {
+          "set": 7,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 9,
+        "motif": "Ⅱ 숫자를 따져 답을 짐작해 내다",
+        "motifHi": "숫자"
+      },
+      {
+        "en": "figure",
+        "ko": "② 인물",
+        "ex": "He is an important {{BLANK}} in history.",
+        "tr": "그는 역사에서 중요한 인물이야.",
+        "c": "historical figure 역사적 인물.",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "n.",
+        "word": "figure",
+        "fableSrc": {
+          "set": 7,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 9,
+        "motif": "Ⅰ 눈에 보이게 빚어낸 꼴",
+        "motifHi": "꼴",
+        "motifLink": "⑤ 사람 모습을 거쳐: 눈에 띄는 한 사람"
+      },
+      {
+        "en": "figure",
+        "ko": "③ 알아내다",
+        "ex": "How did you {{BLANK}} out the answer?",
+        "tr": "그 답을 어떻게 알아냈어?",
+        "c": "figure out+명사·의문사절=알아내다·이해하다. 대명사는 figure it out.",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "v.",
+        "word": "figure",
+        "fableSrc": {
+          "set": 7,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 9,
+        "motif": "Ⅱ 숫자를 따져 답을 짐작해 내다",
+        "motifHi": "따져 답을 짐작해 내다"
+      },
+      {
+        "en": "figure",
+        "ko": "④ 생각하다, 판단하다",
+        "ex": "I {{BLANK}} we should leave now.",
+        "tr": "이제 출발하는 게 좋겠어.",
+        "c": "미국 회화 표현. out 없이 쓴다. 이 문장에는 reckon도 들어간다(영국식).",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "v.",
+        "word": "figure",
+        "fableSrc": {
+          "set": 7,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 9,
+        "motif": "Ⅱ 숫자를 따져 답을 짐작해 내다",
+        "motifHi": "짐작해 내다"
+      },
+      {
+        "en": "figure",
+        "ko": "⑤ 몸매, 사람의 모습",
+        "ex": "She keeps a slim {{BLANK}} by swimming every day.",
+        "tr": "그녀는 매일 수영해서 날씬한 몸매를 유지해.",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "n.",
+        "word": "figure",
+        "fableSrc": {
+          "set": 7,
+          "si": 5
+        },
+        "si": 5,
+        "sn": 9,
+        "motif": "Ⅰ 눈에 보이게 빚어낸 꼴",
+        "motifHi": "꼴"
+      },
+      {
+        "en": "figure",
+        "ko": "⑥ (책·보고서의) 그림, 도표",
+        "ex": "See {{BLANK}} 3 for more details.",
+        "tr": "자세한 내용은 그림 3을 봐.",
+        "c": "책·논문의 번호 붙은 그림이나 도표. 줄여서 fig.라고도 쓴다.",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "n.",
+        "word": "figure",
+        "fableSrc": {
+          "set": 7,
+          "si": 6
+        },
+        "si": 6,
+        "sn": 9,
+        "motif": "Ⅰ 눈에 보이게 빚어낸 꼴"
+      },
+      {
+        "en": "figure",
+        "ko": "⑦ 도형",
+        "ex": "A triangle is a {{BLANK}} with three sides.",
+        "tr": "삼각형은 변이 세 개인 도형이야.",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "n.",
+        "word": "figure",
+        "c": "수학에서 쓰는 말. 일상에서 '모양'은 shape.",
+        "si": 7,
+        "sn": 9,
+        "motif": "Ⅰ 눈에 보이게 빚어낸 꼴"
+      },
+      {
+        "en": "figure",
+        "ko": "⑧ (사람·동물 모양의) 상, 인형",
+        "ex": "Are we to play with these civilian {{BLANK}}s?",
+        "tr": "이 민간인 인형들로 놀라는 거예요?",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "n.",
+        "word": "figure",
+        "c": "사키 『평화의 장난감』. a wax figure: 밀랍 인형.",
+        "si": 8,
+        "sn": 9,
+        "motif": "Ⅰ 눈에 보이게 빚어낸 꼴",
+        "motifHi": "빚어낸 꼴"
+      },
+      {
+        "en": "figure",
+        "ko": "⑨ 비유(적 표현)",
+        "ex": "To 'climb down' is sometimes used as a {{BLANK}} of speech.",
+        "tr": "'기어 내려가다'는 비유로도 쓰지.",
+        "ipa": "ˈfɪɡjɚ",
+        "pos": "n.",
+        "word": "figure",
+        "c": "바움 『도로시와 오즈의 마법사』. of speech와 쓴다.",
+        "si": 9,
+        "sn": 9,
+        "motifOut": true,
+        "motifLink": "굳은 표현 · figure of speech로 굳은 말"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "account",
+    "words": [
+      {
+        "en": "account",
+        "ko": "① 계좌, (인터넷) 계정",
+        "ex": "She opened a bank {{BLANK}}.",
+        "tr": "걔는 은행 계좌를 개설했어.",
+        "ipa": "əˈkaʊnt",
+        "pos": "n.",
+        "word": "account",
+        "fableSrc": {
+          "set": 4,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 8,
+        "motif": "하나하나 세어서 밝히다",
+        "motifHi": "하나하나 세어서",
+        "motifLink": "⑦ 장부를 거쳐: 은행에 둔 내 돈의 장부"
+      },
+      {
+        "en": "account",
+        "ko": "② 설명, 기술(記述)",
+        "ex": "He gave a full {{BLANK}} of the event.",
+        "tr": "걔가 그 사건 경위를 자세히 설명해 줬어.",
+        "c": "give an account of ~: ~을 설명하다. 이론의 설명에도 쓴다.",
+        "ipa": "əˈkaʊnt",
+        "pos": "n.",
+        "word": "account",
+        "fableSrc": {
+          "set": 4,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 8,
+        "motif": "하나하나 세어서 밝히다",
+        "motifHi": "밝히다"
+      },
+      {
+        "en": "account",
+        "ko": "③ 설명하다",
+        "ex": "How do you {{BLANK}} for this difference?",
+        "tr": "이 차이를 어떻게 설명하겠어?",
+        "c": "account for ~ = ~의 이유를 설명하다.",
+        "ipa": "əˈkaʊnt",
+        "pos": "v.",
+        "word": "account",
+        "fableSrc": {
+          "set": 4,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 8,
+        "motif": "하나하나 세어서 밝히다",
+        "motifHi": "밝히다"
+      },
+      {
+        "en": "account",
+        "ko": "④ (비율을) 차지하다",
+        "ex": "Children {{BLANK}} for half of our visitors.",
+        "tr": "어린이가 우리 방문객의 절반을 차지해.",
+        "c": "account for + 비율·양 = 그만큼을 차지하다.",
+        "ipa": "əˈkaʊnt",
+        "pos": "v.",
+        "word": "account",
+        "fableSrc": {
+          "set": 4,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 8,
+        "motif": "하나하나 세어서 밝히다",
+        "motifHi": "하나하나 세어서",
+        "motifLink": "하나하나 세어 보니 그만큼을 이룬다"
+      },
+      {
+        "en": "account",
+        "ko": "⑤ 고려",
+        "ex": "We must take her age into {{BLANK}}.",
+        "tr": "우리는 그녀의 나이를 고려해야 해.",
+        "c": "take A into account=A를 고려하다. take account of A도 같은 뜻.",
+        "ipa": "əˈkaʊnt",
+        "pos": "n.",
+        "word": "account",
+        "fableSrc": {
+          "set": 4,
+          "si": 5
+        },
+        "si": 5,
+        "sn": 8,
+        "motif": "하나하나 세어서 밝히다",
+        "motifHi": "하나하나 세어서"
+      },
+      {
+        "en": "account",
+        "ko": "⑥ 이유",
+        "ex": "School closed on {{BLANK}} of the heavy snow.",
+        "tr": "폭설 때문에 학교가 문을 닫았어.",
+        "c": "on account of+명사=~ 때문에.",
+        "ipa": "əˈkaʊnt",
+        "pos": "n.",
+        "word": "account",
+        "fableSrc": {
+          "set": 4,
+          "si": 6
+        },
+        "si": 6,
+        "sn": 8,
+        "motif": "하나하나 세어서 밝히다",
+        "motifHi": "하나하나 세어서",
+        "motifLink": "⑤ 고려를 거쳐: 폭설을 셈에 넣은 탓에"
+      },
+      {
+        "en": "account",
+        "ko": "⑦ (돈이 들고 난) 장부, 회계",
+        "ex": "You keep your own little {{BLANK}}s, I suppose?",
+        "tr": "네 용돈 기입장은 직접 쓰고 있겠지?",
+        "ipa": "əˈkaʊnt",
+        "pos": "n.",
+        "word": "account",
+        "c": "올컷 『여덟 사촌』. keep accounts: 장부를 적다.",
+        "si": 7,
+        "sn": 8,
+        "motif": "하나하나 세어서 밝히다"
+      },
+      {
+        "en": "account",
+        "ko": "⑧ (빠짐없이) 밝히다, 행방을 확인하다",
+        "ex": "She could not {{BLANK}} for the twenty pounds.",
+        "tr": "그녀는 그 20파운드의 출처를 밝히지 못했다.",
+        "ipa": "əˈkaʊnt",
+        "pos": "v.",
+        "word": "account",
+        "c": "트롤럽 『바셋의 마지막 연대기』. 사람의 행방에도 쓴다.",
+        "si": 8,
+        "sn": 8,
+        "motif": "하나하나 세어서 밝히다"
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "name": "term",
+    "words": [
+      {
+        "en": "term",
+        "ko": "① 용어, 표현",
+        "ex": "What does this medical {{BLANK}} mean?",
+        "tr": "이 의학 용어는 무슨 뜻이야?",
+        "c": "특정 개념을 가리키는 말. technical term 전문 용어. 이 뜻에서는 word와 바꿔 쓸 수 있다.",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "fableSrc": {
+          "set": 0,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 10,
+        "motif": "Ⅱ 뜻을 딱 정해 부르는 말"
+      },
+      {
+        "en": "term",
+        "ko": "② 기간, 임기",
+        "ex": "Her {{BLANK}} as president ends next year.",
+        "tr": "그녀의 대통령 임기는 내년에 끝나.",
+        "c": "term of office(임기). in the long term은 장기적으로.",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "fableSrc": {
+          "set": 0,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 10,
+        "motif": "Ⅰ 끝을 그어 테두리를 정한 것"
+      },
+      {
+        "en": "term",
+        "ko": "③ 학기",
+        "ex": "The new {{BLANK}} starts in March.",
+        "tr": "새 학기는 3월에 시작해.",
+        "c": "학교의 한 해를 나눈 수업 기간. semester는 보통 2학기제의 한 학기.",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "fableSrc": {
+          "set": 0,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 10,
+        "motif": "Ⅰ 끝을 그어 테두리를 정한 것"
+      },
+      {
+        "en": "term",
+        "ko": "④ (주로 복수로) 조건, 계약 조건",
+        "ex": "We agreed to the {{BLANK}}s of the contract.",
+        "tr": "우리는 그 계약의 조건에 동의했어.",
+        "c": "조건은 보통 복수 terms. the terms of a contract(계약 조건).",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "fableSrc": {
+          "set": 0,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 10,
+        "motif": "Ⅰ 끝을 그어 테두리를 정한 것",
+        "motifHi": "테두리를 정한 것"
+      },
+      {
+        "en": "term",
+        "ko": "⑤ (복수로) 관계, 사이",
+        "ex": "We are on good {{BLANK}}s with our neighbors.",
+        "tr": "우리는 이웃들과 사이가 좋아.",
+        "c": "be on good terms with+사람.",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "fableSrc": {
+          "set": 0,
+          "si": 5
+        },
+        "si": 5,
+        "sn": 10,
+        "motif": "Ⅰ 끝을 그어 테두리를 정한 것",
+        "motifHi": "테두리를 정한 것",
+        "motifLink": "④ 조건을 거쳐: 서로 대하는 조건 → 사이"
+      },
+      {
+        "en": "term",
+        "ko": "⑥ (~의) 면에서, 관점에서",
+        "ex": "In {{BLANK}}s of cost, this plan is better.",
+        "tr": "비용 면에서는 이 계획이 더 좋아.",
+        "c": "in terms of+명사. 비교·판단의 기준을 밝힌다.",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "fableSrc": {
+          "set": 0,
+          "si": 6
+        },
+        "si": 6,
+        "sn": 10,
+        "motif": "Ⅱ 뜻을 딱 정해 부르는 말",
+        "motifHi": "말",
+        "motifLink": "① 용어를 거쳐: 비용이라는 말로 따지면"
+      },
+      {
+        "en": "term",
+        "ko": "⑦ ~라고 부르다, 칭하다",
+        "ex": "We {{BLANK}} this pattern a cycle.",
+        "tr": "우리는 이 패턴을 순환이라고 불러.",
+        "c": "term A B(A를 B라고 부르다). call보다 격식 있는 표현.",
+        "ipa": "tɝm",
+        "pos": "v.",
+        "word": "term",
+        "fableSrc": {
+          "set": 0,
+          "si": 7
+        },
+        "si": 7,
+        "sn": 10,
+        "motif": "Ⅱ 뜻을 딱 정해 부르는 말",
+        "motifHi": "뜻을 딱 정해 부르는"
+      },
+      {
+        "en": "term",
+        "ko": "⑧ (수학) 항",
+        "ex": "3x and 5x are like {{BLANK}}s, so we can add them.",
+        "tr": "3x와 5x는 동류항이라 더할 수 있어.",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "c": "3x+2에는 term이 둘: 3x와 2.",
+        "si": 8,
+        "sn": 10,
+        "motif": "Ⅰ 끝을 그어 테두리를 정한 것",
+        "motifHi": "끝을 그어",
+        "motifLink": "+·−로 끝을 그어 나눈 한 덩어리"
+      },
+      {
+        "en": "term",
+        "ko": "⑨ (복수로) 말, 말투",
+        "ex": "Lady Lufton always wrote about him in the highest {{BLANK}}s.",
+        "tr": "러프턴 부인은 편지마다 그를 극찬했다.",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "c": "트롤럽 『프램리 목사관』. in simple terms.",
+        "si": 9,
+        "sn": 10,
+        "motif": "Ⅱ 뜻을 딱 정해 부르는 말",
+        "motifHi": "말",
+        "motifLink": "① 용어를 거쳐: 골라 쓴 말"
+      },
+      {
+        "en": "term",
+        "ko": "⑩ (복수로) 타협, 받아들임",
+        "ex": "They came to {{BLANK}}s with her.",
+        "tr": "그들은 집주인과 조건을 맞췄다.",
+        "ipa": "tɝm",
+        "pos": "n.",
+        "word": "term",
+        "c": "하디 『이름 없는 주드』. with+슬픔·현실이면 '받아들이다'.",
+        "si": 10,
+        "sn": 10,
+        "motif": "Ⅰ 끝을 그어 테두리를 정한 것",
+        "motifHi": "테두리를 정한 것",
+        "motifLink": "④ 조건을 거쳐: 맞는 조건에 닿다"
+      }
+    ]
+  },
+  {
+    "ex": 5,
+    "name": "subject",
+    "words": [
+      {
+        "en": "subject",
+        "ko": "① 과목",
+        "ex": "History is my favorite {{BLANK}}.",
+        "tr": "역사는 내가 제일 좋아하는 과목이야.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "n.",
+        "word": "subject",
+        "fableSrc": {
+          "set": 7,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것",
+        "motifHi": "다루는"
+      },
+      {
+        "en": "subject",
+        "ko": "② 주제, 화제",
+        "ex": "Stop! Let's change the {{BLANK}}.",
+        "tr": "그만! 주제 좀 바꾸자.",
+        "c": "대화·글의 주제는 topic으로도 표현한다. change the subject: 화제를 바꾸다.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "n.",
+        "word": "subject",
+        "meow": "change the subject, 화제 돌리기 실력만 늘었다고양. 쯧.",
+        "fableSrc": {
+          "set": 7,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것",
+        "motifHi": "다루는"
+      },
+      {
+        "en": "subject",
+        "ko": "③ (문법) 주어",
+        "ex": "In ‘We won,’ the {{BLANK}} is ‘we.’",
+        "tr": "‘We won’에서 주어는 we야.",
+        "c": "명령문에서는 주어 you가 보통 생략된다.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "n.",
+        "word": "subject",
+        "fableSrc": {
+          "set": 7,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 11,
+        "motifOut": true,
+        "motifLink": "문법 용어 · 문장이 다루는 주제 → 문법의 주어"
+      },
+      {
+        "en": "subject",
+        "ko": "④ 연구·실험 대상자, 피험자",
+        "ex": "Each {{BLANK}} answered the same questions.",
+        "tr": "각 실험 대상자는 같은 질문들에 답했어.",
+        "c": "연구·실험의 대상이 되는 사람·동물 등을 가리킨다.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "n.",
+        "word": "subject",
+        "fableSrc": {
+          "set": 7,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것"
+      },
+      {
+        "en": "subject",
+        "ko": "⑤ ~의 영향을 받는, ~되기 쉬운",
+        "ex": "Prices are {{BLANK}} to change.",
+        "tr": "가격은 바뀔 수 있어.",
+        "c": "subject to+변화·영향: 그 일을 겪을 수 있음. 형용사는 앞에 강세.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "adj.",
+        "word": "subject",
+        "fableSrc": {
+          "set": 7,
+          "si": 5
+        },
+        "si": 5,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것",
+        "motifHi": "아래에 놓인"
+      },
+      {
+        "en": "subject",
+        "ko": "⑥ ~을 조건으로 하는",
+        "ex": "The plan is {{BLANK}} to approval.",
+        "tr": "그 계획은 승인을 받아야 시행할 수 있어.",
+        "c": "subject to+조건·승인: 그것이 충족되어야 효력이 생김.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "adj.",
+        "word": "subject",
+        "fableSrc": {
+          "set": 7,
+          "si": 6
+        },
+        "si": 6,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것",
+        "motifHi": "아래에 놓인"
+      },
+      {
+        "en": "subject",
+        "ko": "⑦ ~의 적용·지배를 받는",
+        "ex": "All companies are {{BLANK}} to this law.",
+        "tr": "모든 회사는 이 법의 적용을 받아.",
+        "c": "subject to+법·규칙·권한: 그 적용이나 통제를 받음.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "adj.",
+        "word": "subject",
+        "fableSrc": {
+          "set": 7,
+          "si": 7
+        },
+        "si": 7,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것",
+        "motifHi": "아래에 놓인"
+      },
+      {
+        "en": "subject",
+        "ko": "⑧ (~에게 힘든 일 등을) 겪게 하다",
+        "ex": "Do not {{BLANK}} children to such pressure.",
+        "tr": "아이들에게 그런 압박을 겪게 하지 마.",
+        "c": "subject A to B=A에게 B를 겪게 하다. 동사는 뒤에 강세.",
+        "ipa": "səbˈdʒɛkt",
+        "pos": "v.",
+        "word": "subject",
+        "fableSrc": {
+          "set": 7,
+          "si": 8
+        },
+        "si": 8,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것",
+        "motifHi": "아래에 놓인"
+      },
+      {
+        "en": "subject",
+        "ko": "⑨ (왕이 다스리는) 백성",
+        "ex": "Shall we still be respectful {{BLANK}}s of the King?",
+        "tr": "우린 그래도 왕의 충직한 백성이죠?",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "n.",
+        "word": "subject",
+        "c": "배리 『피터 팬』. 나라의 시민은 citizen.",
+        "si": 9,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것",
+        "motifHi": "아래에 놓인"
+      },
+      {
+        "en": "subject",
+        "ko": "⑩ (비판·논의·연구의) 대상",
+        "ex": "Her new clothes were the {{BLANK}} of caustic comment.",
+        "tr": "그녀의 새 옷은 신랄한 험담의 대상이었다.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "n.",
+        "word": "subject",
+        "c": "캐더 『나의 안토니아』.",
+        "si": 10,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것"
+      },
+      {
+        "en": "subject",
+        "ko": "⑪ (그림·사진이 담은) 대상",
+        "ex": "It was a {{BLANK}} for a Rembrandt.",
+        "tr": "렘브란트가 그릴 만한 장면이었다.",
+        "ipa": "ˈsʌbdʒɪkt",
+        "pos": "n.",
+        "word": "subject",
+        "c": "베넷 『생매장』. 사진에 찍히는 사람·물건도 subject.",
+        "si": 11,
+        "sn": 11,
+        "motif": "다루는 손 아래에 놓인 것"
+      }
+    ]
+  }
+]

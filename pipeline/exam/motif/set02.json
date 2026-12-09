@@ -1,1 +1,872 @@
-[]
+[
+  {
+    "ex": 1,
+    "name": "get",
+    "words": [
+      {
+        "en": "get",
+        "ko": "① (어떤 상태로) ~되다, ~해지다",
+        "ex": "It's {{BLANK}}ting dark, so let's go home.",
+        "tr": "어두워지고 있으니 집에 가자.",
+        "c": "get+형용사로 상태의 변화를 나타낸다: get dark(어두워지다), get hungry(배고파지다).",
+        "ipa": "ɡɛt",
+        "pos": "v.",
+        "word": "get",
+        "meow": "어두워지는 것도, 배고파지는 것도 다 get이라고양. 변신 동사고양.",
+        "fableSrc": {
+          "set": 1,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 9,
+        "motif": "가 닿아서 손에 넣다",
+        "motifHi": "가 닿아서"
+      },
+      {
+        "en": "get",
+        "ko": "② 얻다, 받다",
+        "ex": "She studied hard to {{BLANK}} good grades.",
+        "tr": "걔는 좋은 점수를 받으려고 열심히 공부했어.",
+        "c": "애써 얻을 때도, 그냥 받을 때도 쓴다: get a job, get a letter.",
+        "ipa": "ɡɛt",
+        "pos": "v.",
+        "word": "get",
+        "fableSrc": {
+          "set": 1,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 9,
+        "motif": "가 닿아서 손에 넣다"
+      },
+      {
+        "en": "get",
+        "ko": "③ 이해하다, 알아듣다",
+        "ex": "Sorry, I don't {{BLANK}} what you mean.",
+        "tr": "미안, 네 말이 무슨 뜻인지 모르겠어.",
+        "c": "don't get은 understand보다 구어적이다. 이 문장에는 see도 들어간다.",
+        "ipa": "ɡɛt",
+        "pos": "v.",
+        "word": "get",
+        "fableSrc": {
+          "set": 1,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 9,
+        "motif": "가 닿아서 손에 넣다",
+        "motifHi": "손에 넣다"
+      },
+      {
+        "en": "get",
+        "ko": "④ 도착하다, 이르다",
+        "ex": "When did you {{BLANK}} to Seoul?",
+        "tr": "서울에 언제 도착했어?",
+        "c": "get to+장소: 도착하다. get home에는 to가 없다.",
+        "ipa": "ɡɛt",
+        "pos": "v.",
+        "word": "get",
+        "fableSrc": {
+          "set": 1,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 9,
+        "motif": "가 닿아서 손에 넣다",
+        "motifHi": "가 닿아서"
+      },
+      {
+        "en": "get",
+        "ko": "⑤ 가져오다, 데려오다",
+        "ex": "Can you {{BLANK}} my bag from the car?",
+        "tr": "차에서 내 가방 좀 가져다줄래?",
+        "c": "어딘가 가서 가져오거나 데려오는 뜻도 있다.",
+        "ipa": "ɡɛt",
+        "pos": "v.",
+        "word": "get",
+        "fableSrc": {
+          "set": 1,
+          "si": 5
+        },
+        "si": 5,
+        "sn": 9,
+        "motif": "가 닿아서 손에 넣다"
+      },
+      {
+        "en": "get",
+        "ko": "⑥ ~하게 하다, ~하도록 시키다",
+        "ex": "Can you {{BLANK}} him to help us?",
+        "tr": "걔가 우리를 돕게 해 줄 수 있어?",
+        "c": "get+사람+to부정사. make와 달리 to를 쓴다.",
+        "ipa": "ɡɛt",
+        "pos": "v.",
+        "word": "get",
+        "fableSrc": {
+          "set": 1,
+          "si": 6
+        },
+        "si": 6,
+        "sn": 9,
+        "motif": "가 닿아서 손에 넣다",
+        "motifHi": "가 닿아서",
+        "motifLink": "④ 이르다를 거쳐: 돕는 데 이르게 한다"
+      },
+      {
+        "en": "get",
+        "ko": "⑦ (병에) 걸리다",
+        "ex": "You'll {{BLANK}} the fever, as sure as you live.",
+        "tr": "너 틀림없이 열병에 걸릴 거야.",
+        "ipa": "ɡɛt",
+        "pos": "v.",
+        "word": "get",
+        "c": "헨리 제임스 『데이지 밀러』. 감기는 get a cold.",
+        "si": 7,
+        "sn": 9,
+        "motif": "가 닿아서 손에 넣다",
+        "motifHi": "손에 넣다"
+      },
+      {
+        "en": "get",
+        "ko": "⑧ (어떤 자리로) 움직이다, 가다",
+        "ex": "It may be some time before I {{BLANK}} back.",
+        "tr": "돌아오려면 시간이 좀 걸릴 거야.",
+        "ipa": "ɡɛt",
+        "pos": "v.",
+        "word": "get",
+        "c": "도일 『셜록 홈스의 모험』. get up·get on도 같다.",
+        "si": 8,
+        "sn": 9,
+        "motif": "가 닿아서 손에 넣다",
+        "motifHi": "가 닿아서"
+      },
+      {
+        "en": "got",
+        "ko": "⑨ 가지고 있다(have got)",
+        "ex": "I haven't {{BLANK}} a brother.",
+        "tr": "나한테 동생은 없어.",
+        "ipa": "ɡɑt",
+        "pos": "v.",
+        "word": "get",
+        "c": "와일드 『진지함의 중요성』. 주로 말할 때 쓴다.",
+        "si": 9,
+        "sn": 9,
+        "motifOut": true,
+        "motifLink": "굳은 표현 · '얻다'가 아니다. have와 같은 말"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "name": "take",
+    "words": [
+      {
+        "en": "take",
+        "ko": "① 가지고 가다, 데리고 가다",
+        "ex": "Don't forget to {{BLANK}} your coat with you.",
+        "tr": "코트 챙겨 가는 거 잊지 마.",
+        "c": "멀어지며 가져가면 take, 화자 쪽으로 옮기면 bring: Bring it here.",
+        "ipa": "teɪk",
+        "pos": "v.",
+        "word": "take",
+        "fableSrc": {
+          "set": 1,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 9,
+        "motif": "손을 뻗어 잡아 제 것으로 삼다",
+        "motifHi": "잡아 제 것으로 삼다"
+      },
+      {
+        "en": "take",
+        "ko": "② (시간이) 걸리다",
+        "ex": "It {{BLANK}}s an hour to get there.",
+        "tr": "거기 가는 데 한 시간 걸려.",
+        "c": "It takes + 시간.",
+        "ipa": "teɪk",
+        "pos": "v.",
+        "word": "take",
+        "meow": "It takes time, 시간이 걸린다고양. 그래도 낮잠보단 짧다고양.",
+        "fableSrc": {
+          "set": 1,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 9,
+        "motif": "손을 뻗어 잡아 제 것으로 삼다",
+        "motifHi": "제 것으로 삼다",
+        "motifLink": "그 일이 내 시간을 잡아 가져간다"
+      },
+      {
+        "en": "take",
+        "ko": "③ (교통수단을) 타다",
+        "ex": "Let's {{BLANK}} the train, not a taxi.",
+        "tr": "택시 말고 기차로 가자.",
+        "c": "교통수단을 '택해 이용하다'가 take. 이 문장에서는 ride와 바꿔 쓸 수 있다.",
+        "ipa": "teɪk",
+        "pos": "v.",
+        "word": "take",
+        "fableSrc": {
+          "set": 1,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 9,
+        "motif": "손을 뻗어 잡아 제 것으로 삼다",
+        "motifHi": "손을 뻗어 잡아"
+      },
+      {
+        "en": "take",
+        "ko": "④ (약을) 먹다, 복용하다",
+        "ex": "{{BLANK}} this medicine twice a day.",
+        "tr": "이 약을 하루에 두 번 복용해.",
+        "c": "약은 eat이 아니라 take. take medicine.",
+        "ipa": "teɪk",
+        "pos": "v.",
+        "word": "take",
+        "fableSrc": {
+          "set": 1,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 9,
+        "motif": "손을 뻗어 잡아 제 것으로 삼다",
+        "motifHi": "제 것으로 삼다"
+      },
+      {
+        "en": "take",
+        "ko": "⑤ (행동을) 하다",
+        "ex": "Let's {{BLANK}} a short break now.",
+        "tr": "이제 잠깐 쉬자.",
+        "c": "take a break = 잠깐 쉬다. 이 문장에는 have도 들어간다.",
+        "ipa": "teɪk",
+        "pos": "v.",
+        "word": "take",
+        "fableSrc": {
+          "set": 1,
+          "si": 5
+        },
+        "si": 5,
+        "sn": 9,
+        "motifOut": true,
+        "motifLink": "가벼운 동사 · 뜻은 명사가 정한다"
+      },
+      {
+        "en": "took",
+        "ko": "⑥ (손으로) 잡다, 집다",
+        "ex": "He {{BLANK}} the glass from my hand.",
+        "tr": "그는 내 손에 있던 잔을 집어 들었다.",
+        "ipa": "tʊk",
+        "pos": "v.",
+        "word": "take",
+        "c": "샬럿 브론테 『제인 에어』. take-took-taken. take my hand: 손을 잡다.",
+        "si": 6,
+        "sn": 9,
+        "motif": "손을 뻗어 잡아 제 것으로 삼다"
+      },
+      {
+        "en": "took",
+        "ko": "⑦ (주는 것을) 받아들이다",
+        "ex": "Mr. Darcy {{BLANK}} her advice, and did finish his letter.",
+        "tr": "다아시 씨는 그 충고를 받아들여 편지를 마저 썼다.",
+        "ipa": "tʊk",
+        "pos": "v.",
+        "word": "take",
+        "c": "오스틴 『오만과 편견』.",
+        "si": 7,
+        "sn": 9,
+        "motif": "손을 뻗어 잡아 제 것으로 삼다",
+        "motifHi": "제 것으로 삼다"
+      },
+      {
+        "en": "take",
+        "ko": "⑧ (사진을) 찍다",
+        "ex": "They're going to {{BLANK}} the picture, I guess.",
+        "tr": "사진 찍으려나 봐.",
+        "ipa": "teɪk",
+        "pos": "v.",
+        "word": "take",
+        "c": "피츠제럴드 『아름답고 저주받은 사람들』. 이 문장에는 snap도 들어간다.",
+        "si": 8,
+        "sn": 9,
+        "motifOut": true,
+        "motifLink": "가벼운 동사 · 뜻은 명사가 정한다"
+      },
+      {
+        "en": "took",
+        "ko": "⑨ (수업·과목을) 듣다, 수강하다",
+        "ex": "I only {{BLANK}} the regular course.",
+        "tr": "난 정규 과목만 들었어.",
+        "ipa": "tʊk",
+        "pos": "v.",
+        "word": "take",
+        "c": "캐럴 『이상한 나라의 앨리스』의 가짜 거북. take a class: 수업을 듣다.",
+        "si": 9,
+        "sn": 9,
+        "motif": "손을 뻗어 잡아 제 것으로 삼다",
+        "motifHi": "손을 뻗어 잡아"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "make",
+    "words": [
+      {
+        "en": "make",
+        "ko": "① 만들다, 제작하다",
+        "ex": "My mother will {{BLANK}} a cake for my birthday.",
+        "tr": "엄마가 내 생일에 케이크를 만들어 주실 거야.",
+        "c": "불규칙 변화는 make–made–made.",
+        "ipa": "meɪk",
+        "pos": "v.",
+        "word": "make",
+        "fableSrc": {
+          "set": 1,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 7,
+        "motif": "손을 대서 없던 것이 생기게 하다"
+      },
+      {
+        "en": "make",
+        "ko": "② (행위를) 하다, 저지르다",
+        "ex": "Be careful not to {{BLANK}} a mistake.",
+        "tr": "실수하지 않도록 조심해.",
+        "c": "make a decision·a promise도 같다. do a mistake는 쓰지 않는다.",
+        "ipa": "meɪk",
+        "pos": "v.",
+        "word": "make",
+        "fableSrc": {
+          "set": 1,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 7,
+        "motif": "손을 대서 없던 것이 생기게 하다",
+        "motifHi": "없던 것이 생기게 하다"
+      },
+      {
+        "en": "make",
+        "ko": "③ ~하게 만들다, ~시키다",
+        "ex": "This song always {{BLANK}}s me happy.",
+        "tr": "이 노래는 언제나 날 행복하게 해.",
+        "c": "make me happy처럼 사람 뒤에 형용사. make me go면 억지로 시키다.",
+        "ipa": "meɪk",
+        "pos": "v.",
+        "word": "make",
+        "meow": "You make me sleepy, 네가 날 졸리게 만든다고양. 칭찬 아니고양.",
+        "fableSrc": {
+          "set": 1,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 7,
+        "motif": "손을 대서 없던 것이 생기게 하다",
+        "motifHi": "없던 것이 생기게 하다"
+      },
+      {
+        "en": "made",
+        "ko": "④ (돈을) 벌다",
+        "ex": "I guess we must have {{BLANK}} as much as ten dollars.",
+        "tr": "우리 10달러나 벌었을걸.",
+        "ipa": "meɪd",
+        "pos": "v.",
+        "word": "make",
+        "c": "몽고메리 『빨강 머리 앤』. make money: 돈을 벌다.",
+        "si": 4,
+        "sn": 7,
+        "motif": "손을 대서 없던 것이 생기게 하다",
+        "motifHi": "없던 것이 생기게 하다"
+      },
+      {
+        "en": "make",
+        "ko": "⑤ (친구를) 사귀다",
+        "ex": "Prisoners in the Bastille used to {{BLANK}} friends with rats.",
+        "tr": "바스티유 죄수들은 쥐와 친구가 되곤 했대.",
+        "ipa": "meɪk",
+        "pos": "v.",
+        "word": "make",
+        "c": "버넷 『소공녀』. 한 명과 사귀어도 friends는 복수.",
+        "si": 5,
+        "sn": 7,
+        "motif": "손을 대서 없던 것이 생기게 하다",
+        "motifHi": "없던 것이 생기게 하다"
+      },
+      {
+        "en": "make",
+        "ko": "⑥ 말이 되다, 이치에 맞다",
+        "ex": "Neither suggestion seemed to {{BLANK}} much sense.",
+        "tr": "어느 쪽도 말이 안 되는 듯했다.",
+        "ipa": "meɪk",
+        "pos": "v.",
+        "word": "make",
+        "c": "체스터턴 『브라운 신부의 결백』. sense 앞에 a를 안 쓴다.",
+        "si": 6,
+        "sn": 7,
+        "motif": "손을 대서 없던 것이 생기게 하다",
+        "motifHi": "없던 것이 생기게 하다"
+      },
+      {
+        "en": "make",
+        "ko": "⑦ (자라서·모여서) ~이 되다",
+        "ex": "I think you would {{BLANK}} a splendid mother.",
+        "tr": "선생님은 멋진 엄마가 되실 것 같아요.",
+        "ipa": "meɪk",
+        "pos": "v.",
+        "word": "make",
+        "c": "몽고메리 『에이번리의 앤』. good·fine과 쓴다.",
+        "si": 7,
+        "sn": 7,
+        "motifOut": true,
+        "motifLink": "굳은 표현 · 주어 스스로 그렇게 된다"
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "name": "put",
+    "words": [
+      {
+        "en": "put",
+        "ko": "① 놓다, 두다",
+        "ex": "{{BLANK}} the milk in the fridge, please.",
+        "tr": "우유를 냉장고에 넣어 줘.",
+        "c": "put A in/on B: A를 B 안에/위에 놓다. 불규칙 변화는 put–put–put.",
+        "ipa": "pʊt",
+        "pos": "v.",
+        "word": "put",
+        "fableSrc": {
+          "set": 1,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 5,
+        "motif": "옮겨서 어떤 자리에 있게 하다"
+      },
+      {
+        "en": "put",
+        "ko": "② (옷을) 입다, 걸치다",
+        "ex": "Better {{BLANK}} on your coat, Alexandra.",
+        "tr": "코트 입는 게 좋겠어, 알렉산드라.",
+        "ipa": "pʊt",
+        "pos": "v.",
+        "word": "put",
+        "c": "캐더 『오 개척자여!』. 모자·신발·안경에도. 벗다는 take off.",
+        "si": 2,
+        "sn": 5,
+        "motif": "옮겨서 어떤 자리에 있게 하다"
+      },
+      {
+        "en": "put",
+        "ko": "③ 미루다",
+        "ex": "Would you rather {{BLANK}} it off for a few days?",
+        "tr": "며칠 미루는 게 낫겠어요?",
+        "ipa": "pʊt",
+        "pos": "v.",
+        "word": "put",
+        "c": "피츠제럴드 『위대한 개츠비』. 격식체는 postpone.",
+        "si": 3,
+        "sn": 5,
+        "motif": "옮겨서 어떤 자리에 있게 하다",
+        "motifHi": "옮겨서"
+      },
+      {
+        "en": "put",
+        "ko": "④ (말로) 표현하다",
+        "ex": "Will you {{BLANK}} that law into words?",
+        "tr": "그 법칙을 말로 표현해 주실래요?",
+        "ipa": "pʊt",
+        "pos": "v.",
+        "word": "put",
+        "c": "트웨인 『인간이란 무엇인가』. put it simply: 쉽게 말해.",
+        "si": 4,
+        "sn": 5,
+        "motif": "옮겨서 어떤 자리에 있게 하다"
+      },
+      {
+        "en": "put",
+        "ko": "⑤ (어떤 상태에) 놓이게 하다",
+        "ex": "You {{BLANK}} us in danger!",
+        "tr": "네가 우리를 위험에 빠뜨리는 거야!",
+        "ipa": "pʊt",
+        "pos": "v.",
+        "word": "put",
+        "c": "버넷 『잃어버린 왕자』. put him at ease: 그를 편하게 해 주다.",
+        "si": 5,
+        "sn": 5,
+        "motif": "옮겨서 어떤 자리에 있게 하다",
+        "motifHi": "어떤 자리에 있게 하다"
+      }
+    ]
+  },
+  {
+    "ex": 5,
+    "name": "set",
+    "words": [
+      {
+        "en": "set",
+        "ko": "① 놓다, 두다; 상을 차리다",
+        "ex": "Please {{BLANK}} the table for dinner.",
+        "tr": "저녁 먹게 상 좀 차려 줘.",
+        "c": "이 문장에는 lay도 들어간다. lay the table은 영국식.",
+        "ipa": "sɛt",
+        "pos": "v.",
+        "word": "set",
+        "fableSrc": {
+          "set": 1,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 8,
+        "motif": "Ⅰ 제자리에 앉혀 굳히다",
+        "motifHi": "제자리에 앉혀"
+      },
+      {
+        "en": "set",
+        "ko": "② 한 벌, 세트",
+        "ex": "She bought a new {{BLANK}} of dishes.",
+        "tr": "걔는 새 그릇 한 세트를 샀어.",
+        "c": "a set of dishes는 그릇 한 벌, a set of tools는 도구 한 세트.",
+        "ipa": "sɛt",
+        "pos": "n.",
+        "word": "set",
+        "fableSrc": {
+          "set": 1,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 8,
+        "motif": "Ⅱ 한데 모아 한 묶음으로 친 것"
+      },
+      {
+        "en": "set",
+        "ko": "③ (해가) 지다",
+        "ex": "The sun {{BLANK}}s in the west.",
+        "tr": "해는 서쪽으로 진다.",
+        "c": "달이 질 때도 쓴다. 반대는 rise(뜨다).",
+        "ipa": "sɛt",
+        "pos": "v.",
+        "word": "set",
+        "meow": "해가 지는 것도 set이라고양. 밥상도, 해도 놓이는 거고양.",
+        "fableSrc": {
+          "set": 1,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 8,
+        "motif": "Ⅰ 제자리에 앉혀 굳히다",
+        "motifHi": "앉혀",
+        "motifLink": "해가 땅 끝에 내려앉는다"
+      },
+      {
+        "en": "set",
+        "ko": "④ (날짜·기준·목표 등을) 정하다",
+        "ex": "We need to {{BLANK}} a date for dinner.",
+        "tr": "우리는 저녁 먹을 날짜를 정해야 해.",
+        "c": "이 문장에는 fix도 들어간다. set a goal은 목표를 세우다.",
+        "ipa": "sɛt",
+        "pos": "v.",
+        "word": "set",
+        "fableSrc": {
+          "set": 1,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 8,
+        "motif": "Ⅰ 제자리에 앉혀 굳히다",
+        "motifHi": "굳히다"
+      },
+      {
+        "en": "set",
+        "ko": "⑤ (시계·알람을) 맞추다",
+        "ex": "I {{BLANK}} my watch again.",
+        "tr": "나는 시계를 다시 맞췄다.",
+        "ipa": "sɛt",
+        "pos": "v.",
+        "word": "set",
+        "c": "헤밍웨이 『태양은 다시 떠오른다』. set the alarm: 알람을 맞추다.",
+        "si": 5,
+        "sn": 8,
+        "motif": "Ⅰ 제자리에 앉혀 굳히다",
+        "motifHi": "제자리에 앉혀"
+      },
+      {
+        "en": "set",
+        "ko": "⑥ (이야기의) 배경을 ~에 두다",
+        "ex": "Romeo and Juliet is {{BLANK}} in Verona, Italy.",
+        "tr": "『로미오와 줄리엣』의 배경은 이탈리아 베로나다.",
+        "ipa": "sɛt",
+        "pos": "v.",
+        "word": "set",
+        "c": "be set in+곳·때. 배경은 setting.",
+        "si": 6,
+        "sn": 8,
+        "motif": "Ⅰ 제자리에 앉혀 굳히다",
+        "motifHi": "제자리에 앉혀"
+      },
+      {
+        "en": "set",
+        "ko": "⑦ (풀·시멘트·젤리가) 굳다",
+        "ex": "Jelly needs a few hours in the fridge to {{BLANK}}.",
+        "tr": "젤리는 냉장고에 몇 시간 둬야 굳어.",
+        "ipa": "sɛt",
+        "pos": "v.",
+        "word": "set",
+        "c": "묽던 것이 굳을 때 쓴다. 풀·시멘트도 set. 이 문장에는 gel도 들어간다.",
+        "si": 7,
+        "sn": 8,
+        "motif": "Ⅰ 제자리에 앉혀 굳히다",
+        "motifHi": "굳히다"
+      },
+      {
+        "en": "set",
+        "ko": "⑧ (수학) 집합",
+        "ex": "Four is in the {{BLANK}} of even numbers.",
+        "tr": "4는 짝수의 집합에 속한다.",
+        "ipa": "sɛt",
+        "pos": "n.",
+        "word": "set",
+        "c": "조건이 분명한 모임. 원소는 element, 부분집합은 subset.",
+        "si": 8,
+        "sn": 8,
+        "motif": "Ⅱ 한데 모아 한 묶음으로 친 것",
+        "motifHi": "한 묶음"
+      }
+    ]
+  },
+  {
+    "ex": 6,
+    "name": "keep",
+    "words": [
+      {
+        "en": "keep",
+        "ko": "① 계속 ~하다, 유지하다",
+        "ex": "{{BLANK}} trying and you will succeed.",
+        "tr": "계속 시도하면 성공할 거야.",
+        "c": "keep + -ing: keep trying. 과거는 kept.",
+        "ipa": "kip",
+        "pos": "v.",
+        "word": "keep",
+        "meow": "keep going, 계속 가라고양. 여기서 멈추면 일산 못 벗어난다고양.",
+        "fableSrc": {
+          "set": 1,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 7,
+        "motif": "제 곁에 두고 그대로 이어 가다",
+        "motifHi": "그대로 이어 가다"
+      },
+      {
+        "en": "keep",
+        "ko": "② 가지고 있다, 간직하다",
+        "ex": "You can {{BLANK}} the book; it's a gift.",
+        "tr": "그 책 간직해도 돼, 선물이야.",
+        "c": "You can keep it = 안 돌려줘도 돼. 이 문장에는 have도 들어간다.",
+        "ipa": "kip",
+        "pos": "v.",
+        "word": "keep",
+        "fableSrc": {
+          "set": 1,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 7,
+        "motif": "제 곁에 두고 그대로 이어 가다"
+      },
+      {
+        "en": "keep",
+        "ko": "③ (약속 등을) 지키다",
+        "ex": "I always {{BLANK}} my promises.",
+        "tr": "난 언제나 약속을 지켜.",
+        "c": "keep a promise = 약속을 지키다. keep one’s word = 말을 지키다.",
+        "ipa": "kip",
+        "pos": "v.",
+        "word": "keep",
+        "fableSrc": {
+          "set": 1,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 7,
+        "motif": "제 곁에 두고 그대로 이어 가다",
+        "motifHi": "그대로 이어 가다"
+      },
+      {
+        "en": "keep",
+        "ko": "④ (~한 상태로) 그대로 두다",
+        "ex": "Come along with me, boys, you are {{BLANK}}ing everybody waiting.",
+        "tr": "얘들아, 따라와. 너희 때문에 다들 기다리잖아.",
+        "ipa": "kip",
+        "pos": "v.",
+        "word": "keep",
+        "c": "트웨인 『톰 소여의 모험』. keep+A+상태.",
+        "si": 4,
+        "sn": 7,
+        "motif": "제 곁에 두고 그대로 이어 가다",
+        "motifHi": "그대로 이어 가다"
+      },
+      {
+        "en": "keep",
+        "ko": "⑤ (비밀을) 지키다",
+        "ex": "Could you {{BLANK}} a secret, if I told you one?",
+        "tr": "내가 비밀 하나 말해 주면 지킬 수 있어?",
+        "ipa": "kip",
+        "pos": "v.",
+        "word": "keep",
+        "c": "버넷 『비밀의 화원』에서 메리가 디콘에게.",
+        "si": 5,
+        "sn": 7,
+        "motif": "제 곁에 두고 그대로 이어 가다",
+        "motifHi": "제 곁에 두고"
+      },
+      {
+        "en": "keep",
+        "ko": "⑥ (일기·기록을) 꾸준히 쓰다",
+        "ex": "Do you really {{BLANK}} a diary?",
+        "tr": "너 정말 일기 써?",
+        "ipa": "kip",
+        "pos": "v.",
+        "word": "keep",
+        "c": "와일드 『진지함의 중요성』. 날마다 이어 쓰니까 write보다 keep a diary.",
+        "si": 6,
+        "sn": 7,
+        "motif": "제 곁에 두고 그대로 이어 가다",
+        "motifHi": "그대로 이어 가다"
+      },
+      {
+        "en": "kept",
+        "ko": "⑦ (~하지 못하게) 막다",
+        "ex": "She {{BLANK}} me from getting expelled—she did, really.",
+        "tr": "선생님이 퇴학을 막아 줬어. 정말로.",
+        "ipa": "kɛpt",
+        "pos": "v.",
+        "word": "keep",
+        "c": "웹스터 『말괄량이 패티』. keep A from -ing.",
+        "si": 7,
+        "sn": 7,
+        "motif": "제 곁에 두고 그대로 이어 가다",
+        "motifHi": "그대로 이어 가다",
+        "motifLink": "④ 그대로 두다를 거쳐: 떼어 둔다"
+      }
+    ]
+  },
+  {
+    "ex": 7,
+    "name": "hold",
+    "words": [
+      {
+        "en": "hold",
+        "ko": "① 잡다, 들다, 쥐다",
+        "ex": "Please {{BLANK}} my hand while crossing.",
+        "tr": "건너는 동안 내 손 잡고 있어 줘.",
+        "c": "불규칙 hold-held-held. 이 문장에는 take·grab도 들어간다. 약속·비밀을 지키는 건 hold가 아니라 keep.",
+        "ipa": "hoʊld",
+        "pos": "v.",
+        "word": "hold",
+        "fableSrc": {
+          "set": 4,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 7,
+        "motif": "손에 쥐고 놓지 않다"
+      },
+      {
+        "en": "hold",
+        "ko": "② (행사를) 열다, 개최하다",
+        "ex": "They will {{BLANK}} a meeting tomorrow.",
+        "tr": "걔네는 내일 회의를 개최할 거야.",
+        "c": "이 문장에는 have·host도 들어간다.",
+        "ipa": "hoʊld",
+        "pos": "v.",
+        "word": "hold",
+        "meow": "hold a party, 파티를 연다고양. 잡는 게 아니라 여는 거고양.",
+        "fableSrc": {
+          "set": 4,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 7,
+        "motifOut": true,
+        "motifLink": "굳은 표현 · meeting·party·election과 쓴다"
+      },
+      {
+        "en": "hold",
+        "ko": "③ 담다, 수용하다",
+        "ex": "This bottle can {{BLANK}} two liters of water.",
+        "tr": "이 병에는 물이 2리터 들어가.",
+        "c": "공간·용기가 얼마를 담을 수 있는지 나타낸다.",
+        "ipa": "hoʊld",
+        "pos": "v.",
+        "word": "hold",
+        "fableSrc": {
+          "set": 4,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 7,
+        "motif": "손에 쥐고 놓지 않다",
+        "motifHi": "쥐고 놓지 않다"
+      },
+      {
+        "en": "held",
+        "ko": "④ (숨·웃음을) 참다",
+        "ex": "Both {{BLANK}} their breath and listened.",
+        "tr": "둘은 숨을 죽이고 귀를 기울였다.",
+        "ipa": "hɛld",
+        "pos": "v.",
+        "word": "hold",
+        "c": "트웨인 『톰 소여의 모험』. hold-held-held.",
+        "si": 4,
+        "sn": 7,
+        "motif": "손에 쥐고 놓지 않다"
+      },
+      {
+        "en": "hold",
+        "ko": "⑤ (끊지 않고) 기다리다",
+        "ex": "One moment—{{BLANK}} the line.",
+        "tr": "잠깐만, 끊지 말고 기다려.",
+        "ipa": "hoʊld",
+        "pos": "v.",
+        "word": "hold",
+        "c": "맨스필드 『가든파티』의 통화 장면. Hold on, please.도 같은 말.",
+        "si": 5,
+        "sn": 7,
+        "motif": "손에 쥐고 놓지 않다",
+        "motifHi": "놓지 않다"
+      },
+      {
+        "en": "hold",
+        "ko": "⑥ (기록·자리를) 갖고 있다, 보유하다",
+        "ex": "Dad {{BLANK}}s the championship for making blunders.",
+        "tr": "실수하기로는 우리 아빠가 챔피언이야.",
+        "ipa": "hoʊld",
+        "pos": "v.",
+        "word": "hold",
+        "c": "몽고메리 『블루 캐슬』. hold a record: 기록을 갖다.",
+        "si": 6,
+        "sn": 7,
+        "motif": "손에 쥐고 놓지 않다",
+        "motifHi": "손에 쥐고"
+      },
+      {
+        "en": "hold",
+        "ko": "⑦ (생각을) 품다, ~라고 여기다",
+        "ex": "We {{BLANK}} these truths to be self-evident.",
+        "tr": "우리는 이 진리가 자명하다고 여긴다.",
+        "ipa": "hoʊld",
+        "pos": "v.",
+        "word": "hold",
+        "c": "미국 독립선언문. 이 문장에는 find·deem도 들어간다.",
+        "si": 7,
+        "sn": 7,
+        "motif": "손에 쥐고 놓지 않다",
+        "motifHi": "쥐고 놓지 않다",
+        "motifLink": "그 생각을 굳게 쥐고 놓지 않는다"
+      }
+    ]
+  }
+]

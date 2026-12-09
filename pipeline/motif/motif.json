@@ -118,7 +118,7 @@
   {
    "word": "go",
    "set": 1,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "있던 자리를 떠나 나아가다"
    ],
@@ -235,7 +235,7 @@
   {
    "word": "run",
    "set": 1,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "멈추지 않고 죽 내달리다"
    ],
@@ -360,9 +360,9 @@
   {
    "word": "turn",
    "set": 1,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
-    "휙 돌아서 다른 쪽을 향하다"
+    "돌아서 다른 쪽을 향하다"
    ],
    "cards": [
     {
@@ -374,7 +374,8 @@
      "fable": 2,
      "motif": 0,
      "tier": 1,
-     "hi": "돌아서"
+     "hi": "돌아서",
+     "link": "차례가 돌아오다의 그 돌다"
     },
     {
      "fable": 3,
@@ -399,9 +400,9 @@
       },
       "why": "가장 흔한 짝(light). 뜻 줄이 '켜다 / 끄다'라 한쪽(끄다)만 예문에 두고 on은 해설로. 4칸+ed로 들어갈 다른 동사가 없다."
      },
-     "motif": 0,
-     "tier": 1,
-     "hi": "돌아서"
+     "out": true,
+     "type": "역사 지식",
+     "link": "꼭지를 돌려 열고 잠그던 데서 온 말"
     },
     {
      "new": {
@@ -475,7 +476,7 @@
   {
    "word": "break",
    "set": 1,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "이어진 것을 깨서 끊어 놓다"
    ],
@@ -516,7 +517,8 @@
      },
      "motif": 0,
      "tier": 1,
-     "hi": "깨서 끊어 놓다"
+     "hi": "깨서 끊어 놓다",
+     "link": "깨져서 하던 일이 끊기다"
     },
     {
      "new": {
@@ -587,7 +589,7 @@
   {
    "word": "draw",
    "set": 1,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "제 쪽으로 부드럽게 죽 끌다"
    ],
@@ -704,7 +706,7 @@
   {
    "word": "get",
    "set": 2,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "가 닿아서 손에 넣다"
    ],
@@ -819,7 +821,7 @@
   {
    "word": "take",
    "set": 2,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "손을 뻗어 잡아 제 것으로 삼다"
    ],
@@ -949,7 +951,7 @@
   {
    "word": "make",
    "set": 2,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "손을 대서 없던 것이 생기게 하다"
    ],
@@ -1067,7 +1069,7 @@
   {
    "word": "put",
    "set": 2,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "옮겨서 어떤 자리에 있게 하다"
    ],
@@ -1169,10 +1171,10 @@
   {
    "word": "set",
    "set": 2,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "제자리에 앉혀 굳히다",
-    "짝을 맞춰 한데 묶은 한 벌"
+    "한데 모아 한 묶음으로 친 것"
    ],
    "cards": [
     {
@@ -1268,7 +1270,7 @@
      },
      "motif": 1,
      "tier": 1,
-     "hi": "한데 묶은"
+     "hi": "한 묶음"
     }
    ],
    "neighbors": "put: 그냥 옮겨서 어디에 둔다. set은 맞는 제자리·값에 맞춰 놓고 그대로 있게 한다(set a date·the table). fix는 굳히기만, lay는 눕혀 놓기. Ⅱ: group·collection은 그냥 모인 무리, set은 짝을 맞춰 하나로 묶은 것.",
@@ -1281,7 +1283,7 @@
   {
    "word": "keep",
    "set": 2,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "제 곁에 두고 그대로 이어 가다"
    ],
@@ -1398,7 +1400,7 @@
   {
    "word": "hold",
    "set": 2,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "손에 쥐고 놓지 않다"
    ],
@@ -1406,7 +1408,8 @@
     {
      "fable": 1,
      "motif": 0,
-     "tier": 1
+     "tier": 1,
+     "c": "불규칙 hold-held-held. 이 문장에는 take·grab도 들어간다. 약속·비밀을 지키는 건 hold가 아니라 keep."
     },
     {
      "fable": 2,
@@ -1514,7 +1517,7 @@
   {
    "word": "charge",
    "set": 3,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "가득 채워 그 무게를 짊어지게 하다"
    ],
@@ -1624,7 +1627,7 @@
   {
    "word": "figure",
    "set": 3,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "눈에 보이게 빚어낸 꼴",
     "숫자를 따져 답을 짐작해 내다"
@@ -1721,9 +1724,9 @@
       },
       "why": "use(a figure of speech) 그대로이고 말뜻을 설명하는 장면이다. 대사 꼬리를 떼고 쉼표를 마침표로. manner of speech(6칸)는 뜻 줄 '비유'와 안 맞아 경쟁어로 보지 않았다."
      },
-     "motif": 0,
-     "tier": 1,
-     "hi": "빚어낸 꼴"
+     "out": true,
+     "type": "굳은 표현",
+     "link": "figure of speech로 굳은 말"
     }
    ],
    "neighbors": "Ⅰ shape: 겉모양 일반(둥근, 네모난). form: 형식·형태. figure는 눈앞에 드러난 한 덩어리의 꼴(사람 형체·도형·인형). Ⅱ number는 수 그 자체, figure는 적힌 숫자와 통계·금액의 수치. guess는 근거 없이도 찍는 것, figure는 따져 본 끝의 짐작.",
@@ -1736,7 +1739,7 @@
   {
    "word": "account",
    "set": 3,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "하나하나 세어서 밝히다"
    ],
@@ -1833,7 +1836,7 @@
   {
    "word": "term",
    "set": 3,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "끝을 그어 테두리를 정한 것",
     "뜻을 딱 정해 부르는 말"
@@ -1954,7 +1957,7 @@
   {
    "word": "subject",
    "set": 3,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "다루는 손 아래에 놓인 것"
    ],
@@ -2079,7 +2082,7 @@
   {
    "word": "through",
    "set": 4,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "~의 속을 지나 저쪽 끝까지"
    ],
@@ -2169,7 +2172,7 @@
   {
    "word": "over",
    "set": 4,
-   "status": "draft",
+   "status": "checked",
    "motifs": [
     "~을 덮듯 그 위를 넘어 저쪽으로"
    ],
