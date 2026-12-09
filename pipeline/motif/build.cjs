@@ -11,7 +11,7 @@ const map={};
 for(const w of src.words){
   if(w.status!=='approved')continue;
   if(!w.word||!Array.isArray(w.groups)||!w.groups.length)throw new Error('motif.json: '+w.word+'에 groups가 없다');
-  map[w.word]=w.groups.map(g=>{if(!g.motif||!Array.isArray(g.cards))throw new Error('motif.json: '+w.word+' 그룹 꼴');return {cards:g.cards.map(String),m:g.motif};});
+  map[w.word]=w.groups.map(g=>{if(!Array.isArray(g.cards)||!(g.motif||g.motif===null))throw new Error('motif.json: '+w.word+' 그룹 꼴');return {cards:g.cards.map(String),m:g.motif};}); // motif:null은 예외 뜻(MOTIF를 띄우지 않음)
 }
 const file=path.join(root,'vocagoyangfable.html'),before=read(file);
 const re=/\/\* MOTIF_START \*\/[\s\S]*?\/\* MOTIF_END \*\//;

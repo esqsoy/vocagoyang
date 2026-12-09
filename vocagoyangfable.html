@@ -3218,10 +3218,12 @@ function rvTr(w){return w.tr?`<div class="ov-tr">${esc(w.tr)}</div>`:"";}
 /* MOTIF_START */
 const MOTIF={"cast":[{"cards":["1","2"],"m":"던져서 범위 안에 들게 하다"}]};
 /* MOTIF_END */
-/* MOTIF(26.12.09 영신, pipeline/motif): 단어의 의미꼴 한 문장, 해설 칸 맨 위. 그룹이 하나면 그 단어의 모든 카드, 둘 이상(뿌리가 다른 뜻)이면
-   뜻 번호로 고른다. 연결·접사 과정 카드는 뜻 번호가 따로 매겨져 "x:뜻 번호"로 찾는다. */
-function motifFor(w){const g=MOTIF[w.word||w.term];if(!g)return null;if(g.length===1)return g[0].m;
-  const k=(w.constructionId||w.unitId)?"x:"+(w.si||1):String(w.si||1);const hit=g.find(x=>x.cards.includes(k));return hit?hit.m:null;}
+/* MOTIF(26.12.09 영신, pipeline/motif): 단어의 의미꼴 한 문장, 해설 칸 맨 위. 카드는 뜻 번호로 그룹을 찾고, 적지 않은 카드는 문장이 하나뿐일 때만 그 문장.
+   뜻이 갈라지면 문장이 둘 이상, 예외 뜻은 문장 없는 그룹(m:null). 연결·접사 과정 카드는 뜻 번호가 따로 매겨져 "x:뜻 번호"로 찾는다. */
+function motifFor(w){const g=MOTIF[w.word||w.term];if(!g)return null;
+  const k=(w.constructionId||w.unitId)?"x:"+(w.si||1):String(w.si||1);const hit=g.find(x=>x.cards.includes(k));
+  if(hit)return hit.m; /* m이 null이면 예외 뜻: MOTIF를 띄우지 않는다(26.12.09 영신 "예외적 뜻은 아예 따로") */
+  const real=g.filter(x=>x.m);return real.length===1?real[0].m:null;} /* 문장이 하나뿐이면 적지 않은 카드(복습·연결 과정)에도 */
 function rvMotif(w){const m=motifFor(w);return m?`<div class="ov-motif${w.c?" with-c":""}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${esc(m)}</div>`:"";}
 function setCatSpeech(w,line){
   const speech=$("#catSpeech");speech.textContent=w.meow||line||"";speech.hidden=!speech.textContent;
