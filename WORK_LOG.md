@@ -2356,4 +2356,5 @@
 - 시범 20단어(1 움직이는 동사 cast go run turn break draw, 2 잡고 두는 동사 get take make put set keep hold, 3 뜻 많은 낱말 charge figure account term subject, 4 전치사 through over), 153장(FABLE 81·책 밖 72, MOTIF 밖 11).
   - 이솝 1~3차 쓰기(높음), 톨킨 역방향 초안(A4: turn 일치, make·break·run·account·charge·draw 가까움)과 블라인드 재도출(A3: figure·term 두 갈래, break·run·hold·charge 새 문장, 예외 9, 이어 주는 줄 20), 빈칸 경쟁어 검산(subject 뜻 줄 좁힘), 톨킨 A3b(바뀐 8단어) → 머레이 마무리(turn '돌아서 다른 쪽을 향하다', turn 켜다/끄다·figure 비유는 MOTIF 밖, set Ⅱ '한데 모아 한 묶음으로 친 것', hold ①에 keep 대비 줄).
 - 검증(새로 실행): book --check, deepcheck motif A1~A8 0건, linecheck 0/0, motif.test, 전체 검사 58개 통과. Chromium 390px로 turn ④·set ⑧·hold ①·figure ⑨·break ④ 화면 확인, 오류 없음. 실제 iPhone은 보지 않음.
+- 배포: 8903a41을 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-10 04:11 KST). 탄고고양 이슈 #2에 연필 변경 댓글.
 - 남은 일: 영신 플레이 검수(✏️ 고칠 점) → approved, cast 문장을 '그물을 던지듯 펼쳐 그 안에 들게 하다'(톨킨 안)로 바꿀지 영신 판단, 270단어로 넓히기, FABLE과 합치기.

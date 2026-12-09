@@ -4,12 +4,12 @@
 
 ## 2026-12-09 · MOTIF 단어장, 고칠 점 연필
 
-- **MOTIF**(영신 12-09, PRINCIPLES 16, [pipeline/motif/README.md](pipeline/motif/README.md)): 뜻 많은 단어마다 의미꼴 한 문장. FABLE과 따로 만든 단어장 `vocagoyangmotif.html`(첫 화면 FABLE 밑). 시범 20단어 153장(톨킨 검산 통과 checked, cast는 approved). 12-09 배포.
+- **MOTIF**(영신 12-09, PRINCIPLES 16, [pipeline/motif/README.md](pipeline/motif/README.md)): 뜻 많은 단어마다 의미꼴 한 문장. FABLE과 따로 만든 단어장 `vocagoyangmotif.html`(첫 화면 FABLE 밑). 시범 20단어 153장(톨킨 검산 통과 checked, cast는 approved). 12-09 배포(8903a41, 공개 해시 일치, [DEPLOYMENT](DEPLOYMENT.md)).
   - 지금: **영신 플레이 검수**(✏️ 고칠 점). 별도 보고·직검수 페이지는 필요 없다(영신 "그럼 따로 나한테 리포트 할필요 없지"). 고칠 점이 오면 motif.json을 고치고 book.py → assemble → 모듈 빌드.
   - 영신 판단 대기: cast 문장을 '그물을 던지듯 펼쳐 그 안에 들게 하다'(톨킨 안)로 바꿀지.
   - 다음: 270단어로 넓히기(시범 결과 보고), 영신 플레이 뒤 FABLE과 합치기.
   - 고전 원문은 스크래치에만(`pipeline/motif/corpus-fetch.sh`로 다시 받음). 저장소에 넣지 않는다.
-- **고칠 점 기호 연필**(영신 "I 연필이 좋습니다", d880d7d): 12-09 배포. SHARED 본가 버전 바꿈, esqsoy/tangogoyang#2에 알림.
+- **고칠 점 기호 연필**(영신 "I 연필이 좋습니다", d880d7d): 12-09 배포(8903a41, 공개 해시 일치). SHARED 본가 버전 바꿈, esqsoy/tangogoyang#2에 알림.
 
 ## 2026-12-08 · Codex 직검수
 

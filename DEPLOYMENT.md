@@ -1,3 +1,16 @@
+# MOTIF 단어장 첫 배포·고칠 점 연필 · 2026-12-09
+
+- 영신 "아예 fable과 별도의 MOTIF단어장으로 작업하고(FABLE 밑에 놓는걸로) 배포까지". 커밋 [8903a41](https://github.com/esqsoy/vocagoyang/commit/8903a41)까지 origin/main에 fast-forward로 푸시했다(2b1fdea 다음).
+- 포함:
+  - MOTIF 단어장 `vocagoyangmotif.html` 새로(시범 20단어 153장, 4세트), 첫 화면 FABLE 밑 카드. 엔진의 MOTIF 줄(해설 칸 맨 위, 읽을 시간 셈에서 뺌). 연구 보고서·노트.
+  - 고칠 점 기호 ⚑ → 선 그림 연필(d880d7d), 일곱 교재.
+- 공개 주소의 여덟 HTML 해시가 8903a41 blob과 모두 같다(12-10 04:11 KST 확인). 인덱스 71ed31c, FABLE 1246ad2, 마더텅 2b82b89, EBS 441665e, 토익 977954a, 토플 70e7ce8, GRE cc6b6c6, MOTIF 0cc8a02. Pages 실행 번호는 따로 보지 않았다.
+- 공개 MOTIF 페이지를 Chromium 390px로 열어 4세트·153장, 페이지 오류 없음, 첫 화면 MOTIF 카드('20단어 · 뜻 153장')를 확인했다.
+- 배포 전 검사(6ea2028 내용으로 새로 실행): 58개 모두 통과(motif.test 포함). book --check, deepcheck motif A1~A8 0건, linecheck motif 0/0. 그 뒤 커밋(8903a41)은 문서만.
+  - 실제 iPhone Safari는 보지 않았다.
+
+---
+
 # 고칠 점(⚑)·경쟁어 2차·stand/please·deficit 배포 · 2026-12-08
 
 - 영신 "배포합시다". 커밋 [80665c8](https://github.com/esqsoy/vocagoyang/commit/80665c8)까지 origin/main에 fast-forward로 푸시했다(89120a5 다음).
