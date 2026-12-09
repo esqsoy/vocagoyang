@@ -439,7 +439,8 @@ body.roaring{animation:roarshake .5s .15s;}
 .ov-tr{margin-top:5px;font-size:.9rem;color:var(--muted);}
 /* MOTIF(26.12.09 영신): 뜻이 여럿인 단어의 의미꼴 한 문장. 해설 칸 맨 위, 그 단어의 모든 뜻 카드에서 같은 자리. MOTIF 단어장 카드에만 있다 */
 .ov-motif{display:block;font-size:.9em;line-height:1.5;}
-.ex .form-tag{margin-left:.3em;font-size:.6em;font-weight:800;color:var(--gold);white-space:nowrap;vertical-align:.12em;}
+.ex .blank-form{position:relative;white-space:nowrap;}
+.ex .form-tag{position:absolute;left:50%;top:100%;transform:translate(-50%,.15em);font-size:.5em;font-weight:800;line-height:1;color:var(--gold);white-space:nowrap;pointer-events:none;}
 .ov-motif.with-c{margin:0 0 7px;padding:0 0 7px;border-bottom:1px dashed rgba(255,211,77,.45);} /* 해설이 이어질 때만 구분선 */
 .ov-motif .mt-k{font-size:.62em;letter-spacing:.08em;color:var(--gold);font-weight:900;margin-right:6px;vertical-align:.12em;}
 .ov-motif b{color:var(--gold);margin-right:5px;}
@@ -2704,7 +2705,7 @@ function slots(answer){return `<span class="blanks">${blankSlots(answer)}</span>
 /* 꼴 표시(26.12.10 영신 "부득이하게 써야한다면 B로"): 정답이 표제어 꼴이 아닐 때만(과거형·과거분사·복수형 등) 빈칸 바로 옆에 작은 괄호.
    빈칸 정답은 표제어 꼴 그대로 쓰는 것이 원칙이고(PRINCIPLES 2-14), 이건 그 뜻이 변형 꼴로만 쓰여 부득이한 카드에만 둔다. */
 function formTag(form){return form?`<span class="form-tag">(${esc(form)})</span>`:"";}
-function maskBlank(ex,ans,form){return esc(ex||"").split("{{BLANK}}").join(slots(ans)+formTag(form));}
+function maskBlank(ex,ans,form){return esc(ex||"").split("{{BLANK}}").join(form?`<span class="blank-form">${slots(ans)}${formTag(form)}</span>`:slots(ans));} /* 괄호는 빈칸 밑에 붙여 줄 폭을 쓰지 않는다(옆에 두면 긴 답에서 넘치거나 마침표만 다음 줄로 감) */
 function answerInSentence(ex,ans){
   const before=(ex||"").split("{{BLANK}}")[0];
   if(/^[a-z][A-Z]/.test(ans))return ans; // iPhone·iPad처럼 정해진 상표 표기 보존

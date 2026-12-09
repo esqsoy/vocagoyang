@@ -22,7 +22,7 @@ assert(cards.length,'MOTIF 단어장에 카드가 있다');
 // 빈칸 정답은 표제어 꼴 그대로(26.12.10 영신 "인지부하를 올리는건 다 쳐냅시다"). 부득이하면 form으로 빈칸 옆 꼴 표시("부득이하게 써야한다면 B로").
 for(const w of cards)assert(w.term.toLowerCase()===w.word.toLowerCase()||w.form,w.word+' '+w.si+': 답 '+w.term+'이 표제어 꼴이 아닌데 꼴 표시가 없다');
 {const html=h.ctx.hoeCtxHtml({ex:"I haven't {{BLANK}} a brother.",term:'got',form:'과거분사'});
-  assert(/<span class="blanks">[\s\S]*<\/span><span class="form-tag">\(과거분사\)<\/span> a brother\./.test(html),'꼴 표시는 빈칸 바로 옆');
+  assert(/<span class="blank-form"><span class="blanks">[\s\S]*<\/span><span class="form-tag">\(과거분사\)<\/span><\/span> a brother\./.test(html),'꼴 표시는 빈칸 바로 옆, 빈칸과 한 덩어리');
   assert(!h.ctx.hoeCtxHtml({ex:'Please {{BLANK}} my hand.',term:'hold'}).includes('form-tag'),'꼴 표시는 form이 있을 때만');}
 console.log('PASS 빈칸 정답은 표제어 꼴, 부득이하면 빈칸 옆 꼴 표시');
 assert(cards.every(w=>w.motif||w.motifOut),'모든 카드에 MOTIF 문장이나 MOTIF 밖 표시');
