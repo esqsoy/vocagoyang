@@ -437,6 +437,15 @@ body.roaring{animation:roarshake .5s .15s;}
 .ov-ex{margin-top:10px;font-size:1.02rem;color:#fff;line-height:1.5;word-break:keep-all;}
 .ov-ex .fill{color:var(--gold);font-weight:900;}
 .ov-tr{margin-top:5px;font-size:.9rem;color:var(--muted);}
+/* MOTIF(26.12.09 영신): 뜻이 여럿인 단어의 의미꼴 한 문장. 해설 칸 맨 위, 그 단어의 모든 뜻 카드에서 같은 자리. MOTIF 단어장 카드에만 있다 */
+.ov-motif{display:block;font-size:.9em;line-height:1.5;}
+.ov-motif.with-c{margin:0 0 7px;padding:0 0 7px;border-bottom:1px dashed rgba(255,211,77,.45);} /* 해설이 이어질 때만 구분선 */
+.ov-motif .mt-k{font-size:.62em;letter-spacing:.08em;color:var(--gold);font-weight:900;margin-right:6px;vertical-align:.12em;}
+.ov-motif b{color:var(--gold);margin-right:5px;}
+.ov-motif strong{color:var(--gold);font-weight:900;text-decoration:underline;text-decoration-color:rgba(255,211,77,.55);text-underline-offset:3px;}
+.ov-motif .mt-link{display:block;margin-top:2px;color:var(--muted);font-size:.92em;}
+.ov-motif .mt-link::before{content:"→ ";color:var(--gold);}
+.ov-motif.out .mt-k{color:var(--muted);}
 .ov-c{margin-top:12px;font-size:1.05rem;color:#fff;line-height:1.6;text-align:left;overflow-wrap:anywhere;
   background:rgba(124,255,178,.09);border:1px solid var(--mint);border-radius:12px;padding:11px 13px;}
 .ov-say{font-size:.86rem;opacity:.85;}
@@ -2102,7 +2111,7 @@ function buildLessons(){
       title:(ex.scope==='fable'?"FABLE 뜻 ":"Exercise ")+ex.ex+(ex.name?" · "+ex.name:""),
       ex:ex.ex, scope:ex.scope||'main', progressId:ex.progressId, progressTitle:ex.progressTitle, legacyLocation:ex.legacyLocation, unitIds:ex.unitIds||[], legacyWords:ex.legacyWords,
       practiceParts:ex.practiceParts,topicPreviousWords:ex.topicPreviousWords,relocatedFrom:ex.relocatedFrom,placementRegrouped:ex.placementRegrouped,preDeletion:ex.preDeletion,preDeletionParts:ex.preDeletionParts,deployedWords:ex.deployedWords,deployedParts:ex.deployedParts,deployedLayout:ex.deployedLayout,
-      words:ex.words.map(w=>({term:w.en,meaning:w.ko,ex:w.ex,tr:w.tr,c:w.c,ipa:w.ipa,pos:w.pos,word:w.word,si:w.si,sn:w.sn,unitId:w.unitId,constructionId:w.constructionId,acceptedAnswers:w.acceptedAnswers,topicReviewOf:w.topicReviewOf,savedId:w.savedId,priorKeys:w.priorKeys,resumeFrom:w.resumeFrom,meow:w.meow||''}))
+      words:ex.words.map(w=>({term:w.en,meaning:w.ko,ex:w.ex,tr:w.tr,c:w.c,ipa:w.ipa,pos:w.pos,word:w.word,si:w.si,sn:w.sn,unitId:w.unitId,constructionId:w.constructionId,acceptedAnswers:w.acceptedAnswers,topicReviewOf:w.topicReviewOf,savedId:w.savedId,priorKeys:w.priorKeys,resumeFrom:w.resumeFrom,meow:w.meow||'',motif:w.motif,motifHi:w.motifHi,motifLink:w.motifLink,motifOut:w.motifOut}))
     }))
   }));
 }
@@ -2703,7 +2712,7 @@ function hoeMid(w){let h="";if(w.ex)h+=`<div class="ov-ex">${fillBlank(w.ex,w.te
    읽을 시간을 보장한다(26.9.17 영신과 토론해 확정). 다 읽으면 Enter·화면 터치로 바로 넘어가므로 넉넉하게 잡는다.
    26.10.11 영신 "해설까지 볼 수 있게 카드당 시간을 늘려야겠어 지금은 다 읽기전에 넘어가": 전에는 해설만 1자당 75ms + 1.9초로 세어
    0세트 가운데 카드가 4.8초였다(예문·해석을 읽을 시간이 빠져 있었다). 지금은 약 9.7초. */
-function revealDelay(w){var words=(w.ex||"").split(/\s+/).filter(Boolean).length,ko=(w.tr||"").length+(w.c||"").length;
+function revealDelay(w){var words=(w.ex||"").split(/\s+/).filter(Boolean).length,ko=(w.tr||"").length+(w.c||"").length+(w.motifLink||"").length; /* MOTIF 문장은 셈에서 뺀다(26.12.09 영신), 카드마다 다른 이어 주는 줄은 센다 */
   var d=Math.min(20000,Math.round(2000+words*250+ko*110));var s=state.session;if(s&&s.round>=2)d=Math.min(d,5000);return d;}
 function onRevealKey(e){if(composingKey(e)||e.target?.closest?.(".answer-replay,#catSubmit"))return;if(e.key==="Enter"||e.key===" "||e.code==="Space"){const s=state.session;if(s&&s.answered&&!s.copyMode){e.preventDefault();doNext();}}}
 function onRevealTap(e){const s=state.session;if(!s||!s.answered||s.copyMode)return;if(s.revealAt&&(Date.now()-s.revealAt)<280)return;if(e.target&&e.target.closest&&e.target.closest("button,a,textarea,select")||(e.target.closest("input")&&e.target.id!=="ainput"))return;doNext();}
@@ -2725,7 +2734,17 @@ function setCatSpeech(w,line){
    철자 변형·대체 정답·동의어 안내(always)는 해설 옆에 남겨 판정 이유를 보존한다. */
 function rvBody(w,line,always){
   const say=line&&always&&w.meow?`<div class="ov-say ov-why">${esc(line)}</div>`:"";
-  return `${say}${w.c?`<div class="ov-c rv-note">${esc(w.c)}</div>`:""}`;}
+  /* MOTIF는 해설 칸 맨 위(26.12.09 영신 "해설에서 제일 위에 뜨게 … 반복가능하게"). 해설이 없는 카드도 MOTIF만으로 칸을 띄운다. */
+  const m=rvMotif(w);
+  return `${say}${w.c||m?`<div class="ov-c rv-note">${m}${w.c?esc(w.c):""}</div>`:""}`;}
+/* MOTIF(26.12.09 영신, pipeline/motif): 카드 칸 motif(의미꼴 문장, 뜻이 갈라진 단어는 ①②가 붙음), motifHi(이 뜻이 드러내는 성분, 문장 안에서 굵게),
+   motifLink(문장에서 이 뜻으로 가는 한 줄), motifOut(MOTIF 밖 뜻: 문장을 띄우지 않는다, 영신 "예외적 뜻은 아예 따로"). MOTIF 단어장에만 있다. */
+function rvMotif(w){
+  if(w.motifOut)return `<div class="ov-motif out${w.c?" with-c":""}"><span class="mt-k">MOTIF 밖</span>${esc(w.motifLink||"이 뜻은 MOTIF와 따로 익힌다.")}</div>`;
+  if(!w.motif)return "";
+  let m=esc(w.motif);
+  if(w.motifHi){const h=esc(w.motifHi),i=m.indexOf(h);if(i>=0)m=m.slice(0,i)+`<strong>${h}</strong>`+m.slice(i+h.length);}
+  return `<div class="ov-motif${w.c?" with-c":""}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${m}${w.motifLink?`<span class="mt-link">${esc(w.motifLink)}</span>`:""}</div>`;}
 
 /* 정답·오답 순간 카드가 182px쯤 한 프레임에 늘어나 화면이 통째로 찢어지듯 밀렸다.
    높이를 고정하는 건 답이 아니다 — 문제 상태 157~284px, 공개 상태 254~501px로

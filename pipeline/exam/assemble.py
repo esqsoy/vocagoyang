@@ -10,6 +10,7 @@
 
 검사(하나라도 걸리면 쓰지 않고 종료 코드 1):
   - 카드 칸: en·ko·ex·tr·ipa·pos·word·si·sn 필수, c·meow·meowKo·acceptedAnswers·fable은 있을 때만. 모르는 칸은 오타로 본다.
+  - MOTIF 단어장(26.12.09) 칸: motif(의미꼴 문장)·motifHi(문장 속 이 뜻의 성분)·motifLink(이어 주는 한 줄)·motifOut(MOTIF 밖 뜻)·fableSrc(끌어온 FABLE 카드 {set, si}).
     meowKo는 영어 대사 책(lines.json lang en)의 카드 대사 해석이다. 말풍선을 누르면 보인다.
   - 예문의 {{BLANK}}는 정확히 하나. ko 앞 번호(①…)는 si와 같고, sn>1이면 번호가 있어야 한다.
   - word+si는 책 전체에서 하나. 표제어마다 si가 1..sn 빠짐없고 sn이 모두 같다.
@@ -30,8 +31,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'
 REQUIRED = ('en', 'ko', 'ex', 'tr', 'ipa', 'pos', 'word', 'si', 'sn')
-OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'fable')
-CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'fable')
+OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'fableSrc')
+CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'fableSrc')
 EX_KEYS = {'ex', 'name', 'scope', 'words'}
 
 
@@ -154,6 +155,15 @@ def check_course(lessons, fable_cards):
                 if 'acceptedAnswers' in w and (not isinstance(w['acceptedAnswers'], list) or not w['acceptedAnswers']
                                                or not all(isinstance(a, str) and a.strip() for a in w['acceptedAnswers'])):
                     problems.append(f'{where}: acceptedAnswers는 글자 목록')
+                for k in ('motif', 'motifHi', 'motifLink'):
+                    if k in w and (not isinstance(w[k], str) or not w[k].strip()):
+                        problems.append(f'{where}: {k}는 있을 때만 쓴다(빈 글자 금지)')
+                if 'motifHi' in w and w['motifHi'] not in (w.get('motif') or ''):
+                    problems.append(f'{where}: motifHi({w["motifHi"]!r})가 motif 문장 안에 없다')
+                if 'motifOut' in w and (w['motifOut'] is not True or 'motif' in w or 'motifHi' in w):
+                    problems.append(f'{where}: motifOut은 true만, MOTIF 밖 뜻에는 motif·motifHi를 두지 않는다')
+                if 'fableSrc' in w and (not isinstance(w['fableSrc'], dict) or set(w['fableSrc']) != {'set', 'si'}):
+                    problems.append(f'{where}: fableSrc는 {{"set":세트,"si":뜻번호}}')
                 si, sn = w.get('si'), w.get('sn')
                 if isinstance(si, int) and isinstance(sn, int) and si > sn:
                     problems.append(f'{where}: si({si})가 sn({sn})보다 크다')

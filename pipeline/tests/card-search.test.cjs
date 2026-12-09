@@ -4,7 +4,7 @@
 const assert=require('node:assert/strict'),path=require('node:path');
 const {harness,root}=require('./helpers/mother-tongue-harness.cjs');
 // 세 교재(앞 셋, 아래에서 files[0]·files[1]로 FABLE·마더텅을 쓴다)와 시험 단어장(pipeline/exam, HTML이 있는 것).
-const {ALL:files}=require('./helpers/courses.cjs');
+const {ALL:files,isExam}=require('./helpers/courses.cjs');
 const ui=h=>h.run('savedSearchUI');
 const catalog=h=>[...h.ctx.savedCatalog.values()];
 const find=(h,q)=>[...h.ctx.savedSearchFind(q)];
@@ -34,8 +34,8 @@ for(const file of files){
  const meaningQuery=korean.word.meaning.match(/[가-힣]{2,}/)[0];
  assert(includes(find(h,meaningQuery),korean),'Korean meaning search finds the source card');
  const phrase=all.find(item=>/\s/.test(item.word.term)),hyphen=all.find(item=>/-/.test(item.word.term));
- // 세 교재는 띄어 쓴 표현과 하이픈 표제어를 둘 다 가진다. 시험 단어장(토익)은 띄어 쓴 표제어가 없을 수 있어 있는 것만 본다.
- if(!/^pipeline\/exam|vocagoyang(toeic|toefl|gre)\.html$/.test(file))assert(phrase&&hyphen,'Real data supplies both spaced and hyphenated expressions');
+ // 세 교재는 띄어 쓴 표현과 하이픈 표제어를 둘 다 가진다. 시험 단어장 엔진의 책(토익·토플·GRE·MOTIF)은 없을 수 있어 있는 것만 본다.
+ if(!isExam(file))assert(phrase&&hyphen,'Real data supplies both spaced and hyphenated expressions');
  if(phrase)assert(includes(find(h,phrase.word.term.replace(/\s/g,'')),phrase),'An expression can be found without its spaces');
  if(hyphen){assert(includes(find(h,hyphen.word.term.replace(/-/g,'')),hyphen),'A hyphenated headword can be found without hyphens');
  assert(includes(find(h,hyphen.word.term.replace(/-/g,'—')),hyphen),'A typographic dash finds the same expression');}
@@ -43,12 +43,15 @@ for(const file of files){
  // Select a real short headword that is also part of another headword, so the
  // result order checks useful disambiguation rather than arbitrary fixtures.
  const prefixItem=all.find(item=>item.word.term.length>=2&&all.some(other=>other.word.term.length>item.word.term.length&&other.word.term.toLowerCase().startsWith(item.word.term.toLowerCase())));
- assert(prefixItem);
+ // MOTIF 단어장(26.12.09)처럼 표제어가 적은 책에는 앞부분이 겹치는 표제어 짝이 없을 수 있다. 세 교재는 반드시 본다.
+ assert(prefixItem||isExam(file));
+ if(prefixItem){
  const exactQuery=prefixItem.word.term.toLowerCase(),ranked=find(h,exactQuery);
  const exact=item=>[item.word.word,item.word.term].filter(Boolean).some(head=>head.toLowerCase()===exactQuery);
  assert(exact(ranked[0]),'Exact matches appear first');
  const firstPartial=ranked.findIndex(item=>!exact(item));
  assert(firstPartial>0);assert(ranked.slice(firstPartial).every(item=>!exact(item)),'No exact headword is hidden behind partial matches');
+ }
 
  let currentUI=search(h,'a');
  // 개발용 작은 원본(시험 단어장 fixture, 수십 장)은 'a' 결과가 48장에 못 미쳐 '더 보기'를 볼 수 없다. 실제 원본이면 그대로 본다.

@@ -16,6 +16,10 @@ const EXAMS = [
   {id: 'gre', file: 'vocagoyanggre.html'},
 ];
 
+// MOTIF 단어장(26.12.09): FABLE 안의 단어장. 누적에 넣지 않고 단어 수·뜻 카드 수만 센다.
+const BOOKS = [
+  {id: 'motif', file: 'vocagoyangmotif.html'},
+];
 function headword(card) {
   const term = card.word ?? card.en;
   assert.equal(typeof term, 'string', 'Every card needs a headword');
@@ -55,6 +59,17 @@ function countExams(exams) {
     return {id, cards: cards.length, headwords: new Set(cards.map(headword)).size, newSense: cards.filter(w => !w.fable).length};
   });
 }
+function renderBooks(source, stats) {
+  const number = value => value.toLocaleString('en-US');
+  for (const row of stats) {
+    const text = `<b>${number(row.headwords)}단어</b> · 뜻 <b>${number(row.cards)}</b>장`;
+    const pattern = new RegExp(`(<!-- VOCAB_STATS:${row.id}:START -->)[\\s\\S]*?(<!-- VOCAB_STATS:${row.id}:END -->)`, 'g');
+    let replaced = 0;
+    source = source.replace(pattern, (_, start, end) => { replaced++; return start + text + end; });
+    assert.equal(replaced, 1, row.id + ': expected one index statistics block');
+  }
+  return source;
+}
 function renderExams(source, stats) {
   const number = value => value.toLocaleString('en-US');
   for (const row of stats) {
@@ -87,10 +102,12 @@ function updateIndex({root = ROOT, check = false, dry = false} = {}) {
   const source = fs.readFileSync(file, 'utf8');
   const exams = countExams(EXAMS.filter(e => fs.existsSync(path.join(root, e.file))).map(e => ({...e,
     data: readData(fs.readFileSync(path.join(root, e.file), 'utf8'), e.file)})));
-  const output = renderExams(renderIndex(source, stats), exams);
+  const books = countExams(BOOKS.filter(e => fs.existsSync(path.join(root, e.file))).map(e => ({...e,
+    data: readData(fs.readFileSync(path.join(root, e.file), 'utf8'), e.file)})));
+  const output = renderBooks(renderExams(renderIndex(source, stats), exams), books);
   if (check) assert(output === source, 'Index counts are stale; run node pipeline/index-stats.cjs');
   else if (!dry && output !== source) fs.writeFileSync(file, output);
-  console.log(JSON.stringify({file: 'index.html', action: check ? 'verified' : dry ? 'previewed' : 'updated', courses: stats, exams}));
+  console.log(JSON.stringify({file: 'index.html', action: check ? 'verified' : dry ? 'previewed' : 'updated', courses: stats, exams, books}));
   return stats;
 }
 

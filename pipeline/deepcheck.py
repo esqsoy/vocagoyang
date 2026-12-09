@@ -153,13 +153,13 @@ for ln,exn,w in cards:
 FUNC_POS={'pron.','det.','conj.','aux.','prep.','prep.phr.','inf. marker'}
 FUNC_WORDS={'be','do','have','not','yes','no','there','here','what','who','where','when','why','how','which'}
 def is_function(w): return w.get('pos') in FUNC_POS or (w.get('word') or '') in FUNC_WORDS
-# MOTIF(pipeline/motif) 한 줄은 셈에서 뺀다(26.12.09 영신 "시간계산에서는 제외하고"): 그 단어의 모든 뜻 카드에 같은 줄이
-# 되풀이되어 두 번째부터는 읽기보다 알아보기다. 게임의 revealDelay도 MOTIF를 세지 않는다.
+# MOTIF(pipeline/motif) 문장은 셈에서 뺀다(26.12.09 영신 "시간계산에서는 제외하고"): 그 단어의 모든 뜻 카드에 같은 줄이
+# 되풀이되어 두 번째부터는 읽기보다 알아보기다. 카드마다 다른 이어 주는 줄(motifLink)은 센다. 게임 revealDelay도 같다.
 def reading_load(w):
     ex=w.get('ex') or ''
     m=w.get('meow') or ''
     mw=0.125*len(m.split()) if EN_CAT else 0.055*len(m)   # 영어 대사는 낱말당 예문의 절반 무게
-    return 0.25*len(ex.split())+0.11*(len(w.get('tr') or '')+len(w.get('c') or ''))+mw
+    return 0.25*len(ex.split())+0.11*(len(w.get('tr') or '')+len(w.get('c') or '')+len(w.get('motifLink') or ''))+mw  # MOTIF 문장은 빼고 이어 주는 줄은 센다(게임 revealDelay와 같게)
 for ln,exn,w in cards:
     if not w.get('ex') or ln>LIM: continue
     t=reading_load(w); cap=13 if is_function(w) else 12

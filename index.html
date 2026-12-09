@@ -87,6 +87,16 @@ body::before{
 .ebs::after{background:linear-gradient(180deg,var(--cyan),var(--mint));}
 .gye{--accent:var(--gold);--glow:rgba(255,211,77,.42);}
 .gye::after{background:linear-gradient(180deg,var(--gold),var(--pink2));}
+/* MOTIF(26.12.09 영신): FABLE 안의 단어장. FABLE 카드 밑에 실로 이어 붙인 작은 카드. 플레이 검수 뒤 FABLE과 합친다. */
+.card.motif{--accent:var(--gold);--glow:rgba(255,211,77,.40);margin:-6px 0 0 26px;padding:12px 16px 12px 18px;
+  background:linear-gradient(135deg,rgba(255,211,77,.10),transparent 55%),var(--panel);border-style:solid;overflow:visible;}
+.card.motif::after{background:repeating-linear-gradient(180deg,var(--gold) 0 4px,transparent 4px 8px);border-radius:3px 0 0 3px;}
+.card.motif::before{content:"";position:absolute;left:-17px;top:-23px;width:15px;height:44px;
+  border-left:2px dashed rgba(255,211,77,.65);border-bottom:2px dashed rgba(255,211,77,.65);border-bottom-left-radius:12px;}
+.card.motif .kick{margin-bottom:6px;font-size:.68rem;}
+.card.motif h2{font-size:1.08rem;letter-spacing:2.2px;}
+.card.motif h2 small{margin-left:8px;font-size:.78rem;letter-spacing:0;color:var(--muted);font-weight:700;}
+.card.motif .meta{font-size:.84rem;}
 .hoe{--accent:var(--mint);--glow:rgba(124,255,178,.42);}
 .hoe::after{background:linear-gradient(180deg,var(--mint),var(--cyan));}
 .foot{text-align:center;color:var(--muted);font-size:.78rem;opacity:.8;line-height:1.5;}
@@ -133,6 +143,13 @@ body.rt-lock{overflow:hidden;}
       <span class="kick">기초~C1</span>
       <h2>FABLE</h2>
       <p class="meta"><!-- VOCAB_STATS:fable:START --><b>6,198단어</b><!-- VOCAB_STATS:fable:END --> · <b>수능 지문 약 95%</b></p>
+      <span class="go">›</span>
+    </a>
+
+    <a class="card motif" href="vocagoyangmotif.html">
+      <span class="kick">FABLE 안의 단어장</span>
+      <h2>MOTIF<small>단어마다 하나의 그림</small></h2>
+      <p class="meta"><!-- VOCAB_STATS:motif:START --><b>1단어</b> · 뜻 <b>2</b>장<!-- VOCAB_STATS:motif:END --></p>
       <span class="go">›</span>
     </a>
 
@@ -213,7 +230,7 @@ body.rt-lock{overflow:hidden;}
 </div>
 <script id="record-transfer">
 /* RECORD_TRANSFER_START */
-var RT_CONFIG={"game":"보카고양","app":"vocagoyang-records","prefix":"goyang-","skip":["goyang-fable-unlock-v1"],"target":"index.html","kinds":{"progress":"^goyang-(hoe-|ebs-|toeic-|toefl-|gre-)?seoul-v1$","saved":"-saved-cards-v1$","learned":"^goyang-learned-words-v1$","missed":"^goyang-missed-words-v1$","milestone":"^goyang-milestone-v1$","stamps":"^goyang-fable-stamps-v1$","paceMeta":"^goyang-pace-meta-","pace":"^goyang-pace-"}};
+var RT_CONFIG={"game":"보카고양","app":"vocagoyang-records","prefix":"goyang-","skip":["goyang-fable-unlock-v1"],"target":"index.html","kinds":{"progress":"^goyang-(hoe-|ebs-|toeic-|toefl-|gre-|motif-)?seoul-v1$","saved":"-saved-cards-v1$","learned":"^goyang-learned-words-v1$","missed":"^goyang-missed-words-v1$","milestone":"^goyang-milestone-v1$","stamps":"^goyang-fable-stamps-v1$","paceMeta":"^goyang-pace-meta-","pace":"^goyang-pace-"}};
 /* 기록 옮기기(26.11.04 영신 "1번이면 충분해!"): 이 기기의 기록을 파일로 내보내고, 다른 기기에서 그 파일을 합친다.
    합치기는 아무것도 지우지 않는다. 어느 기기에서 한 것이든 남고, 같은 파일을 두 번 합쳐도 그대로다.
    단어장끼리 같이 쓰는 파일이다(SHARED.md). 게임마다 다른 값(이름, 저장 키 접두어, 키 종류)은 config.json에 있고,

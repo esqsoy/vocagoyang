@@ -4,8 +4,8 @@ const {harness,root}=require('../../tests/helpers/mother-tongue-harness.cjs');
 const {ALL:files,isFableEngine}=require('../../tests/helpers/courses.cjs');
 for(const file of files){
  const fable=isFableEngine(file); // FABLE 엔진은 카드마다 읽을 시간 예산(revealDelay: 예문·해석·해설, 26.10.11), 교재는 1.5초(26.10.08 복원)
- // 말소리가 6초 넘게 안 끝나면 게임은 멈춘 것으로 보고 넘어간다. 말소리 끝을 기다리는지 보려고 FABLE 카드의 해석·해설을 비워 예산을 6초 아래로 둔다.
- const short=w=>{if(fable)Object.assign(w,{c:'',tr:''});return w;},wait=(h,w)=>fable?h.ctx.revealDelay(w):1500;
+ // 말소리가 6초 넘게 안 끝나면 게임은 멈춘 것으로 보고 넘어간다. 말소리 끝을 기다리는지 보려고 FABLE 카드의 해석·해설(MOTIF 단어장은 이어 주는 줄도)을 비워 예산을 6초 아래로 둔다.
+ const short=w=>{if(fable)Object.assign(w,{c:'',tr:'',motifLink:''});return w;},wait=(h,w)=>fable?h.ctx.revealDelay(w):1500;
  const make=()=>{const h=harness(path.join(root,file),{},{manualSpeech:true});h.start();return h;};
  const answer=h=>{
   const session=h.state.session,word=session.words[session.currentId],id=session.currentId;
@@ -96,7 +96,7 @@ for(const file of files){
   // 표본은 무작위 카드라, 해설이 없거나 짧은 카드(26.10.12 세트 작업에서 뜻 줄을 되풀이한 해설을 뺌)가 뽑히면 예산이 6초에 못 미친다. 그럴 때만 해설 길이를 채운다.
   if((w.tr||'').length+(w.c||'').length<45)w.c='이 뜻에서는 다른 말과 바꿔 쓸 수 있다. 예문과 해석을 읽고 해설까지 읽을 시간.';
   h.type(w.term);
-  const expected=Math.min(20000,2000+w.ex.split(/\s+/).filter(Boolean).length*250+((w.tr||'').length+(w.c||'').length)*110);
+  const expected=Math.min(20000,2000+w.ex.split(/\s+/).filter(Boolean).length*250+((w.tr||'').length+(w.c||'').length+(w.motifLink||'').length)*110); // MOTIF 문장은 빼고 이어 주는 줄은 센다(PRINCIPLES 5)
   assert.equal(h.ctx.revealDelay(w),expected,file+' reading budget formula');assert(expected>=6000,file+' sample card has a real explanation');
   const u=h.spoken.filter(u=>u.text.trim()).at(-1);u.onstart();h.advance(800);u.onend();
   h.advance(expected-900);assert.equal(session.currentId,id,file+' advanced before the explanation could be read');

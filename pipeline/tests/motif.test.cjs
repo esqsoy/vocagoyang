@@ -1,52 +1,45 @@
 'use strict';
-// MOTIF(26.12.09 영신): 뜻이 여럿인 단어의 의미꼴 한 줄이 그 단어의 모든 FABLE 뜻 카드에서 정답이 보일 때 뜬다.
-// 맞힌 카드·틀린 카드(따라쓰기) 모두, 해설 칸 맨 위(26.12.09 영신). MOTIF가 없는 단어에는 뜨지 않는다.
+// MOTIF 단어장(26.12.09 영신): FABLE 안의 단어장을 따로 만든 책(vocagoyangmotif.html, 시험 단어장 엔진).
+// 세트 원본은 pipeline/motif/book.py가 motif.json + FABLE 원본에서 만든다(손으로 고치지 않음).
+// 정답 공개 때 해설 칸 맨 위에 MOTIF 문장(이 뜻의 성분 굵게)과 이어 주는 줄, MOTIF 밖 뜻은 'MOTIF 밖' 표시만.
 const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs'),{execFileSync}=require('node:child_process');
 const {harness,root}=require('./helpers/mother-tongue-harness.cjs');
-execFileSync(process.execPath,[path.join(root,'pipeline/motif/build.cjs'),'--check'],{stdio:'pipe'});
+execFileSync('python3',[path.join(root,'pipeline/motif/book.py'),'--check'],{stdio:'pipe'});
 const src=JSON.parse(fs.readFileSync(path.join(root,'pipeline/motif/motif.json'),'utf8'));
-const approved=src.words.filter(w=>w.status==='approved');
-assert(approved.some(w=>w.word==='cast'),'cast는 영신이 정한 첫 MOTIF');
 for(const w of src.words){
-  assert(['approved','draft'].includes(w.status),w.word+': status');
-  assert(w.groups.length&&w.groups.every(g=>(g.motif||g.motif===null)&&g.cards.length)&&w.groups.some(g=>g.motif),w.word+': 그룹마다 문장(예외는 null)과 카드, 문장 하나 이상');
-  const cards=w.groups.flatMap(g=>g.cards);assert.equal(new Set(cards).size,cards.length,w.word+': 한 카드는 한 그룹에만');
-}
-const h=harness(path.join(root,'vocagoyangfable.html'));
-// 뜻 번호로 고르기(뿌리가 다른 뜻은 그룹이 둘): 연결·접사 과정 카드는 x:뜻 번호.
-h.run('MOTIF.__t=[{cards:["1","x:1"],m:"가"},{cards:["2"],m:"나"}]');
-assert.equal(h.run('motifFor({word:"__t",si:1})'),'가');assert.equal(h.run('motifFor({word:"__t",si:2})'),'나');
-assert.equal(h.run('motifFor({word:"__t",si:2,constructionId:"c"})'),null,'연결 카드의 2번은 따로 적어야 뜬다');
-assert.equal(h.run('motifFor({word:"__t",si:1,constructionId:"c"})'),'가');
-// 예외 뜻(m:null)은 문장이 하나뿐이어도 띄우지 않고, 적지 않은 카드는 그 하나의 문장(26.12.09 영신 "예외적 뜻은 아예 따로").
-h.run('MOTIF.__u=[{cards:["1","2"],m:"다"},{cards:["3"],m:null}]');
-assert.equal(h.run('motifFor({word:"__u",si:3})'),null,'예외 뜻은 MOTIF 없음');
-assert.equal(h.run('motifFor({word:"__u",si:2})'),'다');assert.equal(h.run('motifFor({word:"__u",si:1,constructionId:"c"})'),'다','적지 않은 연결 카드는 하나뿐인 문장');
-h.run('delete MOTIF.__u');h.run('delete MOTIF.__t');
-function find(pred){
-  for(let li=0;li<h.state.lessons.length;li++){const vis=h.ctx.visEx(h.state.lessons[li]);
-    for(let ei=0;ei<vis.length;ei++){const wi=vis[ei].words.findIndex(pred);if(wi>=0)return {li,ei,wi,w:vis[ei].words[wi]};}}
-  throw Error('카드 없음');
-}
-function reveal(place,typed){
-  h.start(place.li,place.ei);const s=h.state.session;s.queue=[place.wi];h.ctx.nextCard();
-  const w=s.words[s.currentId];assert.equal(w.si,place.w.si);
-  if(typed){h.type(typed);h.ctx.submit();}else{h.type(w.term);if(!s.answered)h.ctx.submit();}
-  return h.els.get('reveal').innerHTML;
-}
-for(const word of approved){
-  const m=word.groups.find(g=>g.motif).motif;
-  for(const si of word.groups.filter(g=>g.motif).flatMap(g=>g.cards).filter(k=>!k.startsWith('x:')).map(Number)){
-    const place=find(w=>(w.word||w.term)===word.word&&(w.si||1)===si);
-    const good=reveal(place);
-    const motif=word.groups.find(g=>g.cards.includes(String(si))).motif;
-    assert(good.includes(`<span class="mt-k">MOTIF</span><b>${word.word}</b>${motif}</div>`),word.word+' '+si+': 맞히면 MOTIF 줄');
-    assert(/<div class="ov-c rv-note"><div class="ov-motif( with-c)?">/.test(good),word.word+' '+si+': 해설 칸 맨 위');
-    const bad=reveal(place,'q'.repeat(Math.max(2,word.word.length)));
-    assert(h.state.session.copyMode&&bad.includes('ov-motif'),word.word+' '+si+': 틀려도 MOTIF 줄');
+  assert(['draft','checked','approved'].includes(w.status),w.word+': status');
+  assert(w.motifs.length&&w.cards.length,w.word+': motifs·cards');
+  for(const c of w.cards){
+    assert(('fable' in c)!==('new' in c),w.word+': 카드는 fable(뜻 번호) 또는 new 하나');
+    if(c.out)assert(!c.hi,w.word+': MOTIF 밖 뜻에는 hi를 두지 않는다');
+    else{assert(Number.isInteger(c.motif??0)&&w.motifs[c.motif??0],w.word+': motif 번호');
+      if(c.hi)assert(w.motifs[c.motif??0].includes(c.hi),w.word+': hi('+c.hi+')가 문장 안에 있다');}
   }
-  console.log('PASS MOTIF '+word.word+' · '+m);
 }
-const plain=find(w=>!h.run('MOTIF')[w.word||w.term]&&w.tr);
-assert(!reveal(plain).includes('ov-motif'),'MOTIF가 없는 단어에는 줄이 없다');
-console.log('PASS MOTIF 없는 카드: '+plain.w.term);
+const h=harness(path.join(root,'vocagoyangmotif.html'));
+const cards=h.state.lessons.flatMap(L=>L.exercises.flatMap(e=>e.words));
+assert(cards.length,'MOTIF 단어장에 카드가 있다');
+assert(cards.every(w=>w.motif||w.motifOut),'모든 카드에 MOTIF 문장이나 MOTIF 밖 표시');
+function reveal(li,ei,wi,typed){
+  h.start(li,ei);const s=h.state.session;s.queue=[wi];h.ctx.nextCard();const w=s.words[s.currentId];
+  if(typed){h.type(typed);h.ctx.submit();}else{h.type(w.term);if(!s.answered)h.ctx.submit();}
+  return {w,html:h.els.get('reveal').innerHTML};
+}
+let seenOut=false,n=0;
+h.state.lessons.forEach((L,li)=>h.ctx.visEx(L).forEach((e,ei)=>e.words.forEach((card,wi)=>{
+  const {w,html}=reveal(li,ei,wi);n++;
+  assert(/<div class="ov-c rv-note"><div class="ov-motif( out)?( with-c)?">/.test(html),w.term+' '+w.si+': 해설 칸 맨 위');
+  if(w.motifOut){seenOut=true;assert(html.includes('MOTIF 밖')&&!html.includes('class="mt-k">MOTIF</span>'),w.term+': MOTIF 밖');}
+  else{
+    assert(html.includes(`<span class="mt-k">MOTIF</span><b>${w.word}</b>`),w.term+' '+w.si+': MOTIF 줄');
+    if(w.motifHi)assert(html.includes(`<strong>${w.motifHi}</strong>`),w.term+': 이 뜻의 성분 굵게');
+    if(w.motifLink)assert(html.includes(`<span class="mt-link">${w.motifLink}</span>`),w.term+': 이어 주는 줄');
+  }
+  if(wi===0){const bad=reveal(li,ei,wi,'q'.repeat(Math.max(2,w.term.replace(/[^A-Za-z]/g,'').length)));
+    assert(h.state.session.copyMode&&bad.html.includes('ov-motif'),w.term+': 틀려도 MOTIF 줄');}
+})));
+console.log(`PASS MOTIF 단어장 ${n}장${seenOut?'(MOTIF 밖 포함)':''}`);
+// 다른 시험 단어장에는 MOTIF 줄이 없다(같은 엔진).
+const t=harness(path.join(root,'vocagoyangtoeic.html'));t.start();const ts=t.state.session,tw=ts.words[ts.currentId];t.type(tw.term);if(!ts.answered)t.ctx.submit();
+assert(!t.els.get('reveal').innerHTML.includes('ov-motif'),'토익에는 MOTIF 줄이 없다');
+console.log('PASS 토익에는 MOTIF 줄 없음');
