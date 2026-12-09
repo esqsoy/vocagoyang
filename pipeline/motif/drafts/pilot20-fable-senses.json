@@ -1,0 +1,714 @@
+{
+ "cast": [
+  {
+   "set": 40,
+   "si": 1,
+   "pos": "n.",
+   "ko": "① 출연진",
+   "ex": "After the play, the whole {{BLANK}} came out and bowed.",
+   "c": "연극·영화에 나오는 배우 전체. 무대 뒤의 제작진은 crew라고 한다."
+  },
+  {
+   "set": 40,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② (그림자를) 드리우다",
+   "ex": "Grandpa's sudden illness {{BLANK}} a shadow over our family trip.",
+   "c": "cast-cast-cast. cast doubt on A는 'A에 의문을 던지다'."
+  }
+ ],
+ "get": [
+  {
+   "set": 1,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① (어떤 상태로) ~되다, ~해지다",
+   "ex": "It's {{BLANK}}ting dark, so let's go home.",
+   "c": "get+형용사로 상태의 변화를 나타낸다: get dark(어두워지다), get hungry(배고파지다)."
+  },
+  {
+   "set": 1,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② 얻다, 받다",
+   "ex": "She studied hard to {{BLANK}} good grades.",
+   "c": "노력해서 얻을 때도, 편지·선물 등을 받을 때도 쓴다. get a job, get a letter."
+  },
+  {
+   "set": 1,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ 이해하다, 알아듣다",
+   "ex": "Sorry, I don't {{BLANK}} what you mean.",
+   "c": "don't get은 understand보다 구어적이다. 이 문장에는 see도 들어간다."
+  },
+  {
+   "set": 1,
+   "si": 4,
+   "pos": "v.",
+   "ko": "④ 도착하다, 이르다",
+   "ex": "When did you {{BLANK}} to Seoul?",
+   "c": "get to+장소: 도착하다. get home에는 to가 없다."
+  },
+  {
+   "set": 1,
+   "si": 5,
+   "pos": "v.",
+   "ko": "⑤ 가져오다, 데려오다",
+   "ex": "Can you {{BLANK}} my bag from the car?",
+   "c": "어딘가 가서 가져오거나 데려오는 뜻도 있다."
+  },
+  {
+   "set": 1,
+   "si": 6,
+   "pos": "v.",
+   "ko": "⑥ ~하게 하다, ~하도록 시키다",
+   "ex": "Can you {{BLANK}} him to help us?",
+   "c": "get + 사람 + to부정사 = ~하도록 하다. make와 달리 to를 쓴다."
+  }
+ ],
+ "take": [
+  {
+   "set": 1,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 가지고 가다, 데리고 가다",
+   "ex": "Don't forget to {{BLANK}} your coat with you.",
+   "c": "멀어지며 가져가면 take, 화자 쪽으로 옮기면 bring: Bring it here."
+  },
+  {
+   "set": 1,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② (시간이) 걸리다",
+   "ex": "It {{BLANK}}s an hour to get there.",
+   "c": "시간을 '잡아먹는다'는 감각. It takes + 시간."
+  },
+  {
+   "set": 1,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ (교통수단을) 타다",
+   "ex": "Let's {{BLANK}} the train, not a taxi.",
+   "c": "교통수단을 '택해 이용하다'가 take. 이 문장에서는 ride와 바꿔 쓸 수 있다."
+  },
+  {
+   "set": 1,
+   "si": 4,
+   "pos": "v.",
+   "ko": "④ (약을) 먹다, 복용하다",
+   "ex": "{{BLANK}} this medicine twice a day.",
+   "c": "약은 eat이 아니라 take. take medicine."
+  },
+  {
+   "set": 1,
+   "si": 5,
+   "pos": "v.",
+   "ko": "⑤ (행동을) 하다",
+   "ex": "Let's {{BLANK}} a short break now.",
+   "c": "take a break = 잠깐 쉬다. 이 문장에는 have도 들어간다."
+  }
+ ],
+ "through": [
+  {
+   "set": 5,
+   "si": 1,
+   "pos": "prep.",
+   "ko": "① ~을 통과해서, ~사이로",
+   "ex": "We walked {{BLANK}} the park together.",
+   "c": "through는 안을 지나 반대편으로, across는 겉을 가로질러."
+  },
+  {
+   "set": 5,
+   "si": 2,
+   "pos": "prep.",
+   "ko": "② (수단·매개) ~을 통해서",
+   "ex": "I got this job {{BLANK}} a friend.",
+   "c": "통과의 그림이 수단으로: 친구를 거쳐서. by는 방법·수단, through는 거치는 경로·사람·과정."
+  },
+  {
+   "set": 49,
+   "si": 1,
+   "pos": "prep.",
+   "ko": "어떤 경로·과정을 통하여",
+   "ex": "The teams built trust {{BLANK}} regular meetings.",
+   "c": "through meetings는 회의를 통해. 공간을 통과하는 것 외에 과정·경로에도 써."
+  }
+ ],
+ "run": [
+  {
+   "set": 2,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 달리다",
+   "ex": "I {{BLANK}} in the park every morning.",
+   "c": "불규칙 run-ran-run."
+  },
+  {
+   "set": 2,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② 운영하다, 경영하다",
+   "ex": "She {{BLANK}}s a small cafe downtown.",
+   "c": "run a business = 사업체를 운영하다."
+  },
+  {
+   "set": 2,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ (기계가) 작동하다, 돌아가다",
+   "ex": "My old computer still {{BLANK}}s well.",
+   "c": ""
+  },
+  {
+   "set": 2,
+   "si": 4,
+   "pos": "v.",
+   "ko": "④ (물 등이) 흐르다",
+   "ex": "Water {{BLANK}}s down the hill after rain.",
+   "c": "물·눈물 등이 이어져 흐를 때도 run을 쓴다."
+  }
+ ],
+ "set": [
+  {
+   "set": 1,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 놓다, 두다; 상을 차리다",
+   "ex": "Please {{BLANK}} the table for dinner.",
+   "c": "이 문장에는 lay도 들어간다. lay the table은 영국식."
+  },
+  {
+   "set": 1,
+   "si": 2,
+   "pos": "n.",
+   "ko": "② 한 벌, 세트",
+   "ex": "She bought a new {{BLANK}} of dishes.",
+   "c": "함께 쓰도록 묶인 한 벌. a set of dishes는 그릇 한 벌, a set of tools는 도구 한 세트."
+  },
+  {
+   "set": 1,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ (해가) 지다",
+   "ex": "The sun {{BLANK}}s in the west.",
+   "c": "해·달이 지평선 아래로 내려가다. 반대는 rise(뜨다)."
+  },
+  {
+   "set": 1,
+   "si": 4,
+   "pos": "v.",
+   "ko": "④ (날짜·기준·목표 등을) 정하다",
+   "ex": "We need to {{BLANK}} a date for dinner.",
+   "c": "이 문장에는 fix도 들어간다. set a goal은 목표를 세우다."
+  }
+ ],
+ "hold": [
+  {
+   "set": 4,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 잡다, 들다, 쥐다",
+   "ex": "Please {{BLANK}} my hand while crossing.",
+   "c": "불규칙 hold-held-held. 이 문장에는 take·grab도 들어간다."
+  },
+  {
+   "set": 4,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② (행사를) 열다, 개최하다",
+   "ex": "They will {{BLANK}} a meeting tomorrow.",
+   "c": "이 문장에는 have·host도 들어간다."
+  },
+  {
+   "set": 4,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ 담다, 수용하다",
+   "ex": "This bottle can {{BLANK}} two liters of water.",
+   "c": "공간·용기가 얼마를 담을 수 있는지 나타낸다."
+  }
+ ],
+ "keep": [
+  {
+   "set": 1,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 계속 ~하다, 유지하다",
+   "ex": "{{BLANK}} trying and you will succeed.",
+   "c": "keep + -ing: keep trying. 과거는 kept."
+  },
+  {
+   "set": 1,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② 가지고 있다, 간직하다",
+   "ex": "You can {{BLANK}} the book; it's a gift.",
+   "c": "You can keep it = 안 돌려줘도 돼. 이 문장에는 have도 들어간다."
+  },
+  {
+   "set": 1,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ (약속 등을) 지키다",
+   "ex": "I always {{BLANK}} my promises.",
+   "c": "keep a promise = 약속을 지키다. keep one’s word = 말을 지키다."
+  }
+ ],
+ "charge": [
+  {
+   "set": 8,
+   "si": 1,
+   "pos": "n.",
+   "ko": "① 요금",
+   "ex": "The bus is free of {{BLANK}}.",
+   "c": "서비스에 내는 값. free of charge = 무료."
+  },
+  {
+   "set": 8,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② (요금을) 청구하다",
+   "ex": "They {{BLANK}}d me ten dollars for it.",
+   "c": "charge+사람+금액+for+물건."
+  },
+  {
+   "set": 8,
+   "si": 3,
+   "pos": "n.",
+   "ko": "③ 담당, 책임",
+   "ex": "Who is in {{BLANK}} of this class?",
+   "c": "in charge of는 ‘~을 담당하는’. take charge of는 ~을 맡다."
+  },
+  {
+   "set": 8,
+   "si": 4,
+   "pos": "v.",
+   "ko": "④ 돌격하다, 돌진하다",
+   "ex": "The army {{BLANK}}d across the field.",
+   "c": ""
+  },
+  {
+   "set": 8,
+   "si": 5,
+   "pos": "v.",
+   "ko": "⑤ (배터리를) 충전하다",
+   "ex": "I need to {{BLANK}} my phone; it's almost dead.",
+   "c": "충전기는 charger, 완충은 fully charged."
+  },
+  {
+   "set": 8,
+   "si": 6,
+   "pos": "v.",
+   "ko": "⑥ 혐의를 제기하다, 기소하다",
+   "ex": "Police {{BLANK}}d him with stealing a car.",
+   "c": "charge A with B: A에게 B의 혐의를 제기하다."
+  }
+ ],
+ "draw": [
+  {
+   "set": 7,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 그리다",
+   "ex": "She {{BLANK}}s cats with a pencil.",
+   "c": "draw-drew-drawn. draw는 주로 선으로 그리다, paint는 물감으로 그리거나 칠하다."
+  },
+  {
+   "set": 7,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② 끌다, 끌어당기다",
+   "ex": "The game {{BLANK}}s a big crowd.",
+   "c": "관심·시선·사람을 끌어모을 때 쓴다. draw attention은 관심을 끌다."
+  },
+  {
+   "set": 7,
+   "si": 3,
+   "pos": "n.",
+   "ko": "③ 무승부",
+   "ex": "Neither team won; it was a {{BLANK}}.",
+   "c": "어느 쪽도 이기지 못한 결과. 미국에서는 tie도 흔히 쓴다."
+  }
+ ],
+ "figure": [
+  {
+   "set": 7,
+   "si": 1,
+   "pos": "n.",
+   "ko": "① 수치, 숫자",
+   "ex": "The job pays a six-{{BLANK}} salary.",
+   "c": "six-figure salary는 한국의 ‘억대 연봉’ 같은 관용적 표현이다."
+  },
+  {
+   "set": 7,
+   "si": 2,
+   "pos": "n.",
+   "ko": "② 인물",
+   "ex": "He is an important {{BLANK}} in history.",
+   "c": "historical figure 역사적 인물. '뚜렷한 형체'가 원래 그림."
+  },
+  {
+   "set": 7,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ 알아내다",
+   "ex": "How did you {{BLANK}} out the answer?",
+   "c": "figure out+명사·의문사절=알아내다·이해하다. 대명사는 figure it out."
+  },
+  {
+   "set": 7,
+   "si": 4,
+   "pos": "v.",
+   "ko": "④ 생각하다, 판단하다",
+   "ex": "I {{BLANK}} we should leave now.",
+   "c": "미국 회화의 I figure (that)는 '~라고 생각해'. out 없이 쓴다. 이 문장에는 reckon도 들어간다(영국식)."
+  },
+  {
+   "set": 7,
+   "si": 5,
+   "pos": "n.",
+   "ko": "⑤ 몸매, 사람의 모습",
+   "ex": "She keeps a slim {{BLANK}} by swimming every day.",
+   "c": ""
+  },
+  {
+   "set": 7,
+   "si": 6,
+   "pos": "n.",
+   "ko": "⑥ (책·보고서의) 그림, 도표",
+   "ex": "See {{BLANK}} 3 for more details.",
+   "c": "책·논문의 번호 붙은 그림이나 도표. 줄여서 fig.라고도 쓴다."
+  }
+ ],
+ "account": [
+  {
+   "set": 4,
+   "si": 1,
+   "pos": "n.",
+   "ko": "① 계좌, (인터넷) 계정",
+   "ex": "She opened a bank {{BLANK}}.",
+   "c": ""
+  },
+  {
+   "set": 4,
+   "si": 2,
+   "pos": "n.",
+   "ko": "② 설명, 기술(記述)",
+   "ex": "He gave a full {{BLANK}} of the event.",
+   "c": "give an account of ~는 ~에 관해 설명·기술하다. 사건뿐 아니라 이론의 설명에도 쓴다."
+  },
+  {
+   "set": 4,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ 설명하다",
+   "ex": "How do you {{BLANK}} for this difference?",
+   "c": "account for ~ = ~의 이유를 설명하다."
+  },
+  {
+   "set": 4,
+   "si": 4,
+   "pos": "v.",
+   "ko": "④ (비율을) 차지하다",
+   "ex": "Children {{BLANK}} for half of our visitors.",
+   "c": "account for + 비율·양 = 그만큼을 차지하다."
+  },
+  {
+   "set": 4,
+   "si": 5,
+   "pos": "n.",
+   "ko": "⑤ 고려",
+   "ex": "We must take her age into {{BLANK}}.",
+   "c": "take A into account=A를 고려하다. take account of A도 같은 뜻."
+  },
+  {
+   "set": 4,
+   "si": 6,
+   "pos": "n.",
+   "ko": "⑥ 이유",
+   "ex": "School closed on {{BLANK}} of the heavy snow.",
+   "c": "on account of+명사=~ 때문에. 뒤에 원인이 온다."
+  }
+ ],
+ "term": [
+  {
+   "set": 17,
+   "si": 1,
+   "pos": "n.",
+   "ko": "① 용어, 표현",
+   "ex": "What does this medical {{BLANK}} mean?",
+   "c": "특정 개념을 가리키는 말. technical term 전문 용어. 이 뜻에서는 word와 바꿔 쓸 수 있다."
+  },
+  {
+   "set": 45,
+   "si": 2,
+   "pos": "n.",
+   "ko": "② 기간, 임기",
+   "ex": "Her {{BLANK}} as president ends next year.",
+   "c": "term of office(임기). in the long term은 장기적으로."
+  },
+  {
+   "set": 45,
+   "si": 3,
+   "pos": "n.",
+   "ko": "③ 학기",
+   "ex": "The new {{BLANK}} starts in March.",
+   "c": "학교의 한 해를 나눈 수업 기간. semester는 보통 2학기제의 한 학기."
+  },
+  {
+   "set": 45,
+   "si": 4,
+   "pos": "n.",
+   "ko": "④ (주로 복수로) 조건, 계약 조건",
+   "ex": "We agreed to the {{BLANK}}s of the contract.",
+   "c": "조건은 보통 복수 terms. the terms of a contract(계약 조건)."
+  },
+  {
+   "set": 45,
+   "si": 5,
+   "pos": "n.",
+   "ko": "⑤ (복수로) 관계, 사이",
+   "ex": "We are on good {{BLANK}}s with our neighbors.",
+   "c": "be on good terms with(~와 사이가 좋다). 이 표현에서는 복수 terms를 쓴다."
+  },
+  {
+   "set": 45,
+   "si": 6,
+   "pos": "n.",
+   "ko": "⑥ (~의) 면에서, 관점에서",
+   "ex": "In {{BLANK}}s of cost, this plan is better.",
+   "c": "in terms of + 명사 = 그 측면에서. 비교·판단의 기준을 밝힌다."
+  },
+  {
+   "set": 45,
+   "si": 7,
+   "pos": "v.",
+   "ko": "⑦ ~라고 부르다, 칭하다",
+   "ex": "We {{BLANK}} this pattern a cycle.",
+   "c": "term A B(A를 B라고 부르다). call보다 격식 있는 표현."
+  }
+ ],
+ "subject": [
+  {
+   "set": 7,
+   "si": 1,
+   "pos": "n.",
+   "ko": "① 과목",
+   "ex": "History is my favorite {{BLANK}}.",
+   "c": ""
+  },
+  {
+   "set": 7,
+   "si": 2,
+   "pos": "n.",
+   "ko": "② 주제, 화제",
+   "ex": "Stop! Let's change the {{BLANK}}.",
+   "c": "대화·글의 주제는 topic으로도 표현한다. change the subject: 화제를 바꾸다."
+  },
+  {
+   "set": 7,
+   "si": 3,
+   "pos": "n.",
+   "ko": "③ (문법) 주어",
+   "ex": "In ‘We won,’ the {{BLANK}} is ‘we.’",
+   "c": "문법의 '주어'. 명령문에서는 주어 you가 보통 생략된다."
+  },
+  {
+   "set": 7,
+   "si": 4,
+   "pos": "n.",
+   "ko": "④ 연구·실험 대상자, 피험자",
+   "ex": "Each {{BLANK}} answered the same questions.",
+   "c": "연구·실험의 대상이 되는 사람·동물 등을 가리킨다."
+  },
+  {
+   "set": 7,
+   "si": 5,
+   "pos": "adj.",
+   "ko": "⑤ ~의 영향을 받는, ~되기 쉬운",
+   "ex": "Prices are {{BLANK}} to change.",
+   "c": "subject to+변화·영향: 그 일을 겪을 수 있음. 형용사는 앞에 강세."
+  },
+  {
+   "set": 7,
+   "si": 6,
+   "pos": "adj.",
+   "ko": "⑥ ~을 조건으로 하는",
+   "ex": "The plan is {{BLANK}} to approval.",
+   "c": "subject to+조건·승인: 그것이 충족되어야 효력이 생김."
+  },
+  {
+   "set": 7,
+   "si": 7,
+   "pos": "adj.",
+   "ko": "⑦ ~의 적용·지배를 받는",
+   "ex": "All companies are {{BLANK}} to this law.",
+   "c": "subject to+법·규칙·권한: 그 적용이나 통제를 받음."
+  },
+  {
+   "set": 7,
+   "si": 8,
+   "pos": "v.",
+   "ko": "⑧ (~에게 힘든 일 등을) 겪게 하다",
+   "ex": "Do not {{BLANK}} children to such pressure.",
+   "c": "subject A to B=A에게 B를 겪게 하다. 동사는 뒤에 강세."
+  }
+ ],
+ "over": [
+  {
+   "set": 5,
+   "si": 1,
+   "pos": "prep.",
+   "ko": "① ~위로, ~너머로",
+   "ex": "The ball flew {{BLANK}} the wall.",
+   "c": "위를 붕 넘어가는 곡선이 over. 붙어 있는 위는 on."
+  },
+  {
+   "set": 5,
+   "si": 2,
+   "pos": "prep.",
+   "ko": "② ~넘게, ~초과",
+   "ex": "I waited {{BLANK}} an hour.",
+   "c": ""
+  },
+  {
+   "set": 5,
+   "si": 3,
+   "pos": "adv.",
+   "ko": "③ 끝난",
+   "ex": "The test is {{BLANK}}! Let's go home.",
+   "c": "be over = 끝나다. Game over의 over. 이 뜻에서는 done과 바꿔 쓸 수 있다."
+  },
+  {
+   "set": 49,
+   "si": 1,
+   "pos": "prep.",
+   "ko": "일정 기간에 걸쳐",
+   "ex": "Sales have doubled {{BLANK}} the past five years.",
+   "c": "over+기간은 그 기간에 걸친 변화에도 써. 여기서는 수량이 넘는다는 뜻이 아니야."
+  },
+  {
+   "set": 49,
+   "si": 2,
+   "pos": "prep.",
+   "ko": "무엇을 두고 다투거나 염려하여",
+   "ex": "The brothers quarreled {{BLANK}} their father's money.",
+   "c": "quarrel over money는 돈을 두고 다투다. 다투는 상대는 with, 쟁점은 over/about이야."
+  }
+ ],
+ "make": [
+  {
+   "set": 1,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 만들다, 제작하다",
+   "ex": "My mother will {{BLANK}} a cake for my birthday.",
+   "c": "make a cake처럼 재료를 써서 만들다. 불규칙 변화는 make–made–made."
+  },
+  {
+   "set": 1,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② (행위를) 하다, 저지르다",
+   "ex": "Be careful not to {{BLANK}} a mistake.",
+   "c": "make a mistake/decision/promise: 실수하다/결정하다/약속하다. do a mistake는 쓰지 않는다."
+  },
+  {
+   "set": 1,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ ~하게 만들다, ~시키다",
+   "ex": "This song always {{BLANK}}s me happy.",
+   "c": "make me happy처럼 사람 뒤에 형용사. make me go면 억지로 시키다."
+  }
+ ],
+ "put": [
+  {
+   "set": 1,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 놓다, 두다",
+   "ex": "{{BLANK}} the milk in the fridge, please.",
+   "c": "put A in/on B: A를 B 안에/위에 놓다. 불규칙 변화는 put–put–put."
+  }
+ ],
+ "break": [
+  {
+   "set": 4,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 깨다, 부수다 / 부러지다",
+   "ex": "Be careful not to {{BLANK}} the glass.",
+   "c": "불규칙 break-broke-broken. 이 문장에는 smash도 들어간다."
+  },
+  {
+   "set": 4,
+   "si": 2,
+   "pos": "n.",
+   "ko": "② 휴식, 쉬는 시간",
+   "ex": "Let's take a short {{BLANK}}.",
+   "c": "take a break = 쉬다."
+  },
+  {
+   "set": 4,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ (법·규칙·약속을) 어기다",
+   "ex": "Never {{BLANK}} your promise to a friend.",
+   "c": "break a rule = 규칙을 어기다."
+  }
+ ],
+ "turn": [
+  {
+   "set": 3,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 돌다, 돌리다 / 방향을 바꾸다",
+   "ex": "{{BLANK}} left at the next corner.",
+   "c": ""
+  },
+  {
+   "set": 3,
+   "si": 2,
+   "pos": "n.",
+   "ko": "② 차례, 순번",
+   "ex": "It's your {{BLANK}} to speak.",
+   "c": "take turns(번갈아 하다)."
+  },
+  {
+   "set": 3,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ (어떤 상태로) 변하다",
+   "ex": "Leaves {{BLANK}} red in the fall.",
+   "c": "turn+색·상태: ~로 변하다. turn red: 빨개지다."
+  }
+ ],
+ "go": [
+  {
+   "set": 1,
+   "si": 1,
+   "pos": "v.",
+   "ko": "① 가다",
+   "ex": "I {{BLANK}} to school by bus every day.",
+   "c": "go는 다른 곳으로 가다. come은 말하는 사람이나 듣는 사람이 있는 곳으로 올 때 쓴다."
+  },
+  {
+   "set": 1,
+   "si": 2,
+   "pos": "v.",
+   "ko": "② (일이) 되어가다, 진행되다",
+   "ex": "How did your test {{BLANK}}?",
+   "c": "How did ~ go? = ~은 어떻게 되었나? 일의 진행·결과를 묻는 표현이다."
+  },
+  {
+   "set": 1,
+   "si": 3,
+   "pos": "v.",
+   "ko": "③ (어떤 상태로) 되다, 변하다",
+   "ex": "Milk can {{BLANK}} bad in warm weather.",
+   "c": "go bad = 상하다. go + 형용사로 상태 변화를 나타내기도 한다."
+  }
+ ]
+}

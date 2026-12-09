@@ -153,11 +153,22 @@ for ln,exn,w in cards:
 FUNC_POS={'pron.','det.','conj.','aux.','prep.','prep.phr.','inf. marker'}
 FUNC_WORDS={'be','do','have','not','yes','no','there','here','what','who','where','when','why','how','which'}
 def is_function(w): return w.get('pos') in FUNC_POS or (w.get('word') or '') in FUNC_WORDS
+# MOTIF(26.12.09 영신, pipeline/motif): 승인된 의미꼴 한 줄도 정답 공개 때 읽는다. FABLE에만 있다. 게임의 motifFor와 같은 규칙.
+MOTIF={}
+if not SRC and os.path.exists(os.path.join(P,'motif','motif.json')):
+    for _w in json.load(open(os.path.join(P,'motif','motif.json'),encoding='utf-8'))['words']:
+        if _w.get('status')=='approved':MOTIF[_w['word']]=_w['groups']
+def motif_text(w):
+    g=MOTIF.get(w.get('word') or w.get('en'))
+    if not g:return ''
+    if len(g)==1:return g[0]['motif']
+    k=('x:' if (w.get('constructionId') or w.get('unitId')) else '')+str(w.get('si') or 1)
+    return next((x['motif'] for x in g if k in x['cards']),'')
 def reading_load(w):
     ex=w.get('ex') or ''
     m=w.get('meow') or ''
     mw=0.125*len(m.split()) if EN_CAT else 0.055*len(m)   # 영어 대사는 낱말당 예문의 절반 무게
-    return 0.25*len(ex.split())+0.11*(len(w.get('tr') or '')+len(w.get('c') or ''))+mw
+    return 0.25*len(ex.split())+0.11*(len(w.get('tr') or '')+len(w.get('c') or '')+len(motif_text(w)))+mw
 for ln,exn,w in cards:
     if not w.get('ex') or ln>LIM: continue
     t=reading_load(w); cap=13 if is_function(w) else 12
