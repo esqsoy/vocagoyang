@@ -71,7 +71,7 @@ for(const file of files){
   home.children.find(c=>c.className==='fx-c').click();await new Promise(res=>setImmediate(res));
   assert(rows(h).every(x=>x.sent),file+': 복사하면 보낸 것으로 표시');
   const txt=h.ctx.fixReportCore.text('보카고양',rows(h).map(x=>({...x,sent:0})),Date.now());
-  assert.match(txt,/^⚑ 보카고양 고칠 점 2개/);assert(txt.includes('[친 답: '+typed+'] — 내 답도 맞음'),file+': 글에 친 답');
+  assert.match(txt,/^✏️ 보카고양 고칠 점 2개/);assert(txt.includes('[친 답: '+typed+'] — 내 답도 맞음'),file+': 글에 친 답');
   grid.children=[];h.ctx.renderHome();assert(!grid.children.some(c=>c.className==='fx-home'),file+': 보낸 뒤에는 줄이 없다');
   console.log(`PASS ${file}: ${r[0].answer} · ${r[1].answer}`);
 }

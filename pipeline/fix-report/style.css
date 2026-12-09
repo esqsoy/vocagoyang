@@ -25,3 +25,6 @@
 #fixBtn.on,.fx-flag.on{border-color:#ffcf5a;color:#ffcf5a}
 #fixBtn:disabled{opacity:.38;cursor:default}
 .grow2.has-fix{grid-template-columns:1fr 1fr 1fr}
+.fx-ic{display:inline-flex;vertical-align:-3px;margin-right:2px}
+.fx-ic svg{display:block}
+#fixBtn svg{vertical-align:-4px}

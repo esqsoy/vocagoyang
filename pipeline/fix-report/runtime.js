@@ -19,7 +19,7 @@ var fixReportCore=(function(){
   /* 사람이 읽는 줄 + 끝에 기계가 읽는 한 줄(#고칠점 v1). 카톡·대화에 그대로 붙여도 된다. */
   function text(game,list,now){
     const rows=unsent(list);
-    const lines=['⚑ '+game+' 고칠 점 '+rows.length+'개 ('+day(now)+')'];
+    const lines=['✏️ '+game+' 고칠 점 '+rows.length+'개 ('+day(now)+')'];   /* 26.12.08 영신: ⚑ 대신 연필 */
     rows.forEach((r,i)=>lines.push((i+1)+'. '+[r.course,r.place].filter(Boolean).join(' · ')+' · '+r.answer+(r.front?'('+r.front+')':'')+(r.typed?' [친 답: '+r.typed+']':'')+' — '+r.kind+(r.memo?': '+r.memo:'')));
     /* 친 답은 있을 때만 다섯째 칸으로 붙인다(넷째 칸까지 읽는 옛 읽개와 맞다). */
     lines.push('#고칠점 v1 '+JSON.stringify(rows.map(r=>r.typed?[r.course,r.id,r.kind,r.memo,r.typed]:[r.course,r.id,r.kind,r.memo])));
@@ -39,6 +39,10 @@ var fixReport=(function(){
   function save(list){try{localStorage.setItem(key(),JSON.stringify(list));return true;}catch(e){return false;}}
   function toast(msg){const t=document.createElement('div');t.className='fx-toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200);}
   function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+  /* 고칠 점 기호: 소리 단추와 같은 선 그림 연필(26.12.08 영신 "I 연필이 좋습니다", ⚑에서 바꿈). 색은 둘레 글자색(게임은 .spk 분홍). */
+  const PENCIL='<svg class="spk" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.1 2.1 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>';
+  function icon(){const s=document.createElement('span');s.className='fx-ic';s.innerHTML=PENCIL;return s;}
+  function withIcon(e){e.insertBefore(icon(),e.firstChild||null);return e;}
   let flag=null,sheet=null;
   /* 게임이 단추 자리(host.button)를 주면 그 단추를 정답이 보일 때만 켠다(답 전에 누르면 창에 정답이 보이므로). 없으면 카드 구석에 붙인다. */
   function offReveal(){const b=H().button&&H().button();if(b){b.disabled=true;b.classList.remove('on');b.onclick=null;}
@@ -50,7 +54,7 @@ var fixReport=(function(){
     if(!cur||!card)return;
     flag=el('button','fx-flag');flag.type='button';flag.setAttribute('aria-label','이 카드의 고칠 점 남기기');
     const has=load().some(r=>r.id===cur.id&&!r.sent);if(has)flag.classList.add('on');
-    flag.innerHTML='⚑ <span>고칠 점</span>';
+    flag.innerHTML=PENCIL+' <span>고칠 점</span>';
     flag.addEventListener('click',e=>{e.stopPropagation();e.preventDefault();open(cur);});
     if(getComputedStyle(card).position==='static')card.style.position='relative';
     card.classList.add('fx-has-flag');card.appendChild(flag);
@@ -59,7 +63,7 @@ var fixReport=(function(){
   function open(cur){
     const h=H();if(h.pause)h.pause();close(false);
     const bg=el('div','fx-bg'),box=el('div','fx-sheet');box.setAttribute('role','dialog');box.setAttribute('aria-label','고칠 점 남기기');
-    box.appendChild(el('h3',null,'⚑ 이 카드에서 이상한 곳'));
+    box.appendChild(withIcon(el('h3',null,' 이 카드에서 이상한 곳')));
     box.appendChild(el('p','fx-sub','고른 것과 메모가 이 기기에 모인다. 처음 화면에서 한꺼번에 복사해 보낸다.'));
     const cd=el('div','fx-card');cd.appendChild(document.createTextNode((cur.front||'')+' '));cd.appendChild(el('span','fx-ans',cur.answer||''));
     if(cur.typed)cd.appendChild(el('div','fx-typed','내가 친 답: '+cur.typed));
@@ -82,7 +86,7 @@ var fixReport=(function(){
     return false;
   }
   function showText(txt){ /* 복사가 막힌 브라우저: 글을 보여 주고 손으로 고르게 한다 */
-    close(false);const bg=el('div','fx-bg'),box=el('div','fx-sheet');box.appendChild(el('h3',null,'⚑ 고칠 점'));
+    close(false);const bg=el('div','fx-bg'),box=el('div','fx-sheet');box.appendChild(withIcon(el('h3',null,' 고칠 점')));
     box.appendChild(el('p','fx-sub','복사가 안 돼서 글을 보여 준다고양. 길게 눌러 전부 골라 복사해 보내 줘.'));
     const ta=el('textarea','fx-copybox');ta.value=txt;ta.readOnly=true;box.appendChild(ta);
     const b=el('button','fx-btn fx-main','닫기');b.type='button';b.onclick=()=>close(false);box.appendChild(b);bg.onclick=()=>close(false);
@@ -90,7 +94,7 @@ var fixReport=(function(){
   }
   function renderHome(parent,before){
     const list=load(),n=fixReportCore.unsent(list).length;if(!n||!parent)return null;
-    const row=el('div','fx-home'),t=el('div','fx-t');t.appendChild(el('b',null,'⚑ 고칠 점 '+n+'개'));t.appendChild(document.createElement('br'));
+    const row=el('div','fx-home'),t=el('div','fx-t');t.appendChild(withIcon(el('b',null,' 고칠 점 '+n+'개')));t.appendChild(document.createElement('br'));
     t.appendChild(document.createTextNode('복사해서 보내 주면 고친다고양'));row.appendChild(t);
     const b=el('button','fx-c','복사');b.type='button';row.appendChild(b);
     b.onclick=async()=>{const now=Date.now(),txt=fixReportCore.text(C.game||'',load(),now);
@@ -98,5 +102,5 @@ var fixReport=(function(){
       else{save(fixReportCore.markSent(load(),now));row.remove();showText(txt);}};
     parent.insertBefore(row,before||null);return row;
   }
-  return {onReveal,offReveal,renderHome,open,load,isOpen:()=>!!sheet};
+  return {onReveal,offReveal,renderHome,open,load,isOpen:()=>!!sheet,PENCIL};
 })();

@@ -17,7 +17,7 @@ L=core.add(L,{id:'card1',kind:'소리',course:'과정'},t0+2);
 L=core.add(L,{id:'card2',kind:'기타',memo:'x'.repeat(900),course:'과정'},t0+3);
 ok(L.length===3&&L[2].memo.length===400,'메모는 400자에서 자른다');
 const txt=core.text('게임',L,t0);
-ok(txt.split('\n')[0].startsWith('⚑ 게임 고칠 점 3개'),'머리줄');
+ok(txt.split('\n')[0].startsWith('✏️ 게임 고칠 점 3개'),'머리줄');
 const m=txt.match(/^#고칠점 v1 (.*)$/m);ok(m,'기계 줄');
 const rows=JSON.parse(m[1]);ok(rows.length===3&&rows[0][1]==='card1'&&rows[0][2]==='소리'||rows.some(r=>r[1]==='card1'&&r[2]==='소리'),'기계 줄에 카드 id·종류');
 L=core.markSent(L,t0+9);ok(core.unsent(L).length===0,'복사하면 보낸 것으로');
