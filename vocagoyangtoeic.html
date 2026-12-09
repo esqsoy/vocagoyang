@@ -446,6 +446,7 @@ body.roaring{animation:roarshake .5s .15s;}
 .ov-motif .mt-link{display:block;margin-top:2px;color:var(--muted);font-size:.92em;}
 .ov-motif .mt-link::before{content:"→ ";color:var(--gold);}
 .ov-motif.out .mt-k{color:var(--muted);}
+.ov-motif .mt-br{display:inline-block;min-width:1.3em;margin-right:5px;padding:0 4px;border:1px solid var(--gold);border-radius:6px;color:var(--gold);font-size:.78em;font-weight:900;text-align:center;line-height:1.35;vertical-align:.1em;}
 .ov-c{margin-top:12px;font-size:1.05rem;color:#fff;line-height:1.6;text-align:left;overflow-wrap:anywhere;
   background:rgba(124,255,178,.09);border:1px solid var(--mint);border-radius:12px;padding:11px 13px;}
 .ov-say{font-size:.86rem;opacity:.85;}
@@ -2745,9 +2746,10 @@ function rvBody(w,line,always){
 function rvMotif(w){
   if(w.motifOut)return `<div class="ov-motif out${w.c?" with-c":""}"><span class="mt-k">MOTIF 밖</span>${esc(w.motifLink||"이 뜻은 MOTIF와 따로 익힌다.")}</div>`;
   if(!w.motif)return "";
-  let m=esc(w.motif);
+  let m=esc(w.motif),br="";
+  const g=m.match(/^([ⅠⅡⅢⅣ])\s*/);if(g){br=`<span class="mt-br">${g[1]}</span>`;m=m.slice(g[0].length);} /* 갈래 번호(뜻이 갈라진 단어) */
   if(w.motifHi){const h=esc(w.motifHi),i=m.indexOf(h);if(i>=0)m=m.slice(0,i)+`<strong>${h}</strong>`+m.slice(i+h.length);}
-  return `<div class="ov-motif${w.c?" with-c":""}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${m}${w.motifLink?`<span class="mt-link">${esc(w.motifLink)}</span>`:""}</div>`;}
+  return `<div class="ov-motif${w.c?" with-c":""}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${br}${m}${w.motifLink?`<span class="mt-link">${esc(w.motifLink)}</span>`:""}</div>`;}
 
 /* 정답·오답 순간 카드가 182px쯤 한 프레임에 늘어나 화면이 통째로 찢어지듯 밀렸다.
    높이를 고정하는 건 답이 아니다 — 문제 상태 157~284px, 공개 상태 254~501px로
