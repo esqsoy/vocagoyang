@@ -3,11 +3,11 @@
  "name": "classic-quote-20261210",
  "status": "applied_locally_verified",
  "authorization": "영신 12-10 \"고전 문학 예문은 쓸만한 것만 씁시다 … 명문이 아니라면 작품명을 표기하는건 쓸데없는 정보\" \"그럼 이제 싹다 작업해버립시다\"",
- "summary": "FABLE 고전 예문 가운데 명문이 아닌 카드의 해설에서 작가·작품을 떼고, 출처 없이 흐리거나 부하가 있는 문장은 다시 씀(톨킨·이솝 독립 판정, 둘 다 명문인 것만 출처 유지)",
+ "summary": "FABLE 고전 예문 가운데 명문이 아닌 카드 122장: 해설에서 작가·작품을 뗌(78), 출처 없이 흐리거나 부하가 있는 문장은 새로 씀(44, 이솝 쓰기·톨킨 블라인드 검산). 톨킨·이솝 독립 판정에서 둘 다 명문인 59장만 출처 유지",
  "snapshots": {
   "DATA": {
    "beforeHash": "a9eb76fd28df2c2b173f35c0dae142aa983e38dfb4ae31bdf120e19e3f766e34",
-   "afterHash": "a8108913dd62b4a3057bf628c1115982d73849498079383188669da0f3593062",
+   "afterHash": "e401bae5c77d8b6ee81f455a48d7ab87c83572a879ccff6da9d4d35dbbe8c9eb",
    "changes": [
     {
      "path": [
@@ -36,6 +36,48 @@
      "newExists": true,
      "old": "디킨스 『크리스마스 캐럴』의 스크루지. 반대는 heavy. ① ‘빛’과는 뿌리가 다른 단어.",
      "new": "반대는 heavy. ① ‘빛’과는 뿌리가 다른 단어."
+    },
+    {
+     "path": [
+      7,
+      "exercises",
+      3,
+      "words",
+      8,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "I {{BLANK}} if I've been changed in the night?",
+     "new": "I {{BLANK}} if fish ever sleep."
+    },
+    {
+     "path": [
+      7,
+      "exercises",
+      3,
+      "words",
+      8,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "밤사이에 내가 바뀐 걸까?",
+     "new": "물고기도 잠을 잘까 궁금해."
+    },
+    {
+     "path": [
+      7,
+      "exercises",
+      3,
+      "words",
+      8,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "캐럴 『이상한 나라의 앨리스』에서 앨리스가. I wonder if ~ = ~인지 궁금하다.",
+     "new": "I wonder if ~ = ~인지 궁금하다."
     },
     {
      "path": [
@@ -111,6 +153,61 @@
      "path": [
       11,
       "exercises",
+      9,
+      "words",
+      1,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Take a {{BLANK}} from a dog: what remains?",
+     "new": "Over half of your 206 {{BLANK}}s are in your hands and feet."
+    },
+    {
+     "path": [
+      11,
+      "exercises",
+      9,
+      "words",
+      1,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "개한테서 뼈다귀를 빼면 뭐가 남지?",
+     "new": "네 뼈 206개 중 절반 넘는 수가 손과 발에 있어."
+    },
+    {
+     "path": [
+      11,
+      "exercises",
+      9,
+      "words",
+      1,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": false,
+     "old": "루이스 캐럴 『거울 나라의 앨리스』에서 붉은 여왕이 낸 뺄셈 문제."
+    },
+    {
+     "path": [
+      11,
+      "exercises",
+      9,
+      "words",
+      1,
+      "meow"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "정답은 '개의 성질머리'라고양. 역시 개는 하등하다고양.",
+     "new": "bone, 뼈 개수는 고양이가 너보다 많다고양. 내가 이겼다고양."
+    },
+    {
+     "path": [
+      11,
+      "exercises",
       11,
       "words",
       12,
@@ -134,6 +231,146 @@
      "newExists": true,
      "old": "캐럴 『이상한 나라의 앨리스』에서 '자리 없어!'에 앨리스가. plenty of 뒤엔 셀 수 없는 명사도 복수 명사도.",
      "new": "plenty of 뒤엔 셀 수 없는 명사도 복수 명사도."
+    },
+    {
+     "path": [
+      13,
+      "exercises",
+      0,
+      "words",
+      5,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "I was crying because I can't get my {{BLANK}} to stick on.",
+     "new": "My {{BLANK}} gets longer as the sun goes down."
+    },
+    {
+     "path": [
+      13,
+      "exercises",
+      0,
+      "words",
+      5,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그림자가 안 붙어서 울고 있었어.",
+     "new": "해가 질수록 내 그림자는 길어져."
+    },
+    {
+     "path": [
+      13,
+      "exercises",
+      0,
+      "words",
+      5,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "배리 『피터 팬』에서 피터가. shadow는 모양 있는 그림자, shade는 그늘.",
+     "new": "shadow는 모양 있는 그림자, shade는 그늘."
+    },
+    {
+     "path": [
+      14,
+      "exercises",
+      3,
+      "words",
+      3,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Let's {{BLANK}} that you're the Red Queen, Kitty!",
+     "new": "Don't {{BLANK}} you didn't hear me."
+    },
+    {
+     "path": [
+      14,
+      "exercises",
+      3,
+      "words",
+      3,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "네가 붉은 여왕인 척해 보자, 키티!",
+     "new": "못 들은 척하지 마."
+    },
+    {
+     "path": [
+      14,
+      "exercises",
+      3,
+      "words",
+      3,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "캐럴 『거울 나라의 앨리스』에서 앨리스가 고양이에게. pretend to+동사도 쓴다.",
+     "new": "pretend to+동사도 쓴다."
+    },
+    {
+     "path": [
+      14,
+      "exercises",
+      10,
+      "words",
+      8,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "{{BLANK}} isn't genius, and you can't make it so.",
+     "new": "You are born with {{BLANK}}, but skill takes years of practice."
+    },
+    {
+     "path": [
+      14,
+      "exercises",
+      10,
+      "words",
+      8,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "재능은 천재성이 아니야. 억지로 그렇게 만들 수도 없어.",
+     "new": "재능은 타고나지만, 기술은 몇 년씩 연습해야 생겨."
+    },
+    {
+     "path": [
+      14,
+      "exercises",
+      10,
+      "words",
+      8,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "올컷 『작은 아씨들』의 로리. 한국어 '탤런트(배우)'는 영어로 actor.",
+     "new": "한국어 '탤런트(배우)'는 영어로 actor."
+    },
+    {
+     "path": [
+      14,
+      "exercises",
+      10,
+      "words",
+      8,
+      "meow"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "천재? 그건 고양고양이 얘기라고양.",
+     "new": "내 귀여움은 타고난 talent, 재능이라고양. 연습 따위 안 했다고양."
     },
     {
      "path": [
@@ -164,6 +401,48 @@
     },
     {
      "path": [
+      16,
+      "exercises",
+      7,
+      "words",
+      6,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "It is a long {{BLANK}}, certainly.",
+     "new": "A horse uses its {{BLANK}} to keep flies away."
+    },
+    {
+     "path": [
+      16,
+      "exercises",
+      7,
+      "words",
+      6,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "꼬리가 길긴 하네.",
+     "new": "말은 꼬리로 파리를 쫓아."
+    },
+    {
+     "path": [
+      16,
+      "exercises",
+      7,
+      "words",
+      6,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "캐럴 『이상한 나라의 앨리스』. 쥐의 '긴 이야기(tale)'를 앨리스는 꼬리(tail)로 들었다. 발음이 같다.",
+     "new": "tale(이야기)과 발음이 같다."
+    },
+    {
+     "path": [
       17,
       "exercises",
       12,
@@ -178,6 +457,48 @@
     },
     {
      "path": [
+      17,
+      "exercises",
+      12,
+      "words",
+      16,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Of course, we had then no {{BLANK}} but to accept.",
+     "new": "We missed the last train and had no {{BLANK}} but to walk."
+    },
+    {
+     "path": [
+      17,
+      "exercises",
+      12,
+      "words",
+      16,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "물론 그땐 받아들이는 수밖에 없었어.",
+     "new": "막차를 놓쳐서 걸어갈 수밖에 없었어."
+    },
+    {
+     "path": [
+      17,
+      "exercises",
+      12,
+      "words",
+      16,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "스토커 『드라큘라』. have no alternative but to ~: ~할 수밖에 없다.",
+     "new": "have no alternative but to ~: ~할 수밖에 없다."
+    },
+    {
+     "path": [
       18,
       "exercises",
       0,
@@ -189,6 +510,146 @@
      "newExists": true,
      "old": "캐럴 『이상한 나라의 앨리스』 재판에서 여왕이. 반대는 innocence(무죄).",
      "new": "반대는 innocence(무죄)."
+    },
+    {
+     "path": [
+      18,
+      "exercises",
+      11,
+      "words",
+      8,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "I will never say I was not {{BLANK}}, for I was.",
+     "new": "My little brother is {{BLANK}} of big dogs."
+    },
+    {
+     "path": [
+      18,
+      "exercises",
+      11,
+      "words",
+      8,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "안 무서웠다고는 절대 말 안 할 거야. 무서웠으니까.",
+     "new": "내 남동생은 큰 개를 무서워해."
+    },
+    {
+     "path": [
+      18,
+      "exercises",
+      11,
+      "words",
+      8,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "세웰 『블랙 뷰티』에서 눈앞에 나무가 쓰러지자. be frightened of ~.",
+     "new": "be frightened of ~."
+    },
+    {
+     "path": [
+      19,
+      "exercises",
+      4,
+      "words",
+      12,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "It's always six {{BLANK}} now.",
+     "new": "The train leaves at seven {{BLANK}} in the morning."
+    },
+    {
+     "path": [
+      19,
+      "exercises",
+      4,
+      "words",
+      12,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "이제는 늘 여섯 시야.",
+     "new": "기차는 아침 일곱 시에 떠나."
+    },
+    {
+     "path": [
+      19,
+      "exercises",
+      4,
+      "words",
+      12,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "캐럴 『이상한 나라의 앨리스』의 모자 장수. 정각에만 쓴다: six thirty o'clock(X).",
+     "new": "정각에만 쓴다: seven thirty o'clock(X)."
+    },
+    {
+     "path": [
+      19,
+      "exercises",
+      7,
+      "words",
+      7,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "I am {{BLANK}} of the portrait you have painted of me.",
+     "new": "Omar felt {{BLANK}} when his baby sister got all the attention."
+    },
+    {
+     "path": [
+      19,
+      "exercises",
+      7,
+      "words",
+      7,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "네가 그린 내 초상화가 질투 나.",
+     "new": "오마르는 아기 여동생이 관심을 독차지하자 질투가 났어."
+    },
+    {
+     "path": [
+      19,
+      "exercises",
+      7,
+      "words",
+      7,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "와일드 『도리언 그레이의 초상』. 이 뜻에서는 envious와 바꿔 쓸 수 있다.",
+     "new": "이 뜻에서는 envious와 바꿔 쓸 수 있다."
+    },
+    {
+     "path": [
+      19,
+      "exercises",
+      7,
+      "words",
+      7,
+      "meow"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그림한테 질투? 나는 집사 폰 속 딴 고양이한테만 한다고양.",
+     "new": "집사가 딴 고양이 영상을 봐도 jealous, 질투 안 한다고양. 진짜라고양."
     },
     {
      "path": [
@@ -276,6 +737,48 @@
      "path": [
       21,
       "exercises",
+      5,
+      "words",
+      6,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Had my eyes {{BLANK}}d me?",
+     "new": "Some insects look like leaves to {{BLANK}} hungry birds."
+    },
+    {
+     "path": [
+      21,
+      "exercises",
+      5,
+      "words",
+      6,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "내 눈이 나를 속였던 걸까?",
+     "new": "어떤 곤충은 배고픈 새를 속이려고 나뭇잎처럼 생겼어."
+    },
+    {
+     "path": [
+      21,
+      "exercises",
+      5,
+      "words",
+      6,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "셸리 『프랑켄슈타인』. deceive A into -ing: A를 속여 ~하게 하다.",
+     "new": "deceive A into -ing: A를 속여 ~하게 하다. 이 문장에는 mislead도 들어간다."
+    },
+    {
+     "path": [
+      21,
+      "exercises",
       8,
       "words",
       6,
@@ -299,6 +802,48 @@
      "newExists": true,
      "old": "도일 『셜록 홈스의 모험』의 레스트레이드 경감. 찾는 단서는 clue, 주는 암시는 hint.",
      "new": "찾는 단서는 clue, 주는 암시는 hint."
+    },
+    {
+     "path": [
+      22,
+      "exercises",
+      7,
+      "words",
+      12,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "We began badly, and went on {{BLANK}}.",
+     "new": "I sing badly, but my brother sings even {{BLANK}}."
+    },
+    {
+     "path": [
+      22,
+      "exercises",
+      7,
+      "words",
+      12,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "시작부터 엉망이었는데, 갈수록 더 엉망이었어.",
+     "new": "난 노래를 못하는데, 우리 형은 훨씬 더 못해."
+    },
+    {
+     "path": [
+      22,
+      "exercises",
+      7,
+      "words",
+      12,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "디킨스 『데이비드 코퍼필드』에서 어린 데이비드의 공부 시간. badly–worse–worst.",
+     "new": "badly–worse–worst."
     },
     {
      "path": [
@@ -344,6 +889,48 @@
     },
     {
      "path": [
+      25,
+      "exercises",
+      7,
+      "words",
+      1,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "If Louisa {{BLANK}}ed, it would all be well again.",
+     "new": "It took me two weeks to {{BLANK}} from the flu."
+    },
+    {
+     "path": [
+      25,
+      "exercises",
+      7,
+      "words",
+      1,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "루이자가 회복하기만 하면 다 다시 괜찮아질 텐데.",
+     "new": "독감에서 회복하는 데 2주 걸렸어."
+    },
+    {
+     "path": [
+      25,
+      "exercises",
+      7,
+      "words",
+      1,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "오스틴 『설득』. recover from ~: ~에서 회복하다.",
+     "new": "recover from ~: ~에서 회복하다."
+    },
+    {
+     "path": [
       26,
       "exercises",
       0,
@@ -372,6 +959,48 @@
     },
     {
      "path": [
+      26,
+      "exercises",
+      12,
+      "words",
+      7,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "All {{BLANK}} of the moon had vanished.",
+     "new": "The ship disappeared at sea without a {{BLANK}}."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      12,
+      "words",
+      7,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "달의 흔적은 모두 사라져 있었어.",
+     "new": "그 배는 바다에서 흔적도 없이 사라졌어."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      12,
+      "words",
+      7,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "웰스 『타임머신』, 아득한 미래의 하늘. without (a) trace: 흔적도 없이.",
+     "new": "without (a) trace: 흔적도 없이."
+    },
+    {
+     "path": [
       27,
       "exercises",
       12,
@@ -386,6 +1015,90 @@
     },
     {
      "path": [
+      28,
+      "exercises",
+      12,
+      "words",
+      6,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Everything was in {{BLANK}} in the Oblonskys' house.",
+     "new": "To avoid {{BLANK}}, the twins wear different colors."
+    },
+    {
+     "path": [
+      28,
+      "exercises",
+      12,
+      "words",
+      6,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "오블론스키네 집은 모든 게 혼란에 빠져 있었어.",
+     "new": "헷갈리지 않게 그 쌍둥이는 서로 다른 색 옷을 입어."
+    },
+    {
+     "path": [
+      28,
+      "exercises",
+      12,
+      "words",
+      6,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "톨스토이 『안나 카레니나』 둘째 문장. confuse(헷갈리게 하다)의 명사.",
+     "new": "confuse(헷갈리게 하다)의 명사."
+    },
+    {
+     "path": [
+      28,
+      "exercises",
+      12,
+      "words",
+      11,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Frankenstein is {{BLANK}}; an excellent quality in a young man.",
+     "new": "Even after winning first prize, she stayed {{BLANK}}."
+    },
+    {
+     "path": [
+      28,
+      "exercises",
+      12,
+      "words",
+      11,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "프랑켄슈타인은 겸손하군. 젊은이에겐 훌륭한 자질이지.",
+     "new": "1등 상을 타고도 그녀는 겸손했어."
+    },
+    {
+     "path": [
+      28,
+      "exercises",
+      12,
+      "words",
+      11,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "셸리 『프랑켄슈타인』의 크렘페 교수. 이 뜻에서는 humble과 바꿔 쓸 수 있다.",
+     "new": "이 뜻에서는 humble과 바꿔 쓸 수 있다."
+    },
+    {
+     "path": [
       29,
       "exercises",
       0,
@@ -397,6 +1110,48 @@
      "newExists": true,
      "old": "몽고메리 『빨강 머리 앤』의 마릴라. 이 문장에는 talent도 들어간다. genius가 더 세다.",
      "new": "이 문장에는 talent도 들어간다. genius가 더 세다."
+    },
+    {
+     "path": [
+      29,
+      "exercises",
+      12,
+      "words",
+      8,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Wendy was crying, for it was the first {{BLANK}} she had seen.",
+     "new": "Romeo and Juliet is a {{BLANK}}: both lovers die at the end."
+    },
+    {
+     "path": [
+      29,
+      "exercises",
+      12,
+      "words",
+      8,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "웬디는 울고 있었어. 처음 본 비극이었거든.",
+     "new": "『로미오와 줄리엣』은 비극이야. 두 연인이 끝에 죽거든."
+    },
+    {
+     "path": [
+      29,
+      "exercises",
+      12,
+      "words",
+      8,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "배리 『피터 팬』. 비극 작품도 tragedy, 희극은 comedy.",
+     "new": "실제로 일어난 슬픈 사건에도 쓴다. 희극은 comedy."
     },
     {
      "path": [
@@ -425,6 +1180,34 @@
      "newExists": true,
      "old": "에밀리 브론테 『폭풍의 언덕』의 히스클리프. g를 겹쳐 hugged, hugging.",
      "new": "g를 겹쳐 hugged, hugging."
+    },
+    {
+     "path": [
+      31,
+      "exercises",
+      12,
+      "words",
+      3,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "She seated herself, and asked him to do {{BLANK}}.",
+     "new": "She sat down and asked him to do {{BLANK}}."
+    },
+    {
+     "path": [
+      31,
+      "exercises",
+      12,
+      "words",
+      3,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "트웨인 『왕자와 거지』. do likewise는 ‘똑같이 하다’.",
+     "new": "do likewise는 ‘똑같이 하다’."
     },
     {
      "path": [
@@ -472,6 +1255,34 @@
      "path": [
       33,
       "exercises",
+      2,
+      "words",
+      6,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "I shall sleep with your letter under my {{BLANK}} tonight.",
+     "new": "I'll sleep with your letter under my {{BLANK}} tonight."
+    },
+    {
+     "path": [
+      33,
+      "exercises",
+      2,
+      "words",
+      6,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "몽고메리 『빨강 머리 앤』의 쪽지. 미국에서는 소파 쿠션도 pillow라 한다.",
+     "new": "미국에서는 소파 쿠션도 pillow라 한다."
+    },
+    {
+     "path": [
+      33,
+      "exercises",
       12,
       "words",
       11,
@@ -481,6 +1292,90 @@
      "newExists": true,
      "old": "도일 『네 사람의 서명』의 홈스. make an exception(예외를 두다).",
      "new": "make an exception(예외를 두다)."
+    },
+    {
+     "path": [
+      34,
+      "exercises",
+      3,
+      "words",
+      5,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "The Mole fell backwards on the snow from {{BLANK}} surprise and delight.",
+     "new": "We won by {{BLANK}} luck, not skill."
+    },
+    {
+     "path": [
+      34,
+      "exercises",
+      3,
+      "words",
+      5,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "두더지는 순전히 놀랍고 기뻐서 눈밭에 뒤로 넘어졌어.",
+     "new": "우린 실력이 아니라 순전히 운으로 이겼어."
+    },
+    {
+     "path": [
+      34,
+      "exercises",
+      3,
+      "words",
+      5,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그레이엄 『버드나무에 부는 바람』. 이 문장에는 utter·total도 들어간다.",
+     "new": "이 문장에는 utter·total도 들어간다."
+    },
+    {
+     "path": [
+      34,
+      "exercises",
+      4,
+      "words",
+      6,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "I was {{BLANK}} of the White Whale at that time.",
+     "new": "Before 1492, most Europeans were {{BLANK}} of the Americas."
+    },
+    {
+     "path": [
+      34,
+      "exercises",
+      4,
+      "words",
+      6,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그땐 나도 흰 고래를 전혀 몰랐어.",
+     "new": "1492년 전에는 유럽인 대부분이 아메리카 대륙을 몰랐어."
+    },
+    {
+     "path": [
+      34,
+      "exercises",
+      4,
+      "words",
+      6,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "멜빌 『모비 딕』에서 고래에게 팔을 잃은 선장이. '멍청한'이 아니라 '몰라서'.",
+     "new": "'멍청한'이 아니라 '몰라서'."
     },
     {
      "path": [
@@ -542,6 +1437,132 @@
      "path": [
       35,
       "exercises",
+      1,
+      "words",
+      10,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Dorothy felt as if she were going up in a {{BLANK}}.",
+     "new": "We blew up {{BLANK}}s for my sister's birthday party."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      1,
+      "words",
+      10,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "도로시는 풍선을 타고 하늘로 올라가는 것 같았어.",
+     "new": "여동생 생일 파티에 쓸 풍선을 불었어."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      1,
+      "words",
+      10,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "바움 『오즈의 마법사』에서 회오리바람에 집이 뜰 때. 사람이 타는 기구도 balloon.",
+     "new": "사람이 타는 기구도 balloon."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      2,
+      "words",
+      1,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "My first glance is always at a woman's {{BLANK}}.",
+     "new": "This shirt is too big: the {{BLANK}}s cover my hands."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      2,
+      "words",
+      1,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "난 여자를 보면 언제나 소매부터 봐.",
+     "new": "이 셔츠 너무 커. 소매가 손을 덮어."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      2,
+      "words",
+      1,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "도일 『셜록 홈스의 모험』의 홈스. roll up one's sleeves: 팔을 걷어붙이다.",
+     "new": "roll up one's sleeves: 팔을 걷어붙이다."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      4,
+      "words",
+      4,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "There has been murder done, and the {{BLANK}} was a man.",
+     "new": "The police found the knife, but the {{BLANK}} was already gone."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      4,
+      "words",
+      4,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "살인이 일어났고, 살인자는 남자였어.",
+     "new": "경찰은 칼을 찾았지만 살인자는 이미 사라진 뒤였어."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      4,
+      "words",
+      4,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "도일 『주홍색 연구』에서 현장을 살핀 홈스가. murder(살인)+-er.",
+     "new": "murder(살인)+-er."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
       10,
       "words",
       6,
@@ -568,6 +1589,90 @@
     },
     {
      "path": [
+      35,
+      "exercises",
+      12,
+      "words",
+      10,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Things have taken a turn which I could not have {{BLANK}}d.",
+     "new": "A good chess player tries to {{BLANK}} the other player's moves."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      12,
+      "words",
+      10,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "일이 내가 예상할 수 없었던 쪽으로 흘러갔어.",
+     "new": "체스를 잘 두는 사람은 상대의 수를 내다보려고 해."
+    },
+    {
+     "path": [
+      35,
+      "exercises",
+      12,
+      "words",
+      10,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "도일 『바스커빌가의 개』. 미리 내다보고 대비한다는 느낌을 담기도 한다.",
+     "new": "미리 내다보고 대비한다는 느낌을 담기도 한다."
+    },
+    {
+     "path": [
+      36,
+      "exercises",
+      0,
+      "words",
+      1,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Why should you raise up hopes which you are {{BLANK}} to disappoint?",
+     "new": "Everyone is {{BLANK}} to make mistakes at first."
+    },
+    {
+     "path": [
+      36,
+      "exercises",
+      0,
+      "words",
+      1,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "어차피 실망시킬 수밖에 없는 희망을 왜 부풀려?",
+     "new": "처음에는 누구나 실수하기 마련이야."
+    },
+    {
+     "path": [
+      36,
+      "exercises",
+      0,
+      "words",
+      1,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "도일 『셜록 홈스의 모험』의 레스트레이드 경감. be bound to: 틀림없이 ~하다.",
+     "new": "be bound to: 틀림없이 ~하다. 이 문장에는 going도 들어간다."
+    },
+    {
+     "path": [
       36,
       "exercises",
       15,
@@ -579,6 +1684,90 @@
      "newExists": true,
      "old": "스토커 『드라큘라』. 비유적으로 '반영'도 된다(a reflection of society).",
      "new": "비유적으로 '반영'도 된다(a reflection of society)."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      5,
+      "words",
+      4,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "The sea is the {{BLANK}} of the Chateau d'If.",
+     "new": "My grandfather is buried in a {{BLANK}} on the hill."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      5,
+      "words",
+      4,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "바다가 이프 성의 공동묘지야.",
+     "new": "우리 할아버지는 언덕 위 공동묘지에 묻히셨어."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      5,
+      "words",
+      4,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "뒤마 『몬테크리스토 백작』. 이프 성 감옥은 죽은 죄수를 바다에 던졌다. 철자에 e가 셋.",
+     "new": "철자에 e가 셋."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      10,
+      "words",
+      11,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "It was with these feelings that I began the {{BLANK}} of a human being.",
+     "new": "Many cultures have a story about the {{BLANK}} of the world."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      10,
+      "words",
+      11,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "바로 이런 마음으로 나는 인간 창조를 시작했어.",
+     "new": "많은 문화에 세상의 창조에 관한 이야기가 있어."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      10,
+      "words",
+      11,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "셸리 『프랑켄슈타인』의 빅터. 만든 것(창작물)도 creation.",
+     "new": "만든 것(창작물)도 creation."
     },
     {
      "path": [
@@ -598,6 +1787,90 @@
      "path": [
       37,
       "exercises",
+      12,
+      "words",
+      3,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "She lies at {{BLANK}}, ready for sea.",
+     "new": "The {{BLANK}} held the ship in place during the storm."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      12,
+      "words",
+      3,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "배는 닻을 내리고 출항 준비를 마쳤어.",
+     "new": "폭풍이 치는 동안 닻이 배를 제자리에 붙잡아 줬어."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      12,
+      "words",
+      3,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "스티븐슨 『보물섬』의 트릴로니 지주 편지. 배를 she로 받기도 한다. drop anchor 닻을 내리다.",
+     "new": "drop anchor 닻을 내리다."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      14,
+      "words",
+      2,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "To be in love is to {{BLANK}} one's self.",
+     "new": "In 2023, India {{BLANK}}ed China in population."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      14,
+      "words",
+      2,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "사랑에 빠진다는 건 자기 자신을 뛰어넘는 거야.",
+     "new": "2023년 인도는 인구에서 중국을 넘어섰어."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      14,
+      "words",
+      2,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "와일드 『도리언 그레이의 초상』에서 시빌이. surpass expectations 기대를 뛰어넘다.",
+     "new": "surpass expectations 기대를 뛰어넘다."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
       14,
       "words",
       11,
@@ -607,6 +1880,48 @@
      "newExists": true,
      "old": "캐럴 『거울 나라의 앨리스』의 하얀 기사. glory(영광)의 형용사.",
      "new": "glory(영광)의 형용사."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      15,
+      "words",
+      3,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "At this dark and hopeless moment an {{BLANK}} burst upon him!",
+     "new": "The {{BLANK}} for Velcro came from seeds that stuck to a dog's fur."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      15,
+      "words",
+      3,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "이 캄캄하고 절망적인 순간, 기발한 생각이 번쩍 떠올랐어!",
+     "new": "벨크로(찍찍이)는 개 털에 붙은 씨앗에서 영감을 얻었어."
+    },
+    {
+     "path": [
+      37,
+      "exercises",
+      15,
+      "words",
+      3,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "트웨인 『톰 소여의 모험』의 담장 칠하기 장면. inspire(영감을 주다)의 명사.",
+     "new": "inspire(영감을 주다)의 명사."
     },
     {
      "path": [
@@ -627,6 +1942,48 @@
       "exercises",
       1,
       "words",
+      1,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "With this {{BLANK}} my patience was at an end.",
+     "new": "In some countries, showing the bottom of your foot is an {{BLANK}}."
+    },
+    {
+     "path": [
+      38,
+      "exercises",
+      1,
+      "words",
+      1,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "이 모욕에 내 인내심도 바닥났어.",
+     "new": "어떤 나라에서는 발바닥을 보이는 게 모욕이야."
+    },
+    {
+     "path": [
+      38,
+      "exercises",
+      1,
+      "words",
+      1,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "에밀리 브론테 『폭풍의 언덕』. 명사는 첫 음절에 강세.",
+     "new": "명사는 첫 음절에 강세."
+    },
+    {
+     "path": [
+      38,
+      "exercises",
+      1,
+      "words",
       3,
       "c"
      ],
@@ -634,6 +1991,48 @@
      "newExists": true,
      "old": "바움 『오즈의 마법사』의 허수아비. the last straw는 더는 못 참게 만든 마지막 일.",
      "new": "the last straw는 더는 못 참게 만든 마지막 일."
+    },
+    {
+     "path": [
+      38,
+      "exercises",
+      3,
+      "words",
+      7,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "That was a {{BLANK}} day to me, for it made great changes in me.",
+     "new": "It was a {{BLANK}} trip: ten years later, we still talk about it."
+    },
+    {
+     "path": [
+      38,
+      "exercises",
+      3,
+      "words",
+      7,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그날은 내게 잊지 못할 날이었어. 그날 내가 크게 바뀌었거든.",
+     "new": "기억에 남는 여행이었어. 10년이 지나도 우린 아직 그 얘기를 해."
+    },
+    {
+     "path": [
+      38,
+      "exercises",
+      3,
+      "words",
+      7,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "디킨스 『위대한 유산』의 핍. memory(기억)와 한 뿌리.",
+     "new": "memory(기억)와 한 뿌리."
     },
     {
      "path": [
@@ -722,6 +2121,48 @@
      "path": [
       39,
       "exercises",
+      6,
+      "words",
+      6,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "That circle is drawn at a {{BLANK}} of ten miles from the village.",
+     "new": "The {{BLANK}} of a circle is half of its diameter."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
+      6,
+      "words",
+      6,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그 원은 마을에서 반경 10마일로 그린 거야.",
+     "new": "원의 반지름은 지름의 절반이야."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
+      6,
+      "words",
+      6,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "도일 『셜록 홈스의 모험』. 복수는 radii.",
+     "new": "복수는 radii."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
       9,
       "words",
       1,
@@ -745,6 +2186,90 @@
      "newExists": true,
      "old": "스토커 『드라큘라』의 수어드 박사. 형용사는 resilient(회복력 있는).",
      "new": "형용사는 resilient(회복력 있는)."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
+      11,
+      "words",
+      3,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "God raises my weakness and gives me courage to {{BLANK}} the worst.",
+     "new": "Emperor penguins {{BLANK}} the long winter by standing close together."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
+      11,
+      "words",
+      3,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "하느님이 약한 나를 일으켜 최악도 견딜 용기를 주셔.",
+     "new": "황제펭귄은 서로 바짝 붙어 서서 긴 겨울을 견뎌."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
+      11,
+      "words",
+      3,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "셸리 『프랑켄슈타인』에서 누명을 쓴 쥐스틴이. '오래 지속되다'의 뜻도 있다.",
+     "new": "'오래 지속되다'의 뜻도 있다."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
+      15,
+      "words",
+      5,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "May all our difficulties {{BLANK}} as easily!",
+     "new": "The smile {{BLANK}}ed from his face when he saw his test score."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
+      15,
+      "words",
+      5,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "우리 어려움도 모두 이렇게 쉽게 사라지면 좋겠군!",
+     "new": "시험 점수를 보자 걔 얼굴에서 미소가 사라졌어."
+    },
+    {
+     "path": [
+      39,
+      "exercises",
+      15,
+      "words",
+      5,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "도일 『바스커빌가의 개』의 홈스. vanish into thin air(감쪽같이 사라지다).",
+     "new": "vanish into thin air(감쪽같이 사라지다)."
     },
     {
      "path": [
@@ -790,6 +2315,47 @@
      "path": [
       40,
       "exercises",
+      13,
+      "words",
+      3,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "It requires more philosophy than I possess to bear this {{BLANK}} with patience.",
+     "new": "It is an {{BLANK}} to punish people for crimes they did not commit."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      13,
+      "words",
+      3,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "이 부당함을 담담히 견디기엔 내 달관이 모자라.",
+     "new": "저지르지 않은 죄로 사람을 벌하는 건 부당한 일이야."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      13,
+      "words",
+      3,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": false,
+     "old": "셸리 『프랑켄슈타인』, 선원들에 밀려 북극에서 돌아서는 월턴."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
       14,
       "words",
       7,
@@ -798,6 +2364,90 @@
      "oldExists": true,
      "newExists": false,
      "old": "그레이엄 『버드나무에 부는 바람』, 숲속 옛 도시를 두고 오소리가."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      15,
+      "words",
+      0,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "On both sides it was only {{BLANK}}.",
+     "new": "That is an {{BLANK}}, not a fact: where is your evidence?"
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      15,
+      "words",
+      0,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "양쪽 다 주장일 뿐이었어.",
+     "new": "그건 사실이 아니라 주장이야. 근거는 어디 있어?"
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      15,
+      "words",
+      0,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "오스틴 『오만과 편견』. assert(단언하다)의 명사꼴로, 근거 없는 주장에 흔히 쓴다.",
+     "new": "assert(단언하다)의 명사꼴로, 근거 없는 주장에 흔히 쓴다."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      15,
+      "words",
+      2,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "If a clerk wanted his salary raised, Mr. Jorkins wouldn't listen to such a {{BLANK}}.",
+     "new": "He came to us with a business {{BLANK}} that was hard to refuse."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      15,
+      "words",
+      2,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "직원이 월급을 올려 달래도 조킨스 씨는 그런 제안은 안 들었어.",
+     "new": "그는 거절하기 힘든 사업 제안을 들고 우리를 찾아왔어."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      15,
+      "words",
+      2,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "디킨스 『데이비드 코퍼필드』. 특히 사업상의 제안.",
+     "new": "특히 사업상의 제안."
     },
     {
      "path": [
@@ -854,6 +2504,48 @@
      "newExists": true,
      "old": "톨스토이 『안나 카레니나』의 안나. show restraint: 자제하다.",
      "new": "show restraint: 자제하다."
+    },
+    {
+     "path": [
+      42,
+      "exercises",
+      7,
+      "words",
+      4,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "\"The treasure is lost,\" said Miss Morstan, {{BLANK}}.",
+     "new": "The pilot spoke {{BLANK}} even though one engine had stopped."
+    },
+    {
+     "path": [
+      42,
+      "exercises",
+      7,
+      "words",
+      4,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "\"보물은 사라졌어요.\" 모스턴 양이 침착하게 말했어.",
+     "new": "엔진 하나가 멈췄는데도 조종사는 침착하게 말했어."
+    },
+    {
+     "path": [
+      42,
+      "exercises",
+      7,
+      "words",
+      4,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "도일 『네 사람의 서명』. calm의 l은 소리 나지 않는다[캄리].",
+     "new": "calm의 l은 소리 나지 않는다[캄리]."
     },
     {
      "path": [
@@ -984,6 +2676,48 @@
      "path": [
       43,
       "exercises",
+      13,
+      "words",
+      8,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Fevers are not {{BLANK}} to good people; are they?",
+     "new": "She speaks with an accent {{BLANK}} to Busan."
+    },
+    {
+     "path": [
+      43,
+      "exercises",
+      13,
+      "words",
+      8,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "착한 사람만 열병에 걸리는 건 아니잖아, 그렇지?",
+     "new": "그녀는 부산 특유의 억양으로 말해."
+    },
+    {
+     "path": [
+      43,
+      "exercises",
+      13,
+      "words",
+      8,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "디킨스 『올리버 트위스트』. peculiar to A 꼴. 이 문장에는 specific도 들어간다.",
+     "new": "peculiar to A 꼴. 이 문장에는 specific도 들어간다."
+    },
+    {
+     "path": [
+      43,
+      "exercises",
       14,
       "words",
       1,
@@ -993,6 +2727,90 @@
      "newExists": true,
      "old": "디킨스 『올리버 트위스트』. New Year's resolution은 '새해 결심'.",
      "new": "New Year's resolution은 '새해 결심'."
+    },
+    {
+     "path": [
+      43,
+      "exercises",
+      15,
+      "words",
+      0,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Tom's whole structure of faith was shaken to its {{BLANK}}s.",
+     "new": "A tall building needs a deep {{BLANK}}."
+    },
+    {
+     "path": [
+      43,
+      "exercises",
+      15,
+      "words",
+      0,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "톰이 믿어 온 모든 것이 뿌리째 흔들렸어.",
+     "new": "높은 건물에는 깊은 기초가 필요해."
+    },
+    {
+     "path": [
+      43,
+      "exercises",
+      15,
+      "words",
+      0,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "트웨인 『톰 소여의 모험』. found(세우다)에서. '재단'의 뜻도 있다.",
+     "new": "found(세우다)에서. '재단'의 뜻도 있다."
+    },
+    {
+     "path": [
+      44,
+      "exercises",
+      0,
+      "words",
+      5,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Of course, you will stop and take your {{BLANK}} meal with me?",
+     "new": "At {{BLANK}}, the sun is at its highest in the sky."
+    },
+    {
+     "path": [
+      44,
+      "exercises",
+      0,
+      "words",
+      5,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "물론 들러서 나랑 점심 먹고 갈 거지?",
+     "new": "한낮에는 해가 하늘에서 가장 높이 떠."
+    },
+    {
+     "path": [
+      44,
+      "exercises",
+      0,
+      "words",
+      5,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그레이엄 『버드나무에 부는 바람』의 물쥐가. mid(가운데)+day, noon과 같은 뜻.",
+     "new": "mid(가운데)+day, noon과 같은 뜻."
     },
     {
      "path": [
@@ -1054,6 +2872,48 @@
      "path": [
       45,
       "exercises",
+      7,
+      "words",
+      8,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Besides {{BLANK}}, grace, and beauty, she had truth.",
+     "new": "Her quick {{BLANK}} made even the angry customer laugh."
+    },
+    {
+     "path": [
+      45,
+      "exercises",
+      7,
+      "words",
+      8,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그녀에겐 재치와 우아함, 아름다움 말고도 진실함이 있었어.",
+     "new": "그녀의 재빠른 재치에 화난 손님마저 웃었어."
+    },
+    {
+     "path": [
+      45,
+      "exercises",
+      7,
+      "words",
+      8,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "톨스토이 『안나 카레니나』. 형용사 witty. 복수 wits는 '분별력, 제정신'.",
+     "new": "형용사 witty. 복수 wits는 '분별력, 제정신'."
+    },
+    {
+     "path": [
+      45,
+      "exercises",
       12,
       "words",
       2,
@@ -1091,9 +2951,73 @@
      "newExists": true,
      "old": "오스틴 『에마』의 베이츠 양. of no consequence: 중요하지 않은.",
      "new": "of no consequence: 중요하지 않은."
+    },
+    {
+     "path": [
+      46,
+      "exercises",
+      7,
+      "words",
+      8,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Of course, we had then no {{BLANK}} but to accept.",
+     "new": "We missed the last train and had no {{BLANK}} but to walk."
+    },
+    {
+     "path": [
+      46,
+      "exercises",
+      7,
+      "words",
+      8,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "물론 그땐 받아들이는 수밖에 없었어.",
+     "new": "막차를 놓쳐서 걸어갈 수밖에 없었어."
+    },
+    {
+     "path": [
+      46,
+      "exercises",
+      7,
+      "words",
+      8,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "스토커 『드라큘라』. have no alternative but to ~: ~할 수밖에 없다.",
+     "new": "have no alternative but to ~: ~할 수밖에 없다."
     }
    ],
    "keyOrders": [
+    {
+     "path": [
+      11,
+      "exercises",
+      9,
+      "words",
+      1
+     ],
+     "keys": [
+      "en",
+      "ko",
+      "ex",
+      "tr",
+      "c",
+      "ipa",
+      "pos",
+      "word",
+      "si",
+      "sn",
+      "meow"
+     ]
+    },
     {
      "path": [
       15,
@@ -1246,6 +3170,27 @@
      "path": [
       40,
       "exercises",
+      13,
+      "words",
+      3
+     ],
+     "keys": [
+      "en",
+      "ko",
+      "ex",
+      "tr",
+      "c",
+      "ipa",
+      "pos",
+      "word",
+      "si",
+      "sn"
+     ]
+    },
+    {
+     "path": [
+      40,
+      "exercises",
       14,
       "words",
       7
@@ -1290,7 +3235,7 @@
  "sourceSnapshots": {
   "pipeline/out/lesson00.json": {
    "beforeHash": "38ef7503623fa6e950d6052164ba42f828f96173d909fe3f19fcef0197742a3d",
-   "afterHash": "d9a9532dacb1eb00b207cfa082223f44d9a96fbcf17e671f045f766bf7d01207"
+   "afterHash": "5de00a557bf42a61543689aca8121cb8d8960bf9ad0aa9944d236775c50032ec"
   },
   "pipeline/out/lesson01.json": {
    "beforeHash": "afe24b4d31efebcd3867045bad3c71a0b4ce826f40d2fce69848e188c2de2733",
@@ -1299,6 +3244,10 @@
   "pipeline/out/lesson03.json": {
    "beforeHash": "2564deb0ab58e332487390755ce70d407f2566b327bd757e18798cad437c9a04",
    "afterHash": "b41796f0c0b9253eb85673255ea0b1fd04c27fcaaa804e40c6897149f25b37f0"
+  },
+  "pipeline/out/set07.json": {
+   "beforeHash": "b543e8b901096fe8b9888da859df7f95d731070bf85e288457abc0836482ac65",
+   "afterHash": "d2e99bfe7b6d3542a2b5260238e367c6c624025d86510012fe2aecc5b774b36c"
   },
   "pipeline/out/set08.json": {
    "beforeHash": "c0a9e3496c14b7749efecc5ec6622fede84fce699c099263e048b14301c3375d",
@@ -1314,11 +3263,19 @@
   },
   "pipeline/out/set11.json": {
    "beforeHash": "006f7894136a000235b37c1c580a7c8854f9eaa57cbdafe0d9a14d86a56fde2c",
-   "afterHash": "30fffd989adfa476eb28548fe2200f4c7cfa5731d7e3ca07ab745bb2b528bdde"
+   "afterHash": "e0d5c13029b66353d04ee3bcde3523b1edd40b57dfb61dfaf12581fee5c64ae1"
   },
   "pipeline/out/set12.json": {
    "beforeHash": "90ed7e5ed7e364e399876c04f03447ba24ac0e13a4302b0227ca77284175c9c2",
    "afterHash": "bd1a290a4120f42ef6050a421952db35c941a5b33c62fa7c7dbbdc05386eb27e"
+  },
+  "pipeline/out/set13.json": {
+   "beforeHash": "0ad28438a19ece1de93094e8657eb4e27e511e9e7ea808a1da4a339464d96d89",
+   "afterHash": "7d0d17e9e63cac1f2aaf94035f926db62e509b96fd8349baf3b62344c06e9330"
+  },
+  "pipeline/out/set14.json": {
+   "beforeHash": "0f5555ea9830874bdc1e68da5c76a02dab580ad9e714048295ce23aadb9a9198",
+   "afterHash": "38a9dc34a74743e38b20889fbd26d6555358e7f02df141d01d33c3351fe8da13"
   },
   "pipeline/out/set15.json": {
    "beforeHash": "c0a3fd6878f7157c2fbbae0fb9cbb44c4987c4eb9218d5a4c354004853e5480c",
@@ -1326,11 +3283,15 @@
   },
   "pipeline/out/set16.json": {
    "beforeHash": "c871e0e7d36e4915e1d91d63d5fd39b163e43882d1ce961ddbe7798a98ea2aad",
-   "afterHash": "e49ecbd22bd0e575f1682b5ea0e802b0577695f6df334a893e2230a8fa0049a8"
+   "afterHash": "759140f51a57b51363104da12dad8b02092ee69e9d0d42136c9ee22c97f332d2"
   },
   "pipeline/out/set18.json": {
    "beforeHash": "5dfe72644a432eb4a50cb8b66cba7cf9208e095e310a3034b95ae4af90f7b927",
    "afterHash": "2af01fe0e1be215a1a9e55b8550cd68e872db7470eff020af2c058b2bde2f0b3"
+  },
+  "pipeline/out/set19.json": {
+   "beforeHash": "1febd815c99696a1451a29912c7409d60b09b27524a5f9a4fccc4e1f154f4a9d",
+   "afterHash": "d11b5502f4789248ac79d6d15e9e53a37d477d1712de2a1436ecda1ab0278eec"
   },
   "pipeline/out/set20.json": {
    "beforeHash": "d5d517dedb76811d8e83fb62d4063068c279078aa219bf39e4d37950b3825aa9",
@@ -1338,15 +3299,23 @@
   },
   "pipeline/out/set21.json": {
    "beforeHash": "58cdc3af14d721a13b463466af910675d7982ce1d62fcff2c57c2b70dc876a1b",
-   "afterHash": "e9615164aa94bc3984e78e5d5357a6efa37d126792590d68c14cc427d64ee7a1"
+   "afterHash": "27cd1fc4d465a8815ce28992e9d82275c4d0edbd8df1425ceb302b9c64133555"
+  },
+  "pipeline/out/set22.json": {
+   "beforeHash": "8423d339db727819b877cd29f0215ec3dc97389baaae14cd317fa084a0617332",
+   "afterHash": "0c16d8a643b6e32352b2f3300b8d069c0784d95c5337a9656d094cadef8266df"
   },
   "pipeline/out/set24.json": {
    "beforeHash": "7d4e550712ff1d30392a15062df3f2ae5fe8bca92a7e54115e139fabafb7ad43",
    "afterHash": "28e7c03a671e2bd5389f713c5c96092577faa576e9f9afbffc6feb177bb1eac8"
   },
+  "pipeline/out/set25.json": {
+   "beforeHash": "f3966cfe4922f07464a4d6d0440172796b7bc29f646784918c77f5066a43c28e",
+   "afterHash": "cafbf437233b9b1c0fba6ab2e8972e89f8e017afd850b57bc7d2597c4b3b793f"
+  },
   "pipeline/out/set26.json": {
    "beforeHash": "3b45690c8f1b1f562ed6cfac9ceb816c4e66c8e76274cd5db3ed74acbf146493",
-   "afterHash": "b1b51a6dab6ac82631c719387e10bafd94b7ffb79104963dae061e5a7cda71f4"
+   "afterHash": "ad3c46bf56de0fd602406b8e8f66b6d400e5420efd7e2758405e794fb5d639a3"
   },
   "pipeline/out/set27.json": {
    "beforeHash": "0f14450175977fdeef517f5c007a41f17ecc8ebd437ddb1e59bb742908868bc7",
@@ -1354,15 +3323,15 @@
   },
   "pipeline/out/set28.json": {
    "beforeHash": "02e29ce88227c51f9096fe7d2f374fcaa35db8142befe17bf8469ff284e5300d",
-   "afterHash": "d9e1a5e393bc8dc1f918da41918bb392d95a30739012bf74f146a96dd76f18ed"
+   "afterHash": "50b5a77c27fd0a302efbd15189af034b4bd4870162c348cf62fc81f1a1152d19"
   },
   "pipeline/out/set29.json": {
    "beforeHash": "d8a1baccc0da3d58d2843c776bae797509c6a8f4ddae3c0a0b35b0df3a0d0601",
-   "afterHash": "972211fa7a23d91ee53151568f534db31c77725764132d6617bbf73ad296144f"
+   "afterHash": "6e482d79e5efde6b746f147a86790dc23adc1756b05765c504c3c69d889099a9"
   },
   "pipeline/out/set31.json": {
    "beforeHash": "1b360d7b62283014314bb6939b54a07d0af58646d983e49bdb415029690eb690",
-   "afterHash": "669aa467128ac587ed0ccd7dbbc07a83489e27a3792806a0a4f7da524d92c4b8"
+   "afterHash": "5b1a6de270fc23d8f53c8f1cdbdac59fbb144fdaf3c25646fdc542b172f29118"
   },
   "pipeline/out/set32.json": {
    "beforeHash": "725e87f4061eee2c53aa436c11b5ca0adcad49a4a4327a1c3ce0cf9b9f166da7",
@@ -1370,59 +3339,59 @@
   },
   "pipeline/out/set33.json": {
    "beforeHash": "8cbfba81d599802f3c86d3c2f53dccc9bc9d9de46ce84be8c0f591d7389d9ed7",
-   "afterHash": "39fad70cd7e6f76ae51255d7b8ce2ab17e7042c5240ac2a5cae3793a62efefc0"
+   "afterHash": "f61f917dbf978e1d556288ff9c9d0c4844ae9d6189d87ea15e89ef5070d02c20"
   },
   "pipeline/out/set34.json": {
    "beforeHash": "d49537504f4c28820350415c9455823c6c0cbb4e6083940d1e03394b4ffe9e53",
-   "afterHash": "4769ba6abc1be3c4e7dcc9a71bdd49cd150ad485f1ac572676c9461754db895a"
+   "afterHash": "dc3fc2ed4de954e7f25d3f13aaecba55775c7935ebe3eaae3d1c1299194cfa9e"
   },
   "pipeline/out/set35.json": {
    "beforeHash": "f08c91a84a859bbaa8e06ad8c9945f0663cc1e575a6c06da8af0269991874544",
-   "afterHash": "f00ef69570f330aca92d896037d73be701f661f01bc7988e11ee4f0c08a1390f"
+   "afterHash": "94b876df7effdc3aed374665329f1fa35243f7f6e333a12a987bb58de092f93c"
   },
   "pipeline/out/set36.json": {
    "beforeHash": "20dc9e6fd4bc8cc0edb41f0b3d36e39e782c095d0bcc8045dfab82979868f1f0",
-   "afterHash": "b1643e2719e36bd5f33e062683f6e2bd4c56a2e6f1bf5fcb402672d3638460e1"
+   "afterHash": "b5a2a69cda1943db33153f37b395b2e16d438fa343385270fd9fe9e431c1ce25"
   },
   "pipeline/out/set37.json": {
    "beforeHash": "12e329e7eb73f3cbbcffc9797a24dfd196d8328ce7c9e008d1e1721b3914cc2d",
-   "afterHash": "35dcb7c81d7562f19228cd9d5257c142b05b447c55dbd40acecdbee50e9e31b2"
+   "afterHash": "c6ae3b427ef67ecbb2511bf04727c13881bd6743e0849a66a7d796d47b313a2b"
   },
   "pipeline/out/set38.json": {
    "beforeHash": "6306f9f14b615c6b2f58702d99aaa610391d6e53aedfbe60945e69469d75921c",
-   "afterHash": "8ff75785c793e49697b4445f664b02fc191bda277f89cff753aea322c60cf83c"
+   "afterHash": "192238827db5afbca032f5f8fe80d642b9cae7389a9f77113b940fb3690e21c0"
   },
   "pipeline/out/set39.json": {
    "beforeHash": "a9453b23c902405f3d2967a4741bd2c665c8ffd76a429ccfe55ec19734ecdd84",
-   "afterHash": "7cea61d3fef04e66814145d416b7efe1608b9c3386c972719106904e0f36d10d"
+   "afterHash": "f98988291e17b667b68b1ec9009457d13dbfc02eb06fb24a386a28ea20ad6e48"
   },
   "pipeline/out/set40.json": {
    "beforeHash": "0d527c7c1b6db1440206c7b0abe951eaf45f4dcf79d0f4050823dc55edcb2605",
-   "afterHash": "8bfad1ed89cb74d1f5557580c3fa634e035fd2790616d0538f21f591349ef8ff"
+   "afterHash": "4e75086a81b921ff01ef542738ee41ae4b877ce796a19cf7c7235854761d7710"
   },
   "pipeline/out/set41.json": {
    "beforeHash": "fd12c1fcf82dc9e1e0d8ed43acff341117f6c42071f58f766ac572cf2561f86d",
-   "afterHash": "85d7f2f805dba3cf120d3356f04fe12bca01f31778278b8151487993b6fff6ca"
+   "afterHash": "268fe2797047975a6abcd7fe58657641ae415c52f5d5aba4a9094fbc122c5b18"
   },
   "pipeline/out/set42.json": {
    "beforeHash": "741c6fd4391577b66b3a8305a9b7618dcc5b0d66b0ae97b65f42e8bc6ada28dc",
-   "afterHash": "aaa35f3cabdbd53dd0ff0807de915448ff414fe635243122880d82288189c185"
+   "afterHash": "54afa4a0969bdce2fe4786136bf55857a6c96e1cc2b7e1b1bb9e4242a052ef85"
   },
   "pipeline/out/set43.json": {
    "beforeHash": "f09bb6908aaa7b7474b1a97125c117e0d08bd64fa93f206e01eada4399aba172",
-   "afterHash": "0549d66741e7c8a3e318092ca9ca2b29a7ca8f5741c2b8a1cee616dc7083d183"
+   "afterHash": "8a3d75fd25b61cb5f1ae74047aeb27f51d76554ded7e142dd6905265dc7acab2"
   },
   "pipeline/out/set44.json": {
    "beforeHash": "19a974d1c38864ebe2bc9ea3dee06df7a09465acd7cd39d9341935f380816d75",
-   "afterHash": "8d658ec7b7d6a73b98cada3c94acefdd0984da9dc79aabcf512e1e725824205d"
+   "afterHash": "f0621d490615893c0c88dd19951483b0c4f72cc0aae94815a399943d7646a8ae"
   },
   "pipeline/out/set45.json": {
    "beforeHash": "bd4ffbde61c586d6e973c3f654922689c8a0e4725b81fb6abc4c8db3efda32de",
-   "afterHash": "c7ec7bb2789b6eef4e577703a4a4eff00a3d5935aecb0eb284556217e9c6fdb0"
+   "afterHash": "5a895fca4f4113a0d4d36da073de77fba66e199ceb85e2a7b328949ab37a93a4"
   },
   "pipeline/out/set46.json": {
    "beforeHash": "27c94882000c0898b83b8fb31385e2d628ce7b931c735d1f6d3ff2952716c824",
-   "afterHash": "eec8a394b916ad66799ae28c9b265b099ffb8e5c890f63e37bd06a1994d973b9"
+   "afterHash": "739a16cb8638e5483aca6650af0793cff7a4676da033388056bb3f7506a33890"
   }
  },
  "sourceChanges": {
@@ -1439,6 +3408,45 @@
     "newExists": true,
     "old": "오스틴 『에마』의 베이츠 양. of no consequence: 중요하지 않은.",
     "new": "of no consequence: 중요하지 않은."
+   },
+   {
+    "path": [
+     "exercises",
+     14,
+     "words",
+     10,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Of course, we had then no {{BLANK}} but to accept.",
+    "new": "We missed the last train and had no {{BLANK}} but to walk."
+   },
+   {
+    "path": [
+     "exercises",
+     14,
+     "words",
+     10,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "물론 그땐 받아들이는 수밖에 없었어.",
+    "new": "막차를 놓쳐서 걸어갈 수밖에 없었어."
+   },
+   {
+    "path": [
+     "exercises",
+     14,
+     "words",
+     10,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "스토커 『드라큘라』. have no alternative but to ~: ~할 수밖에 없다.",
+    "new": "have no alternative but to ~: ~할 수밖에 없다."
    }
   ],
   "pipeline/out/lesson01.json": [
@@ -1469,6 +3477,44 @@
     "newExists": true,
     "old": "디킨스 『크리스마스 캐럴』의 스크루지. 반대는 heavy. ① ‘빛’과는 뿌리가 다른 단어.",
     "new": "반대는 heavy. ① ‘빛’과는 뿌리가 다른 단어."
+   }
+  ],
+  "pipeline/out/set07.json": [
+   {
+    "path": [
+     3,
+     "words",
+     8,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "I {{BLANK}} if I've been changed in the night?",
+    "new": "I {{BLANK}} if fish ever sleep."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     8,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "밤사이에 내가 바뀐 걸까?",
+    "new": "물고기도 잠을 잘까 궁금해."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "캐럴 『이상한 나라의 앨리스』에서 앨리스가. I wonder if ~ = ~인지 궁금하다.",
+    "new": "I wonder if ~ = ~인지 궁금하다."
    }
   ],
   "pipeline/out/set08.json": [
@@ -1537,6 +3583,53 @@
     "newExists": true,
     "old": "루이스 캐럴 『이상한 나라의 앨리스』. 셀 수 없어 an advice(X).",
     "new": "셀 수 없어 an advice(X)."
+   },
+   {
+    "path": [
+     9,
+     "words",
+     1,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Take a {{BLANK}} from a dog: what remains?",
+    "new": "Over half of your 206 {{BLANK}}s are in your hands and feet."
+   },
+   {
+    "path": [
+     9,
+     "words",
+     1,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "개한테서 뼈다귀를 빼면 뭐가 남지?",
+    "new": "네 뼈 206개 중 절반 넘는 수가 손과 발에 있어."
+   },
+   {
+    "path": [
+     9,
+     "words",
+     1,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": false,
+    "old": "루이스 캐럴 『거울 나라의 앨리스』에서 붉은 여왕이 낸 뺄셈 문제."
+   },
+   {
+    "path": [
+     9,
+     "words",
+     1,
+     "meow"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "정답은 '개의 성질머리'라고양. 역시 개는 하등하다고양.",
+    "new": "bone, 뼈 개수는 고양이가 너보다 많다고양. 내가 이겼다고양."
    }
   ],
   "pipeline/out/set12.json": [
@@ -1551,6 +3644,130 @@
     "newExists": true,
     "old": "캐럴 『이상한 나라의 앨리스』에서 '자리 없어!'에 앨리스가. plenty of 뒤엔 셀 수 없는 명사도 복수 명사도.",
     "new": "plenty of 뒤엔 셀 수 없는 명사도 복수 명사도."
+   }
+  ],
+  "pipeline/out/set13.json": [
+   {
+    "path": [
+     0,
+     "words",
+     5,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "I was crying because I can't get my {{BLANK}} to stick on.",
+    "new": "My {{BLANK}} gets longer as the sun goes down."
+   },
+   {
+    "path": [
+     0,
+     "words",
+     5,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그림자가 안 붙어서 울고 있었어.",
+    "new": "해가 질수록 내 그림자는 길어져."
+   },
+   {
+    "path": [
+     0,
+     "words",
+     5,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "배리 『피터 팬』에서 피터가. shadow는 모양 있는 그림자, shade는 그늘.",
+    "new": "shadow는 모양 있는 그림자, shade는 그늘."
+   }
+  ],
+  "pipeline/out/set14.json": [
+   {
+    "path": [
+     3,
+     "words",
+     3,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Let's {{BLANK}} that you're the Red Queen, Kitty!",
+    "new": "Don't {{BLANK}} you didn't hear me."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     3,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "네가 붉은 여왕인 척해 보자, 키티!",
+    "new": "못 들은 척하지 마."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     3,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "캐럴 『거울 나라의 앨리스』에서 앨리스가 고양이에게. pretend to+동사도 쓴다.",
+    "new": "pretend to+동사도 쓴다."
+   },
+   {
+    "path": [
+     10,
+     "words",
+     8,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "{{BLANK}} isn't genius, and you can't make it so.",
+    "new": "You are born with {{BLANK}}, but skill takes years of practice."
+   },
+   {
+    "path": [
+     10,
+     "words",
+     8,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "재능은 천재성이 아니야. 억지로 그렇게 만들 수도 없어.",
+    "new": "재능은 타고나지만, 기술은 몇 년씩 연습해야 생겨."
+   },
+   {
+    "path": [
+     10,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "올컷 『작은 아씨들』의 로리. 한국어 '탤런트(배우)'는 영어로 actor.",
+    "new": "한국어 '탤런트(배우)'는 영어로 actor."
+   },
+   {
+    "path": [
+     10,
+     "words",
+     8,
+     "meow"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "천재? 그건 고양고양이 얘기라고양.",
+    "new": "내 귀여움은 타고난 talent, 재능이라고양. 연습 따위 안 했다고양."
    }
   ],
   "pipeline/out/set15.json": [
@@ -1578,6 +3795,42 @@
     "newExists": true,
     "old": "오스틴 『오만과 편견』. 명사는 wisdom.",
     "new": "명사는 wisdom."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     6,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "It is a long {{BLANK}}, certainly.",
+    "new": "A horse uses its {{BLANK}} to keep flies away."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     6,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "꼬리가 길긴 하네.",
+    "new": "말은 꼬리로 파리를 쫓아."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     6,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "캐럴 『이상한 나라의 앨리스』. 쥐의 '긴 이야기(tale)'를 앨리스는 꼬리(tail)로 들었다. 발음이 같다.",
+    "new": "tale(이야기)과 발음이 같다."
    }
   ],
   "pipeline/out/set18.json": [
@@ -1592,6 +3845,92 @@
     "newExists": true,
     "old": "캐럴 『이상한 나라의 앨리스』 재판에서 여왕이. 반대는 innocence(무죄).",
     "new": "반대는 innocence(무죄)."
+   }
+  ],
+  "pipeline/out/set19.json": [
+   {
+    "path": [
+     4,
+     "words",
+     12,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "It's always six {{BLANK}} now.",
+    "new": "The train leaves at seven {{BLANK}} in the morning."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     12,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "이제는 늘 여섯 시야.",
+    "new": "기차는 아침 일곱 시에 떠나."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     12,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "캐럴 『이상한 나라의 앨리스』의 모자 장수. 정각에만 쓴다: six thirty o'clock(X).",
+    "new": "정각에만 쓴다: seven thirty o'clock(X)."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     7,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "I am {{BLANK}} of the portrait you have painted of me.",
+    "new": "Omar felt {{BLANK}} when his baby sister got all the attention."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     7,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "네가 그린 내 초상화가 질투 나.",
+    "new": "오마르는 아기 여동생이 관심을 독차지하자 질투가 났어."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     7,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "와일드 『도리언 그레이의 초상』. 이 뜻에서는 envious와 바꿔 쓸 수 있다.",
+    "new": "이 뜻에서는 envious와 바꿔 쓸 수 있다."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     7,
+     "meow"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그림한테 질투? 나는 집사 폰 속 딴 고양이한테만 한다고양.",
+    "new": "집사가 딴 고양이 영상을 봐도 jealous, 질투 안 한다고양. 진짜라고양."
    }
   ],
   "pipeline/out/set20.json": [
@@ -1657,6 +3996,42 @@
    },
    {
     "path": [
+     5,
+     "words",
+     6,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Had my eyes {{BLANK}}d me?",
+    "new": "Some insects look like leaves to {{BLANK}} hungry birds."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "내 눈이 나를 속였던 걸까?",
+    "new": "어떤 곤충은 배고픈 새를 속이려고 나뭇잎처럼 생겼어."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "셸리 『프랑켄슈타인』. deceive A into -ing: A를 속여 ~하게 하다.",
+    "new": "deceive A into -ing: A를 속여 ~하게 하다. 이 문장에는 mislead도 들어간다."
+   },
+   {
+    "path": [
      8,
      "words",
      6,
@@ -1666,6 +4041,44 @@
     "newExists": true,
     "old": "뒤마 『몬테크리스토 백작』의 알베르. haste(서두름)+y.",
     "new": "haste(서두름)+y."
+   }
+  ],
+  "pipeline/out/set22.json": [
+   {
+    "path": [
+     7,
+     "words",
+     12,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "We began badly, and went on {{BLANK}}.",
+    "new": "I sing badly, but my brother sings even {{BLANK}}."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     12,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "시작부터 엉망이었는데, 갈수록 더 엉망이었어.",
+    "new": "난 노래를 못하는데, 우리 형은 훨씬 더 못해."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     12,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "디킨스 『데이비드 코퍼필드』에서 어린 데이비드의 공부 시간. badly–worse–worst.",
+    "new": "badly–worse–worst."
    }
   ],
   "pipeline/out/set24.json": [
@@ -1680,6 +4093,44 @@
     "newExists": true,
     "old": "도스토옙스키 『죄와 벌』의 라주미힌. mistake보다 딱딱한 말.",
     "new": "mistake보다 딱딱한 말."
+   }
+  ],
+  "pipeline/out/set25.json": [
+   {
+    "path": [
+     7,
+     "words",
+     1,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "If Louisa {{BLANK}}ed, it would all be well again.",
+    "new": "It took me two weeks to {{BLANK}} from the flu."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     1,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "루이자가 회복하기만 하면 다 다시 괜찮아질 텐데.",
+    "new": "독감에서 회복하는 데 2주 걸렸어."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     1,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "오스틴 『설득』. recover from ~: ~에서 회복하다.",
+    "new": "recover from ~: ~에서 회복하다."
    }
   ],
   "pipeline/out/set26.json": [
@@ -1706,6 +4157,42 @@
     "newExists": true,
     "old": "톨스토이 『전쟁과 평화』, 슬픔의 상처를 두고. 이 뜻에서는 mend와 바꿔 쓸 수 있다.",
     "new": "이 뜻에서는 mend와 바꿔 쓸 수 있다."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     7,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "All {{BLANK}} of the moon had vanished.",
+    "new": "The ship disappeared at sea without a {{BLANK}}."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     7,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "달의 흔적은 모두 사라져 있었어.",
+    "new": "그 배는 바다에서 흔적도 없이 사라졌어."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     7,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "웰스 『타임머신』, 아득한 미래의 하늘. without (a) trace: 흔적도 없이.",
+    "new": "without (a) trace: 흔적도 없이."
    }
   ],
   "pipeline/out/set27.json": [
@@ -1746,6 +4233,78 @@
     "newExists": true,
     "old": "오스틴 『오만과 편견』의 샬럿. 명사는 romance.",
     "new": "명사는 romance."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     6,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Everything was in {{BLANK}} in the Oblonskys' house.",
+    "new": "To avoid {{BLANK}}, the twins wear different colors."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     6,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "오블론스키네 집은 모든 게 혼란에 빠져 있었어.",
+    "new": "헷갈리지 않게 그 쌍둥이는 서로 다른 색 옷을 입어."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     6,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "톨스토이 『안나 카레니나』 둘째 문장. confuse(헷갈리게 하다)의 명사.",
+    "new": "confuse(헷갈리게 하다)의 명사."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     11,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Frankenstein is {{BLANK}}; an excellent quality in a young man.",
+    "new": "Even after winning first prize, she stayed {{BLANK}}."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     11,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "프랑켄슈타인은 겸손하군. 젊은이에겐 훌륭한 자질이지.",
+    "new": "1등 상을 타고도 그녀는 겸손했어."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     11,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "셸리 『프랑켄슈타인』의 크렘페 교수. 이 뜻에서는 humble과 바꿔 쓸 수 있다.",
+    "new": "이 뜻에서는 humble과 바꿔 쓸 수 있다."
    }
   ],
   "pipeline/out/set29.json": [
@@ -1760,6 +4319,42 @@
     "newExists": true,
     "old": "몽고메리 『빨강 머리 앤』의 마릴라. 이 문장에는 talent도 들어간다. genius가 더 세다.",
     "new": "이 문장에는 talent도 들어간다. genius가 더 세다."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     8,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Wendy was crying, for it was the first {{BLANK}} she had seen.",
+    "new": "Romeo and Juliet is a {{BLANK}}: both lovers die at the end."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     8,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "웬디는 울고 있었어. 처음 본 비극이었거든.",
+    "new": "『로미오와 줄리엣』은 비극이야. 두 연인이 끝에 죽거든."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "배리 『피터 팬』. 비극 작품도 tragedy, 희극은 comedy.",
+    "new": "실제로 일어난 슬픈 사건에도 쓴다. 희극은 comedy."
    }
   ],
   "pipeline/out/set31.json": [
@@ -1786,6 +4381,30 @@
     "newExists": true,
     "old": "에밀리 브론테 『폭풍의 언덕』의 히스클리프. g를 겹쳐 hugged, hugging.",
     "new": "g를 겹쳐 hugged, hugging."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     3,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "She seated herself, and asked him to do {{BLANK}}.",
+    "new": "She sat down and asked him to do {{BLANK}}."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     3,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "트웨인 『왕자와 거지』. do likewise는 ‘똑같이 하다’.",
+    "new": "do likewise는 ‘똑같이 하다’."
    }
   ],
   "pipeline/out/set32.json": [
@@ -1829,6 +4448,30 @@
    },
    {
     "path": [
+     2,
+     "words",
+     6,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "I shall sleep with your letter under my {{BLANK}} tonight.",
+    "new": "I'll sleep with your letter under my {{BLANK}} tonight."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     6,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "몽고메리 『빨강 머리 앤』의 쪽지. 미국에서는 소파 쿠션도 pillow라 한다.",
+    "new": "미국에서는 소파 쿠션도 pillow라 한다."
+   },
+   {
+    "path": [
      9,
      "words",
      6,
@@ -1853,6 +4496,78 @@
    }
   ],
   "pipeline/out/set34.json": [
+   {
+    "path": [
+     3,
+     "words",
+     5,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "The Mole fell backwards on the snow from {{BLANK}} surprise and delight.",
+    "new": "We won by {{BLANK}} luck, not skill."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     5,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "두더지는 순전히 놀랍고 기뻐서 눈밭에 뒤로 넘어졌어.",
+    "new": "우린 실력이 아니라 순전히 운으로 이겼어."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     5,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그레이엄 『버드나무에 부는 바람』. 이 문장에는 utter·total도 들어간다.",
+    "new": "이 문장에는 utter·total도 들어간다."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     6,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "I was {{BLANK}} of the White Whale at that time.",
+    "new": "Before 1492, most Europeans were {{BLANK}} of the Americas."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     6,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그땐 나도 흰 고래를 전혀 몰랐어.",
+    "new": "1492년 전에는 유럽인 대부분이 아메리카 대륙을 몰랐어."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     6,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "멜빌 『모비 딕』에서 고래에게 팔을 잃은 선장이. '멍청한'이 아니라 '몰라서'.",
+    "new": "'멍청한'이 아니라 '몰라서'."
+   },
    {
     "path": [
      6,
@@ -1917,6 +4632,114 @@
    },
    {
     "path": [
+     1,
+     "words",
+     11,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Dorothy felt as if she were going up in a {{BLANK}}.",
+    "new": "We blew up {{BLANK}}s for my sister's birthday party."
+   },
+   {
+    "path": [
+     1,
+     "words",
+     11,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "도로시는 풍선을 타고 하늘로 올라가는 것 같았어.",
+    "new": "여동생 생일 파티에 쓸 풍선을 불었어."
+   },
+   {
+    "path": [
+     1,
+     "words",
+     11,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "바움 『오즈의 마법사』에서 회오리바람에 집이 뜰 때. 사람이 타는 기구도 balloon.",
+    "new": "사람이 타는 기구도 balloon."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     1,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "My first glance is always at a woman's {{BLANK}}.",
+    "new": "This shirt is too big: the {{BLANK}}s cover my hands."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     1,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "난 여자를 보면 언제나 소매부터 봐.",
+    "new": "이 셔츠 너무 커. 소매가 손을 덮어."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     1,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "도일 『셜록 홈스의 모험』의 홈스. roll up one's sleeves: 팔을 걷어붙이다.",
+    "new": "roll up one's sleeves: 팔을 걷어붙이다."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     4,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "There has been murder done, and the {{BLANK}} was a man.",
+    "new": "The police found the knife, but the {{BLANK}} was already gone."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     4,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "살인이 일어났고, 살인자는 남자였어.",
+    "new": "경찰은 칼을 찾았지만 살인자는 이미 사라진 뒤였어."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     4,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "도일 『주홍색 연구』에서 현장을 살핀 홈스가. murder(살인)+-er.",
+    "new": "murder(살인)+-er."
+   },
+   {
+    "path": [
      10,
      "words",
      6,
@@ -1938,9 +4761,81 @@
     "newExists": true,
     "old": "몽고메리 『빨강 머리 앤』. '학문, 학식'이라는 뜻도 있다.",
     "new": "'학문, 학식'이라는 뜻도 있다."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     10,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Things have taken a turn which I could not have {{BLANK}}d.",
+    "new": "A good chess player tries to {{BLANK}} the other player's moves."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     10,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "일이 내가 예상할 수 없었던 쪽으로 흘러갔어.",
+    "new": "체스를 잘 두는 사람은 상대의 수를 내다보려고 해."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     10,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "도일 『바스커빌가의 개』. 미리 내다보고 대비한다는 느낌을 담기도 한다.",
+    "new": "미리 내다보고 대비한다는 느낌을 담기도 한다."
    }
   ],
   "pipeline/out/set36.json": [
+   {
+    "path": [
+     0,
+     "words",
+     7,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Why should you raise up hopes which you are {{BLANK}} to disappoint?",
+    "new": "Everyone is {{BLANK}} to make mistakes at first."
+   },
+   {
+    "path": [
+     0,
+     "words",
+     7,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "어차피 실망시킬 수밖에 없는 희망을 왜 부풀려?",
+    "new": "처음에는 누구나 실수하기 마련이야."
+   },
+   {
+    "path": [
+     0,
+     "words",
+     7,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "도일 『셜록 홈스의 모험』의 레스트레이드 경감. be bound to: 틀림없이 ~하다.",
+    "new": "be bound to: 틀림없이 ~하다. 이 문장에는 going도 들어간다."
+   },
    {
     "path": [
      15,
@@ -1969,6 +4864,78 @@
    },
    {
     "path": [
+     5,
+     "words",
+     7,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "The sea is the {{BLANK}} of the Chateau d'If.",
+    "new": "My grandfather is buried in a {{BLANK}} on the hill."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "바다가 이프 성의 공동묘지야.",
+    "new": "우리 할아버지는 언덕 위 공동묘지에 묻히셨어."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "뒤마 『몬테크리스토 백작』. 이프 성 감옥은 죽은 죄수를 바다에 던졌다. 철자에 e가 셋.",
+    "new": "철자에 e가 셋."
+   },
+   {
+    "path": [
+     10,
+     "words",
+     11,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "It was with these feelings that I began the {{BLANK}} of a human being.",
+    "new": "Many cultures have a story about the {{BLANK}} of the world."
+   },
+   {
+    "path": [
+     10,
+     "words",
+     11,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "바로 이런 마음으로 나는 인간 창조를 시작했어.",
+    "new": "많은 문화에 세상의 창조에 관한 이야기가 있어."
+   },
+   {
+    "path": [
+     10,
+     "words",
+     11,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "셸리 『프랑켄슈타인』의 빅터. 만든 것(창작물)도 creation.",
+    "new": "만든 것(창작물)도 creation."
+   },
+   {
+    "path": [
      10,
      "words",
      12,
@@ -1981,6 +4948,78 @@
    },
    {
     "path": [
+     12,
+     "words",
+     3,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "She lies at {{BLANK}}, ready for sea.",
+    "new": "The {{BLANK}} held the ship in place during the storm."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     3,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "배는 닻을 내리고 출항 준비를 마쳤어.",
+    "new": "폭풍이 치는 동안 닻이 배를 제자리에 붙잡아 줬어."
+   },
+   {
+    "path": [
+     12,
+     "words",
+     3,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "스티븐슨 『보물섬』의 트릴로니 지주 편지. 배를 she로 받기도 한다. drop anchor 닻을 내리다.",
+    "new": "drop anchor 닻을 내리다."
+   },
+   {
+    "path": [
+     14,
+     "words",
+     2,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "To be in love is to {{BLANK}} one's self.",
+    "new": "In 2023, India {{BLANK}}ed China in population."
+   },
+   {
+    "path": [
+     14,
+     "words",
+     2,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "사랑에 빠진다는 건 자기 자신을 뛰어넘는 거야.",
+    "new": "2023년 인도는 인구에서 중국을 넘어섰어."
+   },
+   {
+    "path": [
+     14,
+     "words",
+     2,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "와일드 『도리언 그레이의 초상』에서 시빌이. surpass expectations 기대를 뛰어넘다.",
+    "new": "surpass expectations 기대를 뛰어넘다."
+   },
+   {
+    "path": [
      14,
      "words",
      11,
@@ -1990,6 +5029,42 @@
     "newExists": true,
     "old": "캐럴 『거울 나라의 앨리스』의 하얀 기사. glory(영광)의 형용사.",
     "new": "glory(영광)의 형용사."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     3,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "At this dark and hopeless moment an {{BLANK}} burst upon him!",
+    "new": "The {{BLANK}} for Velcro came from seeds that stuck to a dog's fur."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     3,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "이 캄캄하고 절망적인 순간, 기발한 생각이 번쩍 떠올랐어!",
+    "new": "벨크로(찍찍이)는 개 털에 붙은 씨앗에서 영감을 얻었어."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     3,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "트웨인 『톰 소여의 모험』의 담장 칠하기 장면. inspire(영감을 주다)의 명사.",
+    "new": "inspire(영감을 주다)의 명사."
    }
   ],
   "pipeline/out/set38.json": [
@@ -2008,6 +5083,42 @@
     "path": [
      1,
      "words",
+     1,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "With this {{BLANK}} my patience was at an end.",
+    "new": "In some countries, showing the bottom of your foot is an {{BLANK}}."
+   },
+   {
+    "path": [
+     1,
+     "words",
+     1,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "이 모욕에 내 인내심도 바닥났어.",
+    "new": "어떤 나라에서는 발바닥을 보이는 게 모욕이야."
+   },
+   {
+    "path": [
+     1,
+     "words",
+     1,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "에밀리 브론테 『폭풍의 언덕』. 명사는 첫 음절에 강세.",
+    "new": "명사는 첫 음절에 강세."
+   },
+   {
+    "path": [
+     1,
+     "words",
      4,
      "c"
     ],
@@ -2015,6 +5126,42 @@
     "newExists": true,
     "old": "바움 『오즈의 마법사』의 허수아비. the last straw는 더는 못 참게 만든 마지막 일.",
     "new": "the last straw는 더는 못 참게 만든 마지막 일."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     9,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "That was a {{BLANK}} day to me, for it made great changes in me.",
+    "new": "It was a {{BLANK}} trip: ten years later, we still talk about it."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     9,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그날은 내게 잊지 못할 날이었어. 그날 내가 크게 바뀌었거든.",
+    "new": "기억에 남는 여행이었어. 10년이 지나도 우린 아직 그 얘기를 해."
+   },
+   {
+    "path": [
+     3,
+     "words",
+     9,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "디킨스 『위대한 유산』의 핍. memory(기억)와 한 뿌리.",
+    "new": "memory(기억)와 한 뿌리."
    },
    {
     "path": [
@@ -2091,6 +5238,42 @@
    },
    {
     "path": [
+     6,
+     "words",
+     6,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "That circle is drawn at a {{BLANK}} of ten miles from the village.",
+    "new": "The {{BLANK}} of a circle is half of its diameter."
+   },
+   {
+    "path": [
+     6,
+     "words",
+     6,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그 원은 마을에서 반경 10마일로 그린 거야.",
+    "new": "원의 반지름은 지름의 절반이야."
+   },
+   {
+    "path": [
+     6,
+     "words",
+     6,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "도일 『셜록 홈스의 모험』. 복수는 radii.",
+    "new": "복수는 radii."
+   },
+   {
+    "path": [
      9,
      "words",
      1,
@@ -2112,6 +5295,78 @@
     "newExists": true,
     "old": "스토커 『드라큘라』의 수어드 박사. 형용사는 resilient(회복력 있는).",
     "new": "형용사는 resilient(회복력 있는)."
+   },
+   {
+    "path": [
+     11,
+     "words",
+     3,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "God raises my weakness and gives me courage to {{BLANK}} the worst.",
+    "new": "Emperor penguins {{BLANK}} the long winter by standing close together."
+   },
+   {
+    "path": [
+     11,
+     "words",
+     3,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "하느님이 약한 나를 일으켜 최악도 견딜 용기를 주셔.",
+    "new": "황제펭귄은 서로 바짝 붙어 서서 긴 겨울을 견뎌."
+   },
+   {
+    "path": [
+     11,
+     "words",
+     3,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "셸리 『프랑켄슈타인』에서 누명을 쓴 쥐스틴이. '오래 지속되다'의 뜻도 있다.",
+    "new": "'오래 지속되다'의 뜻도 있다."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     5,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "May all our difficulties {{BLANK}} as easily!",
+    "new": "The smile {{BLANK}}ed from his face when he saw his test score."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     5,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "우리 어려움도 모두 이렇게 쉽게 사라지면 좋겠군!",
+    "new": "시험 점수를 보자 걔 얼굴에서 미소가 사라졌어."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     5,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "도일 『바스커빌가의 개』의 홈스. vanish into thin air(감쪽같이 사라지다).",
+    "new": "vanish into thin air(감쪽같이 사라지다)."
    }
   ],
   "pipeline/out/set40.json": [
@@ -2163,6 +5418,41 @@
    },
    {
     "path": [
+     13,
+     "words",
+     3,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "It requires more philosophy than I possess to bear this {{BLANK}} with patience.",
+    "new": "It is an {{BLANK}} to punish people for crimes they did not commit."
+   },
+   {
+    "path": [
+     13,
+     "words",
+     3,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "이 부당함을 담담히 견디기엔 내 달관이 모자라.",
+    "new": "저지르지 않은 죄로 사람을 벌하는 건 부당한 일이야."
+   },
+   {
+    "path": [
+     13,
+     "words",
+     3,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": false,
+    "old": "셸리 『프랑켄슈타인』, 선원들에 밀려 북극에서 돌아서는 월턴."
+   },
+   {
+    "path": [
      14,
      "words",
      7,
@@ -2171,9 +5461,117 @@
     "oldExists": true,
     "newExists": false,
     "old": "그레이엄 『버드나무에 부는 바람』, 숲속 옛 도시를 두고 오소리가."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     0,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "On both sides it was only {{BLANK}}.",
+    "new": "That is an {{BLANK}}, not a fact: where is your evidence?"
+   },
+   {
+    "path": [
+     15,
+     "words",
+     0,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "양쪽 다 주장일 뿐이었어.",
+    "new": "그건 사실이 아니라 주장이야. 근거는 어디 있어?"
+   },
+   {
+    "path": [
+     15,
+     "words",
+     0,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "오스틴 『오만과 편견』. assert(단언하다)의 명사꼴로, 근거 없는 주장에 흔히 쓴다.",
+    "new": "assert(단언하다)의 명사꼴로, 근거 없는 주장에 흔히 쓴다."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     2,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "If a clerk wanted his salary raised, Mr. Jorkins wouldn't listen to such a {{BLANK}}.",
+    "new": "He came to us with a business {{BLANK}} that was hard to refuse."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     2,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "직원이 월급을 올려 달래도 조킨스 씨는 그런 제안은 안 들었어.",
+    "new": "그는 거절하기 힘든 사업 제안을 들고 우리를 찾아왔어."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     2,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "디킨스 『데이비드 코퍼필드』. 특히 사업상의 제안.",
+    "new": "특히 사업상의 제안."
    }
   ],
   "pipeline/out/set41.json": [
+   {
+    "path": [
+     0,
+     "words",
+     2,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "I will never say I was not {{BLANK}}, for I was.",
+    "new": "My little brother is {{BLANK}} of big dogs."
+   },
+   {
+    "path": [
+     0,
+     "words",
+     2,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "안 무서웠다고는 절대 말 안 할 거야. 무서웠으니까.",
+    "new": "내 남동생은 큰 개를 무서워해."
+   },
+   {
+    "path": [
+     0,
+     "words",
+     2,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "세웰 『블랙 뷰티』에서 눈앞에 나무가 쓰러지자. be frightened of ~.",
+    "new": "be frightened of ~."
+   },
    {
     "path": [
      2,
@@ -2224,6 +5622,42 @@
    }
   ],
   "pipeline/out/set42.json": [
+   {
+    "path": [
+     7,
+     "words",
+     4,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "\"The treasure is lost,\" said Miss Morstan, {{BLANK}}.",
+    "new": "The pilot spoke {{BLANK}} even though one engine had stopped."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     4,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "\"보물은 사라졌어요.\" 모스턴 양이 침착하게 말했어.",
+    "new": "엔진 하나가 멈췄는데도 조종사는 침착하게 말했어."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     4,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "도일 『네 사람의 서명』. calm의 l은 소리 나지 않는다[캄리].",
+    "new": "calm의 l은 소리 나지 않는다[캄리]."
+   },
    {
     "path": [
      11,
@@ -2335,6 +5769,42 @@
    },
    {
     "path": [
+     13,
+     "words",
+     8,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Fevers are not {{BLANK}} to good people; are they?",
+    "new": "She speaks with an accent {{BLANK}} to Busan."
+   },
+   {
+    "path": [
+     13,
+     "words",
+     8,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "착한 사람만 열병에 걸리는 건 아니잖아, 그렇지?",
+    "new": "그녀는 부산 특유의 억양으로 말해."
+   },
+   {
+    "path": [
+     13,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "디킨스 『올리버 트위스트』. peculiar to A 꼴. 이 문장에는 specific도 들어간다.",
+    "new": "peculiar to A 꼴. 이 문장에는 specific도 들어간다."
+   },
+   {
+    "path": [
      14,
      "words",
      1,
@@ -2344,9 +5814,81 @@
     "newExists": true,
     "old": "디킨스 『올리버 트위스트』. New Year's resolution은 '새해 결심'.",
     "new": "New Year's resolution은 '새해 결심'."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     0,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Tom's whole structure of faith was shaken to its {{BLANK}}s.",
+    "new": "A tall building needs a deep {{BLANK}}."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     0,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "톰이 믿어 온 모든 것이 뿌리째 흔들렸어.",
+    "new": "높은 건물에는 깊은 기초가 필요해."
+   },
+   {
+    "path": [
+     15,
+     "words",
+     0,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "트웨인 『톰 소여의 모험』. found(세우다)에서. '재단'의 뜻도 있다.",
+    "new": "found(세우다)에서. '재단'의 뜻도 있다."
    }
   ],
   "pipeline/out/set44.json": [
+   {
+    "path": [
+     0,
+     "words",
+     5,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Of course, you will stop and take your {{BLANK}} meal with me?",
+    "new": "At {{BLANK}}, the sun is at its highest in the sky."
+   },
+   {
+    "path": [
+     0,
+     "words",
+     5,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "물론 들러서 나랑 점심 먹고 갈 거지?",
+    "new": "한낮에는 해가 하늘에서 가장 높이 떠."
+   },
+   {
+    "path": [
+     0,
+     "words",
+     5,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그레이엄 『버드나무에 부는 바람』의 물쥐가. mid(가운데)+day, noon과 같은 뜻.",
+    "new": "mid(가운데)+day, noon과 같은 뜻."
+   },
    {
     "path": [
      2,
@@ -2399,6 +5941,42 @@
    },
    {
     "path": [
+     8,
+     "words",
+     8,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Besides {{BLANK}}, grace, and beauty, she had truth.",
+    "new": "Her quick {{BLANK}} made even the angry customer laugh."
+   },
+   {
+    "path": [
+     8,
+     "words",
+     8,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그녀에겐 재치와 우아함, 아름다움 말고도 진실함이 있었어.",
+    "new": "그녀의 재빠른 재치에 화난 손님마저 웃었어."
+   },
+   {
+    "path": [
+     8,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "톨스토이 『안나 카레니나』. 형용사 witty. 복수 wits는 '분별력, 제정신'.",
+    "new": "형용사 witty. 복수 wits는 '분별력, 제정신'."
+   },
+   {
+    "path": [
      13,
      "words",
      2,
@@ -2422,6 +6000,42 @@
     "newExists": true,
     "old": "오스틴 『에마』의 베이츠 양. of no consequence: 중요하지 않은.",
     "new": "of no consequence: 중요하지 않은."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     8,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Of course, we had then no {{BLANK}} but to accept.",
+    "new": "We missed the last train and had no {{BLANK}} but to walk."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     8,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "물론 그땐 받아들이는 수밖에 없었어.",
+    "new": "막차를 놓쳐서 걸어갈 수밖에 없었어."
+   },
+   {
+    "path": [
+     7,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "스토커 『드라큘라』. have no alternative but to ~: ~할 수밖에 없다.",
+    "new": "have no alternative but to ~: ~할 수밖에 없다."
    }
   ]
  },
@@ -2429,11 +6043,35 @@
   "pipeline/out/lesson00.json": [],
   "pipeline/out/lesson01.json": [],
   "pipeline/out/lesson03.json": [],
+  "pipeline/out/set07.json": [],
   "pipeline/out/set08.json": [],
   "pipeline/out/set09.json": [],
   "pipeline/out/set10.json": [],
-  "pipeline/out/set11.json": [],
+  "pipeline/out/set11.json": [
+   {
+    "path": [
+     9,
+     "words",
+     1
+    ],
+    "keys": [
+     "en",
+     "ko",
+     "ex",
+     "tr",
+     "c",
+     "ipa",
+     "pos",
+     "word",
+     "si",
+     "sn",
+     "meow"
+    ]
+   }
+  ],
   "pipeline/out/set12.json": [],
+  "pipeline/out/set13.json": [],
+  "pipeline/out/set14.json": [],
   "pipeline/out/set15.json": [
    {
     "path": [
@@ -2457,6 +6095,7 @@
   ],
   "pipeline/out/set16.json": [],
   "pipeline/out/set18.json": [],
+  "pipeline/out/set19.json": [],
   "pipeline/out/set20.json": [
    {
     "path": [
@@ -2500,7 +6139,9 @@
     ]
    }
   ],
+  "pipeline/out/set22.json": [],
   "pipeline/out/set24.json": [],
+  "pipeline/out/set25.json": [],
   "pipeline/out/set26.json": [],
   "pipeline/out/set27.json": [],
   "pipeline/out/set28.json": [],
@@ -2578,6 +6219,25 @@
      12,
      "words",
      11
+    ],
+    "keys": [
+     "en",
+     "ko",
+     "ex",
+     "tr",
+     "c",
+     "ipa",
+     "pos",
+     "word",
+     "si",
+     "sn"
+    ]
+   },
+   {
+    "path": [
+     13,
+     "words",
+     3
     ],
     "keys": [
      "en",
