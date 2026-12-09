@@ -431,10 +431,11 @@ body.roaring{animation:roarshake .5s .15s;}
 .ov-ex{margin-top:10px;font-size:1.02rem;color:#fff;line-height:1.5;word-break:keep-all;}
 .ov-ex .fill{color:var(--gold);font-weight:900;}
 .ov-tr{margin-top:5px;font-size:.9rem;color:var(--muted);}
-/* MOTIF(26.12.09 영신): 뜻이 여럿인 단어의 의미꼴 한 줄. 해석과 해설 사이, 그 단어의 모든 뜻 카드에서 같은 줄 */
-.ov-motif{width:100%;text-align:left;font-size:1.08rem;line-height:1.5;color:#fff;padding:7px 12px;border-left:3px solid var(--gold);background:rgba(255,211,77,.08);border-radius:8px;}
-.ov-motif .mt-k{font-size:.7rem;letter-spacing:.08em;color:var(--gold);font-weight:900;margin-right:6px;vertical-align:.08em;}
-.ov-motif b{color:var(--gold);margin-right:4px;}
+/* MOTIF(26.12.09 영신): 뜻이 여럿인 단어의 의미꼴 한 줄. 해설 칸 맨 위, 그 단어의 모든 뜻 카드에서 같은 자리·같은 줄. 읽을 시간 셈에서 뺀다 */
+.ov-motif{display:block;font-size:.9em;line-height:1.5;}
+.ov-motif.with-c{margin:0 0 7px;padding:0 0 7px;border-bottom:1px dashed rgba(255,211,77,.45);} /* 해설이 이어질 때만 구분선 */
+.ov-motif .mt-k{font-size:.62em;letter-spacing:.08em;color:var(--gold);font-weight:900;margin-right:6px;vertical-align:.12em;}
+.ov-motif b{color:var(--gold);margin-right:5px;}
 .ov-c{margin-top:12px;font-size:1.05rem;color:#fff;line-height:1.6;text-align:left;overflow-wrap:anywhere;
   background:rgba(124,255,178,.09);border:1px solid var(--mint);border-radius:12px;padding:11px 13px;}
 .ov-say{font-size:.86rem;opacity:.85;}
@@ -3217,11 +3218,11 @@ function rvTr(w){return w.tr?`<div class="ov-tr">${esc(w.tr)}</div>`:"";}
 /* MOTIF_START */
 const MOTIF={"cast":[{"cards":["1","2"],"m":"던져서 범위 안에 들게 하다"}]};
 /* MOTIF_END */
-/* MOTIF(26.12.09 영신, pipeline/motif): 단어의 의미꼴 한 문장. 그룹이 하나면 그 단어의 모든 카드, 둘 이상(뿌리가 다른 뜻)이면
+/* MOTIF(26.12.09 영신, pipeline/motif): 단어의 의미꼴 한 문장, 해설 칸 맨 위. 그룹이 하나면 그 단어의 모든 카드, 둘 이상(뿌리가 다른 뜻)이면
    뜻 번호로 고른다. 연결·접사 과정 카드는 뜻 번호가 따로 매겨져 "x:뜻 번호"로 찾는다. */
 function motifFor(w){const g=MOTIF[w.word||w.term];if(!g)return null;if(g.length===1)return g[0].m;
   const k=(w.constructionId||w.unitId)?"x:"+(w.si||1):String(w.si||1);const hit=g.find(x=>x.cards.includes(k));return hit?hit.m:null;}
-function rvMotif(w){const m=motifFor(w);return m?`<div class="ov-motif"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${esc(m)}</div>`:"";}
+function rvMotif(w){const m=motifFor(w);return m?`<div class="ov-motif${w.c?" with-c":""}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${esc(m)}</div>`:"";}
 function setCatSpeech(w,line){
   const speech=$("#catSpeech");speech.textContent=w.meow||line||"";speech.hidden=!speech.textContent;
 }
@@ -3229,7 +3230,9 @@ function setCatSpeech(w,line){
    철자 변형·대체 정답·동의어 안내(always)는 해설 옆에 남겨 판정 이유를 보존한다. */
 function rvBody(w,line,always){
   const say=line&&always&&w.meow?`<div class="ov-say ov-why">${esc(line)}</div>`:"";
-  return `${say}${w.c?`<div class="ov-c rv-note">${esc(w.c)}</div>`:""}`;}
+  /* MOTIF는 해설 칸 맨 위(26.12.09 영신 "해설에서 제일 위에 뜨게 … 반복가능하게"). 해설이 없는 카드도 MOTIF만으로 칸을 띄운다. */
+  const m=rvMotif(w);
+  return `${say}${w.c||m?`<div class="ov-c rv-note">${m}${w.c?esc(w.c):""}</div>`:""}`;}
 
 /* 정답·오답 순간 카드가 182px쯤 한 프레임에 늘어나 화면이 통째로 찢어지듯 밀렸다.
    높이를 고정하는 건 답이 아니다 — 문제 상태 157~284px, 공개 상태 254~501px로
@@ -3284,7 +3287,7 @@ function showReveal(type,w,line,always){
   growCard(()=>{
     revealInPlace(w);
     setCatSpeech(w,line);
-    openReveal("good").innerHTML=`${rvTr(w)}${rvMotif(w)}${rvBody(w,line,always)}`;
+    openReveal("good").innerHTML=`${rvTr(w)}${rvBody(w,line,always)}`;
   });
   speak(w.term);
 }
@@ -3294,7 +3297,7 @@ function startCopy(w,line,always){
   const term=w.term;const s=state.session;s.copyMode=true;s.copyAns=term;
   growCard(()=>{
     setCatSpeech(w,line);
-    openReveal("bad").innerHTML=`${rvTr(w)}${rvMotif(w)}${rvBody(w,line,always)}${w.ex?"":`<div class="blanks" id="ghostTar"></div>`}`;
+    openReveal("bad").innerHTML=`${rvTr(w)}${rvBody(w,line,always)}${w.ex?"":`<div class="blanks" id="ghostTar"></div>`}`;
   });
   renderCopyBlank("");
   $("#ainput").value="";$("#ainput").className="ainput";$("#ainput").disabled=false;

@@ -1,6 +1,6 @@
 'use strict';
 // MOTIF(26.12.09 영신): 뜻이 여럿인 단어의 의미꼴 한 줄이 그 단어의 모든 FABLE 뜻 카드에서 정답이 보일 때 뜬다.
-// 맞힌 카드·틀린 카드(따라쓰기) 모두, 해석과 해설 사이. MOTIF가 없는 단어에는 뜨지 않는다.
+// 맞힌 카드·틀린 카드(따라쓰기) 모두, 해설 칸 맨 위(26.12.09 영신). MOTIF가 없는 단어에는 뜨지 않는다.
 const assert=require('node:assert/strict'),path=require('node:path'),fs=require('node:fs'),{execFileSync}=require('node:child_process');
 const {harness,root}=require('./helpers/mother-tongue-harness.cjs');
 execFileSync(process.execPath,[path.join(root,'pipeline/motif/build.cjs'),'--check'],{stdio:'pipe'});
@@ -36,8 +36,8 @@ for(const word of approved){
     const place=find(w=>(w.word||w.term)===word.word&&(w.si||1)===si);
     const good=reveal(place);
     const motif=word.groups.find(g=>g.cards.includes(String(si))).motif;
-    assert(good.includes(`<div class="ov-motif"><span class="mt-k">MOTIF</span><b>${word.word}</b>${motif}</div>`),word.word+' '+si+': 맞히면 MOTIF 줄');
-    assert(good.indexOf('ov-motif')>good.indexOf('ov-tr')&&(!good.includes('ov-c')||good.indexOf('ov-motif')<good.indexOf('ov-c')),word.word+': 해석과 해설 사이');
+    assert(good.includes(`<span class="mt-k">MOTIF</span><b>${word.word}</b>${motif}</div>`),word.word+' '+si+': 맞히면 MOTIF 줄');
+    assert(/<div class="ov-c rv-note"><div class="ov-motif( with-c)?">/.test(good),word.word+' '+si+': 해설 칸 맨 위');
     const bad=reveal(place,'q'.repeat(Math.max(2,word.word.length)));
     assert(h.state.session.copyMode&&bad.includes('ov-motif'),word.word+' '+si+': 틀려도 MOTIF 줄');
   }

@@ -20,4 +20,4 @@ FABLE 안의 단어장(26.12.09 영신). 뜻이 여럿인 단어마다 의미 �
 | `build.cjs` | 승인된 것을 `vocagoyangfable.html`의 `MOTIF_START/END` 블록에 넣는다. `--check` |
 | `drafts/` | 초안과 쓰기 지시 |
 
-게임: `rvMotif(w)`가 해석 다음, 해설 앞에 "MOTIF **cast** 던져서 범위 안에 들게 하다" 한 줄을 넣는다(맞힘·따라쓰기 모두). 검사 `pipeline/tests/motif.test.cjs`. 읽기량(deepcheck A8)은 MOTIF 줄 글자도 센다. 26.12.09 cast ②가 12.8초로 넘는다. 셈 규칙은 2단계에서 정한다.
+게임: `rvMotif(w)`가 해설 칸 맨 위에 "MOTIF **cast** 던져서 범위 안에 들게 하다" 한 줄을 넣는다(맞힘·따라쓰기 모두, 해설이 이어지면 점선). 검사 `pipeline/tests/motif.test.cjs`. 읽기량 셈(deepcheck A8·게임 revealDelay)에서는 뺀다(26.12.09 영신, PRINCIPLES 5).
