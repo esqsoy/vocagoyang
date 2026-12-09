@@ -12,6 +12,9 @@
   - 카드 칸: en·ko·ex·tr·ipa·pos·word·si·sn 필수, c·meow·meowKo·acceptedAnswers·fable은 있을 때만. 모르는 칸은 오타로 본다.
   - MOTIF 단어장(26.12.09) 칸: motif(의미꼴 문장)·motifHi(문장 속 이 뜻의 성분)·motifLink(이어 주는 한 줄)·motifOut(MOTIF 밖 뜻)·fableSrc(끌어온 FABLE 카드 {set, si}).
     meowKo는 영어 대사 책(lines.json lang en)의 카드 대사 해석이다. 말풍선을 누르면 보인다.
+  - 꼴 표시 form(26.12.10 영신): 빈칸 정답(en)은 표제어(word) 꼴 그대로가 원칙이다(규칙 어미는 칸 밖 {{BLANK}}ed).
+    그 뜻이 변형 꼴로만 쓰여 부득이하면 form에 꼴 이름(FORMS)을 두고, 화면에서 빈칸 옆에 "(과거형)"처럼 뜬다.
+    en이 word와 다른데 form이 없으면 MOTIF는 오류, 다른 책은 알림(지난 카드는 차차 고친다).
   - 예문의 {{BLANK}}는 정확히 하나. ko 앞 번호(①…)는 si와 같고, sn>1이면 번호가 있어야 한다.
   - word+si는 책 전체에서 하나. 표제어마다 si가 1..sn 빠짐없고 sn이 모두 같다.
   - fable {"set":FABLE 세트,"si":FABLE 뜻 번호}는 FABLE DATA에 그 세트·같은 word·그 si 카드가 있어야 한다.
@@ -31,9 +34,10 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'
 REQUIRED = ('en', 'ko', 'ex', 'tr', 'ipa', 'pos', 'word', 'si', 'sn')
-OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'fableSrc')
-CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'fableSrc')
+OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'fableSrc')
+CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'fableSrc')
 EX_KEYS = {'ex', 'name', 'scope', 'words'}
+FORMS = ('과거형', '과거분사', '복수형', '-ing형', '3인칭 -s', '비교급', '최상급')
 
 
 def data_line(src):
@@ -95,7 +99,7 @@ def load_course(exam_id, src=None):
     return cfg, lessons, problems
 
 
-def check_course(lessons, fable_cards):
+def check_course(lessons, fable_cards, book_id=None):
     """카드 꼴·FABLE 연결·scope 검사. (문제, 알림)."""
     problems, notes = [], []
     heads = {}
@@ -162,6 +166,11 @@ def check_course(lessons, fable_cards):
                     problems.append(f'{where}: motifHi({w["motifHi"]!r})가 motif 문장 안에 없다')
                 if 'motifOut' in w and (w['motifOut'] is not True or 'motif' in w or 'motifHi' in w):
                     problems.append(f'{where}: motifOut은 true만, MOTIF 밖 뜻에는 motif·motifHi를 두지 않는다')
+                if 'form' in w and (w['form'] not in FORMS or w.get('en', '').lower() == w.get('word', '').lower()
+                                    or re.search(r'\{\{BLANK\}\}[A-Za-z]', w.get('ex') or '')):
+                    problems.append(f'{where}: form은 {"·".join(FORMS)} 가운데 하나, 정답이 표제어 꼴과 다를 때만, 빈칸 바로 뒤에 어미가 붙지 않은 문장에만')
+                if 'form' not in w and isinstance(w.get('en'), str) and isinstance(w.get('word'), str) and w['en'].lower() != w['word'].lower() and ' ' not in w['word']:
+                    (problems if book_id == 'motif' else notes).append(f'{where}: 정답 {w["en"]!r}이 표제어 {w["word"]!r} 꼴과 다르다. 표제어 꼴 문장으로 바꾸거나, 부득이하면 form(빈칸 옆 꼴 표시)')
                 if 'fableSrc' in w and (not isinstance(w['fableSrc'], dict) or set(w['fableSrc']) != {'set', 'si'}):
                     problems.append(f'{where}: fableSrc는 {{"set":세트,"si":뜻번호}}')
                 si, sn = w.get('si'), w.get('sn')
@@ -262,7 +271,7 @@ def main(argv=None):
     html = Path(a.html) if a.html else ROOT / f'vocagoyang{a.id}.html'
     cfg, lessons, problems = load_course(a.id, a.src)
     fable_cards, fable_ipas = load_fable(a.fable)
-    more, notes = check_course(lessons, fable_cards)
+    more, notes = check_course(lessons, fable_cards, a.id)
     problems += more
     for n in notes:
         print('알림:', n, file=sys.stderr)

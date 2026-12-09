@@ -439,6 +439,7 @@ body.roaring{animation:roarshake .5s .15s;}
 .ov-tr{margin-top:5px;font-size:.9rem;color:var(--muted);}
 /* MOTIF(26.12.09 영신): 뜻이 여럿인 단어의 의미꼴 한 문장. 해설 칸 맨 위, 그 단어의 모든 뜻 카드에서 같은 자리. MOTIF 단어장 카드에만 있다 */
 .ov-motif{display:block;font-size:.9em;line-height:1.5;}
+.ex .form-tag{margin-left:.3em;font-size:.6em;font-weight:800;color:var(--gold);white-space:nowrap;vertical-align:.12em;}
 .ov-motif.with-c{margin:0 0 7px;padding:0 0 7px;border-bottom:1px dashed rgba(255,211,77,.45);} /* 해설이 이어질 때만 구분선 */
 .ov-motif .mt-k{font-size:.62em;letter-spacing:.08em;color:var(--gold);font-weight:900;margin-right:6px;vertical-align:.12em;}
 .ov-motif b{color:var(--gold);margin-right:5px;}
@@ -2115,7 +2116,7 @@ function buildLessons(){
       title:(ex.scope==='fable'?"FABLE 뜻 ":"Exercise ")+ex.ex+(ex.name?" · "+ex.name:""),
       ex:ex.ex, scope:ex.scope||'main', progressId:ex.progressId, progressTitle:ex.progressTitle, legacyLocation:ex.legacyLocation, unitIds:ex.unitIds||[], legacyWords:ex.legacyWords,
       practiceParts:ex.practiceParts,topicPreviousWords:ex.topicPreviousWords,relocatedFrom:ex.relocatedFrom,placementRegrouped:ex.placementRegrouped,preDeletion:ex.preDeletion,preDeletionParts:ex.preDeletionParts,deployedWords:ex.deployedWords,deployedParts:ex.deployedParts,deployedLayout:ex.deployedLayout,
-      words:ex.words.map(w=>({term:w.en,meaning:w.ko,ex:w.ex,tr:w.tr,c:w.c,ipa:w.ipa,pos:w.pos,word:w.word,si:w.si,sn:w.sn,unitId:w.unitId,constructionId:w.constructionId,acceptedAnswers:w.acceptedAnswers,topicReviewOf:w.topicReviewOf,savedId:w.savedId,priorKeys:w.priorKeys,resumeFrom:w.resumeFrom,meow:w.meow||'',motif:w.motif,motifHi:w.motifHi,motifLink:w.motifLink,motifOut:w.motifOut}))
+      words:ex.words.map(w=>({term:w.en,meaning:w.ko,ex:w.ex,tr:w.tr,c:w.c,ipa:w.ipa,pos:w.pos,word:w.word,si:w.si,sn:w.sn,unitId:w.unitId,constructionId:w.constructionId,acceptedAnswers:w.acceptedAnswers,topicReviewOf:w.topicReviewOf,savedId:w.savedId,priorKeys:w.priorKeys,resumeFrom:w.resumeFrom,meow:w.meow||'',motif:w.motif,motifHi:w.motifHi,motifLink:w.motifLink,motifOut:w.motifOut,form:w.form}))
     }))
   }));
 }
@@ -2700,14 +2701,17 @@ function blankSlots(answer,typed="",copy=false){
 }
 
 function slots(answer){return `<span class="blanks">${blankSlots(answer)}</span>`;}
-function maskBlank(ex,ans){return esc(ex||"").split("{{BLANK}}").join(slots(ans));}
+/* 꼴 표시(26.12.10 영신 "부득이하게 써야한다면 B로"): 정답이 표제어 꼴이 아닐 때만(과거형·과거분사·복수형 등) 빈칸 바로 옆에 작은 괄호.
+   빈칸 정답은 표제어 꼴 그대로 쓰는 것이 원칙이고(PRINCIPLES 2-14), 이건 그 뜻이 변형 꼴로만 쓰여 부득이한 카드에만 둔다. */
+function formTag(form){return form?`<span class="form-tag">(${esc(form)})</span>`:"";}
+function maskBlank(ex,ans,form){return esc(ex||"").split("{{BLANK}}").join(slots(ans)+formTag(form));}
 function answerInSentence(ex,ans){
   const before=(ex||"").split("{{BLANK}}")[0];
   if(/^[a-z][A-Z]/.test(ans))return ans; // iPhone·iPad처럼 정해진 상표 표기 보존
   return /(?:^|[.!?])[\s"'“‘(]*$/.test(before)?ans.replace(/^[a-z]/,c=>c.toUpperCase()):ans;
 }
 function fillBlank(ex,ans){return esc(ex||"").split("{{BLANK}}").join(`<b class="fill">${esc(answerInSentence(ex,ans))}</b>`);}
-function hoeCtxHtml(w){return w.ex?`<div class="ex">${maskBlank(w.ex,w.term)}</div>`:"";}
+function hoeCtxHtml(w){return w.ex?`<div class="ex">${maskBlank(w.ex,w.term,w.form)}</div>`:"";}
 function catNote(c){return `<div class="ov-c">${esc(c)}</div>`;}
 function hoeMid(w){let h="";if(w.ex)h+=`<div class="ov-ex">${fillBlank(w.ex,w.term)}</div>`;if(w.tr)h+=`<div class="ov-tr">${esc(w.tr)}</div>`;return h;}
 /* 해설 읽을 시간 예산: 공개 화면에 뜨는 것을 모두 센다. 정답을 채운 예문은 영어 1단어당 250ms,

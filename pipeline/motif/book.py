@@ -7,7 +7,9 @@
 카드 계획(motif.json words[].cards):
   {"fable": 뜻 번호(FABLE si), "motif": 0, "hi": "문장 속 성분", "link": "이어 주는 한 줄", "c"?: "MOTIF용 해설"}   FABLE 카드를 그대로 끌어온다
   {"fable": 뜻 번호, "out": true, "link": "왜 따로인지"}                                   MOTIF 밖 뜻(영신 "예외적 뜻은 아예 따로")
-  {"new": {"ko","pos","ex","tr","c"?,"src"?}, "motif": 0, "hi", "link"}                    FABLE에 없는 뜻(책 밖 뜻)
+  {"new": {"ko","pos","ex","tr","c"?,"src"?,"form"?}, "motif": 0, "hi", "link"}           FABLE에 없는 뜻(책 밖 뜻)
+  책 밖 뜻 예문(26.12.10 영신): 빈칸 정답은 표제어 꼴 그대로(규칙 어미는 칸 밖 {{BLANK}}ed). 고전 원문을 지향하되 인지 부하를 올리면
+  (변형 꼴 답, 시제를 따져야 하는 문장, 어려운 낱말·옛 문법) 쓰지 않는다. 그 뜻이 변형 꼴로만 쓰여 부득이하면 form("과거분사" 등).
   motif는 words[].motifs의 번호(0부터). 문장이 둘 이상(갈래)이면 화면에 Ⅰ Ⅱ 번호가 붙는다(뜻 번호 ①②와 구별).
 뜻 번호(si)는 FABLE 카드는 FABLE 번호 그대로, 새 뜻은 그 뒤로 이어 붙인다. 카드 순서는 계획 순서.
 status가 checked(톨킨 검산 통과)·approved(영신 플레이 검수)인 단어만 책에 넣는다(--all이면 draft도: 미리보기).
@@ -95,6 +97,10 @@ def build(include_draft=False):
                 card = {'en': en, 'ko': f"{NUM[si - 1]} {n['ko']}", 'ex': n['ex'], 'tr': n['tr'], 'ipa': n.get('ipa', ipa), 'pos': n['pos'], 'word': word}
                 if n.get('c'):
                     card['c'] = n['c']
+                if n.get('form'):   # 부득이하게 변형 꼴이 답일 때 빈칸 옆 꼴 표시(26.12.10 영신 "부득이하게 써야한다면 B로")
+                    card['form'] = n['form']
+                if en.lower() != word.lower() and not n.get('form'):
+                    problems.append(f'{word}: 답 {en}이 표제어 꼴이 아니다. 표제어 꼴 문장으로(영신 12-10 "인지부하를 올리는건 다 쳐냅시다"), 부득이하면 form')
             card['si'], card['sn'] = si, sn
             if not re.match(f'^[{NUM}]', card['ko']):
                 card['ko'] = f'{NUM[si - 1]} {card["ko"]}'
