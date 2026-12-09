@@ -1,3 +1,11 @@
+# MOTIF cast 문장에 그물 그림 · 2026-12-10
+
+- 영신 "(그물처럼) 던져서 범위 안에 들게 하다 는 어때?" → 머레이 동의. 커밋 [ed34a20](https://github.com/esqsoy/vocagoyang/commit/ed34a20)까지 origin/main에 fast-forward(be01146 다음).
+- 공개 여덟 HTML 해시가 ed34a20 blob과 같다(12-10 04:26 KST 확인). 바뀐 것은 MOTIF bf5d704뿐, 나머지는 8903a41과 같다.
+- 배포 전 검사(ed34a20 내용으로 새로 실행): 58개 모두 통과, book --check, deepcheck motif 0건, linecheck motif 0/0.
+
+---
+
 # MOTIF 단어장 첫 배포·고칠 점 연필 · 2026-12-09
 
 - 영신 "아예 fable과 별도의 MOTIF단어장으로 작업하고(FABLE 밑에 놓는걸로) 배포까지". 커밋 [8903a41](https://github.com/esqsoy/vocagoyang/commit/8903a41)까지 origin/main에 fast-forward로 푸시했다(2b1fdea 다음).
