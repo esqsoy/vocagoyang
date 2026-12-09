@@ -1,0 +1,1379 @@
+{
+ "cast:1": {
+  "ko": "① 출연진",
+  "motif": "던져서 범위 안에 들게 하다",
+  "hi": "안에 들게",
+  "link": "배우를 배역 안에 던져 넣은 사람들",
+  "out": false,
+  "new": false
+ },
+ "cast:2": {
+  "ko": "② (그림자를) 드리우다",
+  "motif": "던져서 범위 안에 들게 하다",
+  "hi": "던져서 범위",
+  "link": "그림자를 던져 무엇을 그 안에 덮는다",
+  "out": false,
+  "new": false
+ },
+ "cast:3": {
+  "ko": "③ (표를) 던지다, 투표하다",
+  "motif": "던져서 범위 안에 들게 하다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": true
+ },
+ "cast:4": {
+  "ko": "④ (주문·마법을) 걸다",
+  "motif": "던져서 범위 안에 들게 하다",
+  "hi": null,
+  "link": "주문을 던져 상대를 그 안에 가둔다",
+  "out": false,
+  "new": true
+ },
+ "cast:5": {
+  "ko": "⑤ 배역을 맡기다",
+  "motif": "던져서 범위 안에 들게 하다",
+  "hi": "안에 들게",
+  "link": "배우를 그 역 안에 넣는다",
+  "out": false,
+  "new": true
+ },
+ "cast:6": {
+  "ko": "⑥ (틀에 부어) 만들다, 주조하다",
+  "motif": "던져서 범위 안에 들게 하다",
+  "hi": "범위 안에 들게",
+  "link": "쇳물을 틀 안에 부어 굳힌다",
+  "out": false,
+  "new": true
+ },
+ "cast:1#": "cast:5",
+ "cast:2#": "cast:1",
+ "cast:3#": "cast:6",
+ "cast:4#": "cast:4",
+ "cast:5#": "cast:2",
+ "cast:6#": "cast:3",
+ "go:1": {
+  "ko": "① 가다",
+  "motif": "있던 자리를 떠나 나아가다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "go:2": {
+  "ko": "② (일이) 되어가다, 진행되다",
+  "motif": "있던 자리를 떠나 나아가다",
+  "hi": "나아가다",
+  "link": "일이 어떻게 나아갔는지를 말한다",
+  "out": false,
+  "new": false
+ },
+ "go:3": {
+  "ko": "③ (어떤 상태로) 되다, 변하다",
+  "motif": "있던 자리를 떠나 나아가다",
+  "hi": "있던 자리를 떠나",
+  "link": "멀쩡하던 데를 떠나 상한 쪽으로",
+  "out": false,
+  "new": false
+ },
+ "go:4": {
+  "ko": "④ 사라지다, 없어지다",
+  "motif": "있던 자리를 떠나 나아가다",
+  "hi": "있던 자리를 떠나",
+  "link": "있던 자리를 떠나 이제 없다",
+  "out": false,
+  "new": true
+ },
+ "go:5": {
+  "ko": "⑤ 계속하다",
+  "motif": "있던 자리를 떠나 나아가다",
+  "hi": "나아가다",
+  "link": "멈추지 않고 그대로 나아간다",
+  "out": false,
+  "new": true
+ },
+ "go:6": {
+  "ko": "⑥ ~할 것이다(be going to)",
+  "motif": "있던 자리를 떠나 나아가다",
+  "hi": "나아가다",
+  "link": "그 일 쪽으로 가고 있는 중이다",
+  "out": false,
+  "new": true
+ },
+ "go:7": {
+  "ko": "⑦ (잘) 어울리다",
+  "motif": "있던 자리를 떠나 나아가다",
+  "hi": "나아가다",
+  "link": "나란히 함께 간다 → 어울린다",
+  "out": false,
+  "new": true
+ },
+ "go:1#": "go:2",
+ "go:2#": "go:6",
+ "go:3#": "go:4",
+ "go:4#": "go:3",
+ "go:5#": "go:7",
+ "go:6#": "go:5",
+ "go:7#": "go:1",
+ "run:1": {
+  "ko": "① 달리다",
+  "motif": "끊기지 않고 죽 나아가다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "run:2": {
+  "ko": "② 운영하다, 경영하다",
+  "motif": "끊기지 않고 죽 나아가다",
+  "hi": "끊기지 않고",
+  "link": "③ 돌아가다를 거쳐: 가게를 돌아가게 한다",
+  "out": false,
+  "new": false
+ },
+ "run:3": {
+  "ko": "③ (기계가) 작동하다, 돌아가다",
+  "motif": "끊기지 않고 죽 나아가다",
+  "hi": "끊기지 않고",
+  "link": "기계가 멈추지 않고 죽 돌아간다",
+  "out": false,
+  "new": false
+ },
+ "run:4": {
+  "ko": "④ (물 등이) 흐르다",
+  "motif": "끊기지 않고 죽 나아가다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "run:5": {
+  "ko": "⑤ (길·강·선이) 뻗다, 이어지다",
+  "motif": "끊기지 않고 죽 나아가다",
+  "hi": "죽 나아가다",
+  "link": "길이 강을 따라 죽 나아간다",
+  "out": false,
+  "new": true
+ },
+ "run:6": {
+  "ko": "⑥ (버스·열차가) 다니다, 운행하다",
+  "motif": "끊기지 않고 죽 나아가다",
+  "hi": "끊기지 않고",
+  "link": "버스가 끊기지 않고 죽 오간다",
+  "out": false,
+  "new": true
+ },
+ "run:7": {
+  "ko": "⑦ 출마하다",
+  "motif": "끊기지 않고 죽 나아가다",
+  "hi": null,
+  "link": "① 달리다를 거쳐: 선거라는 경주를 뛴다",
+  "out": false,
+  "new": true
+ },
+ "run:8": {
+  "ko": "⑧ (다 써서) 떨어지다, 바닥나다",
+  "motif": "끊기지 않고 죽 나아가다",
+  "hi": null,
+  "link": "④ 흐르다를 거쳐: 다 흘러 나가 바닥난다",
+  "out": false,
+  "new": true
+ },
+ "run:1#": "run:2",
+ "run:2#": "run:3",
+ "run:3#": "run:6",
+ "run:4#": "run:5",
+ "run:5#": "run:8",
+ "run:6#": "run:7",
+ "run:7#": "run:1",
+ "run:8#": "run:4",
+ "turn:1": {
+  "ko": "① 돌다, 돌리다 / 방향을 바꾸다",
+  "motif": "빙 돌아서 다른 쪽을 향하다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "turn:2": {
+  "ko": "② 차례, 순번",
+  "motif": "빙 돌아서 다른 쪽을 향하다",
+  "hi": "빙 돌아서",
+  "link": "돌아가며 하다 내게 돌아온 몫",
+  "out": false,
+  "new": false
+ },
+ "turn:3": {
+  "ko": "③ (어떤 상태로) 변하다",
+  "motif": "빙 돌아서 다른 쪽을 향하다",
+  "hi": "다른 쪽을 향하다",
+  "link": "잎이 돌아서 빨간 쪽이 된다",
+  "out": false,
+  "new": false
+ },
+ "turn:4": {
+  "ko": "④ 켜다 / 끄다",
+  "motif": "빙 돌아서 다른 쪽을 향하다",
+  "hi": "빙 돌아서",
+  "link": "손잡이를 돌려 틀고 잠근다",
+  "out": false,
+  "new": true
+ },
+ "turn:5": {
+  "ko": "⑤ (책장을) 넘기다, 뒤집다",
+  "motif": "빙 돌아서 다른 쪽을 향하다",
+  "hi": null,
+  "link": "종이를 돌려 뒷면이 보이게 한다",
+  "out": false,
+  "new": true
+ },
+ "turn:6": {
+  "ko": "⑥ (~로) 바뀌다, 바꾸다",
+  "motif": "빙 돌아서 다른 쪽을 향하다",
+  "hi": "다른 쪽을 향하다",
+  "link": "돌아서 전혀 다른 것 쪽이 된다",
+  "out": false,
+  "new": true
+ },
+ "turn:7": {
+  "ko": "⑦ (도움을 구해) ~에게 기대다",
+  "motif": "빙 돌아서 다른 쪽을 향하다",
+  "hi": "다른 쪽을 향하다",
+  "link": "몸을 돌려 그 사람 쪽을 향한다",
+  "out": false,
+  "new": true
+ },
+ "turn:1#": "turn:2",
+ "turn:2#": "turn:6",
+ "turn:3#": "turn:3",
+ "turn:4#": "turn:7",
+ "turn:5#": "turn:4",
+ "turn:6#": "turn:5",
+ "turn:7#": "turn:1",
+ "break:1": {
+  "ko": "① 깨다, 부수다 / 부러지다",
+  "motif": "이어져 있던 것을 뚝 끊다",
+  "hi": null,
+  "link": "한 덩어리가 뚝 갈라져 조각난다",
+  "out": false,
+  "new": false
+ },
+ "break:2": {
+  "ko": "② 휴식, 쉬는 시간",
+  "motif": "이어져 있던 것을 뚝 끊다",
+  "hi": "이어져 있던 것을",
+  "link": "죽 이어지던 일을 뚝 끊은 틈",
+  "out": false,
+  "new": false
+ },
+ "break:3": {
+  "ko": "③ (법·규칙·약속을) 어기다",
+  "motif": "이어져 있던 것을 뚝 끊다",
+  "hi": "뚝 끊다",
+  "link": "지켜 오던 약속을 뚝 끊는다",
+  "out": false,
+  "new": false
+ },
+ "break:4": {
+  "ko": "④ 고장 나다, 고장 내다",
+  "motif": "이어져 있던 것을 뚝 끊다",
+  "hi": "이어져 있던 것을",
+  "link": "잘 돌아가던 것이 뚝 끊겨 멈춘다",
+  "out": false,
+  "new": true
+ },
+ "break:5": {
+  "ko": "⑤ (기록을) 깨다",
+  "motif": "이어져 있던 것을 뚝 끊다",
+  "hi": "이어져 있던 것을",
+  "link": "오래 이어진 옛 기록을 끊는다",
+  "out": false,
+  "new": true
+ },
+ "break:6": {
+  "ko": "⑥ (침묵·버릇을) 깨다",
+  "motif": "이어져 있던 것을 뚝 끊다",
+  "hi": "이어져 있던 것을",
+  "link": "죽 이어지던 침묵을 뚝 끊는다",
+  "out": false,
+  "new": true
+ },
+ "break:7": {
+  "ko": "⑦ 헤어지다",
+  "motif": "이어져 있던 것을 뚝 끊다",
+  "hi": "뚝 끊다",
+  "link": "이어지던 사이가 뚝 끊긴다",
+  "out": false,
+  "new": true
+ },
+ "break:1#": "break:4",
+ "break:2#": "break:7",
+ "break:3#": "break:3",
+ "break:4#": "break:1",
+ "break:5#": "break:5",
+ "break:6#": "break:6",
+ "break:7#": "break:2",
+ "draw:1": {
+  "ko": "① 그리다",
+  "motif": "제 쪽으로 부드럽게 죽 끌다",
+  "hi": "부드럽게 죽 끌다",
+  "link": "연필을 종이 위에 죽 끌어 선을 긋는다",
+  "out": false,
+  "new": false
+ },
+ "draw:2": {
+  "ko": "② 끌다, 끌어당기다",
+  "motif": "제 쪽으로 부드럽게 죽 끌다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "draw:3": {
+  "ko": "③ 무승부",
+  "motif": null,
+  "hi": null,
+  "link": "역사 지식 · 왜 무승부인지는 사전도 확실히 모른다",
+  "out": true,
+  "new": false
+ },
+ "draw:4": {
+  "ko": "④ (결론·교훈을) 끌어내다",
+  "motif": "제 쪽으로 부드럽게 죽 끌다",
+  "hi": "제 쪽으로",
+  "link": "근거 속에서 결론을 끌어낸다",
+  "out": false,
+  "new": true
+ },
+ "draw:5": {
+  "ko": "⑤ (카드·제비·칼을) 뽑다",
+  "motif": "제 쪽으로 부드럽게 죽 끌다",
+  "hi": null,
+  "link": "더미·칼집에서 제 쪽으로 죽 끌어낸다",
+  "out": false,
+  "new": true
+ },
+ "draw:6": {
+  "ko": "⑥ (커튼을) 치다, 걷다",
+  "motif": "제 쪽으로 부드럽게 죽 끌다",
+  "hi": "부드럽게 죽 끌다",
+  "link": "커튼을 옆으로 죽 끈다",
+  "out": false,
+  "new": true
+ },
+ "draw:7": {
+  "ko": "⑦ 다가오다, 가까워지다",
+  "motif": "제 쪽으로 부드럽게 죽 끌다",
+  "hi": "부드럽게 죽 끌다",
+  "link": "끌려오듯 스르르 다가온다",
+  "out": false,
+  "new": true
+ },
+ "draw:1#": "draw:5",
+ "draw:2#": "draw:3",
+ "draw:3#": "draw:4",
+ "draw:4#": "draw:6",
+ "draw:5#": "draw:7",
+ "draw:6#": "draw:2",
+ "draw:7#": "draw:1",
+ "get:1": {
+  "ko": "① (어떤 상태로) ~되다, ~해지다",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": "가 닿아서",
+  "link": "'어두운' 상태에 가 닿는다",
+  "out": false,
+  "new": false
+ },
+ "get:2": {
+  "ko": "② 얻다, 받다",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "get:3": {
+  "ko": "③ 이해하다, 알아듣다",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": "손에 넣다",
+  "link": "말뜻을 손에 넣는다: 감을 잡다",
+  "out": false,
+  "new": false
+ },
+ "get:4": {
+  "ko": "④ 도착하다, 이르다",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": "가 닿아서",
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "get:5": {
+  "ko": "⑤ 가져오다, 데려오다",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": null,
+  "link": "가서 손에 넣고, 가지고 온다",
+  "out": false,
+  "new": false
+ },
+ "get:6": {
+  "ko": "⑥ ~하게 하다, ~하도록 시키다",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": "가 닿아서",
+  "link": "④ 이르다를 거쳐: 돕는 데 이르게 한다",
+  "out": false,
+  "new": false
+ },
+ "get:7": {
+  "ko": "⑦ (병에) 걸리다",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": "손에 넣다",
+  "link": "원치 않아도 내게 들어온다: 병을 얻다",
+  "out": false,
+  "new": true
+ },
+ "get:8": {
+  "ko": "⑧ (어떤 자리로) 움직이다, 가다",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": "가 닿아서",
+  "link": "선 자세·버스 위에 가 닿는다",
+  "out": false,
+  "new": true
+ },
+ "get:9": {
+  "ko": "⑨ 가지고 있다(have got)",
+  "motif": "가 닿아서 손에 넣다",
+  "hi": "손에 넣다",
+  "link": "손에 넣었으니 지금 갖고 있다",
+  "out": false,
+  "new": true
+ },
+ "get:1#": "get:4",
+ "get:2#": "get:6",
+ "get:3#": "get:1",
+ "get:4#": "get:8",
+ "get:5#": "get:7",
+ "get:6#": "get:9",
+ "get:7#": "get:5",
+ "get:8#": "get:2",
+ "get:9#": "get:3",
+ "take:1": {
+  "ko": "① 가지고 가다, 데리고 가다",
+  "motif": "손을 뻗어 잡아 제 것으로 삼다",
+  "hi": "손을 뻗어 잡아",
+  "link": "코트를 잡아 든 채로 길을 나선다",
+  "out": false,
+  "new": false
+ },
+ "take:2": {
+  "ko": "② (시간이) 걸리다",
+  "motif": "손을 뻗어 잡아 제 것으로 삼다",
+  "hi": "제 것으로 삼다",
+  "link": "그 길이 내 한 시간을 가져간다",
+  "out": false,
+  "new": false
+ },
+ "take:3": {
+  "ko": "③ (교통수단을) 타다",
+  "motif": "손을 뻗어 잡아 제 것으로 삼다",
+  "hi": "손을 뻗어 잡아",
+  "link": "여러 탈것 가운데 기차를 골라잡는다",
+  "out": false,
+  "new": false
+ },
+ "take:4": {
+  "ko": "④ (약을) 먹다, 복용하다",
+  "motif": "손을 뻗어 잡아 제 것으로 삼다",
+  "hi": "제 것으로 삼다",
+  "link": "약을 집어 몸 안에 받아들인다",
+  "out": false,
+  "new": false
+ },
+ "take:5": {
+  "ko": "⑤ (행동을) 하다",
+  "motif": null,
+  "hi": null,
+  "link": "가벼운 동사 · take는 가볍고 뜻은 뒤 명사가 정한다",
+  "out": true,
+  "new": false
+ },
+ "take:6": {
+  "ko": "⑥ (손으로) 잡다, 집다",
+  "motif": "손을 뻗어 잡아 제 것으로 삼다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": true
+ },
+ "take:7": {
+  "ko": "⑦ (주는 것을) 받아들이다",
+  "motif": "손을 뻗어 잡아 제 것으로 삼다",
+  "hi": "제 것으로 삼다",
+  "link": "내민 것을 잡아 제 것으로 받는다",
+  "out": false,
+  "new": true
+ },
+ "take:8": {
+  "ko": "⑧ (사진을) 찍다",
+  "motif": "손을 뻗어 잡아 제 것으로 삼다",
+  "hi": "잡아 제 것으로 삼다",
+  "link": "눈앞의 장면을 잡아 담아 둔다",
+  "out": false,
+  "new": true
+ },
+ "take:9": {
+  "ko": "⑨ (수업·과목을) 듣다, 수강하다",
+  "motif": "손을 뻗어 잡아 제 것으로 삼다",
+  "hi": "손을 뻗어 잡아",
+  "link": "여러 수업 가운데 골라잡아 듣는다",
+  "out": false,
+  "new": true
+ },
+ "take:1#": "take:8",
+ "take:2#": "take:4",
+ "take:3#": "take:3",
+ "take:4#": "take:7",
+ "take:5#": "take:1",
+ "take:6#": "take:9",
+ "take:7#": "take:5",
+ "take:8#": "take:2",
+ "take:9#": "take:6",
+ "make:1": {
+  "ko": "① 만들다, 제작하다",
+  "motif": "손을 대서 없던 것이 생기게 하다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "make:2": {
+  "ko": "② (행위를) 하다, 저지르다",
+  "motif": "손을 대서 없던 것이 생기게 하다",
+  "hi": "없던 것이 생기게 하다",
+  "link": "하고 나면 실수·결정이 생겨 남는다",
+  "out": false,
+  "new": false
+ },
+ "make:3": {
+  "ko": "③ ~하게 만들다, ~시키다",
+  "motif": "손을 대서 없던 것이 생기게 하다",
+  "hi": "없던 것이 생기게 하다",
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "make:4": {
+  "ko": "④ (돈을) 벌다",
+  "motif": "손을 대서 없던 것이 생기게 하다",
+  "hi": "없던 것이 생기게 하다",
+  "link": "일해서 없던 돈이 생기게 한다",
+  "out": false,
+  "new": true
+ },
+ "make:5": {
+  "ko": "⑤ (친구를) 사귀다",
+  "motif": "손을 대서 없던 것이 생기게 하다",
+  "hi": "없던 것이 생기게 하다",
+  "link": "없던 친구가 생기게 한다",
+  "out": false,
+  "new": true
+ },
+ "make:6": {
+  "ko": "⑥ 말이 되다, 이치에 맞다",
+  "motif": "손을 대서 없던 것이 생기게 하다",
+  "hi": "없던 것이 생기게 하다",
+  "link": "뜻(sense)이 생긴다 → 말이 된다",
+  "out": false,
+  "new": true
+ },
+ "make:7": {
+  "ko": "⑦ (자라서·모여서) ~이 되다",
+  "motif": "손을 대서 없던 것이 생기게 하다",
+  "hi": "없던 것이 생기게 하다",
+  "link": "그 사람에게서 좋은 선생님이 생긴다",
+  "out": false,
+  "new": true
+ },
+ "make:1#": "make:1",
+ "make:2#": "make:3",
+ "make:3#": "make:2",
+ "make:4#": "make:7",
+ "make:5#": "make:5",
+ "make:6#": "make:6",
+ "make:7#": "make:4",
+ "put:1": {
+  "ko": "① 놓다, 두다",
+  "motif": "옮겨서 어떤 자리에 있게 하다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "put:2": {
+  "ko": "② (옷을) 입다, 걸치다",
+  "motif": "옮겨서 어떤 자리에 있게 하다",
+  "hi": "옮겨서",
+  "link": "옷을 몸 위(on)로 옮겨 놓는다",
+  "out": false,
+  "new": true
+ },
+ "put:3": {
+  "ko": "③ 미루다",
+  "motif": "옮겨서 어떤 자리에 있게 하다",
+  "hi": "옮겨서",
+  "link": "모임을 멀리(off) 떼어 옮겨 둔다",
+  "out": false,
+  "new": true
+ },
+ "put:4": {
+  "ko": "④ (말로) 표현하다",
+  "motif": "옮겨서 어떤 자리에 있게 하다",
+  "hi": "어떤 자리에 있게 하다",
+  "link": "생각을 말이라는 자리에 옮겨 놓는다",
+  "out": false,
+  "new": true
+ },
+ "put:5": {
+  "ko": "⑤ (어떤 상태에) 놓이게 하다",
+  "motif": "옮겨서 어떤 자리에 있게 하다",
+  "hi": "어떤 자리에 있게 하다",
+  "link": "A를 위험이라는 자리에 둔다",
+  "out": false,
+  "new": true
+ },
+ "put:1#": "put:1",
+ "put:2#": "put:3",
+ "put:3#": "put:2",
+ "put:4#": "put:4",
+ "put:5#": "put:5",
+ "set:1": {
+  "ko": "① 놓다, 두다; 상을 차리다",
+  "motif": "Ⅰ 제자리에 앉혀 굳히다",
+  "hi": "제자리에 앉혀",
+  "link": "접시·수저를 제자리에 앉힌다",
+  "out": false,
+  "new": false
+ },
+ "set:2": {
+  "ko": "② 한 벌, 세트",
+  "motif": "Ⅱ 짝이 맞아 함께 쓰는 한 묶음",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "set:3": {
+  "ko": "③ (해가) 지다",
+  "motif": "Ⅰ 제자리에 앉혀 굳히다",
+  "hi": "앉혀",
+  "link": "해가 지평선 아래로 내려앉는다",
+  "out": false,
+  "new": false
+ },
+ "set:4": {
+  "ko": "④ (날짜·기준·목표 등을) 정하다",
+  "motif": "Ⅰ 제자리에 앉혀 굳히다",
+  "hi": "굳히다",
+  "link": "날짜를 한자리에 앉혀 못 바꾸게 한다",
+  "out": false,
+  "new": false
+ },
+ "set:5": {
+  "ko": "⑤ (시계·알람을) 맞추다",
+  "motif": "Ⅰ 제자리에 앉혀 굳히다",
+  "hi": "제자리에 앉혀",
+  "link": "바늘을 그 시각 자리에 앉힌다",
+  "out": false,
+  "new": true
+ },
+ "set:6": {
+  "ko": "⑥ (이야기의) 배경을 ~에 두다",
+  "motif": "Ⅰ 제자리에 앉혀 굳히다",
+  "hi": "제자리에 앉혀",
+  "link": "이야기를 그 때·그 곳에 앉힌다",
+  "out": false,
+  "new": true
+ },
+ "set:7": {
+  "ko": "⑦ (풀·시멘트·젤리가) 굳다",
+  "motif": "Ⅰ 제자리에 앉혀 굳히다",
+  "hi": "굳히다",
+  "link": "제자리에 앉아 그대로 굳는다",
+  "out": false,
+  "new": true
+ },
+ "set:8": {
+  "ko": "⑧ (수학) 집합",
+  "motif": "Ⅱ 짝이 맞아 함께 쓰는 한 묶음",
+  "hi": "한 묶음",
+  "link": "조건이 맞는 것들을 묶은 한 묶음",
+  "out": false,
+  "new": true
+ },
+ "set:1#": "set:8",
+ "set:2#": "set:5",
+ "set:3#": "set:3",
+ "set:4#": "set:1",
+ "set:5#": "set:6",
+ "set:6#": "set:2",
+ "set:7#": "set:7",
+ "set:8#": "set:4",
+ "keep:1": {
+  "ko": "① 계속 ~하다, 유지하다",
+  "motif": "제 곁에 두고 그대로 이어 가다",
+  "hi": "그대로 이어 가다",
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "keep:2": {
+  "ko": "② 가지고 있다, 간직하다",
+  "motif": "제 곁에 두고 그대로 이어 가다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "keep:3": {
+  "ko": "③ (약속 등을) 지키다",
+  "motif": "제 곁에 두고 그대로 이어 가다",
+  "hi": "그대로 이어 가다",
+  "link": "한 약속을 깨지 않고 이어 간다",
+  "out": false,
+  "new": false
+ },
+ "keep:4": {
+  "ko": "④ (~한 상태로) 그대로 두다",
+  "motif": "제 곁에 두고 그대로 이어 가다",
+  "hi": "그대로 이어 가다",
+  "link": "열린 상태를 그대로 이어 간다",
+  "out": false,
+  "new": true
+ },
+ "keep:5": {
+  "ko": "⑤ (비밀을) 지키다",
+  "motif": "제 곁에 두고 그대로 이어 가다",
+  "hi": "제 곁에 두고",
+  "link": "비밀을 밖에 내놓지 않고 곁에 둔다",
+  "out": false,
+  "new": true
+ },
+ "keep:6": {
+  "ko": "⑥ (일기·기록을) 꾸준히 쓰다",
+  "motif": "제 곁에 두고 그대로 이어 가다",
+  "hi": "그대로 이어 가다",
+  "link": "일기를 끊지 않고 죽 이어 쓴다",
+  "out": false,
+  "new": true
+ },
+ "keep:7": {
+  "ko": "⑦ (~하지 못하게) 막다",
+  "motif": "제 곁에 두고 그대로 이어 가다",
+  "hi": "그대로 이어 가다",
+  "link": "A를 그 일에서 떨어진 채로 둔다",
+  "out": false,
+  "new": true
+ },
+ "keep:1#": "keep:7",
+ "keep:2#": "keep:1",
+ "keep:3#": "keep:2",
+ "keep:4#": "keep:6",
+ "keep:5#": "keep:3",
+ "keep:6#": "keep:4",
+ "keep:7#": "keep:5",
+ "hold:1": {
+  "ko": "① 잡다, 들다, 쥐다",
+  "motif": "손에 꽉 쥐고 버티다",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "hold:2": {
+  "ko": "② (행사를) 열다, 개최하다",
+  "motif": "손에 꽉 쥐고 버티다",
+  "hi": "손에 꽉 쥐고",
+  "link": "모임을 손에 쥐고 치른다: 모임을 갖다",
+  "out": false,
+  "new": false
+ },
+ "hold:3": {
+  "ko": "③ 담다, 수용하다",
+  "motif": "손에 꽉 쥐고 버티다",
+  "hi": "버티다",
+  "link": "병이 물 2리터를 품고 버틴다",
+  "out": false,
+  "new": false
+ },
+ "hold:4": {
+  "ko": "④ (숨·웃음을) 참다",
+  "motif": "손에 꽉 쥐고 버티다",
+  "hi": null,
+  "link": "숨을 내보내지 않고 쥐고 버틴다",
+  "out": false,
+  "new": true
+ },
+ "hold:5": {
+  "ko": "⑤ (끊지 않고) 기다리다",
+  "motif": "손에 꽉 쥐고 버티다",
+  "hi": "버티다",
+  "link": "끊지 말고 그대로 쥐고 버텨라",
+  "out": false,
+  "new": true
+ },
+ "hold:6": {
+  "ko": "⑥ (기록·자리를) 갖고 있다, 보유하다",
+  "motif": "손에 꽉 쥐고 버티다",
+  "hi": "손에 꽉 쥐고",
+  "link": "기록을 남에게 안 내주고 쥐고 있다",
+  "out": false,
+  "new": true
+ },
+ "hold:7": {
+  "ko": "⑦ (생각을) 품다, ~라고 여기다",
+  "motif": "손에 꽉 쥐고 버티다",
+  "hi": "손에 꽉 쥐고",
+  "link": "생각을 놓지 않고 쥐고 있다",
+  "out": false,
+  "new": true
+ },
+ "hold:1#": "hold:3",
+ "hold:2#": "hold:7",
+ "hold:3#": "hold:6",
+ "hold:4#": "hold:2",
+ "hold:5#": "hold:4",
+ "hold:6#": "hold:5",
+ "hold:7#": "hold:1",
+ "charge:1": {
+  "ko": "① 요금",
+  "motif": "짐을 실어 짊어지게 하다",
+  "hi": "짊어지게",
+  "link": "손님이 짊어지는 값의 짐",
+  "out": false,
+  "new": false
+ },
+ "charge:2": {
+  "ko": "② (요금을) 청구하다",
+  "motif": "짐을 실어 짊어지게 하다",
+  "hi": "짊어지게 하다",
+  "link": "값이라는 짐을 그 사람에게 지운다",
+  "out": false,
+  "new": false
+ },
+ "charge:3": {
+  "ko": "③ 담당, 책임",
+  "motif": "짐을 실어 짊어지게 하다",
+  "hi": "짊어지게",
+  "link": "맡아서 짊어진 짐: 책임을 지다",
+  "out": false,
+  "new": false
+ },
+ "charge:4": {
+  "ko": "④ 돌격하다, 돌진하다",
+  "motif": null,
+  "hi": null,
+  "link": "역사 지식 · 짐과 이으려면 옛 무기 이야기가 있어야 한다",
+  "out": true,
+  "new": false
+ },
+ "charge:5": {
+  "ko": "⑤ (배터리를) 충전하다",
+  "motif": "짐을 실어 짊어지게 하다",
+  "hi": "짐을 실어",
+  "link": "빈 배터리에 전기를 가득 싣는다",
+  "out": false,
+  "new": false
+ },
+ "charge:6": {
+  "ko": "⑥ 혐의를 제기하다, 기소하다",
+  "motif": "짐을 실어 짊어지게 하다",
+  "hi": "짊어지게 하다",
+  "link": "죄의 짐을 그 사람에게 지운다",
+  "out": false,
+  "new": false
+ },
+ "charge:7": {
+  "ko": "⑦ (일·임무를) 맡기다",
+  "motif": "짐을 실어 짊어지게 하다",
+  "hi": null,
+  "link": "할 일이라는 짐을 실어 지운다",
+  "out": false,
+  "new": true
+ },
+ "charge:8": {
+  "ko": "⑧ 혐의, 고발",
+  "motif": "짐을 실어 짊어지게 하다",
+  "hi": "짊어지게",
+  "link": "그 사람에게 지워진 죄의 짐",
+  "out": false,
+  "new": true
+ },
+ "charge:9": {
+  "ko": "⑨ (전기의) 전하, 충전",
+  "motif": "짐을 실어 짊어지게 하다",
+  "hi": "짐을 실어",
+  "link": "물체에 실려 있는 전기",
+  "out": false,
+  "new": true
+ },
+ "charge:1#": "charge:5",
+ "charge:2#": "charge:4",
+ "charge:3#": "charge:2",
+ "charge:4#": "charge:3",
+ "charge:5#": "charge:9",
+ "charge:6#": "charge:6",
+ "charge:7#": "charge:1",
+ "charge:8#": "charge:7",
+ "charge:9#": "charge:8",
+ "figure:1": {
+  "ko": "① 수치, 숫자",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": "눈에 보이게",
+  "link": "수를 눈에 보이게 적은 꼴",
+  "out": false,
+  "new": false
+ },
+ "figure:2": {
+  "ko": "② 인물",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": "꼴",
+  "link": "⑤ 사람 모습을 거쳐: 눈에 띄는 한 사람",
+  "out": false,
+  "new": false
+ },
+ "figure:3": {
+  "ko": "③ 알아내다",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": "눈에 보이게",
+  "link": "① 숫자를 거쳐: 셈해서 답을 알아낸다",
+  "out": false,
+  "new": false
+ },
+ "figure:4": {
+  "ko": "④ 생각하다, 판단하다",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": "눈에 보이게",
+  "link": "① 숫자를 거쳐: 속으로 셈해 보니 그렇다",
+  "out": false,
+  "new": false
+ },
+ "figure:5": {
+  "ko": "⑤ 몸매, 사람의 모습",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": "꼴",
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "figure:6": {
+  "ko": "⑥ (책·보고서의) 그림, 도표",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "figure:7": {
+  "ko": "⑦ 도형",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": null,
+  "link": "선으로 그려 낸 꼴: 세모·네모",
+  "out": false,
+  "new": true
+ },
+ "figure:8": {
+  "ko": "⑧ (사람·동물 모양의) 상, 인형",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": "빚어낸 꼴",
+  "link": "사람 모습으로 빚어낸 것: 피규어",
+  "out": false,
+  "new": true
+ },
+ "figure:9": {
+  "ko": "⑨ 비유(적 표현)",
+  "motif": "눈에 보이게 빚어낸 꼴",
+  "hi": "빚어낸 꼴",
+  "link": "말을 색다르게 빚어낸 꼴",
+  "out": false,
+  "new": true
+ },
+ "figure:1#": "figure:2",
+ "figure:2#": "figure:6",
+ "figure:3#": "figure:5",
+ "figure:4#": "figure:4",
+ "figure:5#": "figure:3",
+ "figure:6#": "figure:7",
+ "figure:7#": "figure:1",
+ "figure:8#": "figure:9",
+ "figure:9#": "figure:8",
+ "account:1": {
+  "ko": "① 계좌, (인터넷) 계정",
+  "motif": "하나하나 세어서 밝히다",
+  "hi": "하나하나 세어서",
+  "link": "들고 난 돈을 세어 적는 장부",
+  "out": false,
+  "new": false
+ },
+ "account:2": {
+  "ko": "② 설명, 기술(記述)",
+  "motif": "하나하나 세어서 밝히다",
+  "hi": "밝히다",
+  "link": "있었던 일을 하나하나 밝힌 말",
+  "out": false,
+  "new": false
+ },
+ "account:3": {
+  "ko": "③ 설명하다",
+  "motif": "하나하나 세어서 밝히다",
+  "hi": "밝히다",
+  "link": "왜 그런지 따져서 밝힌다",
+  "out": false,
+  "new": false
+ },
+ "account:4": {
+  "ko": "④ (비율을) 차지하다",
+  "motif": "하나하나 세어서 밝히다",
+  "hi": "하나하나 세어서",
+  "link": "세어 보면 절반이 아이들 몫이다",
+  "out": false,
+  "new": false
+ },
+ "account:5": {
+  "ko": "⑤ 고려",
+  "motif": "하나하나 세어서 밝히다",
+  "hi": "하나하나 세어서",
+  "link": "셈할 때 나이도 넣어서 센다",
+  "out": false,
+  "new": false
+ },
+ "account:6": {
+  "ko": "⑥ 이유",
+  "motif": "하나하나 세어서 밝히다",
+  "hi": "하나하나 세어서",
+  "link": "⑤ 고려를 거쳐: 폭설을 셈에 넣은 탓에",
+  "out": false,
+  "new": false
+ },
+ "account:7": {
+  "ko": "⑦ (돈이 들고 난) 장부, 회계",
+  "motif": "하나하나 세어서 밝히다",
+  "hi": null,
+  "link": "돈을 하나하나 세어 밝혀 둔 기록",
+  "out": false,
+  "new": true
+ },
+ "account:8": {
+  "ko": "⑧ (빠짐없이) 밝히다, 행방을 확인하다",
+  "motif": "하나하나 세어서 밝히다",
+  "hi": null,
+  "link": "하나도 빠짐없이 세어서 밝힌다",
+  "out": false,
+  "new": true
+ },
+ "account:1#": "account:8",
+ "account:2#": "account:5",
+ "account:3#": "account:2",
+ "account:4#": "account:4",
+ "account:5#": "account:3",
+ "account:6#": "account:7",
+ "account:7#": "account:6",
+ "account:8#": "account:1",
+ "term:1": {
+  "ko": "① 용어, 표현",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "테두리를 정한 것",
+  "link": "뜻의 테두리를 딱 정해 둔 말",
+  "out": false,
+  "new": false
+ },
+ "term:2": {
+  "ko": "② 기간, 임기",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "term:3": {
+  "ko": "③ 학기",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "끝을 그어",
+  "link": "한 해 수업을 끝을 그어 나눈 토막",
+  "out": false,
+  "new": false
+ },
+ "term:4": {
+  "ko": "④ (주로 복수로) 조건, 계약 조건",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "테두리를 정한 것",
+  "link": "약속이 어디까지인지 그어 둔 선",
+  "out": false,
+  "new": false
+ },
+ "term:5": {
+  "ko": "⑤ (복수로) 관계, 사이",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "테두리를 정한 것",
+  "link": "④ 조건을 거쳐: 서로 대하는 조건 → 사이",
+  "out": false,
+  "new": false
+ },
+ "term:6": {
+  "ko": "⑥ (~의) 면에서, 관점에서",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "테두리를 정한 것",
+  "link": "① 용어를 거쳐: 비용이라는 말로 따지면",
+  "out": false,
+  "new": false
+ },
+ "term:7": {
+  "ko": "⑦ ~라고 부르다, 칭하다",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "테두리를 정한 것",
+  "link": "① 용어를 거쳐: 그 이름을 붙인다",
+  "out": false,
+  "new": false
+ },
+ "term:8": {
+  "ko": "⑧ (수학) 항",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "끝을 그어",
+  "link": "식을 +, −에서 끊어 나눈 한 토막",
+  "out": false,
+  "new": true
+ },
+ "term:9": {
+  "ko": "⑨ (복수로) 말, 말투",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "테두리를 정한 것",
+  "link": "① 용어를 거쳐: 골라 쓴 말 → 말투",
+  "out": false,
+  "new": true
+ },
+ "term:10": {
+  "ko": "⑩ (복수로) 타협, 받아들임",
+  "motif": "끝을 그어 테두리를 정한 것",
+  "hi": "테두리를 정한 것",
+  "link": "④ 조건을 거쳐: 조건에 닿다 → 받아들이다",
+  "out": false,
+  "new": true
+ },
+ "term:1#": "term:7",
+ "term:2#": "term:4",
+ "term:3#": "term:10",
+ "term:4#": "term:9",
+ "term:5#": "term:5",
+ "term:6#": "term:2",
+ "term:7#": "term:3",
+ "term:8#": "term:8",
+ "term:9#": "term:1",
+ "term:10#": "term:6",
+ "subject:1": {
+  "ko": "① 과목",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "다루는 손",
+  "link": "수업이 다루는 것: 배울 거리",
+  "out": false,
+  "new": false
+ },
+ "subject:2": {
+  "ko": "② 주제, 화제",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "다루는 손",
+  "link": "이야기가 다루는 것: 말할 거리",
+  "out": false,
+  "new": false
+ },
+ "subject:3": {
+  "ko": "③ (문법) 주어",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "다루는 손",
+  "link": "② 주제를 거쳐: 문장이 말하려는 그것",
+  "out": false,
+  "new": false
+ },
+ "subject:4": {
+  "ko": "④ 연구·실험 대상자, 피험자",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": null,
+  "link": "실험이 다루는 손 아래 놓인 사람",
+  "out": false,
+  "new": false
+ },
+ "subject:5": {
+  "ko": "⑤ ~의 영향을 받는, ~되기 쉬운",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "아래에 놓인",
+  "link": "변화의 힘 아래 놓여 바뀔 수 있다",
+  "out": false,
+  "new": false
+ },
+ "subject:6": {
+  "ko": "⑥ ~을 조건으로 하는",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "아래에 놓인",
+  "link": "승인 아래 놓여, 승인이 나야 한다",
+  "out": false,
+  "new": false
+ },
+ "subject:7": {
+  "ko": "⑦ ~의 적용·지배를 받는",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "아래에 놓인",
+  "link": "법 아래 놓여 그 다스림을 받는다",
+  "out": false,
+  "new": false
+ },
+ "subject:8": {
+  "ko": "⑧ (~에게 힘든 일 등을) 겪게 하다",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "아래에 놓인",
+  "link": "아이를 그 압박 아래에 놓는다",
+  "out": false,
+  "new": false
+ },
+ "subject:9": {
+  "ko": "⑨ (왕이 다스리는 나라의) 백성, 국민",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "아래에 놓인",
+  "link": "왕의 다스림 아래 놓인 사람",
+  "out": false,
+  "new": true
+ },
+ "subject:10": {
+  "ko": "⑩ (비판·논의·연구의) 대상",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": null,
+  "link": "여럿이 다루는 손 아래 놓인 것",
+  "out": false,
+  "new": true
+ },
+ "subject:11": {
+  "ko": "⑪ (그림·사진이 담은) 대상",
+  "motif": "다루는 손 아래에 놓인 것",
+  "hi": "다루는 손",
+  "link": "화가가 다루는 것: 그린 대상",
+  "out": false,
+  "new": true
+ },
+ "subject:1#": "subject:9",
+ "subject:2#": "subject:2",
+ "subject:3#": "subject:10",
+ "subject:4#": "subject:1",
+ "subject:5#": "subject:6",
+ "subject:6#": "subject:7",
+ "subject:7#": "subject:8",
+ "subject:8#": "subject:11",
+ "subject:9#": "subject:3",
+ "subject:10#": "subject:5",
+ "subject:11#": "subject:4",
+ "through:1": {
+  "ko": "① ~을 통과해서, ~사이로",
+  "motif": "~의 속을 지나 저쪽 끝까지",
+  "hi": null,
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "through:2": {
+  "ko": "② (수단·매개) ~을 통해서",
+  "motif": "~의 속을 지나 저쪽 끝까지",
+  "hi": "속을 지나",
+  "link": "친구를 거쳐서 일자리에 닿았다",
+  "out": false,
+  "new": false
+ },
+ "through:3": {
+  "ko": "③ ~ 내내, 처음부터 끝까지",
+  "motif": "~의 속을 지나 저쪽 끝까지",
+  "hi": "저쪽 끝까지",
+  "link": "밤의 속을 처음부터 끝까지 지난다",
+  "out": false,
+  "new": true
+ },
+ "through:4": {
+  "ko": "④ (어려움을) 겪어, 헤치고",
+  "motif": "~의 속을 지나 저쪽 끝까지",
+  "hi": "속을 지나",
+  "link": "힘든 때의 속을 지나간다",
+  "out": false,
+  "new": true
+ },
+ "through:5": {
+  "ko": "⑤ 끝낸, 다 마친",
+  "motif": "~의 속을 지나 저쪽 끝까지",
+  "hi": "저쪽 끝까지",
+  "link": "끝까지 다 지나서 나왔다",
+  "out": false,
+  "new": true
+ },
+ "through:1#": "through:5",
+ "through:2#": "through:2",
+ "through:3#": "through:1",
+ "through:4#": "through:3",
+ "through:5#": "through:4",
+ "over:1": {
+  "ko": "① ~위로, ~너머로",
+  "motif": "~을 덮듯 그 위를 넘어 저쪽으로",
+  "hi": "그 위를 넘어 저쪽으로",
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "over:2": {
+  "ko": "② ~넘게, ~초과",
+  "motif": "~을 덮듯 그 위를 넘어 저쪽으로",
+  "hi": "넘어",
+  "link": null,
+  "out": false,
+  "new": false
+ },
+ "over:3": {
+  "ko": "③ 끝난",
+  "motif": "~을 덮듯 그 위를 넘어 저쪽으로",
+  "hi": "넘어 저쪽으로",
+  "link": "① 너머로를 거쳐: 다 넘어가 저쪽에 있다",
+  "out": false,
+  "new": false
+ },
+ "over:4": {
+  "ko": "④ (덮듯이) ~ 위에",
+  "motif": "~을 덮듯 그 위를 넘어 저쪽으로",
+  "hi": "덮듯 그 위를",
+  "link": null,
+  "out": false,
+  "new": true
+ },
+ "over:5": {
+  "ko": "⑤ ~ 곳곳에, 온통",
+  "motif": "~을 덮듯 그 위를 넘어 저쪽으로",
+  "hi": "덮듯 그 위를",
+  "link": "온 세상 위를 다 덮는다",
+  "out": false,
+  "new": true
+ },
+ "over:6": {
+  "ko": "⑥ 넘어져, 뒤집혀",
+  "motif": "~을 덮듯 그 위를 넘어 저쪽으로",
+  "hi": "넘어",
+  "link": "둥글게 넘어간다: 넘어지다",
+  "out": false,
+  "new": true
+ },
+ "over:7": {
+  "ko": "⑦ (건너서) 이쪽으로, 저쪽으로",
+  "motif": "~을 덮듯 그 위를 넘어 저쪽으로",
+  "hi": "넘어 저쪽으로",
+  "link": "사이를 건너 넘어온다",
+  "out": false,
+  "new": true
+ },
+ "over:1#": "over:1",
+ "over:2#": "over:6",
+ "over:3#": "over:2",
+ "over:4#": "over:4",
+ "over:5#": "over:3",
+ "over:6#": "over:5",
+ "over:7#": "over:7"
+}

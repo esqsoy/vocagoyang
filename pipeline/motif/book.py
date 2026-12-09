@@ -5,7 +5,7 @@
 결과: pipeline/exam/motif/setNN.json(손으로 고치지 않는다). 다음에 python3 pipeline/exam/assemble.py motif.
 
 카드 계획(motif.json words[].cards):
-  {"fable": 뜻 번호(FABLE si), "motif": 0, "hi": "문장 속 성분", "link": "이어 주는 한 줄"}   FABLE 카드를 그대로 끌어온다
+  {"fable": 뜻 번호(FABLE si), "motif": 0, "hi": "문장 속 성분", "link": "이어 주는 한 줄", "c"?: "MOTIF용 해설"}   FABLE 카드를 그대로 끌어온다
   {"fable": 뜻 번호, "out": true, "link": "왜 따로인지"}                                   MOTIF 밖 뜻(영신 "예외적 뜻은 아예 따로")
   {"new": {"ko","pos","ex","tr","c"?,"src"?}, "motif": 0, "hi", "link"}                    FABLE에 없는 뜻(책 밖 뜻)
   motif는 words[].motifs의 번호(0부터). 문장이 둘 이상(갈래)이면 화면에 Ⅰ Ⅱ 번호가 붙는다(뜻 번호 ①②와 구별).
@@ -78,6 +78,10 @@ def build(include_draft=False):
                 if acc:
                     card['acceptedAnswers'] = sorted(set(acc), key=acc.index)
                 card['fableSrc'] = {'set': fw['_set'], 'si': si}
+                if 'c' in c:   # MOTIF 단어장용 해설(이어 주는 줄 때문에 읽을 시간이 넘으면 FABLE 해설을 덜어 냄). FABLE 원본은 그대로
+                    card['c'] = c['c']
+                    if not card['c']:
+                        del card['c']
             else:
                 n = c['new']
                 new_si += 1
