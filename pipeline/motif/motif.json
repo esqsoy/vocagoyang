@@ -4,7 +4,7 @@
   {
    "word": "cast",
    "set": 1,
-   "status": "approved",
+   "status": "draft",
    "motifs": [
     "던져서 범위 안에 들게 하다"
    ],
@@ -12,40 +12,109 @@
     {
      "fable": 1,
      "motif": 0,
+     "tier": 1,
      "hi": "안에 들게",
      "link": "배우를 배역 안에 던져 넣은 사람들"
     },
     {
      "fable": 2,
      "motif": 0,
+     "tier": 1,
      "hi": "던져서 범위",
      "link": "그림자를 던져 무엇을 그 안에 덮는다"
+    },
+    {
+     "new": {
+      "ko": "(표를) 던지다, 투표하다",
+      "pos": "v.",
+      "use": "cast a vote",
+      "en": "cast",
+      "ex": "Five thousand four hundred votes were {{BLANK}} for the mayor.",
+      "tr": "시장에게 던져진 표는 5,400표였다.",
+      "c": "드라이저 『열두 사람』. cast a vote: 표를 던지다. 과거도 cast.",
+      "source": {
+       "author": "Dreiser, Theodore, 1871-1945",
+       "book": "Twelve Men",
+       "id": "14717",
+       "text": "Five thousand four hundred votes were cast for the mayor."
+      },
+      "why": "수동태라 cast-cast-cast가 보이고 4칸에 다른 동사가 안 선다. 소로 'Cast your whole vote…'는 Give가 같은 칸 수로 들어가 뺐다."
+     },
+     "motif": 0,
+     "tier": 1
+    },
+    {
+     "new": {
+      "ko": "(주문·마법을) 걸다",
+      "pos": "v.",
+      "use": "cast a spell on",
+      "en": "cast",
+      "ex": "She'll be {{BLANK}}ing a spell over me, too.",
+      "tr": "저 애가 나한테도 마법을 걸겠네.",
+      "c": "몽고메리 『빨강 머리 앤』. over 대신 on도 쓴다.",
+      "source": {
+       "author": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+       "book": "Anne of Green Gables",
+       "id": "45",
+       "text": "She’ll be casting a spell over me, too."
+      },
+      "why": "앤에게 끌리기 시작한 마릴라의 혼잣말. put a spell은 겹자음 꼬리(putting)라 이 칸에 안 선다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "주문을 던져 상대를 그 안에 가둔다"
+    },
+    {
+     "new": {
+      "ko": "배역을 맡기다",
+      "pos": "v.",
+      "use": "be cast as Hamlet · cast A in the role of B",
+      "en": "cast",
+      "ex": "We have {{BLANK}} almost every part.",
+      "tr": "배역은 거의 다 정했어.",
+      "c": "오스틴 『맨스필드 파크』. part는 '역'. be cast as A: A 역을 맡다.",
+      "source": {
+       "author": "Austen, Jane, 1775-1817",
+       "book": "Mansfield Park",
+       "id": "141",
+       "text": "We have cast almost every part."
+      },
+      "why": "집에서 연극을 올리려는 장면. 말뭉치에 '배역' 뜻은 이것과 O. 헨리(rhinestone 포함)뿐이었다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "안에 들게",
+     "link": "배우를 그 역 안에 넣는다"
+    },
+    {
+     "new": {
+      "ko": "(틀에 부어) 만들다, 주조하다",
+      "pos": "v.",
+      "use": "cast a bell in bronze · a plaster cast(깁스)",
+      "en": "cast",
+      "ex": "Life isn't {{BLANK}} in a mould.",
+      "tr": "인생은 틀에 부어 찍어 내는 게 아니야.",
+      "c": "엘리엇 『미들마치』. mould는 틀. 이 문장에는 made도 들어간다.",
+      "source": {
+       "author": "Eliot, George, 1819-1880",
+       "book": "Middlemarch",
+       "id": "145",
+       "text": "Life isn’t cast in a mould—not cut out by rule and line, and that sort of thing."
+      },
+      "why": "대시 앞 절만 발췌(혼자 성립). 쇳물 주조 그대로인 쉬운 문장은 말뭉치에 없었고, made가 같은 4칸이라 해설에 적었다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "범위 안에 들게",
+     "link": "쇳물을 틀 안에 부어 굳힌다"
     }
    ],
-   "beyond": [
-    [
-     "cast a vote",
-     "표를 투표함 안에 던져 넣다 → 투표하다"
-    ],
-    [
-     "cast a spell",
-     "마법을 던져 상대를 그 안에 가두다 → 주문을 걸다"
-    ],
-    [
-     "cast a net / a glance",
-     "그물·눈길을 던져 그 안에 들게 하다"
-    ],
-    [
-     "cast metal, a plaster cast",
-     "쇳물·석고를 틀 안에 부어 굳히다 → 주조, 깁스"
-    ]
-   ],
-   "outside": [
-    "cast away/aside/off: 범위 밖으로 내던지다(그냥 '던지다'의 옛 뜻)"
-   ],
-   "etym": "고대 노르드어 kasta(던지다). 영어에서 throw에 밀려 '던져 넣다·드리우다' 같은 굳은 쓰임에 남았다",
+   "neighbors": "throw: 팔을 휘둘러 날려 보내는 동작 그 자체(throw a ball). cast는 던진 것이 어디에 드리워지고 들어가느냐에 눈이 간다(그물·그림자·표·눈길).",
+   "notL1": "질문을 던지다 → ask·pose a question(*cast a question). 공을 던지다 → throw a ball(cast a ball은 어색). 농담을 던지다 → make·crack a joke.",
+   "etym": "고대 노르드어 kasta(던지다). 13세기쯤 들어와 옛 영어 weorpan을 밀어냈고, 그 뒤 일상의 '던지다' 자리는 throw에 내줬다. 확신 높음. '출연진·배역'은 cast의 옛 뜻 '배치하다, 나눠 놓다'에서 왔다(확신 중간).",
+   "story": "원래는 그냥 '던지다'였다. 그 자리를 throw에 내주고, 그물·그림자·표처럼 '던져서 어디에 들게 하는' 쓰임에 남았다.",
    "confidence": "높음",
-   "note": "문장은 영신이 정한 것 그대로. '출연진'은 1630년대부터 보이는 뜻으로, cast의 '자리를 잡아 나눠 놓다(배역을 맡기다)' 쓰임에서 나왔다. '배역 안에 던져 넣다'는 그 쓰임과 어긋나지 않는 외우기용 그림이다.",
+   "note": "문장은 영신이 정한 그대로. ① 출연진은 엄밀히는 '배역을 맡기다'(책 밖 ⑤)를 거친 명사라 2층으로 볼 수도 있다. 승인된 link가 그 길을 한 줄에 담고 있어 1층으로 두고, ⑤ 카드를 넣어 길이 보이게 했다. 역사로는 '배치하다'에서 온 뜻이라 '배역 안에 던져 넣다'는 외우기용 그림이다. 눈길(cast a glance)·의심(cast doubt)·빛(cast light)은 ② 드리우다와 대상만 다른 같은 뜻이라 따로 세우지 않았다(과소 추상 시험). cast away·aside(내던지다)는 '던져서'만 켜진 1층 후보인데(보고서 3절) 지금은 덜 흔해 책 밖 카드에서 뺐다. 고전 예문은 vote·spell·in bronze·in a mould는 찾기 쉽고 '배역'은 드물 수 있다.",
    "approved": "영신 26.12.09 \"던져서 범위 안에 들게하다. 로 충분하겠어\""
   },
   {
@@ -59,147 +128,363 @@
     {
      "fable": 1,
      "motif": 0,
-     "link": "집을 떠나 학교 쪽으로 나아가다 → 가다"
+     "tier": 1
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "시험이라는 일이 나아가다 → 되어가다, 진행되다"
+     "tier": 1,
+     "hi": "나아가다",
+     "link": "일이 어떻게 나아갔는지를 말한다"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "멀쩡하던 데서 떠나 상한 쪽으로 가다 → (~하게) 되다"
+     "tier": 1,
+     "hi": "있던 자리를 떠나",
+     "link": "멀쩡하던 데를 떠나 상한 쪽으로"
+    },
+    {
+     "new": {
+      "ko": "사라지다, 없어지다",
+      "pos": "v.",
+      "use": "The pain has gone. · My bag is gone.",
+      "en": "gone",
+      "ex": "I opened the safe, and the money was {{BLANK}}.",
+      "tr": "금고를 열어 보니 돈이 사라지고 없었다.",
+      "c": "오 헨리 『운명의 길』. has gone도 쓴다.",
+      "source": {
+       "author": "Henry, O., 1862-1910",
+       "book": "Roads of Destiny",
+       "id": "1646",
+       "text": "I opened the safe, and the money was gone."
+      },
+      "why": "있던 자리(금고)와 없어진 것이 한 문장에 있다. lost(4칸)는 금고를 연 장면에는 어색하다고 봤다. 불규칙 꼴이라 칸 전체가 gone, en도 gone."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "있던 자리를 떠나",
+     "link": "있던 자리를 떠나 이제 없다"
+    },
+    {
+     "new": {
+      "ko": "계속하다",
+      "pos": "v.",
+      "use": "go on",
+      "en": "go",
+      "ex": "George wanted to {{BLANK}} on with another verse.",
+      "tr": "조지는 다음 절도 계속 부르고 싶어 했다.",
+      "c": "제롬 『보트 위의 세 남자』. go on -ing도 쓴다.",
+      "source": {
+       "author": "Jerome, Jerome K. (Jerome Klapka), 1859-1927",
+       "book": "Three men in a boat (to say nothing of the dog)",
+       "id": "308",
+       "text": "George wanted to go on with another verse."
+      },
+      "why": "노래를 이어 가려는 장면. 2칸 동사는 go뿐이다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "나아가다",
+     "link": "멈추지 않고 그대로 나아간다"
+    },
+    {
+     "new": {
+      "ko": "~할 것이다(be going to)",
+      "pos": "v.",
+      "use": "I'm going to call her.",
+      "en": "go",
+      "ex": "We're {{BLANK}}ing to have a storm.",
+      "tr": "곧 폭풍이 올 것 같아요.",
+      "c": "웹스터 『키다리 아저씨』. be going to 뒤에는 동사원형.",
+      "source": {
+       "author": "Webster, Jean, 1876-1916",
+       "book": "Daddy-Long-Legs",
+       "id": "157",
+       "text": "We're going to have a storm."
+      },
+      "why": "하늘빛을 보고 하는 말이라 '곧 그럴 조짐'의 be going to. -ing를 칸 밖에 둬서 답은 go."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "나아가다",
+     "link": "그 일 쪽으로 가고 있는 중이다"
+    },
+    {
+     "new": {
+      "ko": "(잘) 어울리다",
+      "pos": "v.",
+      "use": "go with · go together",
+      "en": "go",
+      "ex": "It {{BLANK}}es well with the hat.",
+      "tr": "그 모자와 잘 어울리는군요.",
+      "c": "버컨 『그린맨틀』. 둘이 서로 어울릴 때는 go together.",
+      "source": {
+       "author": "Buchan, John, 1875-1940",
+       "book": "Greenmantle",
+       "id": "559",
+       "text": "“It goes well with the hat."
+      },
+      "why": "외투가 모자와 어울린다는 말로 use의 go with 그대로. -es를 칸 밖에 둬서 답은 go. 후보: 사키 'He was debating what tie would go with which waistcoat.'"
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "나아가다",
+     "link": "나란히 함께 간다 → 어울린다"
     }
    ],
-   "beyond": [
-    [
-     "be going to",
-     "그 일 쪽으로 가는 중이다 → ~할 것이다"
-    ],
-    [
-     "The pain has gone.",
-     "아픔이 있던 자리를 떠났다 → 사라지다"
-    ],
-    [
-     "go on",
-     "멈추지 않고 계속 나아가다 → 계속하다"
-    ],
-    [
-     "The road goes to Busan.",
-     "길이 부산까지 나아가다 → 이어지다"
-    ]
-   ],
-   "outside": [
-    "a go(한 번의 시도, 차례: have a go): '나아가다'에서 느슨하게만 이어진다",
-    "과거형 went는 뿌리가 다른 wend(가다)에서 빌린 꼴이다(뜻은 같아 MOTIF에는 영향 없음)"
-   ],
-   "etym": "고대 영어 gān(가다)",
+   "neighbors": "come: 말하는 사람·듣는 사람 쪽으로. go는 있던 데서 멀어진다. leave는 떠나는 순간만. get (to)는 닿는 데 눈이 간다. 변화: go+형용사는 대개 나쁜 쪽(go bad·wrong), turn은 눈에 띄는 바뀜, get은 두루.",
+   "notL1": "(부르는 사람에게) 지금 갈게 → I'm coming(*I'm going). 이해가 가다 → make sense. 금이 가다 → crack.",
+   "etym": "고대 영어 gān(가다). 과거형 went는 다른 동사 wend(가다)에서 빌린 꼴이다. 확신 높음.",
    "confidence": "높음",
-   "note": "③ go+형용사는 '원래 자리에서 떠나는' 변화라 대개 나쁜 쪽이다(go bad, go wrong, go blind). 다만 go green처럼 아닌 것도 있어 규칙으로 가르치면 안 된다."
+   "note": "문장은 1차 그대로. run '끊기지 않고 죽 나아가다'와 뒤 성분이 겹치지만 앞 성분(떠남 / 끊김 없음)으로 갈린다. ③ go+형용사는 '멀쩡한 자리를 떠나는' 변화라 대개 나쁜 쪽이다(go bad·wrong·blind). go green·go viral처럼 아닌 것도 있어 규칙으로 가르치면 안 된다. be going to는 A2 문법 항목이지만 '그 일 쪽으로 가는 중'이 MOTIF로 바로 풀려 넣었다. 문법 카드라 빼겠다면 The road goes to ~(이어지다)가 다음 후보다. 명사 a go(한 번 해 보기, 차례)는 넣는다면 예외."
   },
   {
    "word": "run",
    "set": 1,
    "status": "draft",
    "motifs": [
-    "멈추지 않고 죽 나아가다"
+    "끊기지 않고 죽 나아가다"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "두 다리로 멈추지 않고 죽 나아가다 → 달리다"
+     "tier": 1
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "가게가 멈추지 않고 죽 굴러가게 하다 → 운영하다"
+     "tier": 2,
+     "hi": "끊기지 않고",
+     "link": "③ 돌아가다를 거쳐: 가게를 돌아가게 한다"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "기계가 멈추지 않고 죽 돌아가다 → 작동하다"
+     "tier": 1,
+     "hi": "끊기지 않고",
+     "link": "기계가 멈추지 않고 죽 돌아간다"
     },
     {
      "fable": 4,
      "motif": 0,
-     "link": "물이 끊기지 않고 죽 나아가다 → 흐르다"
+     "tier": 1
+    },
+    {
+     "new": {
+      "ko": "(길·강·선이) 뻗다, 이어지다",
+      "pos": "v.",
+      "use": "The road runs along the river.",
+      "en": "run",
+      "ex": "The window is open, and the garden path {{BLANK}}s beneath it.",
+      "tr": "창문이 열려 있고, 바로 밑으로 정원 길이 나 있어.",
+      "c": "콜린스 『흰옷을 입은 여인』.",
+      "source": {
+       "author": "Collins, Wilkie, 1824-1889",
+       "book": "The Woman in White",
+       "id": "583",
+       "text": "The window is open, and the garden path runs beneath it."
+      },
+      "why": "처음 고른 캐더 'The main business street ran … through the center of the town.'은 led가 같은 3칸으로 들어가 바꿨다. 현재형 runs는 leads(4+s)와 칸이 다르다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "죽 나아가다",
+     "link": "길이 강을 따라 죽 나아간다"
+    },
+    {
+     "new": {
+      "ko": "(버스·열차가) 다니다, 운행하다",
+      "pos": "v.",
+      "use": "Buses run every ten minutes.",
+      "en": "run",
+      "ex": "I wonder how the trains {{BLANK}}?",
+      "tr": "기차가 몇 시에 다니더라?",
+      "c": "드라이저 『시스터 캐리』. 버스·열차가 정해진 시간에 다닐 때 쓴다.",
+      "source": {
+       "author": "Dreiser, Theodore, 1871-1945",
+       "book": "Sister Carrie: A Novel",
+       "id": "233",
+       "text": "I wonder how the trains run?"
+      },
+      "why": "달아나려는 허스트우드가 기차 시간을 떠올리는 장면. 대사 꼬리(he thought)만 뗐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "끊기지 않고",
+     "link": "버스가 끊기지 않고 죽 오간다"
+    },
+    {
+     "new": {
+      "ko": "출마하다",
+      "pos": "v.",
+      "use": "run for president",
+      "en": "run",
+      "ex": "Going to {{BLANK}} for mayor again?",
+      "tr": "또 시장 선거에 나가려고?",
+      "c": "싱클레어 루이스 『배빗』. run for+자리. 영국은 stand for.",
+      "source": {
+       "author": "Lewis, Sinclair, 1885-1951",
+       "book": "Babbitt",
+       "id": "1156",
+       "text": "Going to run for mayor again?"
+      },
+      "why": "말뭉치에서 '출마'가 쉬운 문장으로 나온 유일한 자리. 주어 없는 구어 문장이다."
+     },
+     "motif": 0,
+     "tier": 2,
+     "link": "① 달리다를 거쳐: 선거라는 경주를 뛴다"
+    },
+    {
+     "new": {
+      "ko": "(다 써서) 떨어지다, 바닥나다",
+      "pos": "v.",
+      "use": "run out of time",
+      "en": "ran",
+      "ex": "At last she {{BLANK}} out of money.",
+      "tr": "결국 그 애는 돈이 다 떨어졌다.",
+      "c": "트웨인 『인간이란 무엇인가』. run out of+바닥난 것.",
+      "source": {
+       "author": "Twain, Mark, 1835-1910",
+       "book": "What Is Man? and Other Essays",
+       "id": "70",
+       "text": "At last she ran out of money, and would not use mine."
+      },
+      "why": "수록 글 「진의 죽음」. 뒤 and절을 떼어 읽기량을 맞췄다. was도 3칸이지만 '떨어지다' 뜻으로 치기는 어렵다고 봤다."
+     },
+     "motif": 0,
+     "tier": 2,
+     "link": "④ 흐르다를 거쳐: 다 흘러 나가 바닥난다"
     }
    ],
-   "beyond": [
-    [
-     "run for president",
-     "선거라는 경주에 나가 달리다 → 출마하다"
-    ],
-    [
-     "The road runs along the river",
-     "길이 강을 따라 죽 나아가다 → 이어지다, 뻗다"
-    ],
-    [
-     "run out of",
-     "죽 흘러 나가 바닥이 나다 → 다 떨어지다"
-    ],
-    [
-     "a run of bad luck / in the long run",
-     "죽 이어진 한 줄 → 연속, (긴) 흐름"
-    ]
-   ],
-   "outside": [
-    "뚜렷이 벗어나는 뜻은 못 찾았다. 다만 ② 운영하다는 '나아가다'가 아니라 '나아가게 하다'로 한 번 건넌다"
-   ],
-   "etym": "고대 영어 rinnan(달리다, 흐르다)과 고대 노르드어 rinna. '달리다'와 '흐르다'가 처음부터 한 낱말의 뜻이었다",
+   "neighbors": "go: 있던 데를 떠나 옮겨 감. run은 끊김 없이 이어지는 움직임. flow는 액체만. 기계는 work(제구실을 하다)와 run(돌아가다) 둘 다 쓴다. manage는 run a shop의 격식 있는 말.",
+   "notL1": "시간이 흐르다 → Time passes·goes by(*Time runs). 차가 도로를 달리다 → drive·go(The car runs well은 '잘 굴러간다').",
+   "etym": "고대 영어 rinnan·irnan(달리다, 흐르다)과 고대 노르드어 rinna. '달리다'와 '흐르다'는 처음부터 한 낱말의 뜻이었다. 확신 높음.",
+   "story": "옛 영어 때부터 사람이 달리는 것도, 물이 흐르는 것도 run이었다.",
    "confidence": "높음",
-   "note": ""
+   "note": "'멈추지 않고'를 '끊기지 않고'로 바꿨다. 물줄기·길·줄줄이 이어짐(a run of)에는 '끊김 없음'이 더 맞고, go '있던 자리를 떠나 나아가다'와 앞 성분으로 갈린다. ② 운영하다는 1차에서 스스로 적었듯 '나아가게 하다'로 한 번 건너므로 2층(③ 돌아가다를 거쳐)으로 올렸다. ①은 원형이지만 '두 다리로 빠르게'는 문장에 없다: 빠름은 ① 하나에서만 켜져 성분으로 넣지 않았다. 출마·run out of는 2층으로 적었다."
   },
   {
    "word": "turn",
    "set": 1,
    "status": "draft",
    "motifs": [
-    "빙 돌다, 돌아서 방향이 바뀌다"
+    "빙 돌아서 다른 쪽을 향하다"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "몸이 돌아서 왼쪽을 향하다 → 돌다, 방향을 바꾸다"
+     "tier": 1
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "돌아가며 하다가 나에게 돌아온 몫 → 차례"
+     "tier": 1,
+     "hi": "빙 돌아서",
+     "link": "돌아가며 하다 내게 돌아온 몫"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "잎이 돌아서 빨간 쪽이 되다 → (~로) 변하다"
+     "tier": 1,
+     "hi": "다른 쪽을 향하다",
+     "link": "잎이 돌아서 빨간 쪽이 된다"
+    },
+    {
+     "new": {
+      "ko": "켜다 / 끄다",
+      "pos": "v.",
+      "use": "turn on · turn off",
+      "en": "turn",
+      "ex": "He {{BLANK}}ed off the electric light.",
+      "tr": "그는 전등을 껐다.",
+      "c": "헤밍웨이 『여자 없는 남자들』. 켜다는 turn on. 대명사는 가운데: turn it off.",
+      "source": {
+       "author": "Hemingway, Ernest, 1899-1961",
+       "book": "Men without women",
+       "id": "69683",
+       "text": "He turned off the electric light."
+      },
+      "why": "가장 흔한 짝(light). 뜻 줄이 '켜다 / 끄다'라 한쪽(끄다)만 예문에 두고 on은 해설로. 4칸+ed로 들어갈 다른 동사가 없다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "빙 돌아서",
+     "link": "손잡이를 돌려 틀고 잠근다"
+    },
+    {
+     "new": {
+      "ko": "(책장을) 넘기다, 뒤집다",
+      "pos": "v.",
+      "use": "turn the page · turn over",
+      "en": "turn",
+      "ex": "He {{BLANK}}ed the pages one by one.",
+      "tr": "그는 책장을 한 장씩 넘겼다.",
+      "c": "로런스 『아론의 지팡이』. turn over: (카드·종이를) 뒤집다.",
+      "source": {
+       "author": "Lawrence, D. H. (David Herbert), 1885-1930",
+       "book": "Aaron's Rod",
+       "id": "4520",
+       "text": "He turned the pages one by one."
+      },
+      "why": "뜻 줄 첫머리 '(책장을) 넘기다' 그대로. marked·folded(4칸+ed)도 문법은 맞지만 뜻 줄과 다르다. '뒤집다' 쪽 후보: 도일 「찰스 오거스터스 밀버턴」 'Is anything on the back of the card? I turned it over.'"
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "종이를 돌려 뒷면이 보이게 한다"
+    },
+    {
+     "new": {
+      "ko": "(~로) 바뀌다, 바꾸다",
+      "pos": "v.",
+      "use": "turn into · turn A into B",
+      "en": "turn",
+      "ex": "I wish you would {{BLANK}} me into a wolf.",
+      "tr": "저를 늑대로 바꿔 주시면 좋겠어요.",
+      "c": "사키 『짐승과 초짐승』. 스스로 바뀌면 turn into ~.",
+      "source": {
+       "author": "Saki, 1870-1916",
+       "book": "Beasts and Super-Beasts",
+       "id": "269",
+       "text": "“I wish you would turn me into a wolf, Mr. Bilsiter,” said his hostess at luncheon the day after his arrival."
+      },
+      "why": "발췌(부르는 말 ', Mr. Bilsiter'와 대사 꼬리를 뗌: 읽기량 때문). turn A into B 꼴. 런던 'The snow turned into a cold rain.'은 melted(같은 칸)가 들어가서 뺐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "다른 쪽을 향하다",
+     "link": "돌아서 전혀 다른 것 쪽이 된다"
+    },
+    {
+     "new": {
+      "ko": "(도움을 구해) ~에게 기대다",
+      "pos": "v.",
+      "use": "turn to a friend for help",
+      "en": "turn",
+      "ex": "She was sitting by Mr. Knightley, and {{BLANK}}ed to him for help.",
+      "tr": "그녀는 옆의 나이틀리 씨에게 도움을 청했다.",
+      "c": "오스틴 『에마』. 이 문장에는 look도 들어간다.",
+      "source": {
+       "author": "Austen, Jane, 1775-1817",
+       "book": "Emma",
+       "id": "158",
+       "text": "She was sitting by Mr. Knightley, and turned to him for help."
+      },
+      "why": "옆에 앉은 사람 쪽으로 몸을 돌려 도움을 구하는 장면이라 MOTIF가 그대로 보인다. turn to ~ for help 자리에는 어느 문장이든 look to가 들어가서(스토커 'Where are we to turn for help?'는 look·call 둘) 해설에 게임이 읽는 꼴로 적었다. 읽기량 10.6초(12낱말)."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "다른 쪽을 향하다",
+     "link": "몸을 돌려 그 사람 쪽을 향한다"
     }
    ],
-   "beyond": [
-    [
-     "turn on / turn off",
-     "손잡이를 돌려 틀다·잠그다 → 켜다, 끄다"
-    ],
-    [
-     "turn the page",
-     "종이를 돌려 넘기다 → 책장을 넘기다"
-    ],
-    [
-     "turn sixteen",
-     "나이가 열여섯 쪽으로 돌아 넘어가다 → 열여섯이 되다"
-    ],
-    [
-     "turn A into B",
-     "A를 돌려 B 쪽이 되게 하다 → A를 B로 바꾸다"
-    ]
-   ],
-   "outside": [
-    "뚜렷이 벗어나는 뜻은 못 찾았다. turn in(제출하다, 잠자리에 들다)은 '돌다'보다 in의 몫이 크다"
-   ],
-   "etym": "라틴어 tornare(돌림판에 돌려 깎다) ← 그리스어 tornos(돌림판). 후기 고대 영어 turnian과 고대 프랑스어 torner로 들어왔다",
+   "neighbors": "spin·rotate: 제자리에서 뱅뱅 돈다(향하는 쪽은 그대로). turn은 돌아서 다른 쪽을 본다. change는 바뀜 일반. become은 '되다'의 중립적인 말, turn+형용사는 색·날씨·나이처럼 눈에 띄게 바뀔 때.",
+   "notL1": "세탁기를 돌리다 → run, 소문이 돌다 → go around, 운동장을 돌다 → run laps(*turn). turn은 돌아서 '향하는 쪽'이 바뀔 때.",
+   "etym": "라틴어 tornare(돌림판에 돌려 깎다) ← 그리스어 tornos(돌림판). 후기 고대 영어 turnian과 고대 프랑스어 torner로 들어왔다. 확신 높음.",
    "confidence": "높음",
-   "note": "② 차례는 한국어 '차례가 돌아오다'와 그림이 같아 풀이가 거의 필요 없다."
+   "note": "1차 '빙 돌다, 돌아서 방향이 바뀌다'는 쉼표로 둘을 늘어놓은 꼴이라 한 장면의 차례 '빙 돌아서 → 다른 쪽을 향하다'로 고쳤다. '다른 쪽'이 ③ 변하다(빨간 쪽)·turn into·turn to를 맡고, spin·rotate와 가르는 성분이기도 하다. ② 차례는 한국어 '차례가 돌아오다'와 그림이 같아 link가 없어도 닿을 것이다. turn out(~로 드러나다)·turn in(제출하다)은 out·in의 몫이 커서 넣는다면 2층이나 예외."
   },
   {
    "word": "break",
@@ -212,158 +497,353 @@
     {
      "fable": 1,
      "motif": 0,
-     "link": "한 덩어리로 이어진 유리를 조각으로 끊다 → 깨다"
+     "tier": 1,
+     "link": "한 덩어리가 뚝 갈라져 조각난다"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "이어지던 일을 뚝 끊은 틈 → 휴식, 쉬는 시간"
+     "tier": 1,
+     "hi": "이어져 있던 것을",
+     "link": "죽 이어지던 일을 뚝 끊은 틈"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "지켜 오던 약속을 뚝 끊다 → 어기다"
+     "tier": 1,
+     "hi": "뚝 끊다",
+     "link": "지켜 오던 약속을 뚝 끊는다"
+    },
+    {
+     "new": {
+      "ko": "고장 나다, 고장 내다",
+      "pos": "v.",
+      "use": "My phone broke. · break down",
+      "en": "broke",
+      "ex": "Then his car {{BLANK}} down.",
+      "tr": "그러다 그의 차가 고장 나 버렸다.",
+      "c": "루이스 『배빗』. 고장 난 시계는 a broken watch.",
+      "source": {
+       "author": "Lewis, Sinclair, 1885-1951",
+       "book": "Babbitt",
+       "id": "1156",
+       "text": "Then his car broke down; something had happened to the ignition."
+      },
+      "why": "발췌(쌍반점 앞 절, 쌍반점을 마침표로). 자동차가 서는 요즘 쓰임 그대로. 콜린스 'our engine broke down between Lancaster and Carlisle'도 후보."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "이어져 있던 것을",
+     "link": "잘 돌아가던 것이 뚝 끊겨 멈춘다"
+    },
+    {
+     "new": {
+      "ko": "(기록을) 깨다",
+      "pos": "v.",
+      "use": "break the world record",
+      "en": "break",
+      "ex": "The heat in my room {{BLANK}}s all records.",
+      "tr": "내 방 더위가 기록을 죄다 깼어.",
+      "c": "밀른 『홀리데이 라운드』. 기록을 세우다는 set a record.",
+      "source": {
+       "author": "Milne, A. A. (Alan Alexander), 1882-1956",
+       "book": "The holiday round",
+       "id": "5675",
+       "text": "\"The heat in my room,\" announced Archie, \"breaks all records."
+      },
+      "why": "문장 가운데 낀 대사 꼬리(announced Archie)를 뗐다: 꼬리 떼기를 가운데에 쓴 것이라 머레이 확인 바람. 도일 'That horse has broken every record'는 beaten(같은 6칸)이 들어가서 뺐다. breaks는 beats(4+s)와 칸이 다르다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "이어져 있던 것을",
+     "link": "오래 이어진 옛 기록을 끊는다"
+    },
+    {
+     "new": {
+      "ko": "(침묵·버릇을) 깨다",
+      "pos": "v.",
+      "use": "break the silence · break a habit",
+      "en": "break",
+      "ex": "The Hatter was the first to {{BLANK}} the silence.",
+      "tr": "침묵은 모자 장수가 먼저 깼다.",
+      "c": "캐럴 『이상한 나라의 앨리스』. 버릇도 break a habit.",
+      "source": {
+       "author": "Carroll, Lewis, 1832-1898",
+       "book": "Alice's Adventures in Wonderland",
+       "id": "11",
+       "text": "The Hatter was the first to break the silence."
+      },
+      "why": "use의 break the silence 그대로, 다과회 장면. 같은 5칸으로 들어갈 동사가 없다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "이어져 있던 것을",
+     "link": "죽 이어지던 침묵을 뚝 끊는다"
+    },
+    {
+     "new": {
+      "ko": "헤어지다",
+      "pos": "v.",
+      "use": "break up with",
+      "en": "break",
+      "ex": "Why did you {{BLANK}} up with him?",
+      "tr": "걔랑 왜 헤어졌어?",
+      "c": "break up with A: A와 헤어지다. 이 문장에는 split도 들어간다.",
+      "source": null,
+      "why": "직접 씀. 말뭉치에 break up with가 없다(요즘 말). 로런스 'I shall break off with Miriam, mother.'가 가장 가깝지만 off 꼴이라 use와 다르다. split up with(같은 5칸)가 늘 들어가므로 해설에 게임이 읽는 꼴로 적었다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "뚝 끊다",
+     "link": "이어지던 사이가 뚝 끊긴다"
     }
    ],
-   "beyond": [
-    [
-     "breakfast",
-     "밤새 이어진 굶기(fast)를 끊는 밥 → 아침밥"
-    ],
-    [
-     "break the silence / a habit",
-     "이어지던 침묵·버릇을 끊다 → 깨다, 고치다"
-    ],
-    [
-     "break a record",
-     "이어져 오던 옛 기록을 끊다 → 기록을 깨다"
-    ],
-    [
-     "break down / break up",
-     "잘 돌아가던 것·사귐이 끊기다 → 고장 나다, 헤어지다"
-    ]
-   ],
-   "outside": [
-    "a lucky break, a big break(뜻밖의 기회): '끊다'에서 바로 안 나온다",
-    "break the news(소식을 터뜨리다): '막힌 것을 끊고 터져 나오다'로 한 번 건넌다"
-   ],
-   "etym": "고대 영어 brecan(깨다, 부수다; 어기다)",
+   "neighbors": "cut: 날붙이로 매끈하게. tear: 종이·천을 잡아당겨 찢는다. smash는 산산조각, crack은 금만. break는 힘이 가해져 '뚝'. stop·pause는 멈춤 일반, break는 이어지던 흐름을 끊은 틈.",
+   "notL1": "담배를 끊다 → quit smoking(*break smoking), 전화를 끊다 → hang up. 잠을 깨다 → wake up(*break sleep).",
+   "etym": "고대 영어 brecan(깨다, 부수다; 어기다; 터져 나오다). '어기다'는 옛 영어 때부터 있던 뜻이다. 확신 높음.",
+   "story": "breakfast는 break + fast다. 밤새 이어진 굶기(fast)를 끊는 밥.",
    "confidence": "높음",
-   "note": "③ '어기다'는 고대 영어 때부터 있던 뜻이다."
+   "note": "문장은 1차 그대로. Morimoto의 break 코어는 '…; 또는 이어지던 과정을 그치게 하다'로 끝나는 두 갈래 문장이었다(보고서 3절). 여기서는 '이어져 있던 것'에 한 덩어리(유리)와 흐름(일·침묵·약속)을 함께 담아 한 장면으로 뒀다. 그 대신 ① 원형에 link를 달았다: 한국어로 유리는 '끊다'가 아니라 '깨다'라서다. 한국어 '깨다'가 약속·침묵·기록에서 break와 똑같이 뻗으므로 이 단어는 MOTIF의 이득이 작은 편이다. a lucky break(뜻밖의 기회)·break the news(소식을 터뜨리다)는 '터져 나오다' 쪽이라 넣는다면 예외나 2층."
   },
   {
    "word": "draw",
    "set": 1,
    "status": "draft",
    "motifs": [
-    "제 쪽으로 죽 끌다"
+    "제 쪽으로 부드럽게 죽 끌다"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "연필을 종이 위에 죽 끌어 선을 긋다 → 그리다"
+     "tier": 1,
+     "hi": "부드럽게 죽 끌다",
+     "link": "연필을 종이 위에 죽 끌어 선을 긋는다"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "사람·눈길을 제 쪽으로 죽 끌다 → 끌어당기다"
+     "tier": 1
     },
     {
      "fable": 3,
+     "out": true,
+     "type": "역사 지식",
+     "link": "왜 무승부인지는 사전도 확실히 모른다"
+    },
+    {
+     "new": {
+      "ko": "(결론·교훈을) 끌어내다",
+      "pos": "v.",
+      "use": "draw a conclusion",
+      "en": "drawn",
+      "ex": "You have {{BLANK}} your own conclusion already.",
+      "tr": "당신은 벌써 스스로 결론을 끌어냈군요.",
+      "c": "콜린스 『흰옷을 입은 여인』. draw-drew-drawn.",
+      "source": {
+       "author": "Collins, Wilkie, 1824-1889",
+       "book": "The Woman in White",
+       "id": "583",
+       "text": "“You have drawn your own conclusion already,” he said."
+      },
+      "why": "대사 꼬리(he said)만 뗐다. 대안: 콜린스 『노 네임』 'I draw two conclusions from this little document.'(원형)"
+     },
      "motif": 0,
-     "link": "(추정) 승부가 안 나 건 돈을 도로 끌어가다 → 무승부"
+     "tier": 1,
+     "hi": "제 쪽으로",
+     "link": "근거 속에서 결론을 끌어낸다"
+    },
+    {
+     "new": {
+      "ko": "(카드·제비·칼을) 뽑다",
+      "pos": "v.",
+      "use": "draw a card · draw his sword",
+      "en": "drew",
+      "ex": "I {{BLANK}} my sword and waved it constantly.",
+      "tr": "칼을 뽑아 쉴 새 없이 휘둘렀다.",
+      "c": "체스터턴 『목요일이었던 남자』. 카드도 draw a card.",
+      "source": {
+       "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936",
+       "book": "The Man Who Was Thursday: A Nightmare",
+       "id": "1695",
+       "text": "I drew my sword and waved it constantly."
+      },
+      "why": "소령 흉내를 내는 우스운 장면. 표제어 밖 낱말 없음. draw lots 문장들은 lots가 더 어려워 뺐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "더미·칼집에서 제 쪽으로 죽 끌어낸다"
+    },
+    {
+     "new": {
+      "ko": "(커튼을) 치다, 걷다",
+      "pos": "v.",
+      "use": "draw the curtains",
+      "en": "drew",
+      "ex": "Nella {{BLANK}} the great curtains, and let in a flood of sunlight.",
+      "tr": "넬라가 큰 커튼을 걷자 햇살이 쏟아졌다.",
+      "c": "베넷 『그랜드 바빌론 호텔』. 칠 때도 draw.",
+      "source": {
+       "author": "Bennett, Arnold, 1867-1931",
+       "book": "The Grand Babylon Hôtel",
+       "id": "2813",
+       "text": "Nella drew the great curtains, and let in a flood of sunlight."
+      },
+      "why": "햇살 덕에 '걷다'가 문장만으로 읽힌다. 대안(치다): 울프 'William promptly shut the window and drew the curtains.'"
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "부드럽게 죽 끌다",
+     "link": "커튼을 옆으로 죽 끈다"
+    },
+    {
+     "new": {
+      "ko": "다가오다, 가까워지다",
+      "pos": "v.",
+      "use": "draw near · The day drew closer.",
+      "en": "draw",
+      "ex": "Rent day was {{BLANK}}ing near.",
+      "tr": "월세 내는 날이 다가오고 있었다.",
+      "c": "드라이저 『시스터 캐리』. draw near·closer: 때나 사람이 가까워지다.",
+      "source": {
+       "author": "Dreiser, Theodore, 1871-1945",
+       "book": "Sister Carrie: A Novel",
+       "id": "233",
+       "text": "Rent day was drawing near."
+      },
+      "why": "drew near·draws near는 came·comes가 같은 4칸으로 들어가 -ing 꼴 문장을 골랐다(coming은 e 탈락이라 안 선다)."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "부드럽게 죽 끌다",
+     "link": "끌려오듯 스르르 다가온다"
     }
    ],
-   "beyond": [
-    [
-     "draw a conclusion",
-     "근거에서 결론을 끌어내다"
-    ],
-    [
-     "draw water / draw money",
-     "우물·계좌에서 끌어내다 → 긷다, (돈을) 찾다"
-    ],
-    [
-     "draw the curtains",
-     "커튼을 죽 끌다 → 치다, 걷다"
-    ],
-    [
-     "drawer / draw lots",
-     "끌어서 여는 것 → 서랍 / 제비를 끌어내다 → 뽑다"
-    ]
-   ],
-   "outside": [
-    "③ 무승부: 뿌리는 같지만(drawn game) 왜 그렇게 됐는지는 사전도 확실히 말하지 않는다. MOTIF로는 못 짐작하니 '이 뜻은 따로'로 두는 편이 안전하다"
-   ],
-   "etym": "고대 영어 dragan(끌다). drag는 같은 뿌리가 노르드어를 거쳐 온 말",
+   "neighbors": "pull: 힘줘 당기는 동작 일반. drag: 무거운 것을 질질. draw는 힘들이지 않고 매끄럽게 죽. attract는 끌어들이기만(격식). paint는 물감으로 칠해 그리고, draw는 선으로 그린다.",
+   "notL1": "시간을 끌다 → stall·drag out(*draw time). 가방을 끌다 → pull·drag. 물감으로 그리다 → paint.",
+   "etym": "고대 영어 dragan(끌다). drag는 같은 뿌리의 노르드어 쪽 짝. 확신 높음. '무승부'는 drawn game에서 왔다고 보지만 왜 그렇게 불렀는지는 설만 있다(확신 낮음).",
+   "story": "원래는 그냥 '끌다'였다. 펜을 종이 위에 끌면 그림이 되고, 끌어서 여는 것이 서랍(drawer)이다.",
    "confidence": "높음",
-   "note": "③의 풀이는 확신 낮음. '판돈을 도로 가져가다'와 '양쪽이 물러나다(withdraw)' 두 설이 있고 어느 것도 확정이 아니다. 카드에 싣는다면 '(추정)'을 떼지 말거나 풀이 없이 뜻만 둔다."
+   "note": "pull과 갈리도록 '부드럽게'를 넣었다(1차 '제 쪽으로 죽 끌다'는 pull에도 그대로 맞았다). ③ 무승부는 1차의 '(추정) 판돈을 도로 끌어가다'를 버리고 예외(역사 지식)로 뺐다. 보고서 8-2도 draw의 무승부를 교육적 동음이의어 예로 든다. 책 밖 뜻은 '끌어내다' 쪽(결론, 카드·칼)과 '죽 끌다' 쪽(커튼, 다가오다)을 둘씩 골랐다. draw water·money(긷다, 찾다)는 '뽑다' 카드와 같은 뜻이라 합쳤다."
   },
   {
    "word": "get",
    "set": 2,
    "status": "draft",
    "motifs": [
-    "가 닿다, 닿아서 손에 넣다"
+    "가 닿아서 손에 넣다"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "'어두운' 상태에 가 닿다 → 어두워지다"
+     "tier": 1,
+     "hi": "가 닿아서",
+     "link": "'어두운' 상태에 가 닿는다"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "좋은 성적에 닿아 손에 넣다 → 얻다, 받다"
+     "tier": 1
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "네 말의 뜻을 손에 넣다 → 알아듣다"
+     "tier": 1,
+     "hi": "손에 넣다",
+     "link": "말뜻을 손에 넣는다: 감을 잡다"
     },
     {
      "fable": 4,
      "motif": 0,
-     "link": "서울에 가 닿다 → 도착하다"
+     "tier": 1,
+     "hi": "가 닿아서"
     },
     {
      "fable": 5,
      "motif": 0,
-     "link": "가방 있는 데까지 가서 손에 넣어 오다 → 가져오다"
+     "tier": 1,
+     "link": "가서 손에 넣고, 가지고 온다"
     },
     {
      "fable": 6,
      "motif": 0,
-     "link": "그가 '돕는' 데까지 닿게 하다 → ~하게 하다"
+     "tier": 2,
+     "hi": "가 닿아서",
+     "link": "④ 이르다를 거쳐: 돕는 데 이르게 한다"
+    },
+    {
+     "new": {
+      "ko": "(병에) 걸리다",
+      "pos": "v.",
+      "use": "get a cold",
+      "en": "get",
+      "ex": "You'll {{BLANK}} the fever, as sure as you live.",
+      "tr": "너 틀림없이 열병에 걸릴 거야.",
+      "c": "헨리 제임스 『데이지 밀러』. 감기는 get a cold.",
+      "source": {
+       "author": "James, Henry, 1843-1916",
+       "book": "Daisy Miller: A Study",
+       "id": "208",
+       "text": "You’ll get the fever, as sure as you live."
+      },
+      "why": "『작은 아씨들』 'Beth got a cold…'는 had가 같은 3칸으로 들어가 뺐다. 여기는 catch(5)·have(4)라 안 겹친다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "손에 넣다",
+     "link": "원치 않아도 내게 들어온다: 병을 얻다"
+    },
+    {
+     "new": {
+      "ko": "(어떤 자리로) 움직이다, 가다",
+      "pos": "v.",
+      "use": "get up · get on the bus · get back",
+      "en": "get",
+      "ex": "It may be some time before I {{BLANK}} back.",
+      "tr": "돌아오려면 시간이 좀 걸릴 거야.",
+      "c": "도일 『셜록 홈스의 모험』. get up·get on도 같다.",
+      "source": {
+       "author": "Doyle, Arthur Conan, 1859-1930",
+       "book": "The Adventures of Sherlock Holmes",
+       "id": "1661",
+       "text": "It may be some time before I get back."
+      },
+      "why": "get up 문장들은 sit up이 같은 3칸으로 들어가 피했다. go back(2)·come back(4)은 칸이 다르다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "가 닿아서",
+     "link": "선 자세·버스 위에 가 닿는다"
+    },
+    {
+     "new": {
+      "ko": "가지고 있다(have got)",
+      "pos": "v.",
+      "use": "I've got an idea.",
+      "en": "got",
+      "ex": "I haven't {{BLANK}} a brother.",
+      "tr": "나한테 동생은 없어.",
+      "c": "와일드 『진지함의 중요성』. have got = have(가지고 있다). 주로 말할 때 쓴다.",
+      "source": {
+       "author": "Wilde, Oscar, 1854-1900",
+       "book": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+       "id": "844",
+       "text": "I haven’t got a brother."
+      },
+      "why": "없는 동생을 지어냈던 잭의 대사. have got 꼴 그대로라 got을 칸 전체로 뒀다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "손에 넣다",
+     "link": "손에 넣었으니 지금 갖고 있다"
     }
    ],
-   "beyond": [
-    [
-     "get a cold",
-     "감기가 내 손에 들어오다 → 걸리다"
-    ],
-    [
-     "get married / get hurt",
-     "결혼한·다친 상태에 가 닿다 → ~하게 되다"
-    ],
-    [
-     "get up, get on the bus",
-     "선 자세·버스 위에 가 닿다 → 일어나다, 타다"
-    ],
-    [
-     "have got",
-     "손에 넣어서 지금 갖고 있다 → have(가지고 있다)"
-    ]
-   ],
-   "outside": [
-    "have got to(~해야 한다): have to의 구어형이라 '닿다'로 풀면 억지다",
-    "⑥ ~하게 하다는 '닿다'가 아니라 '닿게 하다'로 한 번 건너야 한다"
-   ],
-   "etym": "고대 노르드어 geta(얻다, 가 닿다; 알아맞히다)",
+   "neighbors": "take: 내가 손을 뻗어 골라잡는다. get은 결과로 내 손에 들어온다(편지·감기처럼 내 뜻과 상관없어도). become·arrive·obtain은 get의 한 조각씩만 맡는 격식 있는 말. have는 갖고 있는 상태, get은 그리로 바뀌는 순간.",
+   "notL1": "발이 바닥에 닿다·손이 천장에 닿다 → touch·reach(*My feet got the floor). get to는 '도착'이지 '만져 닿다'가 아니다.",
+   "etym": "고대 노르드어 geta(얻다, 가 닿다; 알아맞히다). 확신 높음. 영어에서는 '손에 넣다'가 먼저고 '장소에 닿다', '상태가 되다'가 뒤에 퍼졌다(순서는 확신 높음, 시기는 중간).",
    "confidence": "중간",
-   "note": "뜻의 순서는 '손에 넣다'가 먼저고 '장소에 닿다'(1300년쯤), '상태가 되다'(1500년대 말)가 뒤에 퍼졌다. 그래서 두 축(손에 넣다/닿다)을 '닿다' 한 그림으로 묶은 것은 외우기용 정리다. '닿다'를 앞에 둔 까닭은 ①④⑥이 '손에 넣다'로는 안 풀려서다."
+   "note": "1차의 '가 닿다, 닿아서 손에 넣다'는 쉼표로 두 축을 늘어놓은 꼴이라(보고서 8-8) 한 장면의 차례 '가 닿아서 → 손에 넣다'로 고쳤다. ② 얻다와 ⑤ 가져오다는 두 성분이 차례로 다 켜지고, ①④는 '가 닿아서'만, ③은 '손에 넣다'만 켜진다(Hanks의 climb와 같은 꼴). ⑥은 초안 말대로 2층(④ get to를 거쳐: 둘 다 to가 온다). 갈래 Ⅰ 손에 넣다 / Ⅱ 가 닿다로 나누는 안도 가능하다. 블라인드에서 ①④가 '손에 넣다' 쪽으로 잘못 읽히면 나누는 편이 낫다. get+형용사(①)를 '가벼운 동사' 예외로 볼 수도 있으나, '상태 = 자리'는 go bad·turn red·come true에도 통하는 한 걸음이라 1층에 뒀다. have got to(~해야 한다)는 have to의 구어형이라 MOTIF로 풀지 않는다(카드 없음)."
   },
   {
    "word": "take",
@@ -376,53 +856,129 @@
     {
      "fable": 1,
      "motif": 0,
-     "link": "코트를 손에 잡은 채 떠나다 → 가지고 가다"
+     "tier": 1,
+     "hi": "손을 뻗어 잡아",
+     "link": "코트를 잡아 든 채로 길을 나선다"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "그 길이 내 시간 한 시간을 잡아 가다 → 걸리다"
+     "tier": 1,
+     "hi": "제 것으로 삼다",
+     "link": "그 길이 내 한 시간을 가져간다"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "여러 탈것 가운데 기차를 골라잡다 → 타다"
+     "tier": 1,
+     "hi": "손을 뻗어 잡아",
+     "link": "여러 탈것 가운데 기차를 골라잡는다"
     },
     {
      "fable": 4,
      "motif": 0,
-     "link": "약을 집어 몸 안에 받아들이다 → 복용하다"
+     "tier": 1,
+     "hi": "제 것으로 삼다",
+     "link": "약을 집어 몸 안에 받아들인다"
     },
     {
      "fable": 5,
+     "out": true,
+     "type": "가벼운 동사",
+     "link": "take는 가볍고 뜻은 뒤 명사가 정한다"
+    },
+    {
+     "new": {
+      "ko": "(손으로) 잡다, 집다",
+      "pos": "v.",
+      "use": "take my hand · take one",
+      "en": "took",
+      "ex": "He {{BLANK}} the glass from my hand.",
+      "tr": "그는 내 손에 있던 잔을 집어 들었다.",
+      "c": "샬럿 브론테 『제인 에어』. take-took-taken. take my hand: 손을 잡다.",
+      "source": {
+       "author": "Brontë, Charlotte, 1816-1855; Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]",
+       "book": "Jane Eyre: An Autobiography",
+       "id": "1260",
+       "text": "He took the glass from my hand."
+      },
+      "why": "took her hand류는 held가 같은 4칸으로 들어가고, 'took … from his pocket'은 drew가 들어가 이 문장을 골랐다."
+     },
      "motif": 0,
-     "link": "쉬는 시간을 잡아 제 것으로 삼다 → (휴식을) 갖다"
+     "tier": 1
+    },
+    {
+     "new": {
+      "ko": "(주는 것을) 받아들이다",
+      "pos": "v.",
+      "use": "take my advice · take the job",
+      "en": "took",
+      "ex": "Mr. Darcy {{BLANK}} her advice, and did finish his letter.",
+      "tr": "다아시 씨는 그 충고를 받아들여 편지를 마저 썼다.",
+      "c": "오스틴 『오만과 편견』.",
+      "source": {
+       "author": "Austen, Jane, 1775-1817",
+       "book": "Pride and Prejudice",
+       "id": "1342",
+       "text": "Mr. Darcy took her advice, and did finish his letter."
+      },
+      "why": "take one's advice가 그대로 보이는 문장. 4칸 과거형 경쟁어 없음."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "제 것으로 삼다",
+     "link": "내민 것을 잡아 제 것으로 받는다"
+    },
+    {
+     "new": {
+      "ko": "(사진을) 찍다",
+      "pos": "v.",
+      "use": "take a photo",
+      "en": "take",
+      "ex": "They're going to {{BLANK}} the picture, I guess.",
+      "tr": "이제 사진 찍으려나 봐.",
+      "c": "피츠제럴드 『아름답고 저주받은 사람들』. take a photo도 같은 말.",
+      "source": {
+       "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940",
+       "book": "The Beautiful and Damned",
+       "id": "9830",
+       "text": "They're going to take the picture, I guess."
+      },
+      "why": "결혼식 단체 사진 장면. 『순수의 시대』 'take a photograph of my child…'는 15낱말이라 읽기량을 넘었다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "잡아 제 것으로 삼다",
+     "link": "눈앞의 장면을 잡아 담아 둔다"
+    },
+    {
+     "new": {
+      "ko": "(수업·과목을) 듣다, 수강하다",
+      "pos": "v.",
+      "use": "take a class · take French",
+      "en": "took",
+      "ex": "I only {{BLANK}} the regular course.",
+      "tr": "난 정규 과목만 들었어.",
+      "c": "캐럴 『이상한 나라의 앨리스』의 가짜 거북. take a class: 수업을 듣다.",
+      "source": {
+       "author": "Carroll, Lewis, 1832-1898",
+       "book": "Alice's Adventures in Wonderland",
+       "id": "11",
+       "text": "I only took the regular course."
+      },
+      "why": "가짜 거북의 학교 이야기. 조이스 'I'm taking botany too.'는 taking이 e 탈락이라 칸 처리가 애매해 뺐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "손을 뻗어 잡아",
+     "link": "여러 수업 가운데 골라잡아 듣는다"
     }
    ],
-   "beyond": [
-    [
-     "take a photo",
-     "눈앞의 장면을 잡아 담다 → 사진을 찍다"
-    ],
-    [
-     "take advice / take it seriously",
-     "남의 말을 잡아 제 것으로 삼다 → 받아들이다"
-    ],
-    [
-     "take a class / a test",
-     "수업·시험을 골라잡아 치르다 → 듣다, 보다"
-    ],
-    [
-     "take place",
-     "일이 제 자리를 잡다 → 일어나다, 열리다"
-    ]
-   ],
-   "outside": [
-    "take off(이륙하다), take after(닮다): off·after의 그림이 더 커서 MOTIF만으로는 못 짐작한다"
-   ],
-   "etym": "후기 고대 영어 tacan ← 고대 노르드어 taka(잡다, 쥐다). 옛 영어 niman을 밀어냈다",
-   "confidence": "높음",
-   "note": "①의 '멀어지며 가져가다'(↔ bring)는 MOTIF가 아니라 카드 해설이 맡는다. MOTIF는 '잡다'까지만 말한다."
+   "neighbors": "get: 결과로 손에 들어옴(받기만 해도 get). take는 내가 손을 뻗는다. bring은 이쪽으로, take는 저쪽으로. catch는 움직이는 것을 탁 잡는다. grab·seize는 거칠게 잡는 순간.",
+   "notL1": "택시를 잡다·물고기를 잡다 → catch(take a taxi는 '타고 가다', *take a fish). 날짜를 잡다 → set a date. 밥을 먹다 → have·eat(약만 take).",
+   "etym": "후기 고대 영어 tacan ← 고대 노르드어 taka(잡다, 쥐다). 옛 영어 niman을 밀어냈다. 확신 높음.",
+   "confidence": "중간",
+   "note": "문장은 1차 그대로. ⑤ take a break는 1차에서 '쉬는 시간을 잡아 제 것으로'로 풀었지만, 뒤 명사가 뜻을 정하는 가벼운 동사 용법이라(보고서 7절, have a break도 된다) 예외로 뺐다. 한국어 '휴식을 취(取)하다'가 같은 그림이긴 하나 take a walk·a shower·a look까지는 못 덮는다. take a test·an exam도 같은 까닭으로 책 밖 카드에서 빼고 take a class(골라잡다)만 넣었다. ①의 '저쪽으로 가져가다'(↔ bring)와 ②의 '걸리다'는 link가 있어야 닿는다고 봤다. ②는 블라인드에서 막히면 예외(굳은 표현 It takes ~) 후보. take a photo는 '장면을 잡다'로 한 걸음이라 봤지만 굳은 짝으로 볼 여지가 있다. FABLE 카드에 원형(손으로 잡다)이 없어 책 밖 ⑥으로 넣었다."
   },
   {
    "word": "make",
@@ -435,237 +991,581 @@
     {
      "fable": 1,
      "motif": 0,
-     "link": "재료에 손을 대서 케이크가 생기게 하다 → 만들다"
+     "tier": 1
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "실수·결정이라는 결과가 생기게 하다 → (행위를) 하다"
+     "tier": 1,
+     "hi": "없던 것이 생기게 하다",
+     "link": "하고 나면 실수·결정이 생겨 남는다"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "나에게 '행복한' 상태가 생기게 하다 → ~하게 만들다"
+     "tier": 1,
+     "hi": "없던 것이 생기게 하다"
+    },
+    {
+     "new": {
+      "ko": "(돈을) 벌다",
+      "pos": "v.",
+      "use": "make money · make a living",
+      "en": "made",
+      "ex": "I guess we must have {{BLANK}} as much as ten dollars.",
+      "tr": "우리 10달러나 벌었을걸.",
+      "c": "몽고메리 『빨강 머리 앤』. make money: 돈을 벌다.",
+      "source": {
+       "author": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+       "book": "Anne of Green Gables",
+       "id": "45",
+       "text": "“I guess we must have made as much as ten dollars."
+      },
+      "why": "발표회로 돈을 모은 뒤 다이애나가 하는 말. make money 원형 문장은 earn(같은 4칸)이 그대로 들어가서, made(earned는 6칸) 꼴 문장을 골랐다. lost·paid는 뜻 줄과 다르다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "없던 것이 생기게 하다",
+     "link": "일해서 없던 돈이 생기게 한다"
+    },
+    {
+     "new": {
+      "ko": "(친구를) 사귀다",
+      "pos": "v.",
+      "use": "make friends",
+      "en": "make",
+      "ex": "Prisoners in the Bastille used to {{BLANK}} friends with rats.",
+      "tr": "바스티유 죄수들은 쥐와 친구가 되곤 했대.",
+      "c": "버넷 『소공녀』. 한 명과 사귀어도 friends는 복수.",
+      "source": {
+       "author": "Burnett, Frances Hodgson, 1849-1924",
+       "book": "A Little Princess",
+       "id": "146",
+       "text": "Prisoners in the Bastille used to make friends with rats."
+      },
+      "why": "다락방 쥐에게 말을 거는 세라의 대사. make friends with 꼴 그대로이고 다른 4칸 동사가 안 들어간다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "없던 것이 생기게 하다",
+     "link": "없던 친구가 생기게 한다"
+    },
+    {
+     "new": {
+      "ko": "말이 되다, 이치에 맞다",
+      "pos": "v.",
+      "use": "make sense",
+      "en": "make",
+      "ex": "Neither suggestion seemed to {{BLANK}} much sense.",
+      "tr": "어느 쪽도 말이 안 되는 듯했다.",
+      "c": "체스터턴 『브라운 신부의 결백』. sense 앞에 a를 안 쓴다.",
+      "source": {
+       "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936",
+       "book": "The innocence of Father Brown",
+       "id": "204",
+       "text": "Neither suggestion seemed to make much sense."
+      },
+      "why": "주어가 생각(suggestion)이라 '말이 되다' 뜻이 그대로다. 울프 'Can you make any sense of it?'는 make sense of(이해하다)라 뺐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "없던 것이 생기게 하다",
+     "link": "뜻(sense)이 생긴다 → 말이 된다"
+    },
+    {
+     "new": {
+      "ko": "(자라서·모여서) ~이 되다",
+      "pos": "v.",
+      "use": "She will make a good teacher.",
+      "en": "make",
+      "ex": "I think you would {{BLANK}} a splendid mother.",
+      "tr": "선생님은 멋진 엄마가 되실 것 같아요.",
+      "c": "몽고메리 『에이번리의 앤』. good·fine과 잘 쓴다.",
+      "source": {
+       "author": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+       "book": "Anne of Avonlea",
+       "id": "47",
+       "text": "“I think you would make a splendid mother."
+      },
+      "why": "use(make a good teacher)와 같은 꼴이고 표제어 밖 낱말이 없다. have(4칸)도 문법은 맞지만 뜻 줄과 다르다. 올컷 'He will make a fine man, if not spoiled by petting.'(11낱말, petting)보다 쉽다. make에 몽고메리가 두 번(다른 작품)이라, 바꾸려면 ③을 웰스 'I have made over seven hundred pounds in the last week.'로."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "없던 것이 생기게 하다",
+     "link": "그 사람에게서 좋은 선생님이 생긴다"
     }
    ],
-   "beyond": [
-    [
-     "make money",
-     "없던 돈이 생기게 하다 → 돈을 벌다"
-    ],
-    [
-     "make sense",
-     "뜻이 생기다 → 말이 되다"
-    ],
-    [
-     "make friends / make a noise",
-     "친구·소리가 생기게 하다 → 사귀다, 내다"
-    ],
-    [
-     "She will make a good teacher.",
-     "좋은 선생님이 생기게 하다 → ~이 되다"
-    ]
-   ],
-   "outside": [
-    "make it(해내다, 제시간에 닿다), make for(~ 쪽으로 가다): '닿다·가다'의 make는 '생기게 하다'로 안 풀린다"
-   ],
-   "etym": "고대 영어 macian(짓다, 만들다) ← 서게르만어 *makōn(맞추다, 빚다)",
+   "neighbors": "do: 일 그 자체(do homework). make는 하고 나면 무엇이 생겨 남는다(make a plan). create는 없던 것을 새로 짓는 격식 있는 말, build는 쌓아서 짓기. 시키기: make는 억지로, let은 허락, get은 구슬려서.",
+   "notL1": "숙제·설거지를 하다 → do(*make homework). 몸을 만들다 → get in shape(*make my body). 사진을 찍다 → take.",
+   "etym": "고대 영어 macian(짓다, 만들다) ← 서게르만어 *makōn(맞추다, 빚다). 확신 높음.",
    "confidence": "높음",
-   "note": "②에서 do와 갈리는 점이 MOTIF에 들어 있다: make는 하고 나면 무엇(실수·결정·약속)이 남는다."
+   "note": "문장은 1차 그대로. ② make a mistake는 가벼운 동사 용법 목록에 드는 꼴이라(보고서 7절) 예외로 뺄지 따져 봤다. take ⑤와 달리 make는 '하고 나면 결과가 생겨 남는다'가 살아 있어 do와 갈리는 까닭이 MOTIF 안에 있다. 그래서 1층+link로 뒀다. 다만 make the bed·make a call까지는 못 덮으니 '가벼운 동사'로 내릴지는 영신이 정할 곳이다. 뻗은 뜻이 거의 다 뒤 성분('생기게 하다')만 켜서 굵은 자리가 카드마다 바뀌지 않는다. 앞 성분 '손을 대서'는 ① 원형에서만 일한다. make it(해내다, 제때 닿다)·make for(~ 쪽으로 가다)는 '생기게 하다'로 안 풀려 넣는다면 예외(굳은 표현)."
   },
   {
    "word": "put",
    "set": 2,
    "status": "draft",
    "motifs": [
-    "옮겨다 그 자리에 두다"
+    "옮겨서 어떤 자리에 있게 하다"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "우유를 냉장고 안으로 옮겨다 두다 → 놓다, 두다"
+     "tier": 1
+    },
+    {
+     "new": {
+      "ko": "(옷을) 입다, 걸치다",
+      "pos": "v.",
+      "use": "put on a coat",
+      "en": "put",
+      "ex": "Better {{BLANK}} on your coat, Alexandra.",
+      "tr": "코트 입는 게 좋겠어, 알렉산드라.",
+      "c": "캐더 『오 개척자여!』. 모자·신발·안경에도. 벗다는 take off.",
+      "source": {
+       "author": "Cather, Willa, 1873-1947",
+       "book": "O Pioneers!",
+       "id": "24",
+       "text": "“Better put on your coat, Alexandra."
+      },
+      "why": "옷(coat)이라 뜻 줄과 맞는다. 캐럴 'The White Rabbit put on his spectacles.'는 had·sat(3칸)이 문법상 들어가서 뺐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "옮겨서",
+     "link": "옷을 몸 위(on)로 옮겨 놓는다"
+    },
+    {
+     "new": {
+      "ko": "미루다",
+      "pos": "v.",
+      "use": "put off the meeting",
+      "en": "put",
+      "ex": "Would you rather {{BLANK}} it off for a few days?",
+      "tr": "며칠 미루는 게 낫겠어요?",
+      "c": "피츠제럴드 『위대한 개츠비』. 격식체는 postpone.",
+      "source": {
+       "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940",
+       "book": "The Great Gatsby",
+       "id": "64317",
+       "text": "“Would you rather put it off for a few days?” I asked."
+      },
+      "why": "개츠비가 데이지와의 만남을 앞두고 머뭇거릴 때 닉이 하는 말. 대사 꼬리만 뗌. for a few days가 있어 cut·set it off가 안 들어간다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "옮겨서",
+     "link": "모임을 멀리(off) 떼어 옮겨 둔다"
+    },
+    {
+     "new": {
+      "ko": "(말로) 표현하다",
+      "pos": "v.",
+      "use": "to put it simply · put into words",
+      "en": "put",
+      "ex": "Will you {{BLANK}} that law into words?",
+      "tr": "그 법칙을 말로 표현해 주실래요?",
+      "c": "트웨인 『인간이란 무엇인가』. put it simply: 쉽게 말해.",
+      "source": {
+       "author": "Twain, Mark, 1835-1910",
+       "book": "What Is Man? and Other Essays",
+       "id": "70",
+       "text": "Will you put that law into words?"
+      },
+      "why": "'How shall I put it?' 꼴은 say(같은 3칸)가 그대로 들어간다. into words가 있으면 put뿐이다. 원문은 대화체 글의 한 줄(화자 표시 Y.M. 뺌)."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "어떤 자리에 있게 하다",
+     "link": "생각을 말이라는 자리에 옮겨 놓는다"
+    },
+    {
+     "new": {
+      "ko": "(어떤 상태에) 놓이게 하다",
+      "pos": "v.",
+      "use": "put A in danger · put him at ease",
+      "en": "put",
+      "ex": "You {{BLANK}} us in danger!",
+      "tr": "네가 우리를 위험에 빠뜨리는 거야!",
+      "c": "버넷 『잃어버린 왕자』. put him at ease: 그를 편하게 해 주다.",
+      "source": {
+       "author": "Burnett, Frances Hodgson, 1849-1924",
+       "book": "The Lost Prince",
+       "id": "384",
+       "text": "You put us in danger!"
+      },
+      "why": "use의 put A in danger 그대로. put ~ at ease·in order 문장은 set(같은 3칸)이 그대로 들어가서 뺐다. got us in danger는 문법상 가능해 보여 표시해 둔다(경쟁어로는 약함)."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "어떤 자리에 있게 하다",
+     "link": "A를 위험이라는 자리에 둔다"
     }
    ],
-   "beyond": [
-    [
-     "put on a coat",
-     "코트를 몸 위로 옮겨다 두다 → 입다"
-    ],
-    [
-     "put off the meeting",
-     "모임을 멀리 떼어 옮겨 두다 → 미루다"
-    ],
-    [
-     "put it simply / put into words",
-     "생각을 말 속에 옮겨 두다 → 표현하다"
-    ],
-    [
-     "put A in danger",
-     "A를 위험 속에 옮겨 두다 → 위험에 빠뜨리다"
-    ]
-   ],
-   "outside": [
-    "put up with(참다)는 안 풀린다",
-    "shot put(포환던지기)에는 옛 뜻 '밀다, 던지다'가 남아 있다"
-   ],
-   "etym": "후기 고대 영어 putian·potian(밀다, 찌르다). 그 앞은 알려지지 않았다",
+   "neighbors": "set: 맞는 제자리·값에 맞춰 놓고 굳힌다. put은 어디든 옮겨 두기만 한다. place는 조심스레 정확히(격식), lay는 눕혀 놓기. leave는 그대로 두고 떠나는 것.",
+   "notL1": "우산을 버스에 두고 내리다·그냥 두다 → leave(*put). 거리를 두다 → keep a distance. put은 옮기는 동작과 가 닿는 자리(in·on ~)가 있어야 한다.",
+   "etym": "후기 고대 영어 putian·potian(밀다, 찌르다). 그 앞은 알려지지 않았다. shot put(포환던지기)에 옛 뜻이 남아 있다. 확신 높음(모른다는 점까지).",
    "confidence": "중간",
-   "note": "FABLE 카드가 한 장뿐이라 카드로는 MOTIF를 못 견줬고 책 밖 뜻으로만 견줬다. set과의 차이(put은 그냥 옮겨 두기, set은 맞는 제자리에 앉혀 고정)는 사전 뜻풀이에 기댄 정리다."
+   "note": "set '제자리에 앉혀 굳히다'와 갈리도록 다시 썼다: put은 '옮김'과 '어떤 자리(어디든)'가 성분이고, '제자리·굳힘'이 없다. put은 가는 자리 없이는 못 쓴다는 점(*Put the book.)을 '어떤 자리에'가 맡는다. FABLE 카드가 한 장뿐이라 책 밖 뜻 넷으로 문장을 견줬다: 둘은 '옮겨서'(put on·off), 둘은 '자리 = 상태·말'(put in danger, put it simply). put on·off는 on·off의 몫이 절반이라 link에 (on)(off)를 적었다. put up with(참다)는 안 풀리니 넣는다면 예외(굳은 표현)."
   },
   {
    "word": "set",
    "set": 2,
    "status": "draft",
    "motifs": [
-    "제자리에 앉히다",
+    "제자리에 앉혀 굳히다",
     "짝이 맞아 함께 쓰는 한 묶음"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "접시·수저를 제자리에 앉히다 → 놓다, 상을 차리다"
+     "tier": 1,
+     "hi": "제자리에 앉혀",
+     "link": "접시·수저를 제자리에 앉힌다"
     },
     {
      "fable": 2,
      "motif": 1,
-     "link": "함께 쓰도록 짝을 맞춘 그릇 한 묶음 → 한 벌, 세트"
+     "tier": 1
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "해가 지평선 아래로 내려앉다 → (해가) 지다"
+     "tier": 1,
+     "hi": "앉혀",
+     "link": "해가 지평선 아래로 내려앉는다"
     },
     {
      "fable": 4,
      "motif": 0,
-     "link": "날짜를 한자리에 앉혀 못 움직이게 하다 → 정하다"
+     "tier": 1,
+     "hi": "굳히다",
+     "link": "날짜를 한자리에 앉혀 못 바꾸게 한다"
+    },
+    {
+     "new": {
+      "ko": "(시계·알람을) 맞추다",
+      "pos": "v.",
+      "use": "set the alarm for six",
+      "en": "set",
+      "ex": "I {{BLANK}} my watch again.",
+      "tr": "나는 시계를 다시 맞췄다.",
+      "c": "헤밍웨이 『태양은 다시 떠오른다』. set the alarm: 알람을 맞추다.",
+      "source": {
+       "author": "Hemingway, Ernest, 1899-1961",
+       "book": "The Sun Also Rises",
+       "id": "67138",
+       "text": "I set my watch again."
+      },
+      "why": "스페인으로 넘어와 시차를 맞추는 장면. 짧아서 해설에 알람 쓰임을 실었다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "제자리에 앉혀",
+     "link": "바늘을 그 시각 자리에 앉힌다"
+    },
+    {
+     "new": {
+      "ko": "(이야기의) 배경을 ~에 두다",
+      "pos": "v.",
+      "use": "The story is set in London.",
+      "en": "set",
+      "ex": "Romeo and Juliet is {{BLANK}} in Verona, Italy.",
+      "tr": "『로미오와 줄리엣』의 배경은 이탈리아 베로나다.",
+      "c": "be set in+곳·때. 배경은 setting.",
+      "source": null,
+      "why": "직접 씀. 고전은 이 뜻을 'the scene is laid in'으로 써서 말뭉치에 be set in이 없었다. 지식 예문."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "제자리에 앉혀",
+     "link": "이야기를 그 때·그 곳에 앉힌다"
+    },
+    {
+     "new": {
+      "ko": "(풀·시멘트·젤리가) 굳다",
+      "pos": "v.",
+      "use": "Wait for the glue to set.",
+      "en": "set",
+      "ex": "Jelly needs a few hours in the fridge to {{BLANK}}.",
+      "tr": "젤리는 냉장고에 몇 시간 둬야 굳어.",
+      "c": "묽던 것이 제 모양으로 굳을 때 쓴다. 풀·시멘트도 set.",
+      "source": null,
+      "why": "직접 씀. 말뭉치에 이 뜻의 쉬운 문장이 없었다. 풀·시멘트 문장은 dry가 같은 3칸으로 들어가 젤리로 썼다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "굳히다",
+     "link": "제자리에 앉아 그대로 굳는다"
+    },
+    {
+     "new": {
+      "ko": "(수학) 집합",
+      "pos": "n.",
+      "use": "a set of numbers",
+      "en": "set",
+      "ex": "Four is in the {{BLANK}} of even numbers.",
+      "tr": "4는 짝수의 집합에 속한다.",
+      "c": "조건이 분명한 모임. 원소는 element, 부분집합은 subset.",
+      "source": null,
+      "why": "직접 씀(수학 용어라 고전에 없음). ② '한 벌'과 갈리게 수학 문장으로 썼다."
+     },
+     "motif": 1,
+     "tier": 1,
+     "hi": "한 묶음",
+     "link": "조건이 맞는 것들을 묶은 한 묶음"
     }
    ],
-   "beyond": [
-    [
-     "set the alarm / the clock",
-     "바늘을 그 시각 자리에 앉히다 → 맞추다"
-    ],
-    [
-     "set a record",
-     "새 기록을 그 자리에 앉히다 → 기록을 세우다"
-    ],
-    [
-     "set free / set on fire",
-     "풀려난·불붙은 상태에 앉히다 → ~하게 하다"
-    ],
-    [
-     "The cement sets / setting",
-     "제자리에 앉아 굳다 → 굳다 / 이야기를 앉힌 자리 → 배경"
-    ]
-   ],
-   "outside": [
-    "set out/off(출발하다): 앉히는 그림과 반대로 움직이는 뜻이라 out·off 쪽으로 외워야 한다",
-    "② 한 벌(TV set, 테니스 한 세트 포함)은 뿌리가 다른 말이라 '앉히다'로 묶지 않았다"
-   ],
-   "etym": "동사: 고대 영어 settan(앉히다, sit의 사역). 명사 '한 벌': 고대 프랑스어 sette ← 라틴어 secta(따르는 무리, sect와 같은 말)",
-   "confidence": "높음",
-   "note": "과제문은 '한 벌'을 같은 뿌리의 멀어진 뜻으로 봤지만 사전(OED·Etymonline)은 다른 뿌리가 동사 set과 섞인 것으로 본다. 그래서 둘로 나눴다. 두 말이 이미 섞였으니 '제자리에 함께 놓인 한 묶음'으로 이어 외우게 할 수는 있다(이 다리는 외우기용이지 어원이 아니다). ③은 자동사라 '앉히다'가 아니라 '내려앉다'로 풀었다."
+   "neighbors": "put: 그냥 옮겨서 어디에 둔다. set은 맞는 제자리·값에 맞춰 놓고 그대로 있게 한다(set a date·the table). fix는 굳히기만, lay는 눕혀 놓기. Ⅱ: group은 그냥 모인 무리, set은 짝이 맞아 하나로 쓰는 묶음.",
+   "notL1": "아이를 의자에 앉히다 → seat·sit a child(*set a child). 햄버거 '세트' → a meal·combo(*hamburger set). 결심을 굳히다 → make up one's mind.",
+   "etym": "동사: 고대 영어 settan(앉히다, sit의 사역형). 확신 높음. '해가 지다'는 1300년쯤부터 보이는 자동사 쓰임(확신 중간). 명사 '한 벌': 뿌리가 확실치 않다. 고대 프랑스어 sette ← 라틴어 secta(따르는 무리) 설이 있고 동사 set과 섞였다고들 본다. 확신 낮음.",
+   "story": "set은 sit(앉다)에 '~게 하다'가 붙은 말이다: 앉히다. (Ⅰ에만 해당. '한 벌'의 뿌리는 확실치 않아 이야기로 가르치지 않는다.)",
+   "confidence": "중간",
+   "note": "갈래 둘. Ⅰ은 put '옮겨서 어떤 자리에 있게 하다'와 갈리도록 '굳히다'를 더했다(set a date·a record·set in stone, 시멘트가 set). Ⅱ 한 벌은 Ⅰ에서 '제자리에 함께 놓인 것들'로 이을 수는 있으나, 그 다리는 외우기용이고 어원도 불확실하다(보고서 8-8). 한 벌·집합·테니스 세트·TV set처럼 명사 뜻 여럿이 따로 모여 있어 예외가 아니라 갈래로 뒀다. 다만 한국어에 '세트'가 외래어로 있어 Ⅱ는 MOTIF의 이득이 작다. FABLE 카드 하나뿐이라 예외(뿌리가 다른 말) 한 장으로 줄이는 안도 영신이 고를 수 있다. ③ 해가 지다는 '앉히다 → 내려앉다'(타동 → 자동) 한 걸음이라 1층+link. set out·off(출발하다)는 앉히는 그림과 반대라 카드로 넣지 않았다(넣는다면 예외)."
   },
   {
    "word": "keep",
    "set": 2,
    "status": "draft",
    "motifs": [
-    "놓지 않고 그대로 이어 가다"
+    "제 곁에 두고 그대로 이어 가다"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "하던 일을 놓지 않고 그대로 이어 가다 → 계속 ~하다"
+     "tier": 1,
+     "hi": "그대로 이어 가다"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "책을 돌려주지 않고 그대로 갖고 있다 → 간직하다"
+     "tier": 1
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "한 약속을 깨지 않고 그대로 이어 가다 → 지키다"
+     "tier": 1,
+     "hi": "그대로 이어 가다",
+     "link": "한 약속을 깨지 않고 이어 간다"
+    },
+    {
+     "new": {
+      "ko": "(~한 상태로) 그대로 두다",
+      "pos": "v.",
+      "use": "keep the door open · keep quiet",
+      "en": "keep",
+      "ex": "Come along with me, boys, you are {{BLANK}}ing everybody waiting.",
+      "tr": "얘들아, 따라와. 너희 때문에 다들 기다리잖아.",
+      "c": "트웨인 『톰 소여의 모험』. keep+A+상태.",
+      "source": {
+       "author": "Twain, Mark, 1835-1910",
+       "book": "The Adventures of Tom Sawyer, Complete",
+       "id": "74",
+       "text": "Come along with me, boys, you are keeping everybody waiting."
+      },
+      "why": "keep quiet류는 stay가, kept open류는 left가 같은 4칸으로 들어가 keep+A+-ing 문장을 골랐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "그대로 이어 가다",
+     "link": "열린 상태를 그대로 이어 간다"
+    },
+    {
+     "new": {
+      "ko": "(비밀을) 지키다",
+      "pos": "v.",
+      "use": "keep a secret",
+      "en": "keep",
+      "ex": "Could you {{BLANK}} a secret, if I told you one?",
+      "tr": "내가 비밀 하나 말해 주면 지킬 수 있어?",
+      "c": "버넷 『비밀의 화원』에서 메리가 디콘에게.",
+      "source": {
+       "author": "Burnett, Frances Hodgson, 1849-1924",
+       "book": "The Secret Garden",
+       "id": "113",
+       "text": "Could you keep a secret, if I told you one?"
+      },
+      "why": "작품의 중심 장면이고 keep a secret이 그대로 보인다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "제 곁에 두고",
+     "link": "비밀을 밖에 내놓지 않고 곁에 둔다"
+    },
+    {
+     "new": {
+      "ko": "(일기·기록을) 꾸준히 쓰다",
+      "pos": "v.",
+      "use": "keep a diary",
+      "en": "keep",
+      "ex": "Do you really {{BLANK}} a diary?",
+      "tr": "너 정말 일기 써?",
+      "c": "와일드 『진지함의 중요성』. 날마다 이어 쓰니까 write보다 keep a diary.",
+      "source": {
+       "author": "Wilde, Oscar, 1854-1900",
+       "book": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+       "id": "844",
+       "text": "Do you really keep a diary?"
+      },
+      "why": "같은 작품 'I keep a diary in order to enter the wonderful secrets of my life.'(14낱말)는 읽기량을 넘었다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "그대로 이어 가다",
+     "link": "일기를 끊지 않고 죽 이어 쓴다"
+    },
+    {
+     "new": {
+      "ko": "(~하지 못하게) 막다",
+      "pos": "v.",
+      "use": "keep A from -ing",
+      "en": "kept",
+      "ex": "She {{BLANK}} me from getting expelled—she did, really.",
+      "tr": "선생님이 퇴학을 막아 줬어. 정말로.",
+      "c": "웹스터 『말괄량이 패티』. keep A from -ing.",
+      "source": {
+       "author": "Webster, Jean, 1876-1916; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]",
+       "book": "Just Patty",
+       "id": "21048",
+       "text": "She kept me from getting expelled--she did, really."
+      },
+      "why": "원형 keep A from -ing는 stop이 같은 4칸으로 들어가 과거형 kept 문장을 골랐다(『작은 아씨들』 flatirons 문장을 뺀 이유)."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "그대로 이어 가다",
+     "link": "A를 그 일에서 떨어진 채로 둔다"
     }
    ],
-   "beyond": [
-    [
-     "keep quiet / keep warm",
-     "조용한·따뜻한 상태를 그대로 이어 가다"
-    ],
-    [
-     "keep a diary",
-     "일기를 놓지 않고 죽 이어 쓰다"
-    ],
-    [
-     "keep A from -ing",
-     "A를 '안 하는' 상태 그대로 두다 → 못 하게 막다"
-    ],
-    [
-     "keep a secret",
-     "비밀을 밖에 내놓지 않고 그대로 갖고 있다"
-    ]
-   ],
-   "outside": [
-    "뚜렷이 벗어나는 뜻은 못 찾았다. 명사 keep(성의 가운데 탑, earn one's keep의 '밥값')은 같은 말이지만 드물다"
-   ],
-   "etym": "후기 고대 영어 cēpan(지켜보다, 붙잡다, 지키다). 그 앞은 알려지지 않았다",
+   "neighbors": "hold: 손에 쥐고 지금 버티는 힘. keep은 곁에 두고 그대로 가는 시간. continue는 하던 일을 잇기만(격식), keep -ing는 자꾸·계속. stay·remain은 주어 자신이 그대로 있는 것. save는 나중에 쓰려고 남겨 두는 것.",
+   "notL1": "'지키다'라고 다 keep이 아니다: 나라·집을 지키다 → defend·guard(*keep the country). keep은 약속·비밀·규칙.",
+   "etym": "후기 고대 영어 cēpan(붙잡다, 지켜보다, 지키다). 그 앞은 알려지지 않았다. 확신 높음(모른다는 점까지 사전이 일치).",
    "confidence": "높음",
-   "note": ""
+   "note": "hold와 갈리도록 '놓지 않고'를 빼고 '제 곁에 두고'를 넣었다. ② 간직하다가 두 성분이 다 켜진 원형이다. ③ 약속을 지키다와 책 밖 ⑤ 비밀을 지키다는 한국어로는 같은 '지키다'인데 켜지는 성분이 다르다(이어 가다 / 곁에 두다). 이 대비가 굵게 표시의 쓸모를 보여 줄 만하다. 명사 keep(성의 탑, earn one's keep)은 드물어 뺐다."
   },
   {
    "word": "hold",
    "set": 2,
    "status": "draft",
    "motifs": [
-    "놓치지 않게 붙들고 있다"
+    "손에 꽉 쥐고 버티다"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "손을 놓치지 않게 붙들고 있다 → 잡다, 쥐다"
+     "tier": 1
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "사람들을 한자리에 붙들어 모임을 치르다 → 열다"
+     "tier": 1,
+     "hi": "손에 꽉 쥐고",
+     "link": "모임을 손에 쥐고 치른다: 모임을 갖다"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "병이 물 2리터를 안에 붙들고 있다 → 담다"
+     "tier": 1,
+     "hi": "버티다",
+     "link": "병이 물 2리터를 품고 버틴다"
+    },
+    {
+     "new": {
+      "ko": "(숨·웃음을) 참다",
+      "pos": "v.",
+      "use": "hold your breath",
+      "en": "held",
+      "ex": "Both {{BLANK}} their breath and listened.",
+      "tr": "둘은 숨을 죽이고 귀를 기울였다.",
+      "c": "트웨인 『톰 소여의 모험』. hold-held-held.",
+      "source": {
+       "author": "Twain, Mark, 1835-1910",
+       "book": "The Adventures of Tom Sawyer, Complete",
+       "id": "74",
+       "text": "Both held their breath and listened."
+      },
+      "why": "동굴에서 길을 잃은 톰과 베키. drew their breath는 뜻(들이쉬다)이 달라 겹치지 않는다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "숨을 내보내지 않고 쥐고 버틴다"
+    },
+    {
+     "new": {
+      "ko": "(끊지 않고) 기다리다",
+      "pos": "v.",
+      "use": "Hold on, please.",
+      "en": "hold",
+      "ex": "One moment—{{BLANK}} the line.",
+      "tr": "잠깐만, 끊지 말고 기다려.",
+      "c": "맨스필드 『가든파티』의 통화 장면. Hold on, please.도 같은 말.",
+      "source": {
+       "author": "Mansfield, Katherine, 1888-1923",
+       "book": "The Garden Party, and Other Stories",
+       "id": "1429",
+       "text": "One moment—hold the line."
+      },
+      "why": "전화 쓰임 그대로인 고전 문장. O. 헨리 'Hold the wire, please.'는 지금 안 쓰는 말이라 뺐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "버티다",
+     "link": "끊지 말고 그대로 쥐고 버텨라"
+    },
+    {
+     "new": {
+      "ko": "(기록·자리를) 갖고 있다, 보유하다",
+      "pos": "v.",
+      "use": "hold the world record · hold office",
+      "en": "hold",
+      "ex": "Dad {{BLANK}}s the championship for making blunders.",
+      "tr": "실수하기로는 우리 아빠가 챔피언이야.",
+      "c": "몽고메리 『블루 캐슬』. hold a record: 기록을 갖다.",
+      "source": {
+       "author": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+       "book": "The Blue Castle: a novel",
+       "id": "67979",
+       "text": "Dad holds the championship for making blunders."
+      },
+      "why": "blunders가 표제어 밖 하나(해석이 풀어 준다). 대안: 루이스 『배빗』 'He holds the local record for conversions.'"
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "손에 꽉 쥐고",
+     "link": "기록을 남에게 안 내주고 쥐고 있다"
+    },
+    {
+     "new": {
+      "ko": "(생각을) 품다, ~라고 여기다",
+      "pos": "v.",
+      "use": "We hold these truths to be self-evident.",
+      "en": "hold",
+      "ex": "We {{BLANK}} these truths to be self-evident.",
+      "tr": "우리는 이 진리가 자명하다고 여긴다.",
+      "c": "미국 독립선언문. 이 문장에는 find·deem도 들어간다.",
+      "source": {
+       "author": "Jefferson, Thomas, 1743-1826",
+       "book": "The Declaration of Independence of the United States of America",
+       "id": "1",
+       "text": "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness."
+      },
+      "why": "use 칸의 그 문장. 377편 밖이라 구텐베르크 1번을 받아 대조했다. 첫 절만 발췌. find·deem이 같은 4칸이라 해설에 적었다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "손에 꽉 쥐고",
+     "link": "생각을 놓지 않고 쥐고 있다"
     }
    ],
-   "beyond": [
-    [
-     "hold your breath",
-     "숨을 내보내지 않고 붙들고 있다 → 숨을 참다"
-    ],
-    [
-     "Hold on.",
-     "끊지 말고 그대로 붙들고 있어 → 잠깐 기다려"
-    ],
-    [
-     "hold a record / a title",
-     "기록·자리를 놓치지 않고 쥐고 있다 → 보유하다"
-    ],
-    [
-     "hold that ~",
-     "어떤 생각을 붙들고 있다 → ~라고 여기다"
-    ]
-   ],
-   "outside": [
-    "배의 hold(짐칸)는 뿌리가 다른 말(hole 계열 holl이 바뀐 것)이다"
-   ],
-   "etym": "고대 영어 healdan(붙들다, 지키다, 가축을 돌보다; 잔치·모임을 치르다)",
-   "confidence": "높음",
-   "note": "② '열다'는 고대 영어 때부터 있던 뜻(행사를 지켜 치르다)이다. '사람들을 붙들어'는 외우기용 그림이다. keep과의 차이: hold는 손으로 붙드는 힘, keep은 그 상태가 죽 이어지는 시간."
+   "neighbors": "keep: 곁에 두고 오래 그대로(시간). hold는 손에 쥐고 지금 버틴다(힘). Hold this for me(잠깐 들어 줘) / Keep it(너 가져). grab·catch는 잡는 순간, hold는 잡은 채로 있는 것.",
+   "notL1": "'잡다'라고 다 hold가 아니다: 물고기·택시를 잡다 → catch, 날짜를 잡다 → set. 더위를 버티다 → stand the heat(*hold the heat).",
+   "etym": "고대 영어 healdan(붙들다, 지키다, 돌보다; 잔치·모임을 지켜 치르다). 확신 높음.",
+   "confidence": "중간",
+   "note": "1차 '놓치지 않게 붙들고 있다'는 keep '놓지 않고 그대로 이어 가다'와 글자까지 닮아(서로 닮은 길잡이 경고) 다시 썼다. hold = 손·힘·버팀, keep = 곁·그대로·시간으로 갈랐다. Csábi는 hold·keep에 모든 뜻을 덮는 하나가 없다고 했으니, 이 문장도 덮개가 아니라 성분 묶음으로 읽어야 한다. ② 열다는 옛 영어 때부터 있던 '지켜 치르다'가 남은 뜻이다. '손에 쥐고 치른다'는 한국어 '모임을 갖다'에 기댄 외우기용 다리라서, 블라인드에서 안 닿으면 예외(역사 지식)로 내릴 첫 후보다. ③ 담다는 '버티다'로 풀었다(The shelf won't hold the weight와 같은 그림). 미국 독립선언문 hold these truths를 명문장 후보로 적어 둔다. 배의 hold(짐칸)는 뿌리가 다른 말이라 다루지 않는다."
   },
   {
    "word": "charge",
@@ -678,58 +1578,111 @@
     {
      "fable": 1,
      "motif": 0,
-     "link": "손님이 짊어지는 값의 짐 → 요금"
+     "tier": 1,
+     "hi": "짊어지게",
+     "link": "손님이 짊어지는 값의 짐"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "값이라는 짐을 그 사람에게 짊어지게 하다 → 청구하다"
+     "tier": 1,
+     "hi": "짊어지게 하다",
+     "link": "값이라는 짐을 그 사람에게 지운다"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "맡아서 짊어진 짐 → 담당, 책임"
+     "tier": 1,
+     "hi": "짊어지게",
+     "link": "맡아서 짊어진 짐: 책임을 지다"
     },
     {
      "fable": 4,
-     "motif": 0,
-     "link": "무기를 재어(실어) 겨누고 달려들다 → 돌격하다"
+     "out": true,
+     "type": "역사 지식",
+     "link": "짐과 이으려면 옛 무기 이야기가 있어야 한다"
     },
     {
      "fable": 5,
      "motif": 0,
-     "link": "빈 배터리에 전기를 실어 채우다 → 충전하다"
+     "tier": 1,
+     "hi": "짐을 실어",
+     "link": "빈 배터리에 전기를 가득 싣는다"
     },
     {
      "fable": 6,
      "motif": 0,
-     "link": "죄라는 짐을 그 사람에게 짊어지게 하다 → 기소하다"
+     "tier": 1,
+     "hi": "짊어지게 하다",
+     "link": "죄의 짐을 그 사람에게 지운다"
+    },
+    {
+     "new": {
+      "ko": "(일·임무를) 맡기다",
+      "pos": "v.",
+      "use": "be charged with a duty",
+      "en": "charge",
+      "ex": "Jem, I {{BLANK}} you with the care of her!",
+      "tr": "젬, 그 애 돌보는 건 너한테 맡길게!",
+      "c": "개스켈 『메리 바턴』. 이 문장에는 burden도 들어간다.",
+      "source": {
+       "author": "Gaskell, Elizabeth Cleghorn, 1810-1865",
+       "book": "Mary Barton",
+       "id": "2153",
+       "text": "Jem, I charge you with the care of her!"
+      },
+      "why": "FABLE ⑥ '혐의를 제기하다'와 같은 꼴(charge A with B)이라 B가 맡길 일임이 또렷한 문장을 골랐다. burden이 같은 6칸으로 들어가 해설에 적었다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "할 일이라는 짐을 실어 지운다"
+    },
+    {
+     "new": {
+      "ko": "혐의, 고발",
+      "pos": "n.",
+      "use": "face criminal charges · drop the charges",
+      "en": "charge",
+      "ex": "Then the {{BLANK}} against him will break down.",
+      "tr": "그럼 그의 혐의는 무너집니다.",
+      "c": "도일 『셜록 홈스의 모험』. 고발 취하: drop the charges.",
+      "source": {
+       "author": "Doyle, Arthur Conan, 1859-1930",
+       "book": "The Adventures of Sherlock Holmes",
+       "id": "1661",
+       "text": "Then the charge against him will break down."
+      },
+      "why": "「푸른 카벙클」. against him과 break down이 '혐의'를 가리킨다. case는 4칸."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "짊어지게",
+     "link": "그 사람에게 지워진 죄의 짐"
+    },
+    {
+     "new": {
+      "ko": "(전기의) 전하, 충전",
+      "pos": "n.",
+      "use": "an electric charge · on a full charge",
+      "en": "charge",
+      "ex": "An electron carries a negative {{BLANK}}.",
+      "tr": "전자는 음(−)전하를 띤다.",
+      "c": "양전하는 positive charge. on a full charge: 가득 충전해서.",
+      "source": null,
+      "why": "직접 씀. 말뭉치에 명사 '전하'가 없었다(동사 'charged with electricity'뿐). 과학 지식 예문."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "짐을 실어",
+     "link": "물체에 실려 있는 전기"
     }
    ],
-   "beyond": [
-    [
-     "charge it to my card / my room",
-     "값을 카드·방 앞으로 실어 두다 → 달아 두다"
-    ],
-    [
-     "be charged with a duty",
-     "임무라는 짐을 짊어지다 → 임무를 맡다"
-    ],
-    [
-     "an emotionally charged speech",
-     "감정이 가득 실린 연설"
-    ],
-    [
-     "an electric charge",
-     "물체에 실린 전기 → 전하"
-    ]
-   ],
-   "outside": [
-    "④ 돌격은 '짐'에서 바로 안 나온다. '총에 화약을 싣다(장전)'를 거친 뜻으로 보지만 사전도 '아마'라고 적는다"
-   ],
-   "etym": "고대 프랑스어 chargier ← 후기 라틴어 carricare(수레 carrus에 짐을 싣다). car, carry, cargo와 한 뿌리",
-   "confidence": "높음",
-   "note": "'지우다'는 학생이 '지우개로 지우다'로 읽을 수 있어 '짊어지게 하다'로 썼다. ④만 확신 중간."
+   "neighbors": "load: 실제 짐·화물·총알을 싣는다. charge는 값·책임·죄·전기처럼 '떠맡는 것'을 싣는다. burden은 무거워 괴로운 짐. accuse A of B는 비난·고발 일반, charge A with B는 정식 기소. fee·fare·price는 값의 종류, charge는 서비스에 물리는 값.",
+   "notL1": "트럭에 짐을 싣다 → load a truck(*charge a truck). 빚을 짊어지다 → be in debt·carry a debt(*charge a debt).",
+   "etym": "고대 프랑스어 chargier ← 후기 라틴어 carricare(수레에 짐을 싣다) ← carrus(수레). car·carry·cargo와 한 뿌리. 확신 높음. '돌격'은 1560년대부터 보이고 무기를 재거나 겨누던 쓰임에서 왔으리라고만 한다(확신 낮음).",
+   "story": "charge는 car·carry·cargo와 한집안이다. 수레(car)에 짐(cargo)을 싣던 말.",
+   "confidence": "중간",
+   "note": "문장은 1차 그대로. ④ 돌격을 예외(역사 지식)로 뺐다: 1차도 '바로 안 나온다'고 적었고 사전도 '아마'라고만 한다. '온몸의 무게를 실어 달려든다'로 이으면 '실어'가 켜진 1층처럼 보이지만 내가 지어낸 다리라 쓰지 않았다(영신이 고르면 link로 쓸 수 있다). ①②③⑥은 한국어 '(값·책임·죄를) 지다·짊어지다'가 같은 그림이라 한 걸음에 닿는다고 봤다. 일본 노트가 요금·기소를 코어 밖 후보로 본 점(보고서 8-8)은 블라인드로 확인해야 한다. ① 요금은 ② 청구하다의 명사라 2층으로 적어도 된다. 과잉 추상 걱정: 문장이 load·burden에도 맞는다. 갈리는 점(charge는 실제 화물을 싣지 않는다)은 문장에 못 담고 neighbors·notL1에 적었다. 책 밖 ⑦ 맡기다가 두 성분이 다 켜진 원형이다. charge it to my card(달아 두다)는 ② 청구를 거친 2층 후보로 남겨 둔다."
   },
   {
    "word": "figure",
@@ -742,58 +1695,109 @@
     {
      "fable": 1,
      "motif": 0,
-     "link": "수를 눈에 보이게 적은 꼴 → 숫자, 수치"
+     "tier": 1,
+     "hi": "눈에 보이게",
+     "link": "수를 눈에 보이게 적은 꼴"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "역사 속에 뚜렷이 보이는 사람의 꼴 → 인물"
+     "tier": 2,
+     "hi": "꼴",
+     "link": "⑤ 사람 모습을 거쳐: 눈에 띄는 한 사람"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "숫자로 셈해서 답의 꼴을 드러내다 → 알아내다"
+     "tier": 2,
+     "hi": "눈에 보이게",
+     "link": "① 숫자를 거쳐: 셈해서 답을 알아낸다"
     },
     {
      "fable": 4,
      "motif": 0,
-     "link": "속으로 셈해 보니 그렇다 → 생각하다, 판단하다"
+     "tier": 2,
+     "hi": "눈에 보이게",
+     "link": "① 숫자를 거쳐: 속으로 셈해 보니 그렇다"
     },
     {
      "fable": 5,
      "motif": 0,
-     "link": "몸이 이룬 꼴 → 몸매, 사람의 모습"
+     "tier": 1,
+     "hi": "꼴"
     },
     {
      "fable": 6,
      "motif": 0,
-     "link": "책에 그려 넣어 보여 주는 꼴 → 그림, 도표"
+     "tier": 1
+    },
+    {
+     "new": {
+      "ko": "도형",
+      "pos": "n.",
+      "use": "a plane figure · a geometric figure",
+      "en": "figure",
+      "ex": "A triangle is a {{BLANK}} with three sides.",
+      "tr": "삼각형은 변이 세 개인 도형이야.",
+      "c": "수학에서 쓰는 말. 일상에서 '모양'은 shape.",
+      "source": null,
+      "why": "직접 씀. 말뭉치에 기하 도형 뜻의 쉬운 문장이 없다(스위프트 『걸리버』 mathematical figures는 105자라 세 줄을 넘고, 제롬 'No figure in Euclid…'는 apartment가 옛 뜻 '방'). shape는 5칸이라 안 겹친다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "선으로 그려 낸 꼴: 세모·네모"
+    },
+    {
+     "new": {
+      "ko": "(사람·동물 모양의) 상, 인형",
+      "pos": "n.",
+      "use": "an action figure · a wax figure",
+      "en": "figure",
+      "ex": "Are we to play with these civilian {{BLANK}}s?",
+      "tr": "이 민간인 인형들로 놀라는 거예요?",
+      "c": "사키 『평화의 장난감』. a wax figure: 밀랍 인형.",
+      "source": {
+       "author": "Saki, 1870-1916",
+       "book": "The Toys of Peace, and Other Papers",
+       "id": "1477",
+       "text": "“Are we to play with these civilian figures?” asked Eric."
+      },
+      "why": "납으로 만든 사람 인형(lead figure)을 받은 아이의 대사라 '상·인형' 뜻이 또렷하다. bronze·marble figure 문장들은 statue(6칸)가 그대로 들어가서 버렸다. 대사 꼬리만 뗌."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "빚어낸 꼴",
+     "link": "사람 모습으로 빚어낸 것: 피규어"
+    },
+    {
+     "new": {
+      "ko": "비유(적 표현)",
+      "pos": "n.",
+      "use": "a figure of speech",
+      "en": "figure",
+      "ex": "To 'climb down' is sometimes used as a {{BLANK}} of speech.",
+      "tr": "'기어 내려가다'는 비유로도 쓰지.",
+      "c": "바움 『도로시와 오즈의 마법사』. of speech와 쓴다.",
+      "source": {
+       "author": "Baum, L. Frank (Lyman Frank), 1856-1919",
+       "book": "Dorothy and the Wizard in Oz",
+       "id": "420",
+       "text": "\"To 'climb down' is sometimes used as a figure of speech,\" remarked the Wizard."
+      },
+      "why": "use(a figure of speech) 그대로이고 말뜻을 설명하는 장면이다. 대사 꼬리를 떼고 쉼표를 마침표로. manner of speech(6칸)는 뜻 줄 '비유'와 안 맞아 경쟁어로 보지 않았다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "빚어낸 꼴",
+     "link": "말을 색다르게 빚어낸 꼴"
     }
    ],
-   "beyond": [
-    [
-     "a geometric figure",
-     "선으로 빚은 꼴 → 도형"
-    ],
-    [
-     "figure skating",
-     "얼음 위에 꼴(도형)을 그리던 경기 → 피겨"
-    ],
-    [
-     "a figure of speech",
-     "말을 색다르게 빚은 꼴 → 비유 표현"
-    ],
-    [
-     "an action figure",
-     "사람의 꼴로 빚은 인형 → 피규어"
-    ]
-   ],
-   "outside": [
-    "뚜렷이 벗어나는 뜻은 없다(모두 한 뿌리). 다만 동사 ③④는 '꼴'에서 바로가 아니라 ① 숫자 → 셈하다를 거친다"
-   ],
-   "etym": "라틴어 figura(모양, 형체) ← fingere(빚다). fiction(지어낸 것)과 한 뿌리",
-   "confidence": "높음",
-   "note": "카드 ② 해설에 이미 \"'뚜렷한 형체'가 원래 그림\"이 있어 MOTIF와 겹친다. MOTIF가 뜨면 그 해설 문장은 빼도 된다."
+   "neighbors": "shape: 겉모양 일반(둥근, 네모난). form: 형식·형태. figure는 눈앞에 드러난 한 덩어리의 꼴(사람 형체·숫자·도형). number는 수 그 자체, figure는 적힌 숫자와 통계·금액의 수치.",
+   "notL1": "전화번호·숫자 7 → number(*phone figure). 구름 모양 → the shape of a cloud(*figure of a cloud).",
+   "etym": "라틴어 figura(모양, 형체) ← fingere(빚다). fiction·feign과 한 뿌리. 확신 높음. 숫자 뜻은 숫자의 '글자 꼴'에서, figure out은 미국 영어의 '셈하다'에서 왔다(기억에 기댄 것이라 확신 중간).",
+   "story": "figure는 fiction과 한집안이다. 둘 다 '빚다'에서 왔다: 빚은 꼴이 figure, 빚어 지은 이야기가 fiction.",
+   "confidence": "중간",
+   "note": "문장은 1차 그대로, 층을 다시 매겼다. 1차는 여섯 뜻을 모두 한 걸음으로 풀었지만 ②③④는 2층이다: ② 인물은 ⑤ 사람의 모습을 거치고, ③④는 ① 숫자 → 셈하다를 거친다(지시서의 본보기와 같다). ③④는 MOTIF에서 세면 두 걸음이라 link 없이는 닿지 않는다. ③을 '흐릿하던 꼴을 또렷이 잡아낸다'로 바로 잇는 길도 있으나 역사(셈하다)와 달라 쓰지 않았다. ① 숫자가 1층인지(보고서 8-8)는 블라인드로 볼 곳이다. 나는 '수를 적은 꼴'이 역사 지식 없이 한 걸음이라고 봤다. 안 닿으면 갈래 Ⅱ(숫자·셈: ①③④)로 나누는 편이 낫다. FABLE ② 해설의 \"'뚜렷한 형체'가 원래 그림\"은 link와 겹치니 MOTIF 책에서는 빼도 된다. 책 밖 '계산하다'(figure the cost, 미국식)는 ①과 ③ 사이의 빠진 고리지만 요즘 드물어 넣지 않았다."
   },
   {
    "word": "account",
@@ -806,58 +1810,94 @@
     {
      "fable": 1,
      "motif": 0,
-     "link": "들어오고 나간 돈을 세어 적는 장부 → 계좌, 계정"
+     "tier": 1,
+     "hi": "하나하나 세어서",
+     "link": "들고 난 돈을 세어 적는 장부"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "있었던 일을 하나하나 세어 말한 것 → 설명, 기술"
+     "tier": 1,
+     "hi": "밝히다",
+     "link": "있었던 일을 하나하나 밝힌 말"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "차이가 어디서 났는지 세어서 밝히다 → 설명하다"
+     "tier": 1,
+     "hi": "밝히다",
+     "link": "왜 그런지 따져서 밝힌다"
     },
     {
      "fable": 4,
      "motif": 0,
-     "link": "세어 보니 절반이 아이들 몫이다 → 차지하다"
+     "tier": 1,
+     "hi": "하나하나 세어서",
+     "link": "세어 보면 절반이 아이들 몫이다"
     },
     {
      "fable": 5,
      "motif": 0,
-     "link": "셈할 때 나이도 넣어서 세다 → 고려"
+     "tier": 1,
+     "hi": "하나하나 세어서",
+     "link": "셈할 때 나이도 넣어서 센다"
     },
     {
      "fable": 6,
      "motif": 0,
-     "link": "폭설을 셈에 넣은 결과로 → ~ 때문에"
+     "tier": 2,
+     "hi": "하나하나 세어서",
+     "link": "⑤ 고려를 거쳐: 폭설을 셈에 넣은 탓에"
+    },
+    {
+     "new": {
+      "ko": "(돈이 들고 난) 장부, 회계",
+      "pos": "n.",
+      "use": "keep the accounts",
+      "en": "account",
+      "ex": "You keep your own little {{BLANK}}s, I suppose?",
+      "tr": "네 용돈 기입장은 직접 쓰고 있겠지?",
+      "c": "올컷 『여덟 사촌』. keep accounts: 장부를 적다.",
+      "source": {
+       "author": "Alcott, Louisa May, 1832-1888",
+       "book": "Eight Cousins",
+       "id": "2726",
+       "text": "You keep your own little accounts, I suppose?"
+      },
+      "why": "용돈을 건네며 묻는 말이라 '돈이 들고 난 기록'이 장면으로 보이고 use의 keep accounts가 들어 있다. 네스빗 'the cook's accounts'(14낱말)는 읽기량이 넘쳐 뺐다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "돈을 하나하나 세어 밝혀 둔 기록"
+    },
+    {
+     "new": {
+      "ko": "(빠짐없이) 밝히다, 행방을 확인하다",
+      "pos": "v.",
+      "use": "account for every penny · All are accounted for.",
+      "en": "account",
+      "ex": "She could not {{BLANK}} for the twenty pounds.",
+      "tr": "그녀는 그 20파운드의 출처를 밝히지 못했다.",
+      "c": "트롤럽 『바셋의 마지막 연대기』. 사람의 행방에도 쓴다.",
+      "source": {
+       "author": "Trollope, Anthony, 1815-1882",
+       "book": "The Last Chronicle of Barset",
+       "id": "3045",
+       "text": "She at last acknowledged to Mr. Walker that she could not account for the twenty pounds."
+      },
+      "why": "발췌(that절 안의 연속 구절, 첫 글자만 대문자). 돈의 출처·행방을 밝히는 쓰임. 도일 'each bullet can be accounted for'가 뜻은 더 꼭 맞지만 16낱말. FABLE ③(이유를 설명하다)과 가까운 자리라 머레이 확인 바람."
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "하나도 빠짐없이 세어서 밝힌다"
     }
    ],
-   "beyond": [
-    [
-     "accountant",
-     "돈을 세어서 밝히는 사람 → 회계사"
-    ],
-    [
-     "hold A accountable",
-     "A가 한 일을 세어 밝히게 하다 → 책임을 묻다"
-    ],
-    [
-     "by all accounts",
-     "모두가 세어 말한 바로는 → 누구 말을 들어도"
-    ],
-    [
-     "of no account",
-     "셈에 넣을 것도 없는 → 하찮은"
-    ]
-   ],
-   "outside": [
-    "뚜렷이 벗어나는 뜻은 못 찾았다"
-   ],
-   "etym": "고대 프랑스어 aconter(세다, 셈하다) ← 라틴어 computare(셈하다). count와 한 뿌리",
-   "confidence": "높음",
-   "note": "①의 '인터넷 계정'은 은행 계좌를 본뜬 새 쓰임이다. 명사 뜻은 '세어서 밝힌 것'으로 읽으면 된다."
+   "neighbors": "count: 세기만. explain: 알아듣게 풀어 준다. account for는 '왜 그런지 빠짐없이 대서 맞아떨어지게 한다'. description·report는 묘사·보고 일반. on account of는 because of의 격식 있는 말.",
+   "notL1": "문법을 설명하다 → explain the grammar(*account for the grammar). 이름을 밝히다 → give one's name. account for는 원인·몫을 댈 때만.",
+   "etym": "고대 프랑스어 aconter(a- + conter 세다, 이야기하다) ← 라틴어 computare(셈하다). count와 한 뿌리. 확신 높음.",
+   "story": "account 속에 count(세다)가 보인다. 옛말에서는 '세다'와 '이야기하다'가 한 낱말이었다(tell과 은행 창구의 teller도 같은 짝).",
+   "confidence": "중간",
+   "note": "문장은 1차 그대로. ⑥ on account of를 2층(⑤ 고려를 거쳐)으로 올렸다. 굳은 표현으로 빼는 안도 가능하다. ① 계좌는 일본 노트가 코어 밖 후보로 본 뜻이다(보고서 8-8). '돈을 세어 적는 장부'라는 다리는 역사 지식 없이 닿는다고 봤지만, 인터넷 계정까지는 한 걸음 더라서 블라인드로 볼 곳이다. ④ 차지하다는 ③ 설명하다를 거쳤다고 볼 수도 있다(절반을 아이들이 '설명해 준다'). 나는 '세어 보면'으로 바로 이었다. FABLE 카드에 원형이 없어 책 밖 ⑦⑧을 원형으로 넣었다. ⑧은 ③과 가깝다(같은 account for). 겹친다고 보면 ⑧을 빼고 by all accounts(누구 말을 들어도)를 넣는다. accountant·accountable은 다른 표제어라 넣지 않았다."
   },
   {
    "word": "term",
@@ -870,228 +1910,469 @@
     {
      "fable": 1,
      "motif": 0,
-     "link": "뜻의 테두리를 그어 정한 말 → 용어"
+     "tier": 1,
+     "hi": "테두리를 정한 것",
+     "link": "뜻의 테두리를 딱 정해 둔 말"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "처음과 끝을 그어 정한 시간 → 기간, 임기"
+     "tier": 1
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "한 해 수업을 끝을 그어 나눈 시간 → 학기"
+     "tier": 1,
+     "hi": "끝을 그어",
+     "link": "한 해 수업을 끝을 그어 나눈 토막"
     },
     {
      "fable": 4,
      "motif": 0,
-     "link": "약속이 어디까지인지 테두리를 정한 것 → 조건"
+     "tier": 1,
+     "hi": "테두리를 정한 것",
+     "link": "약속이 어디까지인지 그어 둔 선"
     },
     {
      "fable": 5,
      "motif": 0,
-     "link": "서로 대하는 조건(④)에서 → 사이, 관계"
+     "tier": 2,
+     "hi": "테두리를 정한 것",
+     "link": "④ 조건을 거쳐: 서로 대하는 조건 → 사이"
     },
     {
      "fable": 6,
      "motif": 0,
-     "link": "비용이라는 말(①)로 따지면 → ~ 면에서"
+     "tier": 2,
+     "hi": "테두리를 정한 것",
+     "link": "① 용어를 거쳐: 비용이라는 말로 따지면"
     },
     {
      "fable": 7,
      "motif": 0,
-     "link": "테두리를 그어 이름(①)을 붙이다 → ~라고 부르다"
+     "tier": 2,
+     "hi": "테두리를 정한 것",
+     "link": "① 용어를 거쳐: 그 이름을 붙인다"
+    },
+    {
+     "new": {
+      "ko": "(수학) 항",
+      "pos": "n.",
+      "use": "the first term · like terms",
+      "en": "term",
+      "ex": "3x and 5x are like {{BLANK}}s, so we can add them.",
+      "tr": "3x와 5x는 동류항이라 더할 수 있어.",
+      "c": "3x+2에는 term이 둘: 3x와 2.",
+      "source": null,
+      "why": "직접 씀. 말뭉치(문학)에 수학 '항' 쓰임이 없다. like 뒤라 part(4칸)가 못 들어간다('has two ___s'로 쓰면 parts가 들어감)."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "끝을 그어",
+     "link": "식을 +, −에서 끊어 나눈 한 토막"
+    },
+    {
+     "new": {
+      "ko": "(복수로) 말, 말투",
+      "pos": "n.",
+      "use": "in simple terms · in strong terms",
+      "en": "term",
+      "ex": "Lady Lufton always wrote about him in the highest {{BLANK}}s.",
+      "tr": "러프턴 부인은 늘 편지에 그를 극찬했다.",
+      "c": "트롤럽 『프램리 목사관』. in simple terms도 이 뜻.",
+      "source": {
+       "author": "Trollope, Anthony, 1815-1882",
+       "book": "Framley Parsonage",
+       "id": "2860",
+       "text": "Mark again and again stayed a fortnight at Framley Court, and Lady Lufton always wrote about him in the highest terms."
+      },
+      "why": "발췌(and 뒤 절). in plainer·rudest·gentle terms 문장은 words(같은 4칸)가 그대로 들어간다. highest 뒤에는 words가 어색해서 이 문장을 골랐다. 읽기량 11.1초(10초 넘음): 해설의 in simple terms를 빼면 8.7초."
+     },
+     "motif": 0,
+     "tier": 2,
+     "hi": "테두리를 정한 것",
+     "link": "① 용어를 거쳐: 골라 쓴 말 → 말투"
+    },
+    {
+     "new": {
+      "ko": "(복수로) 타협, 받아들임",
+      "pos": "n.",
+      "use": "come to terms with",
+      "en": "term",
+      "ex": "They came to {{BLANK}}s with her.",
+      "tr": "그들은 집주인과 조건을 맞췄다.",
+      "c": "하디 『이름 없는 주드』. with+슬픔·현실이면 '받아들이다'.",
+      "source": {
+       "author": "Hardy, Thomas, 1840-1928",
+       "book": "Jude the Obscure",
+       "id": "153",
+       "text": "They came to terms with her, though her price was rather high for their pockets."
+      },
+      "why": "발췌(though절을 뗌). use의 come to terms with 꼴 그대로. 고전에는 '타협' 쪽만 있고 요즘 뜻 '받아들이다'는 해설로 보탰다. come to blows·grips with(같은 4칸 숙어)는 뜻 줄과 달라 경쟁어로 보지 않았다."
+     },
+     "motif": 0,
+     "tier": 2,
+     "hi": "테두리를 정한 것",
+     "link": "④ 조건을 거쳐: 조건에 닿다 → 받아들이다"
     }
    ],
-   "beyond": [
-    [
-     "terminal",
-     "길이 끝나는 곳 → 종점, 터미널"
-    ],
-    [
-     "long-term / short-term",
-     "끝을 멀리·가까이 그은 → 장기의, 단기의"
-    ],
-    [
-     "come to terms with",
-     "받아들일 조건에 이르다 → 타협하다, 받아들이다"
-    ],
-    [
-     "determine",
-     "끝을 딱 그어 정하다 → 결정하다"
-    ]
-   ],
-   "outside": [
-    "⑤ 사이·관계는 ④ 조건을 거친 뜻이라 MOTIF만 보고는 못 짐작한다"
-   ],
-   "etym": "라틴어 terminus(끝, 경계). '용어'는 중세 라틴어에서 '뜻을 한정하는 말'로 쓰이며 생겼다",
-   "confidence": "높음",
-   "note": "⑥⑦은 MOTIF에서 바로가 아니라 ① 용어를 거쳐 나온다."
+   "neighbors": "word: 낱말 일반, term은 뜻을 딱 정해 둔 전문 말. period: 기간 일반, term은 제도가 그어 둔 임기·학기. condition: 상태·조건 일반, terms는 계약에 적힌 조건들. limit은 끝 그 자체, term은 끝이 그어진 안쪽 덩어리.",
+   "notL1": "시험 기간 → exam period, 근무 조건 → working conditions(*exam term, *working terms). term은 제도·계약이 그어 둔 것.",
+   "etym": "라틴어 terminus(끝, 경계, 경계 돌). '용어'는 중세 논리학에서 '뜻을 한정한 말'로 쓰이며 생겼다. 확신 높음.",
+   "story": "버스 터미널(terminal)은 길이 끝나는 곳이다. term·terminal·terminate는 모두 '끝'이라는 라틴어에서 왔다.",
+   "confidence": "중간",
+   "note": "문장은 1차 그대로. 1차 note에만 적었던 것(⑤는 ④를, ⑥⑦은 ①을 거친다)을 2층 link로 올렸다. ① 용어는 '뜻의 테두리를 정한 말'로 1층에 뒀다(정의(定義)·define도 같은 그림). 다만 블라인드에서 ①이 막히면 ①⑥⑦과 책 밖 ⑨가 한꺼번에 흔들리니 먼저 볼 곳이다. 그때는 갈래 Ⅱ(말: ①⑥⑦)가 답이다. ③ 학기는 ②와 대상만 다른 같은 뜻이다. long-term·short-term은 ②에 딸린 말이라 카드로 세우지 않았다. 책 밖 ⑧ 항은 한국어 대응어가 무관해 MOTIF의 이득이 크다."
   },
   {
    "word": "subject",
    "set": 3,
    "status": "draft",
    "motifs": [
-    "무엇의 아래에 놓인 것"
+    "다루는 손 아래에 놓인 것"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "공부의 밑감으로 놓인 것 → 과목"
+     "tier": 1,
+     "hi": "다루는 손",
+     "link": "수업이 다루는 것: 배울 거리"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "말과 글의 밑에 깔린 것 → 주제, 화제"
+     "tier": 1,
+     "hi": "다루는 손",
+     "link": "이야기가 다루는 것: 말할 거리"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "서술하는 말이 얹히는 밑바탕 → 주어"
+     "tier": 2,
+     "hi": "다루는 손",
+     "link": "② 주제를 거쳐: 문장이 말하려는 그것"
     },
     {
      "fable": 4,
      "motif": 0,
-     "link": "실험 아래에 놓인 사람 → 피험자"
+     "tier": 1,
+     "link": "실험이 다루는 손 아래 놓인 사람"
     },
     {
      "fable": 5,
      "motif": 0,
-     "link": "변화의 아래에 놓여 그것을 맞을 수 있는"
+     "tier": 1,
+     "hi": "아래에 놓인",
+     "link": "변화의 힘 아래 놓여 바뀔 수 있다"
     },
     {
      "fable": 6,
      "motif": 0,
-     "link": "승인 아래에 놓여 승인이 나야 하는"
+     "tier": 1,
+     "hi": "아래에 놓인",
+     "link": "승인 아래 놓여, 승인이 나야 한다"
     },
     {
      "fable": 7,
      "motif": 0,
-     "link": "법의 아래에 놓여 그 다스림을 받는"
+     "tier": 1,
+     "hi": "아래에 놓인",
+     "link": "법 아래 놓여 그 다스림을 받는다"
     },
     {
      "fable": 8,
      "motif": 0,
-     "link": "아이를 압박 아래에 놓다 → 겪게 하다"
+     "tier": 1,
+     "hi": "아래에 놓인",
+     "link": "아이를 그 압박 아래에 놓는다"
+    },
+    {
+     "new": {
+      "ko": "(왕이 다스리는 나라의) 백성, 국민",
+      "pos": "n.",
+      "use": "a British subject · the king's subjects",
+      "en": "subject",
+      "ex": "Shall we still be respectful {{BLANK}}s of the King?",
+      "tr": "우린 그래도 왕의 충직한 백성이죠?",
+      "c": "배리 『피터 팬』. a British subject: 영국 국민.",
+      "source": {
+       "author": "Barrie, J. M. (James Matthew), 1860-1937",
+       "book": "Peter Pan",
+       "id": "16",
+       "text": "“Shall we still be respectful subjects of the King?” John inquired."
+      },
+      "why": "해적이 되라는 후크에게 존이 묻는 유명한 장면. 대사 꼬리만 뗌. servant(7칸)도 문법은 맞지만 뜻 줄 '백성'과 다르다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "아래에 놓인",
+     "link": "왕의 다스림 아래 놓인 사람"
+    },
+    {
+     "new": {
+      "ko": "(비판·논의·연구의) 대상",
+      "pos": "n.",
+      "use": "the subject of much debate",
+      "en": "subject",
+      "ex": "Her new clothes were the {{BLANK}} of caustic comment.",
+      "tr": "그녀의 새 옷은 신랄한 험담의 대상이었다.",
+      "c": "캐더 『나의 안토니아』.",
+      "source": {
+       "author": "Cather, Willa, 1873-1947",
+       "book": "My Ántonia",
+       "id": "242",
+       "text": "Her new clothes were the subject of caustic comment."
+      },
+      "why": "비판의 '대상' 뜻이 또렷하다(② 주제와 갈림). 표제어 밖 caustic 하나는 해석이 풀어 준다. target·object는 6칸."
+     },
+     "motif": 0,
+     "tier": 1,
+     "link": "여럿이 다루는 손 아래 놓인 것"
+    },
+    {
+     "new": {
+      "ko": "(그림·사진이 담은) 대상",
+      "pos": "n.",
+      "use": "the subject of the painting",
+      "en": "subject",
+      "ex": "It was a {{BLANK}} for a Rembrandt.",
+      "tr": "렘브란트가 그릴 만한 장면이었다.",
+      "c": "베넷 『생매장』. 사진에 찍히는 사람·물건도 subject.",
+      "source": {
+       "author": "Bennett, Arnold, 1867-1931",
+       "book": "Buried Alive: A Tale of These Days",
+       "id": "10911",
+       "text": "It was a subject for a Rembrandt."
+      },
+      "why": "화가가 다룰 '그릴 거리'라는 뜻이 한 문장에 보인다. 주인공이 화가라 공사장 야경을 그림감으로 보는 장면."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "다루는 손",
+     "link": "화가가 다루는 것: 그린 대상"
     }
    ],
-   "beyond": [
-    [
-     "a British subject",
-     "왕의 아래에 놓인 사람 → 국민, 신민"
-    ],
-    [
-     "the subject of a painting",
-     "그림의 밑감이 된 것 → 그린 대상"
-    ],
-    [
-     "subject line",
-     "메일의 밑에 깔린 화제를 적는 줄 → 제목"
-    ]
-   ],
-   "outside": [
-    "subjective(주관적), 철학의 subject(주체): '밑바탕'이 '생각하는 나'로 뒤집힌 뜻이라 MOTIF와 반대로 느껴진다",
-    "③ 주어는 한국어 '주(主)어'의 그림(주인)과 반대라, 풀이 없이는 헷갈린다"
-   ],
-   "etym": "라틴어 subiectus(아래에 던져진·놓인) ← sub(아래) + iacere(던지다)",
-   "confidence": "높음",
-   "note": "①②③은 그리스어 hypokeimenon(밑에 놓인 것)을 라틴어로 옮긴 말에서 왔다. ⑤⑥⑦은 세 장 모두 'subject to = ~ 아래에 놓인' 한 그림이고, 위에 있는 것이 변화냐·승인이냐·법이냐만 다르다."
+   "neighbors": "topic: 가볍고 구체적인 이야깃거리. theme: 작품을 꿰는 생각. object: 행위를 받는 물건, 문법에서는 목적어(subject와 뒤바꾸기 쉽다). course·class는 강좌 하나, subject는 과목. citizen은 시민, subject는 왕 아래 백성.",
+   "notL1": "책 '제목' → title(subject는 책이 다루는 주제). 할인 '대상' → eligible for a discount(*subject of discount). '주어'의 주(主)는 주인이지만 subject는 주인이 아니라 '다뤄지는 것'.",
+   "etym": "라틴어 subiectus(아래에 던져진) ← sub(아래) + iacere(던지다). 과목·주제·주어는 그리스어 hypokeimenon(밑에 놓인 것)을 옮긴 subiectum에서 왔다. 확신 높음.",
+   "story": "sub(아래) + ject(던지다): 아래에 던져 놓인 것. inject(안에 던지다 → 주사하다), reject(되던지다 → 거절하다)와 같은 ject.",
+   "confidence": "낮음",
+   "note": "가장 크게 바꾼 단어. 1차 '무엇의 아래에 놓인 것'은 ⑤~⑧에서만 살아 있고, ①②③은 그리스 철학을 알아야 이어졌다(보고서 8-8). '다루는 손'을 더해 한 장면으로 다시 썼다: 수업·이야기·실험·그림·법·왕이 '다루는(다스리는) 손'이고 subject는 그 아래 놓인 것. ①②는 '○○이 다루는 것'이라는 한 걸음, ③ 주어는 ② 주제를 거친 2층. 이 읽기는 어원이 아니라 지금 쓰임을 한 줄로 묶은 내 정리라서 확신은 낮다. 블라인드에서 ①②가 닿지 않으면 갈래로 나눈다: Ⅰ '다루려고 앞에 놓은 것'(①②③, 그림의 대상), Ⅱ '위에 있는 힘 아래에 놓인'(④~⑧, 백성). ⑤⑥⑦은 위에 있는 것만 다른 같은 뜻이다(변화·승인·법). ④ 피험자가 두 성분이 다 켜진 원형이다. subjective(주관적)·철학의 주체는 '밑바탕 → 생각하는 나'로 뒤집힌 뜻이라 넣는다면 예외(역사 지식)."
   },
   {
    "word": "through",
    "set": 4,
    "status": "draft",
    "motifs": [
-    "~의 안을 지나 저쪽 끝으로"
+    "~의 속을 지나 저쪽 끝까지"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "공원 안을 지나 저쪽 끝으로 → ~을 통과해서"
+     "tier": 1
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "친구를 지나서 일자리에 닿음 → ~을 통해서"
+     "tier": 1,
+     "hi": "속을 지나",
+     "link": "친구를 거쳐서 일자리에 닿았다"
+    },
+    {
+     "new": {
+      "ko": "~ 내내, 처음부터 끝까지",
+      "pos": "prep.",
+      "use": "all through the night",
+      "en": "through",
+      "ex": "There was music from my neighbour's house {{BLANK}} the summer nights.",
+      "tr": "여름밤 내내 이웃집에서 음악이 흘러나왔다.",
+      "c": "피츠제럴드 『위대한 개츠비』 3장 첫 문장.",
+      "source": {
+       "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940",
+       "book": "The Great Gatsby",
+       "id": "64317",
+       "text": "There was music from my neighbour’s house through the summer nights."
+      },
+      "why": "명문장. 구텐베르크 판 철자가 neighbour(영국식)라 그대로 뒀다. during(6)은 칸이 다르다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "저쪽 끝까지",
+     "link": "밤의 속을 처음부터 끝까지 지난다"
+    },
+    {
+     "new": {
+      "ko": "(어려움을) 겪어, 헤치고",
+      "pos": "prep.",
+      "use": "go through hard times",
+      "en": "through",
+      "ex": "Love is like the measles; we all have to go {{BLANK}} it.",
+      "tr": "사랑은 홍역 같아서 누구나 겪고 지나가야 한다.",
+      "c": "제롬 『게으른 자의 한가한 생각』.",
+      "source": {
+       "author": "Jerome, Jerome K. (Jerome Klapka), 1859-1927",
+       "book": "The Idle Thoughts of an Idle Fellow",
+       "id": "849",
+       "text": "Love is like the measles; we all have to go through it."
+      },
+      "why": "go through = 겪다가 비유로 또렷하다. measles가 표제어 밖 하나. 대안: 버로스 『타잔』 'She had been through so much.'"
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "속을 지나",
+     "link": "힘든 때의 속을 지나간다"
+    },
+    {
+     "new": {
+      "ko": "끝낸, 다 마친",
+      "pos": "adj.",
+      "use": "Are you through? · I'm through with it.",
+      "en": "through",
+      "ex": "But I'm {{BLANK}} with books.",
+      "tr": "하지만 난 책은 이제 끝이야.",
+      "c": "피츠제럴드 『재즈 시대의 이야기』. be through (with A): (A를) 끝내다.",
+      "source": {
+       "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940",
+       "book": "Tales of the Jazz Age",
+       "id": "6695",
+       "text": "But I’m through with books."
+      },
+      "why": "수록 희곡 「Porcelain and Pink」. 뒤에 'I'm all educated.'가 이어지는 장면. 대안: 웹스터 'Just one more question, and I am through.'"
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "저쪽 끝까지",
+     "link": "끝까지 다 지나서 나왔다"
     }
    ],
-   "beyond": [
-    [
-     "all through the night",
-     "밤의 안을 처음부터 끝까지 지나 → 밤새 내내"
-    ],
-    [
-     "go through hard times",
-     "힘든 때의 안을 지나가다 → 겪다"
-    ],
-    [
-     "be through (with it)",
-     "끝까지 다 지나 저쪽에 나왔다 → 끝낸"
-    ],
-    [
-     "Monday through Friday",
-     "월요일에서 금요일 끝까지 지나 → ~까지(미국식)"
-    ]
-   ],
-   "outside": [
-    "뚜렷이 벗어나는 뜻은 못 찾았다"
-   ],
-   "etym": "고대 영어 þurh(~을 지나서). thorough(빈틈없는)도 '끝까지 지나'에서 갈라진 같은 말",
+   "neighbors": "across: 겉(면)을 가로질러(across the street). through는 속을 뚫고(through the forest·tunnel). by는 방법·수단, through는 거쳐 가는 사람·과정. during은 그 사이 어느 때, through는 처음부터 끝까지.",
+   "notL1": "다리를 지나다 → across·over the bridge(*through the bridge). 학교 앞을 지나다 → pass the school. through는 지나갈 '속'이 있어야 한다.",
+   "etym": "고대 영어 þurh(~을 지나서). thorough(빈틈없는)는 같은 말의 힘준 꼴에서 갈라졌다. 확신 높음.",
+   "story": "thorough(빈틈없는)는 through와 원래 한 낱말이다. 처음부터 끝까지 다 지났으니 빈틈이 없다.",
    "confidence": "높음",
-   "note": "5세트 ②와 49세트 카드는 같은 풀이(지나는 것이 사람이냐 과정이냐)다."
+   "note": "'안을 지나 저쪽 끝으로'를 '속을 지나 / 저쪽 끝까지' 두 성분으로 또렷이 갈랐다. '끝까지'가 내내·끝낸(be through)·thorough를 맡는다. 49세트 연결 카드(과정을 통하여)는 지시대로 뺐다(②와 같은 풀이). 책 밖 'be through(끝낸)'는 over ③ 끝난과 견줄 카드다: through는 '끝까지'가 문장 안에 있어 1층. Monday through Friday(미국식 ~까지)도 1층 후보인데 고전 예문이 없을 것이라 뺐다."
   },
   {
    "word": "over",
    "set": 4,
    "status": "draft",
    "motifs": [
-    "~의 위를 둥글게 넘어 저쪽으로"
+    "~을 덮듯 그 위를 넘어 저쪽으로"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
-     "link": "담 위를 둥글게 넘어 저쪽으로 → ~ 위로, 너머로"
+     "tier": 1,
+     "hi": "그 위를 넘어 저쪽으로"
     },
     {
      "fable": 2,
      "motif": 0,
-     "link": "한 시간이라는 선을 넘어 → ~ 넘게"
+     "tier": 1,
+     "hi": "넘어"
     },
     {
      "fable": 3,
      "motif": 0,
-     "link": "끝까지 다 넘어가 저쪽에 있다 → 끝난"
+     "tier": 2,
+     "hi": "넘어 저쪽으로",
+     "link": "① 너머로를 거쳐: 다 넘어가 저쪽에 있다"
+    },
+    {
+     "new": {
+      "ko": "(덮듯이) ~ 위에",
+      "pos": "prep.",
+      "use": "a blanket over the baby",
+      "en": "over",
+      "ex": "He put a newspaper {{BLANK}} his face.",
+      "tr": "그는 신문으로 얼굴을 덮었다.",
+      "c": "헤밍웨이 『태양은 다시 떠오른다』. on은 얹은 것, over는 덮어 가린 것.",
+      "source": {
+       "author": "Hemingway, Ernest, 1899-1961",
+       "book": "The Sun Also Rises",
+       "id": "67138",
+       "text": "He put a newspaper over his face."
+      },
+      "why": "덮어 가리는 over. 조이스 'I drew the blankets over my head…'(13낱말)도 좋지만 읽기량이 넘친다. upon·onto(4칸)는 이 자리에 어색하다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "덮듯 그 위를"
+    },
+    {
+     "new": {
+      "ko": "~ 곳곳에, 온통",
+      "pos": "prep.",
+      "use": "all over the world",
+      "en": "over",
+      "ex": "Besides, trees are the same all {{BLANK}} the world.",
+      "tr": "게다가 나무는 세상 어디서나 같아.",
+      "c": "몽고메리 『황금의 길』. all over the room: 온 방에.",
+      "source": {
+       "author": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+       "book": "The Golden Road",
+       "id": "316",
+       "text": "Besides, trees are the same all over the world."
+      },
+      "why": "use의 all over the world 그대로. all ___ the world에 4칸으로 들어갈 다른 말이 없다."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "덮듯 그 위를",
+     "link": "온 세상 위를 다 덮는다"
+    },
+    {
+     "new": {
+      "ko": "넘어져, 뒤집혀",
+      "pos": "adv.",
+      "use": "fall over · turn over",
+      "en": "over",
+      "ex": "The car turned {{BLANK}}.",
+      "tr": "차가 뒤집혔어.",
+      "c": "피츠제럴드 『낙원의 이편』. fall over 넘어지다, knock over 쳐서 넘어뜨리다.",
+      "source": {
+       "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940",
+       "book": "This Side of Paradise",
+       "id": "805",
+       "text": "The car turned over."
+      },
+      "why": "fall·knock over 문장은 down(4칸)이 같은 뜻으로 들어가서 피했다. turned 뒤에는 back·left도 4칸이지만 뜻 줄 '뒤집혀'와 다르다. 원문은 사고 장면의 대사."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "넘어",
+     "link": "둥글게 넘어간다: 넘어지다"
+    },
+    {
+     "new": {
+      "ko": "(건너서) 이쪽으로, 저쪽으로",
+      "pos": "adv.",
+      "use": "Come over. · over there",
+      "en": "over",
+      "ex": "He crossed {{BLANK}} to England two days before we did.",
+      "tr": "그는 우리보다 이틀 먼저 영국에 건너왔어.",
+      "c": "오르치 『스칼렛 핌퍼넬』. Come over.: 이리 건너와.",
+      "source": {
+       "author": "Orczy, Emmuska Orczy, Baroness, 1865-1947",
+       "book": "The Scarlet Pimpernel",
+       "id": "60",
+       "text": "He crossed over to England two days before we did."
+      },
+      "why": "come over·over there 문장은 back·down·here(4칸)가 다 들어간다. 바다를 건너는 crossed 뒤라 '건너서'가 보이고 경쟁어가 줄어든다(back은 문법상 가능, 뜻 줄과 다름)."
+     },
+     "motif": 0,
+     "tier": 1,
+     "hi": "넘어 저쪽으로",
+     "link": "사이를 건너 넘어온다"
     }
    ],
-   "beyond": [
-    [
-     "all over the world",
-     "온 세상 위를 다 덮어 → 세계 곳곳에"
-    ],
-    [
-     "fall over / turn over",
-     "둥글게 넘어가다 → 넘어지다, 뒤집다"
-    ],
-    [
-     "Come over.",
-     "사이를 넘어 이쪽으로 → 건너와, 놀러 와"
-    ],
-    [
-     "talk over coffee",
-     "커피를 가운데 놓고 그 위에서 → 커피 마시며"
-    ]
-   ],
-   "outside": [
-    "over again, start over(다시): '다 넘어간 것을 한 번 더'로 겨우 이어진다",
-    "over the phone(전화로): '넘어'보다 수단의 뜻이 굳은 표현이다"
-   ],
-   "etym": "고대 영어 ofer(위로, 너머). above·up과 먼 친척",
-   "confidence": "높음",
-   "note": "over에는 '넘어가는 길'과 '위에서 덮기' 두 얼굴이 있다. 49:1·49:2는 덮는 쪽이다. 한 문장에 '넘어'만 담아서 덮는 쪽은 풀이가 받쳐 줘야 한다."
+   "neighbors": "above: 떨어져서 높이만 위(덮지도 넘지도 않는다). on: 붙어서 위. across: 평면을 가로질러. beyond: 저 너머 멀리. over an hour는 more than an hour와 같다.",
+   "notL1": "책상 위의 책 → on the desk, 위에서 말했듯 → as mentioned above(*over). over는 덮거나 넘어야 한다.",
+   "etym": "고대 영어 ofer(위로, 너머, 건너). 독일어 über와 같은 뿌리. 확신 높음.",
+   "confidence": "중간",
+   "note": "1차 '위를 둥글게 넘어 저쪽으로'에는 '넘기'만 있어 above와는 갈렸지만 '덮기'(all over, a blanket over, over the years)가 note로 밀려 있었다. 무지개나 다리처럼 '덮듯 위를 넘는' 한 장면으로 묶어 '덮듯'을 문장에 넣었다. 두 얼굴을 '또는'으로 늘어놓은 것이 아니라 한 그림의 두 성분으로 읽히는지는 영신이 볼 곳이다. ③ 끝난: Tyler & Evans는 원형 장면에서 바로 끌어낼 수 없는, 따로 저장된 뜻으로 본다(보고서 3절). 다만 내 기억으로는 그들의 망에서도 이 뜻은 '넘어간 길의 끝점' 쪽 가지에 달려 있다(이번에 원문 대조는 못 했다). 그래서 예외가 아니라 2층(① 너머로를 거쳐)으로 두고 link를 꼭 달았다. 블라인드에서 안 닿으면 예외(굳은 표현: be over, Game over)로 내린다. 49세트 카드 둘(기간에 걸쳐, ~을 두고)은 지시대로 뺐다. 둘 다 '덮듯' 쪽이라 새 문장에서는 1층이 된다. over again·start over(다시), over the phone(전화로)은 넣는다면 예외."
   }
  ]
 }

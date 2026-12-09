@@ -19,6 +19,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 P = os.path.join(ROOT, 'pipeline')
 OUT = os.path.join(P, 'exam', 'motif')
 NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'
+# 책 밖 뜻 카드의 답이 불규칙 꼴이면 그 꼴의 IPA(FABLE 관례: 미국식, 빗금 없음). 원형 IPA를 쓰면 정답 밑 발음이 틀린다.
+FORM_IPA = {'gone': 'ɡɔn', 'went': 'wɛnt', 'ran': 'ræn', 'broke': 'broʊk', 'broken': 'ˈbroʊkən', 'drawn': 'drɔn', 'drew': 'dru',
+            'got': 'ɡɑt', 'gotten': 'ˈɡɑtən', 'took': 'tʊk', 'taken': 'ˈteɪkən', 'made': 'meɪd', 'kept': 'kɛpt', 'held': 'hɛld'}
 
 
 def fable_cards():
@@ -80,7 +83,12 @@ def build(include_draft=False):
                 new_si += 1
                 si = new_si
                 ipa = next((v['ipa'] for (k, _), v in F.items() if k == word), '')
-                card = {'en': n.get('en', word), 'ko': f"{NUM[si - 1]} {n['ko']}", 'ex': n['ex'], 'tr': n['tr'], 'ipa': n.get('ipa', ipa), 'pos': n['pos'], 'word': word}
+                en = n.get('en', word)
+                if en.lower() != word.lower() and 'ipa' not in n:
+                    if en.lower() not in FORM_IPA:
+                        problems.append(f'{word}: 답 꼴 {en}의 IPA가 없다(FORM_IPA에 더하거나 카드에 ipa)')
+                    ipa = FORM_IPA.get(en.lower(), ipa)
+                card = {'en': en, 'ko': f"{NUM[si - 1]} {n['ko']}", 'ex': n['ex'], 'tr': n['tr'], 'ipa': n.get('ipa', ipa), 'pos': n['pos'], 'word': word}
                 if n.get('c'):
                     card['c'] = n['c']
             card['si'], card['sn'] = si, sn
@@ -88,8 +96,9 @@ def build(include_draft=False):
                 card['ko'] = f'{NUM[si - 1]} {card["ko"]}'
             if c.get('out'):
                 card['motifOut'] = True
-                if c.get('link'):
-                    card['motifLink'] = c['link']
+                link = ' · '.join(x for x in (c.get('type'), c.get('link')) if x)   # 예외 유형(가벼운 동사 등) · 왜 따로인지
+                if link:
+                    card['motifLink'] = link
             else:
                 m = motifs[c.get('motif', 0)]
                 card['motif'] = ('ⅠⅡⅢⅣ'[c.get('motif', 0)] + ' ' if numbered else '') + m   # 갈래 번호는 Ⅰ Ⅱ(뜻 번호 ①②와 겹치지 않게)
