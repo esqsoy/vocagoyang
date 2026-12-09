@@ -54,7 +54,8 @@ def main():
     opt = lambda k, d: int(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
     folder, words = args[0], args[1:]
     mx, short = opt('--max', 400), opt('--short', 24)
-    meta = json.load(open(os.path.join(folder, '..', 'picked.json'), encoding='utf-8')) if os.path.exists(os.path.join(folder, '..', 'picked.json')) else {}
+    lst = os.path.join(P, 'motif', 'corpus-list.json')
+    meta = json.load(open(lst, encoding='utf-8'))['works'] if os.path.exists(lst) else {}
     HW = headwords()
     forms = {w: [w] + IRREG.get(w, [w + 's', w + 'ed', w + 'ing']) for w in words}
     pat = {w: re.compile(r'\b(' + '|'.join(map(re.escape, f)) + r')\b', re.I) for w, f in forms.items()}

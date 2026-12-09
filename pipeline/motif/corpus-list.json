@@ -1,0 +1,1513 @@
+{
+ "about": "MOTIF 고전 말뭉치 목록(26.12.09). 구텐베르크 영어 문학(LoCC PR·PS·PZ). 미국: 1930년 이전 출간(구텐베르크 공유 저작물), 한국: 첫 저자가 1962년 이전 사망(2013년 70년 연장 전에 보호가 끝남). 인기 100편 중 조건에 맞는 것 + 작가 목록에서 작가당 6편. 원문은 저장소에 넣지 않는다. 받기: pipeline/motif/corpus-fetch.sh.",
+ "works": {
+  "11": {
+   "title": "Alice's Adventures in Wonderland",
+   "author": "Carroll, Lewis, 1832-1898"
+  },
+  "12": {
+   "title": "Through the Looking-Glass",
+   "author": "Carroll, Lewis, 1832-1898"
+  },
+  "15": {
+   "title": "Moby-Dick; or, The Whale",
+   "author": "Melville, Herman, 1819-1891"
+  },
+  "16": {
+   "title": "Peter Pan",
+   "author": "Barrie, J. M. (James Matthew), 1860-1937"
+  },
+  "24": {
+   "title": "O Pioneers!",
+   "author": "Cather, Willa, 1873-1947"
+  },
+  "27": {
+   "title": "Far from the Madding Crowd",
+   "author": "Hardy, Thomas, 1840-1928"
+  },
+  "33": {
+   "title": "The Scarlet Letter",
+   "author": "Hawthorne, Nathaniel, 1804-1864"
+  },
+  "35": {
+   "title": "The Time Machine",
+   "author": "Wells, H. G. (Herbert George), 1866-1946"
+  },
+  "36": {
+   "title": "The war of the worlds",
+   "author": "Wells, H. G. (Herbert George), 1866-1946"
+  },
+  "41": {
+   "title": "The Legend of Sleepy Hollow",
+   "author": "Irving, Washington, 1783-1859"
+  },
+  "42": {
+   "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+   "author": "Stevenson, Robert Louis, 1850-1894"
+  },
+  "43": {
+   "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+   "author": "Stevenson, Robert Louis, 1850-1894"
+  },
+  "44": {
+   "title": "The Song of the Lark",
+   "author": "Cather, Willa, 1873-1947"
+  },
+  "45": {
+   "title": "Anne of Green Gables",
+   "author": "Montgomery, L. M. (Lucy Maud), 1874-1942"
+  },
+  "46": {
+   "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+   "author": "Dickens, Charles, 1812-1870; Leech, John, 1817-1864 [Illustrator]"
+  },
+  "47": {
+   "title": "Anne of Avonlea",
+   "author": "Montgomery, L. M. (Lucy Maud), 1874-1942"
+  },
+  "51": {
+   "title": "Anne of the Island",
+   "author": "Montgomery, L. M. (Lucy Maud), 1874-1942"
+  },
+  "54": {
+   "title": "The Marvelous Land of Oz",
+   "author": "Baum, L. Frank (Lyman Frank), 1856-1919; Neill, John R. (John Rea), 1877-1943 [Illustrator]"
+  },
+  "55": {
+   "title": "The Wonderful Wizard of Oz",
+   "author": "Baum, L. Frank (Lyman Frank), 1856-1919"
+  },
+  "60": {
+   "title": "The Scarlet Pimpernel",
+   "author": "Orczy, Emmuska Orczy, Baroness, 1865-1947"
+  },
+  "62": {
+   "title": "A princess of Mars",
+   "author": "Burroughs, Edgar Rice, 1875-1950"
+  },
+  "64": {
+   "title": "The gods of Mars",
+   "author": "Burroughs, Edgar Rice, 1875-1950"
+  },
+  "68": {
+   "title": "The warlord of Mars",
+   "author": "Burroughs, Edgar Rice, 1875-1950"
+  },
+  "70": {
+   "title": "What Is Man? and Other Essays",
+   "author": "Twain, Mark, 1835-1910"
+  },
+  "72": {
+   "title": "Thuvia, maid of Mars",
+   "author": "Burroughs, Edgar Rice, 1875-1950"
+  },
+  "73": {
+   "title": "The Red Badge of Courage: An Episode of the American Civil War",
+   "author": "Crane, Stephen, 1871-1900"
+  },
+  "74": {
+   "title": "The Adventures of Tom Sawyer, Complete",
+   "author": "Twain, Mark, 1835-1910"
+  },
+  "76": {
+   "title": "Adventures of Huckleberry Finn",
+   "author": "Twain, Mark, 1835-1910; Kemble, E. W. (Edward Windsor), 1861-1933 [Illustrator]"
+  },
+  "77": {
+   "title": "The House of the Seven Gables",
+   "author": "Hawthorne, Nathaniel, 1804-1864"
+  },
+  "78": {
+   "title": "Tarzan of the Apes",
+   "author": "Burroughs, Edgar Rice, 1875-1950"
+  },
+  "81": {
+   "title": "The Return of Tarzan",
+   "author": "Burroughs, Edgar Rice, 1875-1950"
+  },
+  "84": {
+   "title": "Frankenstein; or, The modern Prometheus",
+   "author": "Shelley, Mary Wollstonecraft, 1797-1851"
+  },
+  "86": {
+   "title": "A Connecticut Yankee in King Arthur's Court",
+   "author": "Twain, Mark, 1835-1910"
+  },
+  "91": {
+   "title": "Tom Sawyer Abroad",
+   "author": "Twain, Mark, 1835-1910"
+  },
+  "93": {
+   "title": "Tom Sawyer, Detective",
+   "author": "Twain, Mark, 1835-1910"
+  },
+  "94": {
+   "title": "Alexander's Bridge",
+   "author": "Cather, Willa, 1873-1947"
+  },
+  "98": {
+   "title": "A Tale of Two Cities",
+   "author": "Dickens, Charles, 1812-1870"
+  },
+  "100": {
+   "title": "The Complete Works of William Shakespeare",
+   "author": "Shakespeare, William, 1564-1616"
+  },
+  "105": {
+   "title": "Persuasion",
+   "author": "Austen, Jane, 1775-1817"
+  },
+  "107": {
+   "title": "Far from the Madding Crowd",
+   "author": "Hardy, Thomas, 1840-1928"
+  },
+  "108": {
+   "title": "The Return of Sherlock Holmes",
+   "author": "Doyle, Arthur Conan, 1859-1930"
+  },
+  "110": {
+   "title": "Tess of the d'Urbervilles: A Pure Woman",
+   "author": "Hardy, Thomas, 1840-1928"
+  },
+  "113": {
+   "title": "The Secret Garden",
+   "author": "Burnett, Frances Hodgson, 1849-1924"
+  },
+  "120": {
+   "title": "Treasure Island",
+   "author": "Stevenson, Robert Louis, 1850-1894; Rhead, Louis, 1857-1926 [Illustrator]"
+  },
+  "121": {
+   "title": "Northanger Abbey",
+   "author": "Austen, Jane, 1775-1817"
+  },
+  "122": {
+   "title": "The Return of the Native",
+   "author": "Hardy, Thomas, 1840-1928"
+  },
+  "126": {
+   "title": "The Poison Belt",
+   "author": "Doyle, Arthur Conan, 1859-1930"
+  },
+  "136": {
+   "title": "A Child's Garden of Verses",
+   "author": "Stevenson, Robert Louis, 1850-1894"
+  },
+  "137": {
+   "title": "Sara Crewe; Or, What Happened at Miss Minchin's Boarding School",
+   "author": "Burnett, Frances Hodgson, 1849-1924"
+  },
+  "139": {
+   "title": "The Lost World",
+   "author": "Doyle, Arthur Conan, 1859-1930"
+  },
+  "141": {
+   "title": "Mansfield Park",
+   "author": "Austen, Jane, 1775-1817"
+  },
+  "143": {
+   "title": "The Mayor of Casterbridge",
+   "author": "Hardy, Thomas, 1840-1928"
+  },
+  "144": {
+   "title": "The Voyage Out",
+   "author": "Woolf, Virginia, 1882-1941"
+  },
+  "145": {
+   "title": "Middlemarch",
+   "author": "Eliot, George, 1819-1880"
+  },
+  "146": {
+   "title": "A Little Princess\nBeing the whole story of Sara Crewe now told for the first time",
+   "author": "Burnett, Frances Hodgson, 1849-1924"
+  },
+  "153": {
+   "title": "Jude the Obscure",
+   "author": "Hardy, Thomas, 1840-1928"
+  },
+  "154": {
+   "title": "The Rise of Silas Lapham",
+   "author": "Howells, William Dean, 1837-1920"
+  },
+  "155": {
+   "title": "The Moonstone",
+   "author": "Collins, Wilkie, 1824-1889"
+  },
+  "157": {
+   "title": "Daddy-Long-Legs",
+   "author": "Webster, Jean, 1876-1916"
+  },
+  "158": {
+   "title": "Emma",
+   "author": "Austen, Jane, 1775-1817"
+  },
+  "159": {
+   "title": "The island of Doctor Moreau",
+   "author": "Wells, H. G. (Herbert George), 1866-1946"
+  },
+  "160": {
+   "title": "The Awakening, and Selected Short Stories",
+   "author": "Chopin, Kate, 1850-1904"
+  },
+  "161": {
+   "title": "Sense and Sensibility",
+   "author": "Austen, Jane, 1775-1817"
+  },
+  "163": {
+   "title": "Flower Fables",
+   "author": "Alcott, Louisa May, 1832-1888"
+  },
+  "166": {
+   "title": "Summer",
+   "author": "Wharton, Edith, 1862-1937"
+  },
+  "170": {
+   "title": "The Haunted Hotel: A Mystery of Modern Venice",
+   "author": "Collins, Wilkie, 1824-1889"
+  },
+  "174": {
+   "title": "The Picture of Dorian Gray",
+   "author": "Wilde, Oscar, 1854-1900"
+  },
+  "176": {
+   "title": "Roderick Hudson",
+   "author": "James, Henry, 1843-1916"
+  },
+  "177": {
+   "title": "The American",
+   "author": "James, Henry, 1843-1916"
+  },
+  "178": {
+   "title": "Confidence",
+   "author": "James, Henry, 1843-1916"
+  },
+  "179": {
+   "title": "The Europeans",
+   "author": "James, Henry, 1843-1916"
+  },
+  "204": {
+   "title": "The innocence of Father Brown",
+   "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936"
+  },
+  "205": {
+   "title": "Walden, and On The Duty Of Civil Disobedience",
+   "author": "Thoreau, Henry David, 1817-1862"
+  },
+  "208": {
+   "title": "Daisy Miller: A Study",
+   "author": "James, Henry, 1843-1916"
+  },
+  "209": {
+   "title": "The Turn of the Screw",
+   "author": "James, Henry, 1843-1916"
+  },
+  "215": {
+   "title": "The call of the wild",
+   "author": "London, Jack, 1876-1916"
+  },
+  "217": {
+   "title": "Sons and Lovers",
+   "author": "Lawrence, D. H. (David Herbert), 1885-1930"
+  },
+  "219": {
+   "title": "Heart of Darkness",
+   "author": "Conrad, Joseph, 1857-1924"
+  },
+  "220": {
+   "title": "The Secret Sharer",
+   "author": "Conrad, Joseph, 1857-1924"
+  },
+  "221": {
+   "title": "The Return of Sherlock Holmes",
+   "author": "Doyle, Arthur Conan, 1859-1930"
+  },
+  "223": {
+   "title": "The wisdom of Father Brown",
+   "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936"
+  },
+  "233": {
+   "title": "Sister Carrie: A Novel",
+   "author": "Dreiser, Theodore, 1871-1945"
+  },
+  "236": {
+   "title": "The Jungle Book",
+   "author": "Kipling, Rudyard, 1865-1936"
+  },
+  "238": {
+   "title": "Dear Enemy",
+   "author": "Webster, Jean, 1876-1916"
+  },
+  "242": {
+   "title": "My Ántonia",
+   "author": "Cather, Willa, 1873-1947"
+  },
+  "244": {
+   "title": "A Study in Scarlet",
+   "author": "Doyle, Arthur Conan, 1859-1930"
+  },
+  "267": {
+   "title": "The Touchstone",
+   "author": "Wharton, Edith, 1862-1937"
+  },
+  "269": {
+   "title": "Beasts and Super-Beasts",
+   "author": "Saki, 1870-1916"
+  },
+  "270": {
+   "title": "Dream Days",
+   "author": "Grahame, Kenneth, 1859-1932"
+  },
+  "283": {
+   "title": "The Reef",
+   "author": "Wharton, Edith, 1862-1937"
+  },
+  "284": {
+   "title": "The House of Mirth",
+   "author": "Wharton, Edith, 1862-1937"
+  },
+  "289": {
+   "title": "The Wind in the Willows",
+   "author": "Grahame, Kenneth, 1859-1932"
+  },
+  "291": {
+   "title": "The Golden Age",
+   "author": "Grahame, Kenneth, 1859-1932"
+  },
+  "294": {
+   "title": "The Captain of the Polestar, and Other Tales",
+   "author": "Doyle, Arthur Conan, 1859-1930"
+  },
+  "297": {
+   "title": "The Flirt",
+   "author": "Tarkington, Booth, 1869-1946"
+  },
+  "308": {
+   "title": "Three men in a boat (to say nothing of the dog)",
+   "author": "Jerome, Jerome K. (Jerome Klapka), 1859-1927"
+  },
+  "310": {
+   "title": "Before Adam",
+   "author": "London, Jack, 1876-1916"
+  },
+  "311": {
+   "title": "Bunner Sisters",
+   "author": "Wharton, Edith, 1862-1937"
+  },
+  "316": {
+   "title": "The Golden Road",
+   "author": "Montgomery, L. M. (Lucy Maud), 1874-1942"
+  },
+  "318": {
+   "title": "John Barleycorn",
+   "author": "London, Jack, 1876-1916"
+  },
+  "322": {
+   "title": "St. Ives: Being the Adventures of a French Prisoner in England",
+   "author": "Stevenson, Robert Louis, 1850-1894"
+  },
+  "323": {
+   "title": "Verses 1889-1896",
+   "author": "Kipling, Rudyard, 1865-1936"
+  },
+  "329": {
+   "title": "Island Nights' Entertainments",
+   "author": "Stevenson, Robert Louis, 1850-1894"
+  },
+  "345": {
+   "title": "Dracula",
+   "author": "Stoker, Bram, 1847-1912"
+  },
+  "346": {
+   "title": "The Troll Garden, and Selected Stories",
+   "author": "Cather, Willa, 1873-1947"
+  },
+  "361": {
+   "title": "Miss Billy — Married",
+   "author": "Porter, Eleanor H. (Eleanor Hodgman), 1868-1920"
+  },
+  "362": {
+   "title": "Miss Billy's Decision",
+   "author": "Porter, Eleanor H. (Eleanor Hodgman), 1868-1920"
+  },
+  "374": {
+   "title": "Fantastic Fables",
+   "author": "Bierce, Ambrose, 1842-1914?"
+  },
+  "375": {
+   "title": "An Occurrence at Owl Creek Bridge",
+   "author": "Bierce, Ambrose, 1842-1914?"
+  },
+  "384": {
+   "title": "The Lost Prince",
+   "author": "Burnett, Frances Hodgson, 1849-1924"
+  },
+  "385": {
+   "title": "The Redheaded Outfield, and Other Baseball Stories",
+   "author": "Grey, Zane, 1872-1939"
+  },
+  "394": {
+   "title": "Cranford",
+   "author": "Gaskell, Elizabeth Cleghorn, 1810-1865; Brock, C. E. (Charles Edmund), 1870-1938 [Illustrator]"
+  },
+  "402": {
+   "title": "Penrod",
+   "author": "Tarkington, Booth, 1869-1946"
+  },
+  "416": {
+   "title": "Winesburg, Ohio: A Group of Tales of Ohio Small Town Life",
+   "author": "Anderson, Sherwood, 1876-1941"
+  },
+  "419": {
+   "title": "The Magic of Oz",
+   "author": "Baum, L. Frank (Lyman Frank), 1856-1919"
+  },
+  "420": {
+   "title": "Dorothy and the Wizard in Oz",
+   "author": "Baum, L. Frank (Lyman Frank), 1856-1919"
+  },
+  "436": {
+   "title": "The Master Key\nAn Electrical Fairy Tale Founded Upon the Mysteries of Electricity",
+   "author": "Baum, L. Frank (Lyman Frank), 1856-1919"
+  },
+  "440": {
+   "title": "Just David",
+   "author": "Porter, Eleanor H. (Eleanor Hodgman), 1868-1920"
+  },
+  "447": {
+   "title": "Maggie: A Girl of the Streets",
+   "author": "Crane, Stephen, 1871-1900"
+  },
+  "451": {
+   "title": "The Shadow Line: A Confession",
+   "author": "Conrad, Joseph, 1857-1924"
+  },
+  "456": {
+   "title": "The Door in the Wall, and Other Stories",
+   "author": "Wells, H. G. (Herbert George), 1866-1946"
+  },
+  "459": {
+   "title": "The White People",
+   "author": "Burnett, Frances Hodgson, 1849-1924"
+  },
+  "460": {
+   "title": "The Dawn of a To-morrow",
+   "author": "Burnett, Frances Hodgson, 1849-1924; Yohn, F. C. (Frederick Coffay), 1875-1933 [Illustrator]"
+  },
+  "463": {
+   "title": "The Red Badge of Courage: An Episode of the American Civil War",
+   "author": "Crane, Stephen, 1871-1900"
+  },
+  "470": {
+   "title": "Heretics",
+   "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936"
+  },
+  "483": {
+   "title": "The Conquest of Canaan",
+   "author": "Tarkington, Booth, 1869-1946"
+  },
+  "485": {
+   "title": "The Road to Oz",
+   "author": "Baum, L. Frank (Lyman Frank), 1856-1919"
+  },
+  "493": {
+   "title": "Falk: A Reminiscence",
+   "author": "Conrad, Joseph, 1857-1924"
+  },
+  "494": {
+   "title": "To-morrow",
+   "author": "Conrad, Joseph, 1857-1924"
+  },
+  "495": {
+   "title": "Amy Foster",
+   "author": "Conrad, Joseph, 1857-1924"
+  },
+  "498": {
+   "title": "Rebecca of Sunnybrook Farm",
+   "author": "Wiggin, Kate Douglas Smith, 1856-1923"
+  },
+  "502": {
+   "title": "Desert Gold",
+   "author": "Grey, Zane, 1872-1939"
+  },
+  "507": {
+   "title": "Adam Bede",
+   "author": "Eliot, George, 1819-1880"
+  },
+  "508": {
+   "title": "Twice-Told Tales",
+   "author": "Hawthorne, Nathaniel, 1804-1864"
+  },
+  "512": {
+   "title": "Mosses from an old manse",
+   "author": "Hawthorne, Nathaniel, 1804-1864"
+  },
+  "513": {
+   "title": "The snow-image, and other twice-told tales",
+   "author": "Hawthorne, Nathaniel, 1804-1864"
+  },
+  "514": {
+   "title": "Little Women",
+   "author": "Alcott, Louisa May, 1832-1888"
+  },
+  "524": {
+   "title": "Ann Veronica: A Modern Love Story",
+   "author": "Wells, H. G. (Herbert George), 1866-1946"
+  },
+  "541": {
+   "title": "The Age of Innocence",
+   "author": "Wharton, Edith, 1862-1937"
+  },
+  "543": {
+   "title": "Main Street",
+   "author": "Lewis, Sinclair, 1885-1951"
+  },
+  "544": {
+   "title": "Anne's House of Dreams",
+   "author": "Montgomery, L. M. (Lucy Maud), 1874-1942"
+  },
+  "550": {
+   "title": "Silas Marner",
+   "author": "Eliot, George, 1819-1880"
+  },
+  "555": {
+   "title": "The Unbearable Bassington",
+   "author": "Saki, 1870-1916"
+  },
+  "556": {
+   "title": "Rewards and Fairies",
+   "author": "Kipling, Rudyard, 1865-1936"
+  },
+  "557": {
+   "title": "Puck of Pook's Hill",
+   "author": "Kipling, Rudyard, 1865-1936"
+  },
+  "558": {
+   "title": "The Thirty-Nine Steps",
+   "author": "Buchan, John, 1875-1940"
+  },
+  "559": {
+   "title": "Greenmantle",
+   "author": "Buchan, John, 1875-1940"
+  },
+  "560": {
+   "title": "Mr. Standfast",
+   "author": "Buchan, John, 1875-1940"
+  },
+  "564": {
+   "title": "The Mystery of Edwin Drood",
+   "author": "Dickens, Charles, 1812-1870"
+  },
+  "580": {
+   "title": "The Pickwick Papers",
+   "author": "Dickens, Charles, 1812-1870"
+  },
+  "583": {
+   "title": "The Woman in White",
+   "author": "Collins, Wilkie, 1824-1889"
+  },
+  "588": {
+   "title": "Master Humphrey's Clock",
+   "author": "Dickens, Charles, 1812-1870"
+  },
+  "599": {
+   "title": "Vanity Fair",
+   "author": "Thackeray, William Makepeace, 1811-1863"
+  },
+  "611": {
+   "title": "Prester John",
+   "author": "Buchan, John, 1875-1940"
+  },
+  "619": {
+   "title": "The Warden",
+   "author": "Trollope, Anthony, 1815-1882"
+  },
+  "644": {
+   "title": "The Haunted Man and the Ghost's Bargain",
+   "author": "Dickens, Charles, 1812-1870"
+  },
+  "710": {
+   "title": "Love of Life, and Other Stories",
+   "author": "London, Jack, 1876-1916; Bull, Charles Livingston, 1874-1932 [Illustrator]"
+  },
+  "715": {
+   "title": "The Moon Endureth: Tales and Fancies",
+   "author": "Buchan, John, 1875-1940"
+  },
+  "718": {
+   "title": "Tono-Bungay",
+   "author": "Wells, H. G. (Herbert George), 1866-1946"
+  },
+  "721": {
+   "title": "The Birds' Christmas Carol",
+   "author": "Wiggin, Kate Douglas Smith, 1856-1923"
+  },
+  "723": {
+   "title": "Henry James, Jr.",
+   "author": "Howells, William Dean, 1837-1920"
+  },
+  "730": {
+   "title": "Oliver Twist",
+   "author": "Dickens, Charles, 1812-1870"
+  },
+  "746": {
+   "title": "Burning Daylight",
+   "author": "London, Jack, 1876-1916"
+  },
+  "767": {
+   "title": "Agnes Grey",
+   "author": "Brontë, Anne, 1820-1849"
+  },
+  "768": {
+   "title": "Wuthering Heights",
+   "author": "Brontë, Emily, 1818-1848"
+  },
+  "770": {
+   "title": "The Story of the Treasure Seekers\nBeing the Adventures of the Bastable Children in Search of a Fortune",
+   "author": "Nesbit, E. (Edith), 1858-1924"
+  },
+  "771": {
+   "title": "Biographical Notes on the Pseudonymous Bells",
+   "author": "Brontë, Charlotte, 1816-1855"
+  },
+  "778": {
+   "title": "Five Children and It",
+   "author": "Nesbit, E. (Edith), 1858-1924"
+  },
+  "788": {
+   "title": "The Red One",
+   "author": "London, Jack, 1876-1916"
+  },
+  "794": {
+   "title": "The Wouldbegoods: Being the Further Adventures of the Treasure Seekers",
+   "author": "Nesbit, E. (Edith), 1858-1924"
+  },
+  "805": {
+   "title": "This Side of Paradise",
+   "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940"
+  },
+  "814": {
+   "title": "Hunting Sketches",
+   "author": "Trollope, Anthony, 1815-1882"
+  },
+  "829": {
+   "title": "Gulliver's Travels into Several Remote Nations of the World",
+   "author": "Swift, Jonathan, 1667-1745"
+  },
+  "836": {
+   "title": "The Phoenix and the Carpet",
+   "author": "Nesbit, E. (Edith), 1858-1924"
+  },
+  "837": {
+   "title": "The Story of the Amulet",
+   "author": "Nesbit, E. (Edith), 1858-1924"
+  },
+  "844": {
+   "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+   "author": "Wilde, Oscar, 1854-1900"
+  },
+  "849": {
+   "title": "The Idle Thoughts of an Idle Fellow",
+   "author": "Jerome, Jerome K. (Jerome Klapka), 1859-1927"
+  },
+  "855": {
+   "title": "Clocks",
+   "author": "Jerome, Jerome K. (Jerome Klapka), 1859-1927"
+  },
+  "856": {
+   "title": "Dreams",
+   "author": "Jerome, Jerome K. (Jerome Klapka), 1859-1927"
+  },
+  "857": {
+   "title": "Evergreens",
+   "author": "Jerome, Jerome K. (Jerome Klapka), 1859-1927"
+  },
+  "858": {
+   "title": "Stage-Land",
+   "author": "Jerome, Jerome K. (Jerome Klapka), 1859-1927"
+  },
+  "897": {
+   "title": "The Rose and the Ring",
+   "author": "Thackeray, William Makepeace, 1811-1863"
+  },
+  "936": {
+   "title": "The Village Watch-Tower",
+   "author": "Wiggin, Kate Douglas Smith, 1856-1923"
+  },
+  "946": {
+   "title": "Lady Susan",
+   "author": "Austen, Jane, 1775-1817"
+  },
+  "969": {
+   "title": "The Tenant of Wildfell Hall",
+   "author": "Brontë, Anne, 1820-1849; Ward, Humphry, Mrs., 1851-1920 [Author of introduction, etc.]"
+  },
+  "972": {
+   "title": "The Devil's Dictionary",
+   "author": "Bierce, Ambrose, 1842-1914?"
+  },
+  "976": {
+   "title": "Tanglewood Tales",
+   "author": "Hawthorne, Nathaniel, 1804-1864"
+  },
+  "980": {
+   "title": "Alice Adams",
+   "author": "Tarkington, Booth, 1869-1946"
+  },
+  "1027": {
+   "title": "The Lone Star Ranger: A Romance of the Border",
+   "author": "Grey, Zane, 1872-1939"
+  },
+  "1028": {
+   "title": "The Professor",
+   "author": "Brontë, Charlotte, 1816-1855"
+  },
+  "1033": {
+   "title": "Rose o' the River",
+   "author": "Wiggin, Kate Douglas Smith, 1856-1923"
+  },
+  "1080": {
+   "title": "A Modest Proposal\nFor preventing the children of poor people in Ireland, from being a burden on their parents or country, and for making them beneficial to the publick",
+   "author": "Swift, Jonathan, 1667-1745"
+  },
+  "1095": {
+   "title": "The Light of the Western Stars",
+   "author": "Grey, Zane, 1872-1939"
+  },
+  "1098": {
+   "title": "The Turmoil: A Novel",
+   "author": "Tarkington, Booth, 1869-1946"
+  },
+  "1156": {
+   "title": "Babbitt",
+   "author": "Lewis, Sinclair, 1885-1951"
+  },
+  "1158": {
+   "title": "Penrod and Sam",
+   "author": "Tarkington, Booth, 1869-1946"
+  },
+  "1217": {
+   "title": "Penelope's Experiences in Scotland\nBeing Extracts from the Commonplace Book of Penelope Hamilton",
+   "author": "Wiggin, Kate Douglas Smith, 1856-1923"
+  },
+  "1239": {
+   "title": "The Spirit of the Border: A Romance of the Early Settlers in the Ohio Valley",
+   "author": "Grey, Zane, 1872-1939"
+  },
+  "1245": {
+   "title": "Night and Day",
+   "author": "Woolf, Virginia, 1882-1941"
+  },
+  "1260": {
+   "title": "Jane Eyre: An Autobiography",
+   "author": "Brontë, Charlotte, 1816-1855; Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]"
+  },
+  "1261": {
+   "title": "Betty Zane",
+   "author": "Grey, Zane, 1872-1939"
+  },
+  "1278": {
+   "title": "Penelope's English Experiences\nBeing Extracts from the Commonplace Book of Penelope Hamilton",
+   "author": "Wiggin, Kate Douglas Smith, 1856-1923"
+  },
+  "1288": {
+   "title": "Dream Days",
+   "author": "Grahame, Kenneth, 1859-1932"
+  },
+  "1332": {
+   "title": "Peter Pan in Kensington Gardens",
+   "author": "Barrie, J. M. (James Matthew), 1860-1937"
+  },
+  "1342": {
+   "title": "Pride and Prejudice",
+   "author": "Austen, Jane, 1775-1817"
+  },
+  "1354": {
+   "title": "Chronicles of Avonlea",
+   "author": "Montgomery, L. M. (Lucy Maud), 1874-1942"
+  },
+  "1376": {
+   "title": "The Little White Bird; Or, Adventures in Kensington Gardens",
+   "author": "Barrie, J. M. (James Matthew), 1860-1937"
+  },
+  "1400": {
+   "title": "Great Expectations",
+   "author": "Dickens, Charles, 1812-1870"
+  },
+  "1429": {
+   "title": "The Garden Party, and Other Stories",
+   "author": "Mansfield, Katherine, 1888-1923"
+  },
+  "1430": {
+   "title": "Beautiful Stories from Shakespeare",
+   "author": "Nesbit, E. (Edith), 1858-1924; Shakespeare, William, 1564-1616"
+  },
+  "1438": {
+   "title": "No Name",
+   "author": "Collins, Wilkie, 1824-1889"
+  },
+  "1444": {
+   "title": "The Voice of the City: Further Stories of the Four Million",
+   "author": "Henry, O., 1862-1910"
+  },
+  "1450": {
+   "title": "Pollyanna",
+   "author": "Porter, Eleanor H. (Eleanor Hodgman), 1868-1920"
+  },
+  "1462": {
+   "title": "Some Roundabout Papers",
+   "author": "Thackeray, William Makepeace, 1811-1863"
+  },
+  "1472": {
+   "title": "In a German Pension",
+   "author": "Mansfield, Katherine, 1888-1923"
+  },
+  "1477": {
+   "title": "The Toys of Peace, and Other Papers",
+   "author": "Saki, 1870-1916"
+  },
+  "1513": {
+   "title": "Romeo and Juliet",
+   "author": "Shakespeare, William, 1564-1616"
+  },
+  "1583": {
+   "title": "Options",
+   "author": "Henry, O., 1862-1910"
+  },
+  "1586": {
+   "title": "Man and Wife",
+   "author": "Collins, Wilkie, 1824-1889"
+  },
+  "1587": {
+   "title": "The Black Robe",
+   "author": "Collins, Wilkie, 1824-1889"
+  },
+  "1595": {
+   "title": "Whirligigs",
+   "author": "Henry, O., 1862-1910"
+  },
+  "1646": {
+   "title": "Roads of Destiny",
+   "author": "Henry, O., 1862-1910"
+  },
+  "1661": {
+   "title": "The Adventures of Sherlock Holmes",
+   "author": "Doyle, Arthur Conan, 1859-1930"
+  },
+  "1695": {
+   "title": "The Man Who Was Thursday: A Nightmare",
+   "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936"
+  },
+  "1696": {
+   "title": "The Club of Queer Trades",
+   "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936"
+  },
+  "1718": {
+   "title": "Manalive",
+   "author": "Chesterton, G. K. (Gilbert Keith), 1874-1936"
+  },
+  "1725": {
+   "title": "Heart of the West",
+   "author": "Henry, O., 1862-1910"
+  },
+  "1752": {
+   "title": "El Dorado: An Adventure of the Scarlet Pimpernel",
+   "author": "Orczy, Emmuska Orczy, Baroness, 1865-1947"
+  },
+  "1805": {
+   "title": "The Gentle Grafter",
+   "author": "Henry, O., 1862-1910; Greening, Harry Cornell, 1876-1930? [Illustrator]; Preston, May Wilson, 1873-1949 [Illustrator]"
+  },
+  "1840": {
+   "title": "The Financier: A Novel",
+   "author": "Dreiser, Theodore, 1871-1945"
+  },
+  "1858": {
+   "title": "Plain Tales from the Hills",
+   "author": "Kipling, Rudyard, 1865-1936"
+  },
+  "1870": {
+   "title": "Reginald in Russia, and Other Sketches",
+   "author": "Saki, 1870-1916"
+  },
+  "1872": {
+   "title": "The Red House Mystery",
+   "author": "Milne, A. A. (Alan Alexander), 1882-1956"
+  },
+  "1900": {
+   "title": "Typee: A Romance of the South Seas",
+   "author": "Melville, Herman, 1819-1891; Stedman, Arthur Griffin, 1859-1908 [Editor]"
+  },
+  "1933": {
+   "title": "The History of Samuel Titmarsh and the Great Hoggarty Diamond",
+   "author": "Thackeray, William Makepeace, 1811-1863"
+  },
+  "1935": {
+   "title": "The Tremendous Adventures of Major Gahagan",
+   "author": "Thackeray, William Makepeace, 1811-1863"
+  },
+  "1937": {
+   "title": "The Second Jungle Book",
+   "author": "Kipling, Rudyard, 1865-1936"
+  },
+  "1952": {
+   "title": "The Yellow Wallpaper",
+   "author": "Gilman, Charlotte Perkins, 1860-1935"
+  },
+  "1966": {
+   "title": "The Path of the King",
+   "author": "Buchan, John, 1875-1940"
+  },
+  "1969": {
+   "title": "Catherine: A Story",
+   "author": "Thackeray, William Makepeace, 1811-1863"
+  },
+  "2148": {
+   "title": "The Works of Edgar Allan Poe — Volume 2",
+   "author": "Poe, Edgar Allan, 1809-1849"
+  },
+  "2153": {
+   "title": "Mary Barton",
+   "author": "Gaskell, Elizabeth Cleghorn, 1810-1865"
+  },
+  "2158": {
+   "title": "The Prime Minister",
+   "author": "Trollope, Anthony, 1815-1882"
+  },
+  "2160": {
+   "title": "The Expedition of Humphry Clinker",
+   "author": "Smollett, T. (Tobias), 1721-1771"
+  },
+  "2165": {
+   "title": "The Lifted Veil",
+   "author": "Eliot, George, 1819-1880"
+  },
+  "2171": {
+   "title": "Brother Jacob",
+   "author": "Eliot, George, 1819-1880"
+  },
+  "2192": {
+   "title": "The Dark Flower",
+   "author": "Galsworthy, John, 1867-1933"
+  },
+  "2309": {
+   "title": "The Freelands",
+   "author": "Galsworthy, John, 1867-1933"
+  },
+  "2364": {
+   "title": "Active Service",
+   "author": "Crane, Stephen, 1871-1900"
+  },
+  "2369": {
+   "title": "One of Ours",
+   "author": "Cather, Willa, 1873-1947"
+  },
+  "2384": {
+   "title": "The Deliverance: A Romance of the Virginia Tobacco Fields",
+   "author": "Glasgow, Ellen Anderson Gholson, 1873-1945"
+  },
+  "2432": {
+   "title": "Barchester Towers",
+   "author": "Trollope, Anthony, 1815-1882"
+  },
+  "2453": {
+   "title": "Beyond",
+   "author": "Galsworthy, John, 1867-1933"
+  },
+  "2489": {
+   "title": "Moby Dick; Or, The Whale",
+   "author": "Melville, Herman, 1819-1891"
+  },
+  "2506": {
+   "title": "The Sleeping-Car: A Farce",
+   "author": "Howells, William Dean, 1837-1920"
+  },
+  "2521": {
+   "title": "Lizzie Leigh",
+   "author": "Gaskell, Elizabeth Cleghorn, 1810-1865"
+  },
+  "2522": {
+   "title": "A Dark Night's Work",
+   "author": "Gaskell, Elizabeth Cleghorn, 1810-1865"
+  },
+  "2524": {
+   "title": "My Lady Ludlow",
+   "author": "Gaskell, Elizabeth Cleghorn, 1810-1865"
+  },
+  "2531": {
+   "title": "An Accursed Race",
+   "author": "Gaskell, Elizabeth Cleghorn, 1810-1865"
+  },
+  "2588": {
+   "title": "Stories by English Authors: Scotland (Selected by Scribners)",
+   "author": "Barrie, J. M. (James Matthew), 1860-1937 [Contributor]; Aytoun, William Edmondstoune, 1813-1865 [Contributor]; Crockett, S. R. (Samuel Rutherford), 1860-1914 [Contributor]; Maclaren, Ian, 1850-1907 [Contributor]; Scott, Walter, 1771-1832 [Contributor]; Stevenson, Robert Louis, 1850-1894 [Contributor]"
+  },
+  "2639": {
+   "title": "Villa Rubein, and Other Stories",
+   "author": "Galsworthy, John, 1867-1933"
+  },
+  "2683": {
+   "title": "Saint's Progress",
+   "author": "Galsworthy, John, 1867-1933"
+  },
+  "2684": {
+   "title": "Five Tales",
+   "author": "Galsworthy, John, 1867-1933"
+  },
+  "2694": {
+   "title": "I and My Chimney",
+   "author": "Melville, Herman, 1819-1891"
+  },
+  "2701": {
+   "title": "Moby Dick; Or, The Whale",
+   "author": "Melville, Herman, 1819-1891"
+  },
+  "2726": {
+   "title": "Eight Cousins",
+   "author": "Alcott, Louisa May, 1832-1888"
+  },
+  "2785": {
+   "title": "The Elusive Pimpernel",
+   "author": "Orczy, Emmuska Orczy, Baroness, 1865-1947"
+  },
+  "2786": {
+   "title": "Jack and Jill",
+   "author": "Alcott, Louisa May, 1832-1888"
+  },
+  "2787": {
+   "title": "An Old-Fashioned Girl",
+   "author": "Alcott, Louisa May, 1832-1888"
+  },
+  "2788": {
+   "title": "Little Men: Life at Plumfield With Jo's Boys",
+   "author": "Alcott, Louisa May, 1832-1888"
+  },
+  "2813": {
+   "title": "The Grand Babylon Hôtel",
+   "author": "Bennett, Arnold, 1867-1931"
+  },
+  "2814": {
+   "title": "Dubliners",
+   "author": "Joyce, James, 1882-1941"
+  },
+  "2817": {
+   "title": "Chamber Music",
+   "author": "Joyce, James, 1882-1941"
+  },
+  "2830": {
+   "title": "Reginald",
+   "author": "Saki, 1870-1916"
+  },
+  "2852": {
+   "title": "The Hound of the Baskervilles",
+   "author": "Doyle, Arthur Conan, 1859-1930"
+  },
+  "2860": {
+   "title": "Framley Parsonage",
+   "author": "Trollope, Anthony, 1815-1882"
+  },
+  "3045": {
+   "title": "The Last Chronicle of Barset",
+   "author": "Trollope, Anthony, 1815-1882"
+  },
+  "3051": {
+   "title": "An Open-Eyed Conspiracy; An Idyl of Saratoga",
+   "author": "Howells, William Dean, 1837-1920"
+  },
+  "3237": {
+   "title": "The Garotters",
+   "author": "Howells, William Dean, 1837-1920"
+  },
+  "3266": {
+   "title": "Miss Billy",
+   "author": "Porter, Eleanor H. (Eleanor Hodgman), 1868-1920"
+  },
+  "3362": {
+   "title": "The Kentons",
+   "author": "Howells, William Dean, 1837-1920"
+  },
+  "3490": {
+   "title": "The Admirable Crichton",
+   "author": "Barrie, J. M. (James Matthew), 1860-1937"
+  },
+  "3629": {
+   "title": "The Titan",
+   "author": "Dreiser, Theodore, 1871-1945"
+  },
+  "3688": {
+   "title": "The Chronicles of Clovis",
+   "author": "Saki, 1870-1916; Milne, A. A. (Alan Alexander), 1882-1956 [Author of introduction, etc.]"
+  },
+  "3715": {
+   "title": "The Parenticide Club",
+   "author": "Bierce, Ambrose, 1842-1914?"
+  },
+  "4021": {
+   "title": "Dear Brutus",
+   "author": "Barrie, J. M. (James Matthew), 1860-1937"
+  },
+  "4045": {
+   "title": "Omoo: Adventures in the South Seas",
+   "author": "Melville, Herman, 1819-1891"
+  },
+  "4085": {
+   "title": "The Adventures of Roderick Random",
+   "author": "Smollett, T. (Tobias), 1721-1771"
+  },
+  "4216": {
+   "title": "Touch and Go: A Play in Three Acts",
+   "author": "Lawrence, D. H. (David Herbert), 1885-1930"
+  },
+  "4217": {
+   "title": "A Portrait of the Artist as a Young Man",
+   "author": "Joyce, James, 1882-1941"
+  },
+  "4240": {
+   "title": "Women in Love",
+   "author": "Lawrence, D. H. (David Herbert), 1885-1930"
+  },
+  "4300": {
+   "title": "Ulysses",
+   "author": "Joyce, James, 1882-1941"
+  },
+  "4366": {
+   "title": "Can Such Things Be?",
+   "author": "Bierce, Ambrose, 1842-1914?"
+  },
+  "4368": {
+   "title": "Flappers and Philosophers",
+   "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940"
+  },
+  "4387": {
+   "title": "Present at a Hanging and Other Ghost Stories",
+   "author": "Bierce, Ambrose, 1842-1914?"
+  },
+  "4520": {
+   "title": "Aaron's Rod",
+   "author": "Lawrence, D. H. (David Herbert), 1885-1930"
+  },
+  "4734": {
+   "title": "The Grim Smile of the Five Towns",
+   "author": "Bennett, Arnold, 1867-1931"
+  },
+  "4961": {
+   "title": "Our Mr. Wrenn: The Romantic Adventures of a Gentle Man",
+   "author": "Lewis, Sinclair, 1885-1951"
+  },
+  "5090": {
+   "title": "I will repay",
+   "author": "Orczy, Emmuska Orczy, Baroness, 1865-1947"
+  },
+  "5247": {
+   "title": "The Old Wives' Tale",
+   "author": "Bennett, Arnold, 1867-1931"
+  },
+  "5267": {
+   "title": "Sister Carrie",
+   "author": "Dreiser, Theodore, 1871-1945"
+  },
+  "5319": {
+   "title": "Pagan Papers",
+   "author": "Grahame, Kenneth, 1859-1932"
+  },
+  "5670": {
+   "title": "Jacob's Room",
+   "author": "Woolf, Virginia, 1882-1941"
+  },
+  "5675": {
+   "title": "The holiday round",
+   "author": "Milne, A. A. (Alan Alexander), 1882-1956"
+  },
+  "5803": {
+   "title": "Not that it Matters",
+   "author": "Milne, A. A. (Alan Alexander), 1882-1956"
+  },
+  "5805": {
+   "title": "The League of the Scarlet Pimpernel",
+   "author": "Orczy, Emmuska Orczy, Baroness, 1865-1947"
+  },
+  "5874": {
+   "title": "Dawn",
+   "author": "Porter, Eleanor H. (Eleanor Hodgman), 1868-1920"
+  },
+  "6593": {
+   "title": "History of Tom Jones, a Foundling",
+   "author": "Fielding, Henry, 1707-1754"
+  },
+  "6688": {
+   "title": "The Mill on the Floss",
+   "author": "Eliot, George, 1819-1880"
+  },
+  "6695": {
+   "title": "Tales of the Jazz Age",
+   "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940"
+  },
+  "6761": {
+   "title": "The Adventures of Ferdinand Count Fathom — Complete",
+   "author": "Smollett, T. (Tobias), 1721-1771"
+  },
+  "6872": {
+   "title": "The Battle Ground",
+   "author": "Glasgow, Ellen Anderson Gholson, 1873-1945"
+  },
+  "6979": {
+   "title": "The Little Regiment, and Other Episodes of the American Civil War",
+   "author": "Crane, Stephen, 1871-1900"
+  },
+  "6992": {
+   "title": "Belinda: An April Folly in Three Acts",
+   "author": "Milne, A. A. (Alan Alexander), 1882-1956"
+  },
+  "7045": {
+   "title": "Marching Men",
+   "author": "Anderson, Sherwood, 1876-1941"
+  },
+  "7048": {
+   "title": "Triumph of the Egg, and Other Stories",
+   "author": "Anderson, Sherwood, 1876-1941"
+  },
+  "7239": {
+   "title": "Men, Women, and Boats",
+   "author": "Crane, Stephen, 1871-1900; Starrett, Vincent, 1886-1974 [Editor]"
+  },
+  "7310": {
+   "title": "Mr. Pim Passes By: A Comedy in Three Acts",
+   "author": "Milne, A. A. (Alan Alexander), 1882-1956"
+  },
+  "7365": {
+   "title": "If I May",
+   "author": "Milne, A. A. (Alan Alexander), 1882-1956"
+  },
+  "7414": {
+   "title": "Poor White: A Novel",
+   "author": "Anderson, Sherwood, 1876-1941"
+  },
+  "7443": {
+   "title": "Windy McPherson's Son",
+   "author": "Anderson, Sherwood, 1876-1941"
+  },
+  "8405": {
+   "title": "Journalism for Women: A Practical Guide",
+   "author": "Bennett, Arnold, 1867-1931"
+  },
+  "8492": {
+   "title": "The King in Yellow",
+   "author": "Chambers, Robert W. (Robert William), 1865-1933"
+  },
+  "8914": {
+   "title": "England, My England",
+   "author": "Lawrence, D. H. (David Herbert), 1885-1930"
+  },
+  "9182": {
+   "title": "Villette",
+   "author": "Brontë, Charlotte, 1816-1855"
+  },
+  "9498": {
+   "title": "The Trespasser",
+   "author": "Lawrence, D. H. (David Herbert), 1885-1930"
+  },
+  "9830": {
+   "title": "The Beautiful and Damned",
+   "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940"
+  },
+  "10007": {
+   "title": "Carmilla",
+   "author": "Le Fanu, Joseph Sheridan, 1814-1873"
+  },
+  "10556": {
+   "title": "The Old Man in the Corner",
+   "author": "Orczy, Emmuska Orczy, Baroness, 1865-1947"
+  },
+  "10658": {
+   "title": "Hilda Lessways",
+   "author": "Bennett, Arnold, 1867-1931"
+  },
+  "10911": {
+   "title": "Buried Alive: A Tale of These Days",
+   "author": "Bennett, Arnold, 1867-1931"
+  },
+  "14571": {
+   "title": "Life and Gabriella: The Story of a Woman's Courage",
+   "author": "Glasgow, Ellen Anderson Gholson, 1873-1945"
+  },
+  "14696": {
+   "title": "The Wheel of Life",
+   "author": "Glasgow, Ellen Anderson Gholson, 1873-1945"
+  },
+  "14717": {
+   "title": "Twelve Men",
+   "author": "Dreiser, Theodore, 1871-1945"
+  },
+  "15603": {
+   "title": "One Man in His Time",
+   "author": "Glasgow, Ellen Anderson Gholson, 1873-1945"
+  },
+  "16328": {
+   "title": "Beowulf: An Anglo-Saxon Epic Poem",
+   "author": "Hall, J. Lesslie (John Lesslie), 1856-1928 [Translator]"
+  },
+  "16389": {
+   "title": "The Enchanted April",
+   "author": "Von Arnim, Elizabeth, 1866-1941"
+  },
+  "16505": {
+   "title": "The Voice of the People",
+   "author": "Glasgow, Ellen Anderson Gholson, 1873-1945"
+  },
+  "20357": {
+   "title": "Jerry",
+   "author": "Webster, Jean, 1876-1916"
+  },
+  "20358": {
+   "title": "Jerry Junior",
+   "author": "Webster, Jean, 1876-1916; Lowell, Orson, 1871-1956 [Illustrator]"
+  },
+  "21048": {
+   "title": "Just Patty",
+   "author": "Webster, Jean, 1876-1916; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]"
+  },
+  "21264": {
+   "title": "The Four-Pools Mystery",
+   "author": "Webster, Jean, 1876-1916; Varian, George, 1865-1923 [Illustrator]"
+  },
+  "23810": {
+   "title": "At Fault",
+   "author": "Chopin, Kate, 1850-1904"
+  },
+  "25344": {
+   "title": "The Scarlet Letter",
+   "author": "Hawthorne, Nathaniel, 1804-1864; Anthony, A. V. S. (Andrew Varick Stout), 1835-1906 [Engraver]; Foote, Mary Hallock, 1847-1938 [Illustrator]; Ipsen, Ludvig Sandöe [Illustrator]"
+  },
+  "25430": {
+   "title": "The Innocents: A Story for Lovers",
+   "author": "Lewis, Sinclair, 1885-1951"
+  },
+  "25474": {
+   "title": "The Job: An American Novel",
+   "author": "Lewis, Sinclair, 1885-1951"
+  },
+  "25961": {
+   "title": "Bib Ballads",
+   "author": "Lardner, Ring, 1885-1933; Fox, Fontaine, 1884-1964 [Illustrator]"
+  },
+  "26610": {
+   "title": "The Trail of the Hawk: A Comedy of the Seriousness of Life",
+   "author": "Lewis, Sinclair, 1885-1951"
+  },
+  "27805": {
+   "title": "The Wind in the Willows",
+   "author": "Grahame, Kenneth, 1859-1932; Bransom, Paul, 1885-1979 [Illustrator]"
+  },
+  "28988": {
+   "title": "Jennie Gerhardt: A Novel",
+   "author": "Dreiser, Theodore, 1871-1945"
+  },
+  "29220": {
+   "title": "Monday or Tuesday",
+   "author": "Woolf, Virginia, 1882-1941"
+  },
+  "30486": {
+   "title": "Shirley",
+   "author": "Brontë, Charlotte, 1816-1855"
+  },
+  "35162": {
+   "title": "Gullible's Travels, Etc.",
+   "author": "Lardner, Ring, 1885-1933; Preston, May Wilson, 1873-1949 [Illustrator]"
+  },
+  "37106": {
+   "title": "Little Women; Or, Meg, Jo, Beth, and Amy",
+   "author": "Alcott, Louisa May, 1832-1888; Merrill, Frank T., 1848-1923 [Illustrator]"
+  },
+  "41445": {
+   "title": "Frankenstein; or, The modern Prometheus",
+   "author": "Shelley, Mary Wollstonecraft, 1797-1851"
+  },
+  "42324": {
+   "title": "Frankenstein; or, The modern Prometheus",
+   "author": "Shelley, Mary Wollstonecraft, 1797-1851"
+  },
+  "44385": {
+   "title": "Bliss, and other stories",
+   "author": "Mansfield, Katherine, 1888-1923"
+  },
+  "46650": {
+   "title": "Bayou Folk",
+   "author": "Chopin, Kate, 1850-1904"
+  },
+  "49008": {
+   "title": "The Works of William Shakespeare [Cambridge Edition] [Vol. 8 of 9]",
+   "author": "Shakespeare, William, 1564-1616; Clark, William George, 1821-1878 [Editor]; Wright, William Aldis, 1831-1914 [Editor]"
+  },
+  "53747": {
+   "title": "Richard Coeur de Lion and Blondel",
+   "author": "Brontë, Charlotte, 1816-1855"
+  },
+  "55945": {
+   "title": "Exiles: A Play in Three Acts",
+   "author": "Joyce, James, 1882-1941"
+  },
+  "60097": {
+   "title": "Horses and Men: Tales, long and short, from our American life",
+   "author": "Anderson, Sherwood, 1876-1941"
+  },
+  "60962": {
+   "title": "The Vegetable; or, From President to Postman",
+   "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940"
+  },
+  "61085": {
+   "title": "In our time",
+   "author": "Hemingway, Ernest, 1899-1961; Pound, Ezra, 1885-1972 [Editor]; Strater, Henry, 1896-1987 [Illustrator]"
+  },
+  "63022": {
+   "title": "Mr. Bennett and Mrs. Brown",
+   "author": "Woolf, Virginia, 1882-1941"
+  },
+  "63025": {
+   "title": "A Night in Acadie",
+   "author": "Chopin, Kate, 1850-1904; Hazenplug, Frank, 1874-1931 [Illustrator]; Pape, Eric, 1870-1938 [Illustrator]"
+  },
+  "63107": {
+   "title": "Mrs Dalloway in Bond Street",
+   "author": "Woolf, Virginia, 1882-1941"
+  },
+  "64317": {
+   "title": "The Great Gatsby",
+   "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940"
+  },
+  "66871": {
+   "title": "The Doves' Nest, and Other Stories",
+   "author": "Mansfield, Katherine, 1888-1923; Murry, John Middleton, 1889-1957 [Author of introduction, etc.]"
+  },
+  "67098": {
+   "title": "Winnie-the-Pooh",
+   "author": "Milne, A. A. (Alan Alexander), 1882-1956; Shepard, Ernest H. (Ernest Howard), 1879-1976 [Illustrator]"
+  },
+  "67138": {
+   "title": "The Sun Also Rises",
+   "author": "Hemingway, Ernest, 1899-1961"
+  },
+  "67979": {
+   "title": "The Blue Castle: a novel",
+   "author": "Montgomery, L. M. (Lucy Maud), 1874-1942"
+  },
+  "69683": {
+   "title": "Men without women",
+   "author": "Hemingway, Ernest, 1899-1961"
+  },
+  "75201": {
+   "title": "A farewell to arms",
+   "author": "Hemingway, Ernest, 1899-1961"
+  },
+  "75571": {
+   "title": "Symptoms of being 35",
+   "author": "Lardner, Ring, 1885-1933; Jacoby, Helen E., 1888-1967 [Illustrator]"
+  },
+  "77676": {
+   "title": "The big town",
+   "author": "Lardner, Ring, 1885-1933"
+  },
+  "78483": {
+   "title": "The young immigrunts",
+   "author": "Lardner, Ring, 1885-1933; Williams, Gaar, 1880-1935 [Illustrator]"
+  }
+ }
+}
