@@ -2341,3 +2341,19 @@
 - 영신: "1. 배포합시다 2. 좋습니다".
 - deficit ①(25세트): Codex 직검수 예문이 폰 4줄이었다(linecheck 한도 3). "A trade deficit means a country imports more than it exports." / "무역 적자는 한 나라가 수출보다 수입을 더 많이 한다는 뜻이야."로 줄였다. 머레이가 쓰고 이솝 블라인드 검산 통과(일곱 칸 경쟁어 없음, surplus·balance는 사실이 틀린 정당한 오답). 원장 `deficit-line-20261208`. linecheck 0/0.
 - 배포: 80665c8을 main에 fast-forward(89120a5 다음). 경쟁어 2차·stand/please·고칠 점·deficit이 함께 나갔다. 배포 전 검사 57개 통과, 공개 일곱 HTML 해시 일치(23:16 KST). [DEPLOYMENT](DEPLOYMENT.md).
+
+## 2026-12-09 · 고칠 점 기호를 연필로
+
+- 영신: "고칠점에서 ⚑ 기호는 바꾸고 싶은데 더 예쁜거 없나 뭐든 예뻐야합니다" → 후보 그림 중 "I 연필이 좋습니다".
+- 공용 `pipeline/fix-report/runtime.js`에 선 그림 연필(PENCIL, 소리 단추와 같은 분홍 선)을 두고 단추·창 제목·홈 줄에 썼다. 복사 글 머리는 "✏️ 보카고양 고칠 점 N개". 공통 검사·게임 흐름 검사 고침(d880d7d). 본가 버전이 바뀌어 SHARED 표를 고치고 탄고고양 가져가기 이슈(esqsoy/tangogoyang#2)에 댓글로 알린다.
+
+## 2026-12-09 · MOTIF 단어장: 연구, 설계, 시범 20단어, 배포
+
+- 영신: cast 뜻을 한 문장으로 → "던져서 범위 안에 들게하다. 로 충분하겠어" → "fable의 이번단계 업그레이드는 이 작업이어야한다", 이름은 "motif(모티프)", "마스터피스를 만들어보자", "아예 fable과 별도의 MOTIF단어장으로 작업하고(FABLE 밑에 놓는걸로) 배포까지하고 나중에 내가 플레이 마치면 FABLE과 적절히 합치는거", 검수는 플레이로("그럼 따로 나한테 리포트 할필요 없지"), 보고서 질문 15개는 "다 제안대로 좋습니다".
+- 연구: 다섯 갈래 조사(근거·이론, 기존 사전·교재, 일본·한국 코어 이론, 데이터·사용권, 쓰는 기준·검증) → [보고서](reports/MOTIF%20핵심%20의미%20연구%20자료.md)와 노트. 영신 설계 입장(성분 묶음, 갈라지면 Ⅰ Ⅱ, 예외는 따로)을 PRINCIPLES 16에 적음. MOTIF 문장은 해설 칸 맨 위, 읽을 시간 셈에서 뺌(PRINCIPLES 5, 영신 "시간계산에서는 제외하고").
+- 단어장: `vocagoyangmotif.html`(시험 단어장 엔진, id motif, 키 `goyang-motif-*`), 첫 화면 FABLE 밑. 원본 `pipeline/motif/motif.json` → `book.py` → `pipeline/exam/motif/setNN.json` → assemble. 카드 칸 `motif`·`motifHi`(굵게)·`motifLink`(이어 주는 줄, 읽을 시간에 셈)·`motifOut`(MOTIF 밖+유형). 갈래 번호 Ⅰ Ⅱ는 금색 표지(Ⅱ가 ll로 보여서).
+- 고전 말뭉치: 구텐베르크 377편(미국 공유 저작물, 저자 1962년 이전 사망) 목록과 받기 스크립트, `kwic.py`. 원문은 저장소에 넣지 않는다. 책 밖 뜻 72장 중 65장이 고전 원문 예문.
+- 시범 20단어(1 움직이는 동사 cast go run turn break draw, 2 잡고 두는 동사 get take make put set keep hold, 3 뜻 많은 낱말 charge figure account term subject, 4 전치사 through over), 153장(FABLE 81·책 밖 72, MOTIF 밖 11).
+  - 이솝 1~3차 쓰기(높음), 톨킨 역방향 초안(A4: turn 일치, make·break·run·account·charge·draw 가까움)과 블라인드 재도출(A3: figure·term 두 갈래, break·run·hold·charge 새 문장, 예외 9, 이어 주는 줄 20), 빈칸 경쟁어 검산(subject 뜻 줄 좁힘), 톨킨 A3b(바뀐 8단어) → 머레이 마무리(turn '돌아서 다른 쪽을 향하다', turn 켜다/끄다·figure 비유는 MOTIF 밖, set Ⅱ '한데 모아 한 묶음으로 친 것', hold ①에 keep 대비 줄).
+- 검증(새로 실행): book --check, deepcheck motif A1~A8 0건, linecheck 0/0, motif.test, 전체 검사 58개 통과. Chromium 390px로 turn ④·set ⑧·hold ①·figure ⑨·break ④ 화면 확인, 오류 없음. 실제 iPhone은 보지 않음.
+- 남은 일: 영신 플레이 검수(✏️ 고칠 점) → approved, cast 문장을 '그물을 던지듯 펼쳐 그 안에 들게 하다'(톨킨 안)로 바꿀지 영신 판단, 270단어로 넓히기, FABLE과 합치기.
