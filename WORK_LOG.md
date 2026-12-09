@@ -2358,3 +2358,9 @@
 - 검증(새로 실행): book --check, deepcheck motif A1~A8 0건, linecheck 0/0, motif.test, 전체 검사 58개 통과. Chromium 390px로 turn ④·set ⑧·hold ①·figure ⑨·break ④ 화면 확인, 오류 없음. 실제 iPhone은 보지 않음.
 - 배포: 8903a41을 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-10 04:11 KST). 탄고고양 이슈 #2에 연필 변경 댓글.
 - 남은 일: 영신 플레이 검수(✏️ 고칠 점) → approved, cast 문장을 '그물을 던지듯 펼쳐 그 안에 들게 하다'(톨킨 안)로 바꿀지 영신 판단, 270단어로 넓히기, FABLE과 합치기.
+
+## 2026-12-10 · cast MOTIF에 그물 그림
+
+- 영신: "(그물처럼) 던져서 범위 안에 들게 하다 는 어때?" → 머레이 동의. 톨킨이 짚은 '던져서'와 throw의 겹침(*cast a ball·*cast a question)을 괄호 그림이 갈라 준다. 괄호는 빼도 문장이 서는 그림이라 굵게(hi)에 넣지 않는다(PRINCIPLES 16, MOTIF 안내).
+- 변경: motif.json(cast), MOTIF 책 다시 조립, README·UI_STANDARD 예시·PRINCIPLES 16.
+- 검증(새로 실행): book --check, deepcheck motif A1~A8 0건, linecheck 0/0, 전체 검사 58개 통과, cast ② 화면 확인.
