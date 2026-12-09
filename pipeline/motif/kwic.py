@@ -49,7 +49,8 @@ def body(t):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    argv = sys.argv[1:]
+    args = [a for i, a in enumerate(argv) if not a.startswith('--') and not (i and argv[i - 1] in ('--max', '--short'))]
     opt = lambda k, d: int(sys.argv[sys.argv.index(k) + 1]) if k in sys.argv else d
     folder, words = args[0], args[1:]
     mx, short = opt('--max', 400), opt('--short', 24)
