@@ -1,5 +1,75 @@
 [
  {
+  "word": "accident",
+  "status": "checked",
+  "motifs": [
+   "아무도 꾀하지 않았는데 닥친 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "아무도 꾀하지 않았는데"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "appearance",
+  "status": "checked",
+  "motifs": [
+   "눈앞에 나타나 보이는 모습"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "보이는 모습"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "눈앞에 나타나"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "balance",
+  "status": "checked",
+  "motifs": [
+   "양쪽 접시가 기울지 않게 맞추다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맞추다",
+    "link": "넣은 돈과 쓴 돈을 맞춰 보고 남은 돈"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
   "word": "bear",
   "status": "checked",
   "motifs": [

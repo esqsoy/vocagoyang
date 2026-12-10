@@ -1,0 +1,648 @@
+[
+ {
+  "word": "application",
+  "status": "checked",
+  "motifs": [
+   "쓰일 자리에 가져다 대는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "자리에 가져다 대는 일",
+    "link": "나를 그 자리에 써 달라고 내는 것"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "apply의 '갖다 대다' 그림. 지원 쪽은 link에 기댄다"
+ },
+ {
+  "word": "arrange",
+  "status": "checked",
+  "motifs": [
+   "여럿을 줄 맞춰 제자리에 놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "제자리에 놓다",
+    "link": "날짜·장소·사람을 미리 맞춰 놓는다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "arrangement",
+  "status": "checked",
+  "motifs": [
+   "여럿을 줄 맞춰 제자리에 놓는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "제자리에 놓는 일",
+    "link": "미리 맞춰 놓음"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 9라 link를 8자로 줄였다"
+ },
+ {
+  "word": "bend",
+  "status": "checked",
+  "motifs": [
+   "곧은 것을 활처럼 휘게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "활처럼 휘게"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "besides",
+  "status": "checked",
+  "motifs": [
+   "그것 곁에 하나를 더 얹어"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "coat",
+  "status": "checked",
+  "motifs": [
+   "겉을 한 겹 덮어 싸는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 겹 덮어"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "crop",
+  "status": "checked",
+  "motifs": [
+   "베어서 쓸 것을 거두다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "쓸 데만 남기고 가장자리를 벤다",
+    "hi": "베어서"
+   }
+  ],
+  "confidence": "중간",
+  "note": "농작물=베어 거둔 것. 갈래로 나눌지 갈릴 수 있다",
+  "check": "② 사진 자르기는 '거두다'가 안 켜지는데 hi가 없었다 → hi '베어서'. 한 문장 판단은 맞다(지금 '베다' 그림이 두 뜻에 그대로)"
+ },
+ {
+  "word": "desert",
+  "status": "checked",
+  "motifs": [
+   "버리고 떠나 텅 빈 땅만 남기다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "텅 빈 땅"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "버리고 떠나"
+   }
+  ],
+  "confidence": "중간",
+  "note": "① linkRoom 4라 사막을 잇는 줄을 ② 카드에 달았다",
+  "check": "①(room 4)에 달 줄을 ② 카드에 '→① 사막'으로 단 것은 정한 것 3(그 카드에 그 카드의 줄)에 어긋남. MOTIF에 '땅'을 넣어 ① 사막이 hi만으로 닿게 하고 ② link를 뺐다"
+ },
+ {
+  "word": "dismiss",
+  "status": "checked",
+  "motifs": [
+   "더 둘 것 없다며 내보내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "내보내다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 생각을 머릿속에서 내보낸다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "favor",
+  "status": "checked",
+  "motifs": [
+   "한쪽으로 마음이 기울어 잘해 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "잘해 주다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한쪽으로 마음이 기울어"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "mail",
+  "status": "checked",
+  "motifs": [
+   "우체통에 넣어 멀리 부치다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "mouse",
+  "status": "checked",
+  "motifs": [
+   "긴 꼬리를 달고 조르르 다니는 작은 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "쥐와 마우스를 한 그림으로. 2층 아닌 1층으로 봤다"
+ },
+ {
+  "word": "odd",
+  "status": "checked",
+  "motifs": [
+   "짝이 안 맞아 혼자 튀는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "혼자 튀는",
+    "link": "남들과 안 맞아 튀니 이상하다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "짝이 안 맞아"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "offensive",
+  "status": "checked",
+  "motifs": [
+   "상대 쪽으로 치고 들어가는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "치고 들어가는",
+    "link": "말이 남의 마음을 치고 들어간다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "promote",
+  "status": "checked",
+  "motifs": [
+   "뒤에서 밀어 앞으로 나아가게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "앞으로 나아가게 하다",
+    "link": "자리를 한 칸 앞으로 보내 준다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "provision",
+  "status": "checked",
+  "motifs": [
+   "앞일을 내다보고 미리 마련해 둔 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "미리 마련해 둔 것",
+    "link": "일이 생기면 어쩔지 미리 적어 둔 줄"
+   }
+  ],
+  "confidence": "중간",
+  "note": "조항을 '미리 적어 둔 대비'로 이었다"
+ },
+ {
+  "word": "raw",
+  "status": "checked",
+  "motifs": [
+   "불도 손도 대지 않은 날 그대로"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "손도 대지 않은 날 그대로"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "recognition",
+  "status": "checked",
+  "motifs": [
+   "그것이구나 하고 알아봐 주는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "알아봐 주는 일"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그것이구나 하고 알아봐"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "related",
+  "status": "checked",
+  "motifs": [
+   "보이지 않는 줄로 서로 이어진"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "줄로 서로 이어진",
+    "link": "핏줄로 서로 이어진 사이"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "rough",
+  "status": "checked",
+  "motifs": [
+   "아직 다듬지 않아 거칠거칠한"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "거칠거칠한"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "아직 다듬지 않아"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "shock",
+  "status": "checked",
+  "motifs": [
+   "갑자기 세게 부딪혀 뒤흔들다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "slide",
+  "status": "checked",
+  "motifs": [
+   "매끄러운 면을 타고 스르르 옮겨 가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "스르르 옮겨 가다",
+    "link": "한 장씩 스르르 밀어 넘기는 화면"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "split",
+  "status": "checked",
+  "motifs": [
+   "쫙 갈라 여러 몫으로 나누다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "쫙 갈라"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "여러 몫으로 나누다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "stream",
+  "status": "checked",
+  "motifs": [
+   "가는 줄기로 끊이지 않고 흐르다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "끊이지 않고 흐르다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "끊이지 않고 흐르다",
+    "link": "다 받지 않고 흘러오는 대로 바로 튼다"
+   }
+  ],
+  "confidence": "높음",
+  "check": "③ link '받는 대로 끊이지 않고 흘려 튼다'가 우리말로 어색('흘려 튼다') → '다 받지 않고 흘러오는 대로 바로 튼다'"
+ },
+ {
+  "word": "swing",
+  "status": "checked",
+  "motifs": [
+   "한끝이 매달린 채 왔다 갔다 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "trick",
+  "status": "checked",
+  "motifs": [
+   "솜씨 좋게 꾀를 부려 눈을 속이다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "꾀를 부려 눈을 속이다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "꾀를 부려 눈을 속이다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "개의 재주(속임 없음)는 '솜씨 좋게'만 켜진다"
+ },
+ {
+  "word": "urge",
+  "status": "checked",
+  "motifs": [
+   "어서 하라고 세차게 몰아대다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "세차게 몰아대다",
+    "link": "속에서 나를 몰아대는 마음"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "weigh",
+  "status": "checked",
+  "motifs": [
+   "저울에 올려 얼마나 무거운지 보다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "얼마나 무거운지"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "저울에 올려",
+    "link": "이득과 위험을 저울에 올려 본다"
+   }
+  ],
+  "confidence": "높음"
+ }
+]

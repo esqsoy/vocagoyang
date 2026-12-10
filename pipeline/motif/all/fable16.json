@@ -1,0 +1,598 @@
+[
+ {
+  "word": "bite",
+  "status": "checked",
+  "motifs": [
+   "이빨을 박아 꽉 물다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "chemical",
+  "status": "checked",
+  "motifs": [
+   "섞이면 아예 딴 물질로 바뀌는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "낮음",
+  "note": "품사만 다른 짝. 그림이 약하고 문장이 추상적이다",
+  "check": "'~바뀌는 일에 얽힌'은 '화학'의 정의를 풀어 쓴 말이라 그림이 없다. '섞이면'으로 눈에 보이는 장면을 주고 '아예 딴 물질'로 physical(꼴만 바뀜)과 가른다"
+ },
+ {
+  "word": "comfort",
+  "status": "checked",
+  "motifs": [
+   "곁에서 다독여 마음을 놓게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "custom",
+  "status": "checked",
+  "motifs": [
+   "여럿이 오래 되풀이해 몸에 밴 방식"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "out": true,
+    "type": "역사 지식",
+    "link": "관례로 걷던 세금, 그걸 걷는 곳"
+   }
+  ],
+  "confidence": "중간",
+  "note": "세관은 뿌리는 같으나 역사 지식이 있어야 이어져 밖에 뒀다"
+ },
+ {
+  "word": "decrease",
+  "status": "checked",
+  "motifs": [
+   "눈금이 차츰 아래로 내려가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "increase와 짝이 되게 '눈금' 그림으로 썼다"
+ },
+ {
+  "word": "defeat",
+  "status": "checked",
+  "motifs": [
+   "맞붙어 상대를 꺾다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "꺾다",
+    "link": "꺾인 쪽에서 보면 패배"
+   }
+  ],
+  "confidence": "높음",
+  "note": "동사는 이기다, 명사는 패배라 보는 쪽을 link로 밝혔다"
+ },
+ {
+  "word": "establishment",
+  "status": "checked",
+  "motifs": [
+   "터를 잡고 단단히 세운 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "단단히 세운"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그렇게 세워져 자리 잡은 곳"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "flat",
+  "status": "checked",
+  "motifs": [
+   "솟은 데 없이 납작하게 고른"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "납작하게 고른",
+    "link": "계단 없이 한 층에 펼쳐진 집"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "솟은 데 없이 납작하게",
+    "link": "바람·김이 빠져 푹 꺼졌다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "아파트 flat은 '한 층' 어원(스코틀랜드 flet)에 기댄 link"
+ },
+ {
+  "word": "fool",
+  "status": "checked",
+  "motifs": [
+   "어수룩해서 깜빡 속아 넘어가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "깜빡 속아 넘어가다",
+    "link": "남을 그렇게 만들다 = 속이다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "fortune",
+  "status": "checked",
+  "motifs": [
+   "뜻밖에 굴러 들어오는 큰 복"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뜻밖에 굴러 들어오는"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "큰 복",
+    "link": "운이 따라야 모이는 큰돈"
+   }
+  ],
+  "confidence": "중간",
+  "note": "make a fortune(애써 번 돈)과 '뜻밖에'가 어긋날 수 있다"
+ },
+ {
+  "word": "freeze",
+  "status": "checked",
+  "motifs": [
+   "꽁꽁 얼어 굳은 채 멈추다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "꽁꽁 얼어"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "굳은 채 멈추다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "hurry",
+  "status": "checked",
+  "motifs": [
+   "시간에 쫓겨 발을 재촉하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "introduction",
+  "status": "checked",
+  "motifs": [
+   "처음인 이를 안으로 이끌어 들이는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "안으로 이끌어 들이는 것",
+    "link": "책 속으로 이끌어 들이는 첫머리"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "net",
+  "status": "checked",
+  "motifs": [
+   "줄을 얽어 구멍이 숭숭 나게 짠 것",
+   "뗄 것을 다 떼고 남은 알짜의"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어(그물 / 프랑스어 '깨끗한')라 갈래"
+ },
+ {
+  "word": "nut",
+  "status": "checked",
+  "motifs": [
+   "작고 딱딱하고 둥그스름한 알맹이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "작고 딱딱하고 둥그스름한",
+    "link": "볼트에 끼우는 작고 딱딱한 쇳조각"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "orange",
+  "status": "checked",
+  "motifs": [
+   "붉은 기 도는 노란 껍질의 둥근 과일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "붉은 기 도는 노란"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "pet",
+  "status": "checked",
+  "motifs": [
+   "곁에 두고 귀여워하며 쓰다듬다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "곁에 두고 귀여워하며"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "쓰다듬다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "rank",
+  "status": "checked",
+  "motifs": [
+   "위아래로 줄 세워 자리를 매기다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "relative",
+  "status": "checked",
+  "motifs": [
+   "홀로 서지 않고 다른 것과 이어진"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "다른 것과 이어진",
+    "link": "나와 핏줄로 이어진 사람"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "홀로 서지 않고",
+    "link": "다른 것에 견줘야만 정해진다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "related와 '이어진' 그림을 같이 쓴다"
+ },
+ {
+  "word": "ruin",
+  "status": "checked",
+  "motifs": [
+   "와르르 무너뜨려 못 쓰게 만들다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "못 쓰게 만들다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "와르르 무너뜨려"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "screw",
+  "status": "checked",
+  "motifs": [
+   "빙빙 돌려 깊이 박아 조이다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "out": true,
+    "type": "굳은 표현",
+    "link": "screw up으로 굳은 말"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "shame",
+  "status": "checked",
+  "motifs": [
+   "낯을 들 수 없이 화끈거리는 마음"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "out": true,
+    "type": "굳은 표현",
+    "link": "a shame 꼴로 굳어 '아쉽다'가 됐다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "FABLE 해설이 '부끄럽다가 아니다'라 해서 2층 대신 밖에 뒀다"
+ },
+ {
+  "word": "shelter",
+  "status": "checked",
+  "motifs": [
+   "지붕 아래 들여 비바람을 막아 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "sink",
+  "status": "checked",
+  "motifs": [
+   "물속 아래로 쑥 내려가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "아래로 쑥 내려가다",
+    "link": "물이 아래로 빠져 내려가는 곳"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "tight",
+  "status": "checked",
+  "motifs": [
+   "틈 없이 꽉 조여 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "틈 없이"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "uniform",
+  "status": "checked",
+  "motifs": [
+   "여럿이 모두 한 가지 꼴인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "upset",
+  "status": "checked",
+  "motifs": [
+   "잔잔하던 속을 확 뒤집어 놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "up+set '뒤엎다' 그림. 품사만 다른 짝"
+ }
+]

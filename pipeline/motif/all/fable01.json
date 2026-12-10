@@ -1,5 +1,966 @@
 [
  {
+  "word": "against",
+  "status": "checked",
+  "motifs": [
+   "~에 마주 닿아 맞버티며"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맞버티며"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "around",
+  "status": "checked",
+  "motifs": [
+   "~을 가운데 두고 그 둘레를 빙"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 둘레를 빙"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 둘레",
+    "link": "딱 그 수가 아니라 그 둘레 어딘가"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "before",
+  "status": "checked",
+  "motifs": [
+   "시간의 줄에서 ~보다 앞쪽에"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "best",
+  "status": "checked",
+  "motifs": [
+   "모두 견주어 맨 위에 놓이는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "better",
+  "status": "checked",
+  "motifs": [
+   "둘을 견주어 한 단 위인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "둘을 견주어",
+    "link": "앓던 때의 나와 견주어"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "check": "'앞의 것과'는 than 뒤의 것을 '앞'으로 불러 헷갈림(이전 것으로 읽힘). best '모두 견주어'와 짝을 맞춰 '둘을'로, ② 나아진은 link로"
+ },
+ {
+  "word": "big",
+  "status": "checked",
+  "motifs": [
+   "자리를 많이 차지하는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "마음과 삶에서 차지하는 자리가 크다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "great(보통을 훌쩍 넘게 큼)와는 '차지하는 자리'로 가른다"
+ },
+ {
+  "word": "come",
+  "status": "checked",
+  "motifs": [
+   "기다리는 쪽으로 다가와 닿다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "다가와 닿다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "'기다리는 쪽'으로 go와 가른다(come true: 바라던 상태에 닿음)"
+ },
+ {
+  "word": "company",
+  "status": "checked",
+  "motifs": [
+   "한데 모여 함께하는 사람들"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "함께하는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "day",
+  "status": "checked",
+  "motifs": [
+   "해가 한 번 떴다 지는 사이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "해가 한 번"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "문장 그대로는 ② 낮. ① 하루는 그 '한 번'을 단위로 센 것"
+ },
+ {
+  "word": "end",
+  "status": "checked",
+  "motifs": [
+   "죽 이어지던 것이 멎는 자리"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "feel",
+  "status": "checked",
+  "motifs": [
+   "살갗에 닿듯 와닿는 것을 알다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "와닿는 것을 알다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "find",
+  "status": "checked",
+  "motifs": [
+   "가다가 딱 마주쳐 알게 되다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가다가 딱 마주쳐"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "마주쳐 알게 되다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "first",
+  "status": "checked",
+  "motifs": [
+   "줄을 세우면 맨 앞에 오는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "free",
+  "status": "checked",
+  "motifs": [
+   "매인 데 없이 풀려 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "매인 데 없이",
+    "link": "값에 매이지 않는다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "매인 데 없이"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "game",
+  "status": "checked",
+  "motifs": [
+   "규칙을 정해 놓고 겨루는 놀이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "규칙을 정해 놓고 겨루는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "give",
+  "status": "checked",
+  "motifs": [
+   "제 것을 내어 남에게 건네다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "내어 남에게 건네다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "② give a call은 가벼운 동사지만 '건네다'가 살아 있어 1층(take a break와 달리)"
+ },
+ {
+  "word": "good",
+  "status": "checked",
+  "motifs": [
+   "그래야 할 모습에 꼭 맞는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "nice(기분 좋게 함)와 '기준에 맞음'으로 가르지만 문장이 넓은 편"
+ },
+ {
+  "word": "great",
+  "status": "checked",
+  "motifs": [
+   "보통을 훌쩍 넘게 큰"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "보통을 훌쩍 넘게"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "help",
+  "status": "checked",
+  "motifs": [
+   "힘든 일에 제 손을 보태다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "high",
+  "status": "checked",
+  "motifs": [
+   "바닥에서 멀리 위쪽에 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "위쪽에 있는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "home",
+  "status": "checked",
+  "motifs": [
+   "돌아가 마음 놓고 쉬는 내 자리"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "돌아가"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "know",
+  "status": "checked",
+  "motifs": [
+   "이미 제 안에 담아 두고 있다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "last",
+  "status": "checked",
+  "motifs": [
+   "줄을 세우면 맨 뒤에 오는",
+   "다하지 않고 죽 버티다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "지나간 것들 가운데 맨 뒤"
+   },
+   {
+    "fable": 3,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "형용사와 동사는 뿌리가 달라 갈래. Ⅰ은 first와 일부러 짝을 맞췄다"
+ },
+ {
+  "word": "left",
+  "status": "checked",
+  "motifs": [
+   "가슴에서 심장이 뛰는 쪽",
+   "떠난 뒤에도 그 자리에 남겨진"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "왼쪽 / 남은(leave의 과거분사)은 다른 단어라 갈래"
+ },
+ {
+  "word": "let",
+  "status": "checked",
+  "motifs": [
+   "막지 않고 하게 놓아두다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "우리가 하게 두자 → 하자"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "life",
+  "status": "checked",
+  "motifs": [
+   "숨이 붙어 살아가는 나날"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "숨이 붙어"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "살아가는 나날"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "like",
+  "status": "checked",
+  "motifs": [
+   "마음에 들어 가까이하고 싶다",
+   "~와 닮은 모습으로"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "좋아하다 / ~처럼은 학습자 기준 동음이의라 갈래"
+ },
+ {
+  "word": "little",
+  "status": "checked",
+  "motifs": [
+   "한 줌도 안 되게 조그만"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "조그만"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 줌도 안 되게"
+   }
+  ],
+  "confidence": "중간",
+  "note": "크기(①)와 양(②)을 '한 줌' 그림 하나로 묶었다"
+ },
+ {
+  "word": "long",
+  "status": "checked",
+  "motifs": [
+   "끝에서 끝까지 멀리 뻗은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "look",
+  "status": "checked",
+  "motifs": [
+   "눈길을 보내면 그렇게 비치다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "눈길을 보내면"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그렇게 비치다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "눈길을 보냄(①)과 그 눈길에 비침(②)을 한 장면의 차례로 묶었다"
+ },
+ {
+  "word": "love",
+  "status": "checked",
+  "motifs": [
+   "마음이 온통 쏠려 아끼다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "마음이 온통 쏠려"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "man",
+  "status": "checked",
+  "motifs": [
+   "사람 가운데 다 자란 남자"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "사람"
+   }
+  ],
+  "confidence": "낮음",
+  "note": "넓은 뜻·좁은 뜻을 쉼표로 이은 나열 꼴이다. 더 나은 한 그림을 못 찾았다",
+  "check": "쉼표 나열 꼴('사람, 좁혀서는 …')을 한 구로. 흔한 ① 남자가 대표가 되고 ② 인류는 '사람'만 켜진다"
+ },
+ {
+  "word": "many",
+  "status": "checked",
+  "motifs": [
+   "하나둘 세기 벅차게 여럿인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "name",
+  "status": "checked",
+  "motifs": [
+   "가려 부르려고 붙이는 말"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "붙이는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "need",
+  "status": "checked",
+  "motifs": [
+   "없으면 안 되는데 지금 모자라다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "never",
+  "status": "checked",
+  "motifs": [
+   "어느 때에도 단 한 번도 아닌"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "next",
+  "status": "checked",
+  "motifs": [
+   "사이에 낀 것 없이 바로 곁인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "no",
+  "status": "checked",
+  "motifs": [
+   "통째로 아니라고 지우는 말"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "아니라고 지우는 말"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "통째로",
+    "link": "있다를 통째로 지우면 하나도 없다"
+   }
+  ],
+  "confidence": "낮음",
+  "note": "감탄사와 한정사를 묶었지만 뜻 줄과 겹쳐 MOTIF가 하는 일이 작다",
+  "check": "'하나도 남기지 않고'가 뜻 줄 ② '하나도 없는'을 되풀이하고 'No, I don't'와는 어색. not(부분 부정)과도 '통째로'로 갈린다"
+ },
+ {
+  "word": "now",
+  "status": "checked",
+  "motifs": [
+   "바로 이때, 여기서부터"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "바로 이때"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "여기서부터"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "number",
+  "status": "checked",
+  "motifs": [
+   "하나 둘 세어서 매긴 값"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "매긴 값"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "하나 둘 세어서"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "old",
+  "status": "checked",
+  "motifs": [
+   "생겨난 뒤로 쌓인 세월이 많은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "생겨난 뒤로 쌓인 세월",
+    "link": "많든 적든 쌓인 세월이 그만큼"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "own",
+  "status": "checked",
+  "motifs": [
+   "남의 것 아닌 제 것으로 갖다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "남의 것 아닌 제 것"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "part",
+  "status": "checked",
+  "motifs": [
+   "전체를 이루는 조각 하나"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "함께하는 일에서 내가 맡은 조각"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
   "word": "place",
   "status": "checked",
   "motifs": [

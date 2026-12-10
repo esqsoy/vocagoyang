@@ -1,7 +1,7 @@
 [
   {
     "ex": 1,
-    "name": "admit · attend · band 외 2",
+    "name": "admit · attend · band 외 3",
     "words": [
       {
         "en": "admit",
@@ -177,6 +177,41 @@
         "motif": "그릇 안에 담겨 가득 차 있다",
         "motifHi": "가득 차 있다",
         "motifLink": "마음이 가득 차 더 바랄 게 없다"
+      },
+      {
+        "en": "drink",
+        "ko": "① 마시다",
+        "ex": "Is there anything cold to {{BLANK}}?",
+        "tr": "뭐 시원한 마실 거 있어?",
+        "c": "drink-drank-drunk. drunk은 형용사 '술 취한'.",
+        "ipa": "drɪŋk",
+        "pos": "v.",
+        "word": "drink",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "물 같은 것을 목으로 넘기다"
+      },
+      {
+        "en": "drink",
+        "ko": "② 음료, 마실 것",
+        "ex": "Can I get you a {{BLANK}}?",
+        "tr": "마실 것 좀 갖다줄까?",
+        "c": "그냥 a drink라고 하면 '술 한잔'일 때가 많다.",
+        "ipa": "drɪŋk",
+        "pos": "n.",
+        "word": "drink",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "물 같은 것을 목으로 넘기다",
+        "motifHi": "물 같은 것"
       }
     ]
   },
@@ -238,6 +273,1096 @@
         "motif": "맨 앞머리에 서는 으뜸가는 것",
         "motifHi": "으뜸가는 것",
         "motifLink": "사업의 으뜸가는 밑돈"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "fair",
+    "words": [
+      {
+        "en": "fair",
+        "ko": "① 공정한, 공평한",
+        "ex": "That's not {{BLANK}}! He got more!",
+        "tr": "불공평해! 걔가 더 많이 받았잖아!",
+        "c": "fair play의 fair. 반대는 unfair(불공평한).",
+        "ipa": "fɛr",
+        "pos": "adj.",
+        "word": "fair",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 4,
+        "motif": "Ⅰ 흠 없이 맑고 고르다",
+        "motifHi": "고르다"
+      },
+      {
+        "en": "fair",
+        "ko": "② 꽤 되는, 상당한",
+        "ex": "We walked a {{BLANK}} distance yesterday.",
+        "tr": "우리 어제 꽤 먼 거리를 걸었어.",
+        "c": "a fair amount(꽤 많은 양)의 fair. 부사 fairly는 '꽤'. 이 문장에는 good도 들어간다.",
+        "ipa": "fɛr",
+        "pos": "adj.",
+        "word": "fair",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 4,
+        "motifOut": true,
+        "motifOutType": "굳은 표현",
+        "motifLink": "양·거리 앞에서만 '꽤'"
+      },
+      {
+        "en": "fair",
+        "ko": "③ 박람회, 장터",
+        "ex": "We bought books at the school {{BLANK}}.",
+        "tr": "우리는 학교 장터에서 책을 샀어.",
+        "c": "물건을 전시·판매하거나 행사를 여는 모임. book fair는 도서 박람회.",
+        "ipa": "fɛr",
+        "pos": "n.",
+        "word": "fair",
+        "fableSrc": {
+          "set": 9,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 4,
+        "motif": "Ⅱ 날을 잡아 물건을 벌여 놓는 마당"
+      },
+      {
+        "en": "fair",
+        "ko": "④ (피부·머리색이) 밝은, 옅은",
+        "ex": "She has {{BLANK}} hair and blue eyes.",
+        "tr": "그녀는 밝은 머리색에 파란 눈을 가졌어.",
+        "c": "fair hair는 밝은 색 머리, fair skin은 밝은 피부.",
+        "ipa": "fɛr",
+        "pos": "adj.",
+        "word": "fair",
+        "fableSrc": {
+          "set": 9,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 4,
+        "motif": "Ⅰ 흠 없이 맑고 고르다",
+        "motifHi": "맑고"
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "name": "fear · firm · fly 외 3",
+    "words": [
+      {
+        "en": "fear",
+        "ko": "① 두려움, 공포",
+        "ex": "She has a {{BLANK}} of dogs.",
+        "tr": "걔는 개를 무서워해.",
+        "c": "have a fear of = be afraid of. 두려움엔 of가 붙는다.",
+        "ipa": "fɪr",
+        "pos": "n.",
+        "word": "fear",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "나쁜 일이 닥칠까 움츠러드는 마음"
+      },
+      {
+        "en": "fear",
+        "ko": "② 두려워하다",
+        "ex": "Don't {{BLANK}} mistakes; just try and learn.",
+        "tr": "실수를 두려워하지 마, 그냥 해 보고 배워.",
+        "c": "전치사 없이 바로: fear mistakes. be afraid of와 비교.",
+        "ipa": "fɪr",
+        "pos": "v.",
+        "word": "fear",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "나쁜 일이 닥칠까 움츠러드는 마음"
+      },
+      {
+        "en": "firm",
+        "ko": "① 단단한, 확고한",
+        "ex": "She was {{BLANK}} in her decision.",
+        "tr": "걔는 결심이 확고했어.",
+        "c": "만지면 단단, 태도면 확고. 침대 광고 firm은 '탄탄한'.",
+        "ipa": "fɝm",
+        "pos": "adj.",
+        "word": "firm",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "Ⅰ 눌러도 밀리지 않고 버티다"
+      },
+      {
+        "en": "firm",
+        "ko": "② 회사",
+        "ex": "She works at a law {{BLANK}}.",
+        "tr": "걔는 로펌에서 일해.",
+        "c": "company와 같다. 특히 법률·회계 회사는 firm이라 부른다.",
+        "ipa": "fɝm",
+        "pos": "n.",
+        "word": "firm",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "Ⅱ 한 간판을 걸고 함께 일하는 곳"
+      },
+      {
+        "en": "fly",
+        "ko": "① 날다",
+        "ex": "Birds {{BLANK}} south in winter.",
+        "tr": "새들은 겨울에 남쪽으로 날아가.",
+        "c": "fly-flew-flown 불규칙. 비행기 타고 가는 것도 fly: fly to Jeju.",
+        "ipa": "flaɪ",
+        "pos": "v.",
+        "word": "fly",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "날개로 공중에 떠서 가다"
+      },
+      {
+        "en": "fly",
+        "ko": "② 파리",
+        "ex": "A {{BLANK}} is on my pizza!",
+        "tr": "파리가 내 피자에 앉았어!",
+        "c": "날아다니는 벌레라서 이름이 fly.",
+        "ipa": "flaɪ",
+        "pos": "n.",
+        "word": "fly",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "날개로 공중에 떠서 가다"
+      },
+      {
+        "en": "funny",
+        "ko": "① 웃긴",
+        "ex": "His dance was so {{BLANK}} I cried.",
+        "tr": "걔 춤이 너무 웃겨서 눈물 났어.",
+        "c": "fun은 즐거운, funny는 웃긴. '이상한'이란 뜻도 있다: That's funny!",
+        "ipa": "ˈfʌni",
+        "pos": "adj.",
+        "word": "funny",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "어딘가 어긋나서 웃음이 나다",
+        "motifHi": "웃음이 나다"
+      },
+      {
+        "en": "funny",
+        "ko": "② 이상한, 수상한",
+        "ex": "My bike is making a {{BLANK}} sound.",
+        "tr": "내 자전거에서 이상한 소리가 나.",
+        "c": "이 뜻에서는 weird와 바꿔 쓸 수 있다.",
+        "ipa": "ˈfʌni",
+        "pos": "adj.",
+        "word": "funny",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "어딘가 어긋나서 웃음이 나다",
+        "motifHi": "어딘가 어긋나서"
+      },
+      {
+        "en": "handle",
+        "ko": "① 다루다, 처리하다",
+        "ex": "Don't worry. I can {{BLANK}} it.",
+        "tr": "걱정 마, 내가 처리할 수 있어.",
+        "c": "이 뜻에서는 manage와 바꿔 쓸 수 있다.",
+        "ipa": "ˈhændəl",
+        "pos": "v.",
+        "word": "handle",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "손으로 쥐고 뜻대로 움직이다",
+        "motifHi": "뜻대로 움직이다"
+      },
+      {
+        "en": "handle",
+        "ko": "② 손잡이",
+        "ex": "Hold the {{BLANK}} with both hands.",
+        "tr": "손잡이를 두 손으로 잡아.",
+        "c": "문·컵의 손잡이. 자동차 '핸들'은 영어로 (steering) wheel.",
+        "ipa": "ˈhændəl",
+        "pos": "n.",
+        "word": "handle",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "손으로 쥐고 뜻대로 움직이다",
+        "motifHi": "손으로 쥐고"
+      },
+      {
+        "en": "happily",
+        "ko": "① 행복하게",
+        "ex": "And they lived {{BLANK}} ever after.",
+        "tr": "그리고 그들은 오래오래 행복하게 살았어.",
+        "c": "happy의 y가 i로 바뀐다. 동화의 끝맺음.",
+        "ipa": "ˈhæpəli",
+        "pos": "adv.",
+        "word": "happily",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "마음이 기쁨으로 환해져서"
+      },
+      {
+        "en": "happily",
+        "ko": "② 기꺼이",
+        "ex": "I'll {{BLANK}} help you with your homework.",
+        "tr": "네 숙제 기꺼이 도와줄게.",
+        "c": "싫은 내색 없이 기꺼이. 이 뜻에서는 gladly와 바꿔 쓸 수 있다.",
+        "ipa": "ˈhæpəli",
+        "pos": "adv.",
+        "word": "happily",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "마음이 기쁨으로 환해져서"
+      }
+    ]
+  },
+  {
+    "ex": 5,
+    "name": "heat · jam · judge 외 3",
+    "words": [
+      {
+        "en": "heat",
+        "ko": "① 열, 더위",
+        "ex": "I hate the {{BLANK}} of summer.",
+        "tr": "난 여름 더위가 싫어.",
+        "c": "hot의 명사 짝.",
+        "ipa": "hit",
+        "pos": "n.",
+        "word": "heat",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "뜨거운 기운을 불어넣다",
+        "motifHi": "뜨거운 기운"
+      },
+      {
+        "en": "heat",
+        "ko": "② 데우다, 가열하다",
+        "ex": "Don't forget to {{BLANK}} the soup before dinner.",
+        "tr": "저녁 먹기 전에 수프 데우는 거 잊지 마.",
+        "c": "이 문장에는 warm·warm up도 들어간다.",
+        "ipa": "hit",
+        "pos": "v.",
+        "word": "heat",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "뜨거운 기운을 불어넣다"
+      },
+      {
+        "en": "jam",
+        "ko": "① 잼",
+        "ex": "Do you want butter or {{BLANK}} on your bread?",
+        "tr": "빵에 버터 발라 줄까, 잼 발라 줄까?",
+        "ipa": "dʒæm",
+        "pos": "n.",
+        "word": "jam",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "Ⅰ 과일을 달게 졸여 빵에 바르는 것"
+      },
+      {
+        "en": "jam",
+        "ko": "② (교통) 혼잡, 체증",
+        "ex": "The bus was stuck in a traffic {{BLANK}} for two hours.",
+        "tr": "버스가 두 시간 동안 교통 체증에 갇혔어.",
+        "c": "꽉 끼어 꼼짝 못 하는 것도 jam: paper jam(종이 걸림).",
+        "ipa": "dʒæm",
+        "pos": "n.",
+        "word": "jam",
+        "meow": "빵에 바르는 잼 아니라고양. 차들이 잼처럼 꽉 낀 거라고양.",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "Ⅱ 꽉 끼어서 꼼짝 못 하는 것"
+      },
+      {
+        "en": "judge",
+        "ko": "① 판사, 심판",
+        "ex": "The {{BLANK}} listened to both sides.",
+        "tr": "판사는 양쪽 말을 다 들었다.",
+        "c": "법정의 판사도, 오디션 심사위원도 judge다.",
+        "ipa": "dʒʌdʒ",
+        "pos": "n.",
+        "word": "judge",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "따져 보고 어느 쪽인지 가르다"
+      },
+      {
+        "en": "judge",
+        "ko": "② 판단하다",
+        "ex": "Don't {{BLANK}} a book by its cover.",
+        "tr": "겉표지만 보고 책을 판단하지 마.",
+        "c": "겉모습으로 판단하지 말라는 속담. judge by = ~을 보고 판단하다.",
+        "ipa": "dʒʌdʒ",
+        "pos": "v.",
+        "word": "judge",
+        "meow": "겉만 보고 고양이를 judge, 판단하지 말라고양. 속은 더 사납고양.",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "따져 보고 어느 쪽인지 가르다"
+      },
+      {
+        "en": "lack",
+        "ko": "① 부족",
+        "ex": "The plant died from a {{BLANK}} of water.",
+        "tr": "그 식물은 물 부족으로 죽었어.",
+        "c": "a lack of+명사.",
+        "ipa": "læk",
+        "pos": "n.",
+        "word": "lack",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "있어야 할 것이 빠져 비어 있다"
+      },
+      {
+        "en": "lack",
+        "ko": "② ~이 없다, 부족하다",
+        "ex": "The plan {{BLANK}}s clear goals.",
+        "tr": "그 계획에는 뚜렷한 목표가 없어.",
+        "c": "동사 뒤엔 of 없이: lacks goals(O), lacks of goals(X).",
+        "ipa": "læk",
+        "pos": "v.",
+        "word": "lack",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "있어야 할 것이 빠져 비어 있다"
+      },
+      {
+        "en": "mistake",
+        "ko": "① 실수",
+        "ex": "Isn't it nice to think that tomorrow is a new day with no {{BLANK}}s in it yet?",
+        "tr": "내일은 아직 실수 하나 없는 새날이라니, 좋지 않아요?",
+        "c": "몽고메리 『빨강 머리 앤』. 실수하다: make a mistake.",
+        "ipa": "mɪˈsteɪk",
+        "pos": "n.",
+        "word": "mistake",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "엉뚱한 것을 잘못 집어 들다",
+        "motifHi": "잘못 집어 들다"
+      },
+      {
+        "en": "mistake",
+        "ko": "② (A를 B로) 잘못 알다, 착각하다",
+        "ex": "People often {{BLANK}} me for my brother.",
+        "tr": "사람들은 자주 나를 형으로 착각해.",
+        "c": "mistake A for B: A를 B로 잘못 알다. 과거 mistook. confuse A with B(혼동하다)와 구별.",
+        "ipa": "mɪˈsteɪk",
+        "pos": "v.",
+        "word": "mistake",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "엉뚱한 것을 잘못 집어 들다"
+      },
+      {
+        "en": "original",
+        "ko": "① 원래의, 본래의",
+        "ex": "This old house still has its {{BLANK}} windows from the 1920s.",
+        "tr": "이 오래된 집엔 1920년대의 원래 창문이 아직 있어.",
+        "c": "origin(기원)+al. 부사 originally는 '원래는'.",
+        "ipa": "əˈrɪdʒənəl",
+        "pos": "adj.",
+        "word": "original",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "베낀 것이 아닌 맨 처음의",
+        "motifHi": "맨 처음의"
+      },
+      {
+        "en": "original",
+        "ko": "② 독창적인",
+        "ex": "Nothing in this film is {{BLANK}}; we've seen it all before.",
+        "tr": "이 영화엔 독창적인 게 하나도 없어. 다 전에 본 거야.",
+        "c": "creative(창의적인)는 사람의 능력에 초점. 명사는 originality.",
+        "ipa": "əˈrɪdʒənəl",
+        "pos": "adj.",
+        "word": "original",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "베낀 것이 아닌 맨 처음의",
+        "motifHi": "베낀 것이 아닌"
+      }
+    ]
+  },
+  {
+    "ex": 6,
+    "name": "key",
+    "words": [
+      {
+        "en": "key",
+        "ko": "① 열쇠",
+        "ex": "I lost my {{BLANK}} again.",
+        "tr": "나 열쇠 또 잃어버렸어.",
+        "ipa": "ki",
+        "pos": "n.",
+        "word": "key",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 4,
+        "motif": "꽂아 돌리면 잠긴 것이 열리는 쇠"
+      },
+      {
+        "en": "key",
+        "ko": "② 핵심, 비결",
+        "ex": "Practice is the {{BLANK}} to success.",
+        "tr": "연습이 성공의 열쇠야.",
+        "c": "the key to+명사: 문 여는 열쇠 그림 그대로 '핵심 비결'.",
+        "ipa": "ki",
+        "pos": "n.",
+        "word": "key",
+        "meow": "성공의 key, 비결은 낮잠이라고양. 너는 단어부터고양.",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 4,
+        "motif": "꽂아 돌리면 잠긴 것이 열리는 쇠",
+        "motifHi": "잠긴 것이 열리는"
+      },
+      {
+        "en": "key",
+        "ko": "③ 핵심적인",
+        "ex": "That's the {{BLANK}} point, so write it down.",
+        "tr": "그게 핵심 포인트니까 받아 적어.",
+        "c": "Timing is key(타이밍이 핵심)처럼 be동사 뒤에도 쓴다.",
+        "ipa": "ki",
+        "pos": "adj.",
+        "word": "key",
+        "fableSrc": {
+          "set": 9,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 4,
+        "motif": "꽂아 돌리면 잠긴 것이 열리는 쇠",
+        "motifHi": "잠긴 것이 열리는"
+      },
+      {
+        "en": "key",
+        "ko": "④ (키보드·악기의) 키, 건반",
+        "ex": "Press the green {{BLANK}} to start.",
+        "tr": "시작하려면 초록색 키를 눌러.",
+        "c": "키보드에서 누르는 키와 피아노 건반도 key.",
+        "ipa": "ki",
+        "pos": "n.",
+        "word": "key",
+        "fableSrc": {
+          "set": 9,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 4,
+        "motifOut": true,
+        "motifOutType": "역사 지식",
+        "motifLink": "건반 이름이 된 길은 옛 악기에 있다"
+      }
+    ]
+  },
+  {
+    "ex": 7,
+    "name": "promise · rich · ship 외 3",
+    "words": [
+      {
+        "en": "promise",
+        "ko": "① 약속하다",
+        "ex": "I {{BLANK}} I will never lie again.",
+        "tr": "다신 거짓말 안 하겠다고 약속할게.",
+        "c": "'약속 있어'의 약속은 plans. promise는 '~하겠다'는 다짐.",
+        "ipa": "ˈprɑmɪs",
+        "pos": "v.",
+        "word": "promise",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "꼭 하겠다는 말을 미리 내어 주다"
+      },
+      {
+        "en": "promise",
+        "ko": "② 약속, 다짐",
+        "ex": "You made a {{BLANK}}, so keep it.",
+        "tr": "약속했잖아, 그러니까 지켜.",
+        "c": "약속을 어기면 break a promise.",
+        "ipa": "ˈprɑmɪs",
+        "pos": "n.",
+        "word": "promise",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "꼭 하겠다는 말을 미리 내어 주다",
+        "motifHi": "꼭 하겠다는 말"
+      },
+      {
+        "en": "rich",
+        "ko": "① 부유한, 부자인",
+        "ex": "He got {{BLANK}} selling ice cream.",
+        "tr": "걔는 아이스크림 팔아서 부자 됐어.",
+        "c": "the rich = 부자들(복수 취급).",
+        "ipa": "rɪtʃ",
+        "pos": "adj.",
+        "word": "rich",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "값진 것을 넉넉히 품고 있다"
+      },
+      {
+        "en": "rich",
+        "ko": "② 풍부한",
+        "ex": "These vegetables are {{BLANK}} in vitamins.",
+        "tr": "이 채소들은 비타민이 풍부해.",
+        "c": "be rich in ~: ~을 많이 함유하다. 이 문장에는 high도 들어간다.",
+        "ipa": "rɪtʃ",
+        "pos": "adj.",
+        "word": "rich",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "값진 것을 넉넉히 품고 있다",
+        "motifHi": "넉넉히 품고 있다"
+      },
+      {
+        "en": "ship",
+        "ko": "① (큰) 배, 선박",
+        "ex": "The {{BLANK}} sails from Busan tonight.",
+        "tr": "그 선박은 오늘 밤 부산에서 출항해.",
+        "c": "작은 배는 보통 boat.",
+        "ipa": "ʃɪp",
+        "pos": "n.",
+        "word": "ship",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "큰 배에 실어 멀리 보내다",
+        "motifHi": "큰 배"
+      },
+      {
+        "en": "ship",
+        "ko": "② 배송하다, 운송하다",
+        "ex": "We {{BLANK}} books to many countries.",
+        "tr": "우리는 여러 나라에 책을 배송해.",
+        "c": "배뿐 아니라 다른 운송 수단으로 보내도 ship. 이 뜻에서는 send와 바꿔 쓸 수 있다.",
+        "ipa": "ʃɪp",
+        "pos": "v.",
+        "word": "ship",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "큰 배에 실어 멀리 보내다",
+        "motifHi": "실어 멀리 보내다"
+      },
+      {
+        "en": "strike",
+        "ko": "① 치다, 부딪치다",
+        "ex": "The falling tree could {{BLANK}} the house.",
+        "tr": "쓰러지는 나무가 집을 칠 수도 있어.",
+        "c": "strike-struck-struck. 시계가 시각을 칠 때도 strike.",
+        "ipa": "straɪk",
+        "pos": "v.",
+        "word": "strike",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "Ⅰ 느닷없이 세게 한 번 때리다"
+      },
+      {
+        "en": "strike",
+        "ko": "② 파업",
+        "ex": "They are on {{BLANK}} for better pay.",
+        "tr": "그들은 임금 인상 요구하며 파업 중이야.",
+        "c": "go on strike = 파업에 들어가다.",
+        "ipa": "straɪk",
+        "pos": "n.",
+        "word": "strike",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "Ⅱ 일손을 함께 놓고 맞서 버티는 일"
+      },
+      {
+        "en": "suffer",
+        "ko": "① 고통받다, 시달리다",
+        "ex": "Many people {{BLANK}} from back pain.",
+        "tr": "많은 사람이 허리 통증에 시달려.",
+        "c": "suffer from+병·문제: '~에 시달리다'는 from과 다닌다.",
+        "ipa": "ˈsʌfɚ",
+        "pos": "v.",
+        "word": "suffer",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "나쁜 것을 떠안고 견디다"
+      },
+      {
+        "en": "suffer",
+        "ko": "② (손해·고통을) 겪다, 입다",
+        "ex": "The team {{BLANK}}ed another defeat.",
+        "tr": "그 팀은 또 한 번 패배했어.",
+        "c": "suffer a loss/defeat: 손실·패배를 겪다. 이때는 바로 목적어가 온다.",
+        "ipa": "ˈsʌfɚ",
+        "pos": "v.",
+        "word": "suffer",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "나쁜 것을 떠안고 견디다",
+        "motifHi": "나쁜 것을 떠안고"
+      },
+      {
+        "en": "touch",
+        "ko": "① 만지다, 닿다",
+        "ex": "Don't {{BLANK}} the wet paint.",
+        "tr": "페인트 아직 안 말랐으니까 만지지 마.",
+        "c": "연락하고 지내자의 keep in touch도 '닿아 있자'는 그림.",
+        "ipa": "tʌtʃ",
+        "pos": "v.",
+        "word": "touch",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "손끝이 가서 살며시 닿다"
+      },
+      {
+        "en": "touch",
+        "ko": "② 감동시키다",
+        "ex": "Her kind words {{BLANK}}ed my heart.",
+        "tr": "그녀의 다정한 말이 내 마음을 감동시켰어.",
+        "c": "몸에 닿듯 마음에 감정을 불러일으키는 뜻.",
+        "ipa": "tʌtʃ",
+        "pos": "v.",
+        "word": "touch",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "손끝이 가서 살며시 닿다",
+        "motifHi": "살며시 닿다"
+      }
+    ]
+  },
+  {
+    "ex": 8,
+    "name": "range",
+    "words": [
+      {
+        "en": "range",
+        "ko": "① 범위, 다양한 종류",
+        "ex": "They sell a wide {{BLANK}} of toys.",
+        "tr": "거기는 폭넓은 범위의 장난감을 팔아.",
+        "c": "가격대는 price range. 이 문장에는 array도 들어간다.",
+        "ipa": "reɪndʒ",
+        "pos": "n.",
+        "word": "range",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "이 끝에서 저 끝까지 죽 늘어서다",
+        "motifHi": "이 끝에서 저 끝까지"
+      },
+      {
+        "en": "range",
+        "ko": "② 산맥",
+        "ex": "We crossed a high mountain {{BLANK}}.",
+        "tr": "우리는 높은 산맥을 넘었어.",
+        "c": "산이 줄지어 이어지면 mountain range(산맥).",
+        "ipa": "reɪndʒ",
+        "pos": "n.",
+        "word": "range",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "이 끝에서 저 끝까지 죽 늘어서다",
+        "motifHi": "죽 늘어서다"
+      },
+      {
+        "en": "range",
+        "ko": "③ (범위가) ~에 걸치다, 다양하다",
+        "ex": "Prices {{BLANK}} from five to twenty dollars.",
+        "tr": "가격은 5달러부터 20달러까지 다양해.",
+        "c": "range from A to B: A부터 B까지 범위가 이어지다.",
+        "ipa": "reɪndʒ",
+        "pos": "v.",
+        "word": "range",
+        "fableSrc": {
+          "set": 9,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "이 끝에서 저 끝까지 죽 늘어서다"
+      }
+    ]
+  },
+  {
+    "ex": 9,
+    "name": "spot",
+    "words": [
+      {
+        "en": "spot",
+        "ko": "① 장소, 지점",
+        "ex": "I know a good {{BLANK}} for fishing.",
+        "tr": "낚시하기 좋은 지점 하나 알아.",
+        "ipa": "spɑt",
+        "pos": "n.",
+        "word": "spot",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "눈에 콕 찍히는 작은 한 점",
+        "motifHi": "한 점",
+        "motifLink": "지도에 콕 찍은 그 자리"
+      },
+      {
+        "en": "spot",
+        "ko": "② 점, 얼룩",
+        "ex": "There is a {{BLANK}} on this cup.",
+        "tr": "이 컵에 얼룩이 있어.",
+        "c": "점 찍힌 '바로 그 자리' → 장소 뜻과 한 뿌리다. 이 문장에는 mark도 들어간다.",
+        "ipa": "spɑt",
+        "pos": "n.",
+        "word": "spot",
+        "meow": "온몸이 spot, 점 무늬인 고양이도 있다고양. 나는 아니고양.",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "눈에 콕 찍히는 작은 한 점"
+      },
+      {
+        "en": "spot",
+        "ko": "③ 발견하다, 알아보다",
+        "ex": "Can you {{BLANK}} the cat in this picture?",
+        "tr": "이 그림에서 고양이를 찾을 수 있니?",
+        "c": "이 뜻에서는 find와 바꿔 쓸 수 있다. spot은 눈으로 콕 집어낼 때.",
+        "ipa": "spɑt",
+        "pos": "v.",
+        "word": "spot",
+        "meow": "고양이는 찾는 게 아니라 나타나 주시는 거라고양.",
+        "fableSrc": {
+          "set": 9,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "눈에 콕 찍히는 작은 한 점",
+        "motifHi": "눈에 콕 찍히는"
+      }
+    ]
+  },
+  {
+    "ex": 10,
+    "name": "spring",
+    "words": [
+      {
+        "en": "spring",
+        "ko": "① 봄",
+        "ex": "Flowers come out in {{BLANK}}.",
+        "tr": "봄엔 꽃이 피어나.",
+        "c": "계절 앞엔 보통 the 없이: in spring. 봄방학은 spring break.",
+        "ipa": "sprɪŋ",
+        "pos": "n.",
+        "word": "spring",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "숨어 있다가 불쑥 튀어 솟다",
+        "motifLink": "겨우내 숨었던 싹이 솟는 철"
+      },
+      {
+        "en": "spring",
+        "ko": "② 용수철, 스프링",
+        "ex": "The old bed has a broken {{BLANK}}.",
+        "tr": "그 낡은 침대는 스프링이 나갔어.",
+        "c": "원뜻은 '튀어 오르다'. 튀는 쇠, 솟는 샘, 겨울 뚫고 오는 봄까지.",
+        "ipa": "sprɪŋ",
+        "pos": "n.",
+        "word": "spring",
+        "meow": "용수철처럼 튀어 오르는 계절이라 봄도 spring이라고양.",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "숨어 있다가 불쑥 튀어 솟다",
+        "motifHi": "불쑥 튀어"
+      },
+      {
+        "en": "spring",
+        "ko": "③ 샘, 샘물",
+        "ex": "Clean water flows from this {{BLANK}}.",
+        "tr": "맑은 물이 이 샘에서 흘러나와.",
+        "c": "땅속에서 물이 자연스럽게 솟는 곳. hot spring은 온천.",
+        "ipa": "sprɪŋ",
+        "pos": "n.",
+        "word": "spring",
+        "fableSrc": {
+          "set": 9,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "숨어 있다가 불쑥 튀어 솟다"
+      }
+    ]
+  },
+  {
+    "ex": 11,
+    "name": "track · trust · wind",
+    "words": [
+      {
+        "en": "track",
+        "ko": "① 트랙, 길, 선로",
+        "ex": "We ran around the school {{BLANK}}.",
+        "tr": "우리는 학교 트랙을 돌았어.",
+        "c": "지나간 발자국이 남긴 '길'. 경주 트랙, 기차 선로, 노래 한 곡도.",
+        "ipa": "træk",
+        "pos": "n.",
+        "word": "track",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "지나간 자국이 남긴 길을 따라가다",
+        "motifHi": "지나간 자국이 남긴 길"
+      },
+      {
+        "en": "track",
+        "ko": "② 추적하다",
+        "ex": "The app {{BLANK}}s my sleep.",
+        "tr": "그 앱이 내 수면을 추적해.",
+        "ipa": "træk",
+        "pos": "v.",
+        "word": "track",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "지나간 자국이 남긴 길을 따라가다"
+      },
+      {
+        "en": "trust",
+        "ko": "① 믿다, 신뢰하다",
+        "ex": "I stopped {{BLANK}}ing him after he lied.",
+        "tr": "걔가 거짓말한 뒤로 더는 안 믿어.",
+        "c": "believe는 말을 믿는 것, trust는 사람을 믿고 맡기는 것.",
+        "ipa": "trʌst",
+        "pos": "v.",
+        "word": "trust",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "마음 놓고 기대어 맡기다"
+      },
+      {
+        "en": "trust",
+        "ko": "② 신뢰, 믿음",
+        "ex": "There's no {{BLANK}} left between us.",
+        "tr": "우리 사이엔 이제 신뢰가 안 남았어.",
+        "c": "build trust = 신뢰를 쌓다. faith도 믿음이지만, trust는 상대를 믿고 의지하는 관계에 자주 써.",
+        "ipa": "trʌst",
+        "pos": "n.",
+        "word": "trust",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "마음 놓고 기대어 맡기다"
+      },
+      {
+        "en": "wind",
+        "ko": "① 바람",
+        "ex": "A cold {{BLANK}} is blowing outside.",
+        "tr": "밖에 찬 바람이 불고 있어.",
+        "c": "철자만 같고 뿌리가 다른 두 낱말: 바람은 [윈드], '감다'는 [와인드].",
+        "ipa": "wɪnd",
+        "pos": "n.",
+        "word": "wind",
+        "fableSrc": {
+          "set": 9,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "Ⅰ 한쪽으로 밀려 흐르는 공기"
+      },
+      {
+        "en": "wind",
+        "ko": "② 감다",
+        "ex": "{{BLANK}} the string around the stick.",
+        "tr": "끈을 막대에 감아.",
+        "c": "발음 [와인드]. 시계 태엽, 붕대, 구불구불한 길(winding road). 이 뜻에서는 wrap과 바꿔 쓸 수 있다.",
+        "ipa": "waɪnd",
+        "pos": "v.",
+        "word": "wind",
+        "meow": "wind, 바람은 [윈드], 감으면 [와인드]라고양.",
+        "fableSrc": {
+          "set": 9,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "Ⅱ 빙빙 돌려 둘레에 두르다"
       }
     ]
   }
