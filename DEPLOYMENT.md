@@ -1,3 +1,12 @@
+# MOTIF 전체(FABLE 다의어 1,539단어)·구동사 off·up 시범 · 2026-12-10
+
+- 영신 "전체 작업을 해버리자!", "모두 네 추천대로 진행하자". 커밋 [6ad4b8d](https://github.com/esqsoy/vocagoyang/commit/6ad4b8d)까지 origin/main에 fast-forward(ab8cf58 다음).
+- 포함: MOTIF 단어장 52세트·3,582장(시범 20, 구동사 off·up 31, FABLE 다의어 1,539), 엔진의 구동사 꼬리줄·MOTIF 밖 유형 표지(토익·토플·GRE·MOTIF 같은 엔진). 첫 화면 MOTIF 카드 1,592단어.
+- 공개 여덟 HTML 해시가 6ad4b8d blob과 모두 같다(12-10 22:56 KST 확인). 인덱스 c440519, FABLE 8a29edc, 마더텅 2b82b89, EBS 441665e, 토익 14a3a72, 토플 10292f5, GRE 6ebe247, MOTIF 01a678f. 공개 MOTIF 페이지 52세트·3,582장·페이지 오류 없음.
+- 배포 전 검사(6ad4b8d 내용으로 새로 실행): 58개 모두 통과, book --check, assemble 문제 0, deepcheck motif A8 0, linecheck 3,582장 0/0. 화면은 Chromium 390px만, 실제 iPhone Safari는 보지 않았다.
+
+---
+
 # 빈칸 정답은 표제어 꼴·고전 예문은 명문만(전 단어장) · 2026-12-10
 
 - 영신 "그럼 이제 싹다 작업해버립시다". 커밋 [71ba780](https://github.com/esqsoy/vocagoyang/commit/71ba780)까지 origin/main에 fast-forward(1d01b33 다음).

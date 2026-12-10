@@ -7,7 +7,7 @@
 - MOTIF 단어장에 FABLE 다의어 1,539단어 전부(FABLE 뜻만)와 구동사 off·up 시범(31개)을 넣었다. 52세트·3,582장(WORK_LOG 12-10, [pipeline/motif/README.md](pipeline/motif/README.md)).
   - 원본: 시범 `motif.json`, 전체 `all/fableNN.json`, 구동사 `particles.json` → `python3 pipeline/motif/book.py` → `python3 pipeline/exam/assemble.py motif` → 모듈 빌드(ipa-effects·saved-cards·milestones·pace·pronunciation-audio·fix-report)·`node pipeline/index-stats.cjs`.
   - 쓰기·검산 작업 파일(지시문·블라인드·검산)은 스크래치에만 있었다. 기준은 PRINCIPLES 16과 README '정한 것'에 남겼다.
-- 지금: 영신 플레이 검수(✏️ 고칠 점). 다음: 나머지 불변화사 세트, up 갈래 Ⅱ('드러남'), FABLE과 합치기.
+- 12-10 배포(6ad4b8d, 공개 해시 일치). 지금: 영신 플레이 검수(✏️ 고칠 점). 다음: 나머지 불변화사 세트, up 갈래 Ⅱ('드러남'), FABLE과 합치기.
 
 ## 2026-12-10 · 빈칸 정답은 표제어 꼴, 고전 예문은 명문만
 

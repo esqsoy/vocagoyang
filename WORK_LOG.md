@@ -2388,3 +2388,4 @@
 - 책: 52세트, 연습 506, 카드 3,582장, 표제어 1,592.
 - 검증(새로 실행): book --check, assemble 문제 0, deepcheck motif A1·A2·A3·A5·A7·A8 0(A6 8은 FABLE에서 끌어온 해설·대사 길이 그대로), linecheck 3,582장 0/0, 전체 검사 58개 통과. Chromium 390px로 take off ③·pay off ①·show off ①·light ②·watch ② 화면 확인.
 - 남은 일: 영신 플레이 검수(✏️ 고칠 점), 나머지 불변화사 세트(down·out·in·on·away·back)와 그 FABLE 카드, up 갈래 Ⅱ '드러남' 여부, FABLE과 합치기.
+- 배포: 6ad4b8d를 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-10 22:56 KST).
