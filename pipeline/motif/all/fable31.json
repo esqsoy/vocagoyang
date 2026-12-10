@@ -531,20 +531,23 @@
   "word": "organic",
   "status": "checked",
   "motifs": [
-   "합성 농약과 비료의 사용을 제한해 기른",
-   "생물에서 나온"
+   "살아 있는 것에서 나온 그대로의",
+   "살아 있는 것에서 나온 그대로의"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "c": "organic farming은 유기 농업."
+    "c": "organic farming은 유기 농업.",
+    "hi": "그대로의",
+    "link": "합성 비료·농약 대신 자연 그대로 길렀다"
    },
    {
     "fable": 2,
     "motif": 1,
-    "tier": 1
+    "tier": 1,
+    "hi": "살아 있는 것에서 나온"
    }
   ],
   "confidence": "높음"

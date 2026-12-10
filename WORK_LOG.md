@@ -2394,3 +2394,14 @@
 - 검증(새로 실행): book --check, assemble 문제 0, deepcheck motif A1·A2·A3·A5·A7·A8 0(A6 8은 FABLE에서 끌어온 해설·대사 길이 그대로), linecheck 3,582장 0/0, 전체 검사 58개 통과. Chromium 390px로 take off ③·pay off ①·show off ①·light ②·watch ② 화면 확인.
 - 남은 일: 영신 플레이 검수(✏️ 고칠 점), 나머지 불변화사 세트(down·out·in·on·away·back)와 그 FABLE 카드, up 갈래 Ⅱ '드러남' 여부, FABLE과 합치기.
 - 배포: 6ad4b8d를 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-10 22:56 KST).
+
+## 2026-12-11 · Codex(ChatGPT) MOTIF 직검수 판정·반영, MOTIF 쓰는 기준을 저장소로
+
+- 영신: "챗지피티의 검수를 봐줘" → 머레이가 Codex 브랜치 `codex/motif-review-20261211`(d98174f, 239장 교정)을 톨킨(시범·구동사, 38~60세트)·이솝(15~37세트)에게 카드별로 판정하게 했다. 결과는 받음 34·손봐 받음 88·돌려놓음 84. 영신: "지금은 그대로 두자(한 연습 = 한 단어). … 어차피 합치면 그때 섞일테니까. 그리고 챗지피티도 원칙을 알려줘".
+- 반영: d98174f를 히스토리째 받고(fast-forward), 판정을 원본(motif.json·particles.json·all/)에 스크립트로 얹었다. 다시 조립한 카드를 판정별 기대값(받음 = Codex값, 돌려놓음 = 원래 값, 손봄 = 고친 값)과 대조해 실제 어긋남 0을 확인했다.
+  - 받은 것: 그림에서 틀린 사실이 나오는 곳(day, solid, prime 1, desert, matter, regression, civilian, commission 등), 표현째 보이기(go with, have got), figure '짐작', off ②.
+  - 돌려놓은 것: 뜻풀이 나열 문장, 정의·뜻 줄 되풀이 link, 예외 줄이 '왜 따로'를 잃은 곳, 경쟁어를 들인 새 예문(break ⑤, term ⑧), 명문(through ③), 구동사 MOTIF를 뜻 줄로 바꾼 곳, 꼬리줄 문구 바꾸기(tails), MOTIF에서만 FABLE 해설·대사 줄이기.
+- 설계: 꼬리줄은 불변화사 MOTIF 그대로, 켜지는 성분만 꼬리줄 안 굵게(motifSubHi, 원본 `tailHi`). 엔진·assemble·book.py·motif.test. charge ⑨ 전하는 MOTIF 밖(새 유형 '과학 용어').
+- 버그(Codex 지적): book.py가 FABLE 정리(prune-20261010)로 뺀 7단어(alright, buck, e-mail, gig, jumper, ounce, reckon)를 읽었다. 걸러 내고 all/에서도 뺐다. 책 52세트·505연습·3,568장.
+- 원칙 알리기: 검산에서 쌓인 MOTIF 기준(작업 지시문에만 있었다)을 [MOTIF 안내 '쓰는 기준'](pipeline/motif/README.md)에 모으고, AGENTS.md 3에서 가리키게 했다(Codex가 읽는 파일). 카드별 답장은 `reviews/codex-motif-20261211/RESPONSE.md`. PRINCIPLES 16에 경위.
+- 검증(새로 실행): book --check, assemble 문제 0, deepcheck motif A8 0(A6 8은 FABLE 해설·대사 그대로라 기준선), linecheck 3,568장 0/0, 전체 검사 58개 통과, give up·prime 화면 확인.

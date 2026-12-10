@@ -65,24 +65,21 @@
   "word": "crack",
   "status": "checked",
   "motifs": [
-   "표면에 가느다란 금이 가다"
+   "깨지지는 않고 쩍 금이 가다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1,
-    "hi": "가느다란 금"
+    "tier": 1
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1,
-    "hi": "금이 가다"
+    "tier": 1
    }
   ],
-  "confidence": "높음",
-  "check": "12-11 직검수. 금이 갔다고 반드시 조각나지 않은 상태라는 보장은 없다."
+  "confidence": "높음"
  },
  {
   "word": "delay",
@@ -307,22 +304,20 @@
   "word": "meter",
   "status": "checked",
   "motifs": [
-   "정해진 단위로 길이나 양을 재다"
+   "눈금을 대어 얼마인지 재는 것"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "길이",
-    "link": "길이를 재는 기본 단위"
+    "hi": "얼마인지 재는 것",
+    "link": "길이를 잴 때 기준으로 삼는 단위"
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1,
-    "hi": "재다",
-    "link": "쓴 양을 재서 보여 주는 기계"
+    "tier": 1
    }
   ],
   "confidence": "중간",
@@ -354,7 +349,7 @@
   "word": "nail",
   "status": "checked",
   "motifs": [
-   "손끝이나 발끝을 덮은 단단한 조각",
+   "손끝·발끝을 덮은 얇고 단단한 조각",
    "망치로 두드려 박는 가늘고 뾰족한 쇠"
   ],
   "cards": [

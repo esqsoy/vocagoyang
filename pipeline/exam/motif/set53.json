@@ -72,7 +72,7 @@
         "sn": 2,
         "motif": "막던 문을 열어 안으로 들이는 일",
         "motifHi": "안으로 들이는 일",
-        "motifLink": "사실을 받아들여 인정한다"
+        "motifLink": "버티던 사실을 마음 안에 들인다"
       },
       {
         "en": "bargain",
@@ -272,7 +272,7 @@
         },
         "si": 1,
         "sn": 2,
-        "motif": "Ⅰ 앞뒤가 달라지지 않고 한결같음"
+        "motif": "Ⅰ 앞뒤가 어긋나지 않고 고르게 이어짐"
       },
       {
         "en": "consistency",
@@ -617,39 +617,38 @@
         "motifHi": "굳지 않고"
       },
       {
-        "en": "gig",
-        "ko": "① (음악) 공연, 라이브",
-        "ex": "My cousin's band has a {{BLANK}} on Friday.",
-        "tr": "내 사촌 밴드가 금요일에 소규모 라이브 공연이 있어.",
-        "c": "informal. 밴드나 가수의 단발 공연. play a gig처럼 쓴다.",
-        "ipa": "ɡɪɡ",
-        "pos": "n.",
-        "word": "gig",
+        "en": "insult",
+        "ko": "① 모욕하다",
+        "ex": "Don't {{BLANK}} my cooking in front of Mom.",
+        "tr": "엄마 앞에서 내 요리를 모욕하지 마.",
+        "c": "동사는 뒤 음절, 명사는 앞 음절에 강세가 온다.",
+        "ipa": "ɪnˈsʌlt",
+        "pos": "v.",
+        "word": "insult",
         "fableSrc": {
           "set": 38,
           "si": 1
         },
         "si": 1,
         "sn": 2,
-        "motif": "한 번 하고 끝나는 일거리",
-        "motifLink": "하룻밤 서고 끝나는 무대"
+        "motif": "깔보며 남의 자존심을 짓밟다"
       },
       {
-        "en": "gig",
-        "ko": "② 단기 일감, 임시 일자리",
-        "ex": "He picked up a weekend {{BLANK}} at the cafe.",
-        "tr": "걔는 카페에서 주말에만 하는 단기 일감을 하나 잡았어.",
-        "c": "일자리라는 뜻에서 job과 바꿔 쓸 수 있어. gig는 특히 단기 일감이나 임시 일자리에 써.",
-        "ipa": "ɡɪɡ",
+        "en": "insult",
+        "ko": "② 모욕, 모욕적인 말·행동",
+        "ex": "In some countries, showing the bottom of your foot is an {{BLANK}}.",
+        "tr": "어떤 나라에서는 발바닥을 보이는 게 모욕이야.",
+        "c": "명사는 첫 음절에 강세.",
+        "ipa": "ˈɪnsʌlt",
         "pos": "n.",
-        "word": "gig",
+        "word": "insult",
         "fableSrc": {
           "set": 38,
           "si": 2
         },
         "si": 2,
         "sn": 2,
-        "motif": "한 번 하고 끝나는 일거리"
+        "motif": "깔보며 남의 자존심을 짓밟다"
       }
     ]
   },
@@ -714,42 +713,8 @@
   },
   {
     "ex": 5,
-    "name": "insult · marble · minus 외 3",
+    "name": "marble · minus · overhead 외 3",
     "words": [
-      {
-        "en": "insult",
-        "ko": "① 모욕하다",
-        "ex": "Don't {{BLANK}} my cooking in front of Mom.",
-        "tr": "엄마 앞에서 내 요리를 모욕하지 마.",
-        "c": "동사는 뒤 음절, 명사는 앞 음절에 강세가 온다.",
-        "ipa": "ɪnˈsʌlt",
-        "pos": "v.",
-        "word": "insult",
-        "fableSrc": {
-          "set": 38,
-          "si": 1
-        },
-        "si": 1,
-        "sn": 2,
-        "motif": "깔보며 남의 자존심을 짓밟다"
-      },
-      {
-        "en": "insult",
-        "ko": "② 모욕, 모욕적인 말·행동",
-        "ex": "In some countries, showing the bottom of your foot is an {{BLANK}}.",
-        "tr": "어떤 나라에서는 발바닥을 보이는 게 모욕이야.",
-        "c": "명사는 첫 음절에 강세.",
-        "ipa": "ˈɪnsʌlt",
-        "pos": "n.",
-        "word": "insult",
-        "fableSrc": {
-          "set": 38,
-          "si": 2
-        },
-        "si": 2,
-        "sn": 2,
-        "motif": "깔보며 남의 자존심을 짓밟다"
-      },
       {
         "en": "marble",
         "ko": "① 대리석",
@@ -924,13 +889,7 @@
         "si": 2,
         "sn": 2,
         "motif": "무엇을 걸고 꼭 하겠다고 다짐하다"
-      }
-    ]
-  },
-  {
-    "ex": 6,
-    "name": "polar · probe · sphere 외 3",
-    "words": [
+      },
       {
         "en": "polar",
         "ko": "① 극지의, 남극·북극의",
@@ -966,7 +925,13 @@
         "motif": "축의 양쪽 맨 끝에 놓인",
         "motifHi": "양쪽 맨 끝에 놓인",
         "motifLink": "남극과 북극만큼 서로 멀다"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 6,
+    "name": "probe · sphere · stake 외 3",
+    "words": [
       {
         "en": "probe",
         "ko": "① 캐묻다, 조사하다",
@@ -1143,13 +1108,7 @@
         "sn": 2,
         "motif": "나도 끼겠다고 이름을 올리다",
         "motifLink": "그 의견에 내 이름을 올린다"
-      }
-    ]
-  },
-  {
-    "ex": 7,
-    "name": "tenth · tenure · venture",
-    "words": [
+      },
       {
         "en": "tenth",
         "ko": "① 열 번째의",
@@ -1183,7 +1142,13 @@
         "si": 2,
         "sn": 2,
         "motif": "Ⅱ 열로 똑같이 가른 것의 한 몫"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 7,
+    "name": "tenure · venture",
+    "words": [
       {
         "en": "tenure",
         "ko": "① (교수의) 종신 재직권",

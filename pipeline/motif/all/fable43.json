@@ -153,8 +153,7 @@
   "word": "chemist",
   "status": "checked",
   "motifs": [
-   "물질의 성질과 변화를 연구하는 사람",
-   "약을 짓는 사람이나 그 가게"
+   "물질을 달아 섞어 새것을 짓는 사람"
   ],
   "cards": [
    {
@@ -164,11 +163,13 @@
    },
    {
     "fable": 2,
-    "motif": 1,
-    "tier": 1
+    "motif": 0,
+    "tier": 1,
+    "hi": "달아 섞어 새것을 짓는 사람"
    }
   ],
-  "confidence": "중간"
+  "confidence": "중간",
+  "note": "② linkRoom 6. '약을 짓는 사람'은 hi로만. 약국(곳)은 그 사람의 가게"
  },
  {
   "word": "consolidate",
@@ -390,7 +391,7 @@
     "fable": 2,
     "motif": 1,
     "tier": 1,
-    "c": "implicit trust에서 implicit은 complete·absolute로 바꿔 쓸 수 있다."
+    "c": "이 뜻에서는 complete·absolute와 바꿔 쓸 수 있다."
    }
   ],
   "confidence": "높음",

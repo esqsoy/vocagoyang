@@ -34,8 +34,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'
 REQUIRED = ('en', 'ko', 'ex', 'tr', 'ipa', 'pos', 'word', 'si', 'sn')
-OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifOutType', 'motifSub', 'motifSubWord', 'fableSrc')
-CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifOutType', 'motifSub', 'motifSubWord', 'fableSrc')
+OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifOutType', 'motifSub', 'motifSubWord', 'motifSubHi', 'fableSrc')
+CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifOutType', 'motifSub', 'motifSubWord', 'motifSubHi', 'fableSrc')
 EX_KEYS = {'ex', 'name', 'scope', 'words'}
 FORMS = ('과거형', '과거분사', '복수형', '-ing형', '3인칭 -s', '비교급', '최상급')
 
@@ -163,7 +163,9 @@ def check_course(lessons, fable_cards, book_id=None):
                     problems.append(f'{where}: motifSub(불변화사 MOTIF 꼬리줄)·motifSubWord(불변화사)는 함께, MOTIF 문장이 있는 카드에만')
                 if 'motifOutType' in w and 'motifOut' not in w:
                     problems.append(f'{where}: motifOutType(예외 유형)은 MOTIF 밖 카드에만')
-                for k in ('motif', 'motifHi', 'motifLink', 'motifSub', 'motifSubWord', 'motifOutType'):
+                if 'motifSubHi' in w and w['motifSubHi'] not in (w.get('motifSub') or ''):
+                    problems.append(f'{where}: motifSubHi({w["motifSubHi"]!r})가 꼬리줄 안에 없다')
+                for k in ('motif', 'motifHi', 'motifLink', 'motifSub', 'motifSubWord', 'motifSubHi', 'motifOutType'):
                     if k in w and (not isinstance(w[k], str) or not w[k].strip()):
                         problems.append(f'{where}: {k}는 있을 때만 쓴다(빈 글자 금지)')
                 if 'motifHi' in w and w['motifHi'] not in (w.get('motif') or ''):

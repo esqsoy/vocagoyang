@@ -212,7 +212,7 @@
         },
         "si": 1,
         "sn": 2,
-        "motif": "생산 수단을 함께 소유하자는 쪽"
+        "motif": "땅과 공장 같은 재산을 함께 갖자는 쪽"
       },
       {
         "en": "communist",
@@ -229,7 +229,7 @@
         },
         "si": 2,
         "sn": 2,
-        "motif": "생산 수단을 함께 소유하자는 쪽"
+        "motif": "땅과 공장 같은 재산을 함께 갖자는 쪽"
       },
       {
         "en": "downtown",
@@ -1073,44 +1073,8 @@
   },
   {
     "ex": 11,
-    "name": "ounce · rail · rebel 외 3",
+    "name": "rail · rebel · resign 외 3",
     "words": [
-      {
-        "en": "ounce",
-        "ko": "① 온스(무게 단위)",
-        "ex": "The chocolate bar weighs three {{BLANK}}s.",
-        "tr": "이 초콜릿 바는 무게가 3온스야.",
-        "c": "무게 1온스는 약 28그램. 줄임말 oz. 액체 부피를 재는 fluid ounce와 구별.",
-        "ipa": "aʊns",
-        "pos": "n.",
-        "word": "ounce",
-        "fableSrc": {
-          "set": 29,
-          "si": 1
-        },
-        "si": 1,
-        "sn": 2,
-        "motif": "무게나 액체의 부피를 재는 단위",
-        "motifHi": "무게"
-      },
-      {
-        "en": "ounce",
-        "ko": "② 액량 온스, 액체 부피 단위",
-        "ex": "This bottle holds twelve {{BLANK}}s of water.",
-        "tr": "이 병에는 물이 액량 12온스 들어가.",
-        "c": "fluid ounce는 액체 부피 단위. 무게 단위인 ounce와 구별한다.",
-        "ipa": "aʊns",
-        "pos": "n.",
-        "word": "ounce",
-        "fableSrc": {
-          "set": 29,
-          "si": 2
-        },
-        "si": 2,
-        "sn": 2,
-        "motif": "무게나 액체의 부피를 재는 단위",
-        "motifHi": "액체의 부피"
-      },
       {
         "en": "rail",
         "ko": "① 난간, 가로대",
@@ -1286,13 +1250,7 @@
         "sn": 2,
         "motif": "가볍게 폴짝 뛰어 넘어가다",
         "motifHi": "가볍게 폴짝 뛰어"
-      }
-    ]
-  },
-  {
-    "ex": 12,
-    "name": "summit · till · uncomfortable 외 1",
-    "words": [
+      },
       {
         "en": "summit",
         "ko": "① (산의) 정상",
@@ -1326,7 +1284,13 @@
         "sn": 2,
         "motif": "더 오를 데 없는 맨 꼭대기",
         "motifLink": "꼭대기에 선 지도자들의 만남"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 12,
+    "name": "till · uncomfortable · workshop",
+    "words": [
       {
         "en": "till",
         "ko": "① ~까지, ~할 때까지",

@@ -28,7 +28,9 @@ FORM_IPA = {'gone': 'ɡɔn', 'went': 'wɛnt', 'ran': 'ræn', 'broke': 'broʊk', 
 
 
 def fable_cards():
-    """0~45세트 FABLE 카드: (표제어, si) → 카드(처음 나온 것). 46세트부터는 복습·접사·연결 과정이라 뺀다."""
+    """0~45세트 FABLE 카드: (표제어, si) → 카드(처음 나온 것). 46세트부터는 복습·접사·연결 과정이라 뺀다.
+    26.10.10 정리(prune-20261010.json)로 FABLE 화면에서 뺀 표제어는 읽지 않는다(26.12.11 Codex 검수가 짚음: alright·buck 등 7개)."""
+    pruned = {w.lower() for w in json.load(open(os.path.join(P, 'prune-20261010.json'), encoding='utf-8'))['words']}
     out = {}
     files = sorted(glob.glob(f'{P}/out/lesson0[0-4].json')) + sorted(glob.glob(f'{P}/out/set*.json'), key=lambda f: int(re.search(r'set(\d+)', f).group(1)))
     for f in files:
@@ -38,6 +40,8 @@ def fable_cards():
             for w in ex.get('words', []):
                 k = (w.get('word') or w['en'], w.get('si', 1))
                 if n > 45 and ' ' not in k[0]:   # 46세트부터는 구동사(50세트 set up 등)만 끌어온다
+                    continue
+                if k[0].lower() in pruned:
                     continue
                 if k not in out:
                     out[k] = dict(w, _set=n)
@@ -72,7 +76,7 @@ def entries():
             if p:
                 out.append((lesson, f"구동사 {st['particle']}", 'group', dict(p, _particle=True)))
             for v in st['verbs']:
-                out.append((lesson, f"구동사 {st['particle']}", 'group', dict(v, _sub=(st['particle'], (p or {}).get('motifs', [None])[0], (p or {}).get('status'), (p or {}).get('tails', {})))))
+                out.append((lesson, f"구동사 {st['particle']}", 'group', dict(v, _sub=(st['particle'], (p or {}).get('motifs', [None])[0], (p or {}).get('status')))))
     for f in sorted(glob.glob(os.path.join(P, 'motif', 'all', 'fable*.json'))):
         n = int(re.search(r'fable(\d+)', f).group(1))
         for w in json.load(open(f, encoding='utf-8')):
@@ -159,9 +163,9 @@ def build(include_draft=False):
                 if c.get('link'):
                     card['motifLink'] = c['link']
                 if sub and sub[1]:   # 화면 A: 구동사 MOTIF 밑에 불변화사 MOTIF 꼬리줄(26.12.10 영신 "모두 네 추천대로")
-                    # 같은 동사에서도 뜻에 따라 불변화사의 다른 성분이 보인다.
-                    tail = sub[3][c['tail']] if 'tail' in c else sub[1]
-                    card['motifSubWord'], card['motifSub'] = sub[0], tail
+                    card['motifSubWord'], card['motifSub'] = sub[0], sub[1]
+                    if c.get('tailHi'):   # 꼬리줄은 불변화사 MOTIF 그대로, 이 카드에서 켜지는 성분만 굵게(26.12.11)
+                        card['motifSubHi'] = c['tailHi']
             cards.append(card)
         # 뜻 번호는 FABLE 번호 그대로라 새 뜻 번호가 sn을 넘지 않게 sn을 맞춘다.
         top = max(x['si'] for x in cards) if cards else 0

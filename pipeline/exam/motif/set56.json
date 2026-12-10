@@ -193,7 +193,7 @@
         },
         "si": 1,
         "sn": 2,
-        "motif": "주어진 것에서 무언가를 끌어내는 일"
+        "motif": "큰 덩어리에서 일부를 끌어내는 일"
       },
       {
         "en": "deduction",
@@ -210,7 +210,7 @@
         },
         "si": 2,
         "sn": 2,
-        "motif": "주어진 것에서 무언가를 끌어내는 일",
+        "motif": "큰 덩어리에서 일부를 끌어내는 일",
         "motifLink": "급여에서 세금 몫을 끌어내 뺀다"
       }
     ]
@@ -362,43 +362,6 @@
         "motifLink": "말에 울타리를 쳐 책임을 피한다"
       },
       {
-        "en": "jumper",
-        "ko": "① (영) 스웨터",
-        "ex": "Wear a warm {{BLANK}}; it's cold outside.",
-        "tr": "따뜻한 스웨터 입어. 밖에 춥잖아.",
-        "c": "영국 말이다. 미국에서 jumper는 멜빵치마, 스웨터는 sweater.",
-        "ipa": "ˈdʒʌmpɚ",
-        "pos": "n.",
-        "word": "jumper",
-        "acceptedAnswers": [
-          "sweater"
-        ],
-        "fableSrc": {
-          "set": 41,
-          "si": 1
-        },
-        "si": 1,
-        "sn": 2,
-        "motif": "Ⅰ 머리부터 뒤집어써 입는 윗옷"
-      },
-      {
-        "en": "jumper",
-        "ko": "② 뛰는 사람, 점프 선수",
-        "ex": "The best {{BLANK}} on our team is Minji.",
-        "tr": "우리 팀 최고의 점프 선수는 민지야.",
-        "c": "jump(뛰다)+-er. high jumper(높이뛰기 선수)처럼 앞말을 붙인다.",
-        "ipa": "ˈdʒʌmpɚ",
-        "pos": "n.",
-        "word": "jumper",
-        "fableSrc": {
-          "set": 41,
-          "si": 2
-        },
-        "si": 2,
-        "sn": 2,
-        "motif": "Ⅱ 발을 굴러 높이 뛰어오르는 사람"
-      },
-      {
         "en": "marginal",
         "ko": "① 미미한, 아주 작은",
         "ex": "The change in my grade was {{BLANK}}.",
@@ -432,6 +395,46 @@
         "si": 2,
         "sn": 2,
         "motif": "한가운데서 먼 가장자리에 놓인"
+      },
+      {
+        "en": "notebook",
+        "ko": "① 공책, 노트",
+        "ex": "I write every new word in my {{BLANK}}.",
+        "tr": "새로 배운 단어는 다 내 공책에 적어.",
+        "c": "note(적다)+book. '공책에'는 in the notebook으로 in을 쓴다.",
+        "ipa": "ˈnoʊtbʊk",
+        "pos": "n.",
+        "word": "notebook",
+        "fableSrc": {
+          "set": 41,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "펴서 쓰고 접어 들고 다니는 공책"
+      },
+      {
+        "en": "notebook",
+        "ko": "② 노트북 컴퓨터",
+        "ex": "My {{BLANK}} computer is thin and light.",
+        "tr": "내 노트북 컴퓨터는 얇고 가벼워.",
+        "c": "영어로는 laptop을 더 흔히 쓴다.",
+        "ipa": "ˈnoʊtbʊk",
+        "pos": "n.",
+        "word": "notebook",
+        "meow": "notebook, 노트북 덮고 손으로 쓰라고양.",
+        "acceptedAnswers": [
+          "laptop"
+        ],
+        "fableSrc": {
+          "set": 41,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "펴서 쓰고 접어 들고 다니는 공책",
+        "motifHi": "펴서 쓰고 접어 들고 다니는",
+        "motifLink": "공책처럼 접어 드는 컴퓨터"
       }
     ]
   },
@@ -635,48 +638,8 @@
   },
   {
     "ex": 6,
-    "name": "notebook · peripheral · presently 외 3",
+    "name": "peripheral · presently · prime 외 3",
     "words": [
-      {
-        "en": "notebook",
-        "ko": "① 공책, 노트",
-        "ex": "I write every new word in my {{BLANK}}.",
-        "tr": "새로 배운 단어는 다 내 공책에 적어.",
-        "c": "note(적다)+book. '공책에'는 in the notebook으로 in을 쓴다.",
-        "ipa": "ˈnoʊtbʊk",
-        "pos": "n.",
-        "word": "notebook",
-        "fableSrc": {
-          "set": 41,
-          "si": 1
-        },
-        "si": 1,
-        "sn": 2,
-        "motif": "펴서 쓰고 접어 들고 다니는 공책"
-      },
-      {
-        "en": "notebook",
-        "ko": "② 노트북 컴퓨터",
-        "ex": "My {{BLANK}} computer is thin and light.",
-        "tr": "내 노트북 컴퓨터는 얇고 가벼워.",
-        "c": "영어로는 laptop을 더 흔히 쓴다.",
-        "ipa": "ˈnoʊtbʊk",
-        "pos": "n.",
-        "word": "notebook",
-        "meow": "notebook, 노트북 덮고 손으로 쓰라고양.",
-        "acceptedAnswers": [
-          "laptop"
-        ],
-        "fableSrc": {
-          "set": 41,
-          "si": 2
-        },
-        "si": 2,
-        "sn": 2,
-        "motif": "펴서 쓰고 접어 들고 다니는 공책",
-        "motifHi": "펴서 쓰고 접어 들고 다니는",
-        "motifLink": "공책처럼 접어 드는 컴퓨터"
-      },
       {
         "en": "peripheral",
         "ko": "① 주변적인, 지엽적인",
@@ -854,13 +817,7 @@
         "motif": "실 감는 틀이 빙글빙글 돌다",
         "motifHi": "빙글빙글 돌다",
         "motifLink": "눈앞이 빙글 돈다"
-      }
-    ]
-  },
-  {
-    "ex": 7,
-    "name": "secure · smoothly · spontaneous 외 3",
-    "words": [
+      },
       {
         "en": "secure",
         "ko": "① 안전한, 보안이 된",
@@ -896,7 +853,13 @@
         "sn": 2,
         "motif": "흔들리지 않게 단단히 붙들어 매다",
         "motifHi": "단단히 붙들어 매다"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 7,
+    "name": "smoothly · spontaneous · steer 외 3",
+    "words": [
       {
         "en": "smoothly",
         "ko": "① 순조롭게",
@@ -1072,13 +1035,7 @@
         "si": 2,
         "sn": 2,
         "motif": "Ⅱ 뭍에 얹힌 배처럼 오도 가도 못하게 하다"
-      }
-    ]
-  },
-  {
-    "ex": 8,
-    "name": "suppress · takeover · theatrical 외 3",
-    "words": [
+      },
       {
         "en": "suppress",
         "ko": "① (감정·웃음 등을) 억누르다, 참다",
@@ -1112,7 +1069,13 @@
         "si": 2,
         "sn": 2,
         "motif": "위에서 꾹 눌러 못 올라오게 하다"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 8,
+    "name": "takeover · theatrical · tract 외 3",
+    "words": [
       {
         "en": "takeover",
         "ko": "① (기업) 인수",
@@ -1288,13 +1251,7 @@
         "si": 2,
         "sn": 2,
         "motif": "한 사람 곁에 붙어 따로 가르치다"
-      }
-    ]
-  },
-  {
-    "ex": 9,
-    "name": "vibrant · viral · yield",
-    "words": [
+      },
       {
         "en": "vibrant",
         "ko": "① 활기 넘치는",
@@ -1329,7 +1286,13 @@
         "sn": 2,
         "motif": "살아서 떨리듯 기운이 넘치는",
         "motifLink": "색이 살아서 튀어나올 듯하다"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 9,
+    "name": "viral · yield",
+    "words": [
       {
         "en": "viral",
         "ko": "① 바이러스(성)의",

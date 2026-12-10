@@ -129,30 +129,6 @@
   "check": "② link '귀찮아도 굳이'는 서술어 없는 토막말(b03)"
  },
  {
-  "word": "buck",
-  "status": "checked",
-  "motifs": [
-   "뿔 달린 사슴 같은 짐승의 수컷"
-  ],
-  "cards": [
-   {
-    "fable": 1,
-    "out": true,
-    "type": "역사 지식",
-    "link": "아마 사슴 가죽을 돈으로 쓰던 데서",
-    "c": "dollar 대신 쓰는 구어. 숫자 뒤에 복수로 붙인다."
-   },
-   {
-    "fable": 2,
-    "motif": 0,
-    "tier": 1
-   }
-  ],
-  "confidence": "중간",
-  "note": "달러는 옛이야기(가죽 거래)가 있어야 닿아 예외. 어원이 확실치 않아 '아마'",
-  "check": "① 예외의 유형+link가 25자로 linkRoom 17을 넘음. c에서 'informal.'(구어와 겹침)을 빼 자리를 내고 '돈 삼던'을 풀어 씀"
- },
- {
   "word": "channel",
   "status": "checked",
   "motifs": [
@@ -209,7 +185,7 @@
     "motif": 0,
     "tier": 1,
     "hi": "바짝 다가가서",
-    "link": "주의를 기울여 놓치지 않고 본다"
+    "link": "바짝 주의를 기울여 들여다본다"
    },
    {
     "fable": 2,
@@ -321,27 +297,6 @@
   ],
   "confidence": "높음",
   "note": "show(눈앞에 내놓다)와는 '펼쳐'로 갈린다"
- },
- {
-  "word": "e-mail",
-  "status": "checked",
-  "motifs": [
-   "종이 없이 화면에서 바로 부치는 편지"
-  ],
-  "cards": [
-   {
-    "fable": 1,
-    "motif": 0,
-    "tier": 1
-   },
-   {
-    "fable": 2,
-    "motif": 0,
-    "tier": 1
-   }
-  ],
-  "confidence": "높음",
-  "note": "품사만 다른 두 뜻"
  },
  {
   "word": "estate",

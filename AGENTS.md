@@ -5,7 +5,7 @@
 0. **[PRINCIPLES.md](PRINCIPLES.md)를 먼저 읽는다.** 규칙의 이유와, 이유를 놓쳤을 때 실제로 생긴 일이 있다. 고양이 말투·예문 통제·빈칸 중의성·해설 읽을 시간은 여기서 근거를 확인한다.
 1. `git status --short`로 진행 중인 변경을 확인한다. 기존 변경을 덮어쓰거나 정리하지 않는다.
 2. [HANDOFF.md](HANDOFF.md)에서 최신 상태·원본 경로·미배포 작업을 확인한다.
-3. 화면·입력·발음을 다루면 [UI_STANDARD.md](UI_STANDARD.md), 어휘·예문·구성을 다루면 [WORK_PLAN.md](WORK_PLAN.md)를 읽는다. [WORK_LOG.md](WORK_LOG.md)는 결정과 작업 경위 확인용이다.
+3. 화면·입력·발음을 다루면 [UI_STANDARD.md](UI_STANDARD.md), 어휘·예문·구성을 다루면 [WORK_PLAN.md](WORK_PLAN.md)를 읽는다. MOTIF(의미꼴 단어장)를 쓰거나 고치거나 검수하면 [pipeline/motif/README.md](pipeline/motif/README.md)의 '정한 것'과 '쓰는 기준'을 먼저 읽는다(26.12.11 영신 "챗지피티도 원칙을 알려줘"). [WORK_LOG.md](WORK_LOG.md)는 결정과 작업 경위 확인용이다.
 
 최신 사용자 지시를 우선한다. 현재 기준 문서와 날짜가 붙은 과거 보고서가 충돌하면 현재 기준을 적용한다. 오래된 명세의 경로·수치·화면을 그대로 복원하지 않는다.
 

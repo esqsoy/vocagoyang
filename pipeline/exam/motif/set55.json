@@ -455,7 +455,7 @@
         "sn": 3,
         "motif": "서두르지 않고 찬찬히 따져 보다",
         "motifHi": "따져 보다",
-        "motifLink": "우연이 아니라 뜻을 두고 한 행동"
+        "motifLink": "다 따져 보고 일부러 한 일"
       },
       {
         "en": "deliberate",
@@ -555,7 +555,7 @@
   },
   {
     "ex": 5,
-    "name": "pitch · proposition · reckon 외 3",
+    "name": "pitch · proposition · remedy 외 3",
     "words": [
       {
         "en": "pitch",
@@ -625,41 +625,6 @@
         "sn": 2,
         "motif": "따져 보라고 앞에 내놓은 말",
         "motifLink": "참인지 거짓인지 따져 볼 문장"
-      },
-      {
-        "en": "reckon",
-        "ko": "① ~라고 생각하다",
-        "ex": "I {{BLANK}} we should leave before six.",
-        "tr": "내 생각엔 우리 여섯 시 전에 나가야 해.",
-        "c": "I reckon과 I figure는 내 생각엔이라는 같은 뜻의 구어. 전자는 영국·호주, 후자는 미국에서 흔하다.",
-        "ipa": "ˈrɛkən",
-        "pos": "v.",
-        "word": "reckon",
-        "fableSrc": {
-          "set": 40,
-          "si": 1
-        },
-        "si": 1,
-        "sn": 2,
-        "motif": "대강 셈해 보고 그렇다고 치다",
-        "motifHi": "그렇다고 치다"
-      },
-      {
-        "en": "reckon",
-        "ko": "② 계산하다, 어림잡다",
-        "ex": "I {{BLANK}} the total cost at fifty dollars.",
-        "tr": "나는 총비용을 50달러로 어림잡아.",
-        "c": "reckon A at B(A를 B로 어림잡다). by my reckoning은 내 계산으로는.",
-        "ipa": "ˈrɛkən",
-        "pos": "v.",
-        "word": "reckon",
-        "fableSrc": {
-          "set": 40,
-          "si": 2
-        },
-        "si": 2,
-        "sn": 2,
-        "motif": "대강 셈해 보고 그렇다고 치다"
       },
       {
         "en": "remedy",
@@ -766,6 +731,43 @@
         "si": 2,
         "sn": 2,
         "motif": "생각이 가득 담긴"
+      },
+      {
+        "en": "tolerance",
+        "ko": "① 관용, 용인",
+        "ex": "{{BLANK}} means accepting views that differ from your own.",
+        "tr": "관용이란 나와 다른 생각도 받아들이는 거야.",
+        "c": "tolerate(참다, 용인하다)의 명사꼴. zero tolerance는 '무관용'.",
+        "ipa": "ˈtɑlərəns",
+        "pos": "n.",
+        "word": "tolerance",
+        "fableSrc": {
+          "set": 40,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "싫은 것도 밀어내지 않고 견뎌 내는 힘",
+        "motifHi": "싫은 것도 밀어내지 않고"
+      },
+      {
+        "en": "tolerance",
+        "ko": "② 내성, 견디는 힘",
+        "ex": "Most adult cats have a low {{BLANK}} for milk.",
+        "tr": "다 큰 고양이는 대부분 우유에 대한 내성이 낮아.",
+        "c": "약·음식을 몸이 견디는 정도. 반대는 intolerance.",
+        "ipa": "ˈtɑlərəns",
+        "pos": "n.",
+        "word": "tolerance",
+        "meow": "우유엔 tolerance가 없다고양. 네 오답엔 더 없다고양.",
+        "fableSrc": {
+          "set": 40,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "싫은 것도 밀어내지 않고 견뎌 내는 힘",
+        "motifHi": "견뎌 내는 힘"
       }
     ]
   },
@@ -848,45 +850,8 @@
   },
   {
     "ex": 7,
-    "name": "tolerance · toll · transplant 외 2",
+    "name": "toll · transplant · virtual 외 1",
     "words": [
-      {
-        "en": "tolerance",
-        "ko": "① 관용, 용인",
-        "ex": "{{BLANK}} means accepting views that differ from your own.",
-        "tr": "관용이란 나와 다른 생각도 받아들이는 거야.",
-        "c": "tolerate(참다, 용인하다)의 명사꼴. zero tolerance는 '무관용'.",
-        "ipa": "ˈtɑlərəns",
-        "pos": "n.",
-        "word": "tolerance",
-        "fableSrc": {
-          "set": 40,
-          "si": 1
-        },
-        "si": 1,
-        "sn": 2,
-        "motif": "싫은 것도 밀어내지 않고 견뎌 내는 힘",
-        "motifHi": "싫은 것도 밀어내지 않고"
-      },
-      {
-        "en": "tolerance",
-        "ko": "② 내성, 견디는 힘",
-        "ex": "Most adult cats have a low {{BLANK}} for milk.",
-        "tr": "다 큰 고양이는 대부분 우유에 대한 내성이 낮아.",
-        "c": "약·음식을 몸이 견디는 정도. 반대는 intolerance.",
-        "ipa": "ˈtɑlərəns",
-        "pos": "n.",
-        "word": "tolerance",
-        "meow": "우유엔 tolerance가 없다고양. 네 오답엔 더 없다고양.",
-        "fableSrc": {
-          "set": 40,
-          "si": 2
-        },
-        "si": 2,
-        "sn": 2,
-        "motif": "싫은 것도 밀어내지 않고 견뎌 내는 힘",
-        "motifHi": "견뎌 내는 힘"
-      },
       {
         "en": "toll",
         "ko": "① 통행료",

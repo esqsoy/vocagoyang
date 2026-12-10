@@ -18,8 +18,8 @@
         },
         "si": 1,
         "sn": 9,
-        "motif": "Ⅰ 속을 채워 그 무게를 짊어지게 하다",
-        "motifHi": "그 무게를 짊어지게 하다"
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게"
       },
       {
         "en": "charge",
@@ -36,7 +36,7 @@
         },
         "si": 2,
         "sn": 9,
-        "motif": "Ⅰ 속을 채워 그 무게를 짊어지게 하다",
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
         "motifHi": "그 무게를 짊어지게 하다"
       },
       {
@@ -54,8 +54,8 @@
         },
         "si": 3,
         "sn": 9,
-        "motif": "Ⅰ 속을 채워 그 무게를 짊어지게 하다",
-        "motifHi": "그 무게를 짊어지게 하다"
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게"
       },
       {
         "en": "charge",
@@ -73,8 +73,8 @@
         "si": 4,
         "sn": 9,
         "motifOut": true,
-        "motifOutType": "별도 의미",
-        "motifLink": "across는 가로지른 길을, at은 돌진한 대상을 가리킨다"
+        "motifOutType": "역사 지식",
+        "motifLink": "이으려면 옛 무기 이야기가 있어야 한다"
       },
       {
         "en": "charge",
@@ -91,8 +91,8 @@
         },
         "si": 5,
         "sn": 9,
-        "motif": "Ⅰ 속을 채워 그 무게를 짊어지게 하다",
-        "motifHi": "속을 채워"
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "가득 채워"
       },
       {
         "en": "charge",
@@ -109,7 +109,7 @@
         },
         "si": 6,
         "sn": 9,
-        "motif": "Ⅰ 속을 채워 그 무게를 짊어지게 하다",
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
         "motifHi": "그 무게를 짊어지게 하다"
       },
       {
@@ -123,7 +123,7 @@
         "c": "be charged with+맡은 일. 죄 이름이 오면 '기소되다'.",
         "si": 7,
         "sn": 9,
-        "motif": "Ⅰ 속을 채워 그 무게를 짊어지게 하다",
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
         "motifHi": "그 무게를 짊어지게 하다"
       },
       {
@@ -137,8 +137,8 @@
         "c": "고발 취하: drop the charges.",
         "si": 8,
         "sn": 9,
-        "motif": "Ⅰ 속을 채워 그 무게를 짊어지게 하다",
-        "motifHi": "그 무게를 짊어지게 하다"
+        "motif": "가득 채워 그 무게를 짊어지게 하다",
+        "motifHi": "그 무게를 짊어지게"
       },
       {
         "en": "charge",
@@ -151,7 +151,9 @@
         "c": "negative charge는 음전하, positive charge는 양전하.",
         "si": 9,
         "sn": 9,
-        "motif": "Ⅱ 물체가 띠는 전기의 양"
+        "motifOut": true,
+        "motifOutType": "과학 용어",
+        "motifLink": "물리에서 뜻을 따로 정한 말"
       }
     ]
   },
@@ -230,8 +232,7 @@
         "si": 4,
         "sn": 9,
         "motif": "Ⅱ 숫자나 단서를 따져 답을 내다",
-        "motifHi": "따져 답을 내다",
-        "motifLink": "내가 따져 본 바로는 그렇다고 생각한다"
+        "motifHi": "따져 답을 내다"
       },
       {
         "en": "figure",
@@ -302,7 +303,6 @@
         "ipa": "ˈfɪɡjɚ",
         "pos": "n.",
         "word": "figure",
-        "c": "비유를 쓸 때는 말 그대로의 뜻과 실제 뜻이 달라.",
         "si": 9,
         "sn": 9,
         "motifOut": true,
@@ -331,7 +331,7 @@
         "sn": 8,
         "motif": "하나하나 세어서 밝히다",
         "motifHi": "하나하나 세어서",
-        "motifLink": "⑦ 장부를 거쳐: 내 돈이 오간 기록을 모아 둔 곳"
+        "motifLink": "⑦ 장부를 거쳐: 은행에 둔 내 돈의 장부"
       },
       {
         "en": "account",
@@ -411,7 +411,7 @@
         "ko": "⑥ 이유",
         "ex": "School closed on {{BLANK}} of the heavy snow.",
         "tr": "폭설 때문에 학교가 문을 닫았어.",
-        "c": "on account of는 because of와 같은 뜻.",
+        "c": "on account of는 because of의 격식 있는 말.",
         "ipa": "əˈkaʊnt",
         "pos": "n.",
         "word": "account",
@@ -423,7 +423,7 @@
         "sn": 8,
         "motifOut": true,
         "motifOutType": "굳은 표현",
-        "motifLink": "on account of 뒤에는 일이 생긴 이유가 온다"
+        "motifLink": "세 낱말이 묶여 ‘~ 때문에’로 굳었다"
       },
       {
         "en": "account",
@@ -543,7 +543,7 @@
         "sn": 10,
         "motif": "Ⅰ 끝을 그어 테두리를 정한 것",
         "motifHi": "테두리를 정한 것",
-        "motifLink": "④ 조건을 거쳐: 서로 어떤 사이로 지내는지"
+        "motifLink": "④ 조건을 거쳐: 서로 지내는 조건이 곧 사이다"
       },
       {
         "en": "term",
@@ -562,7 +562,7 @@
         "sn": 10,
         "motif": "Ⅱ 뜻을 딱 정해 부르는 말",
         "motifHi": "말",
-        "motifLink": "① 용어를 거쳐: 무엇을 기준으로 말하는지"
+        "motifLink": "① 용어를 거쳐: 어떤 말을 잣대로 삼는지 밝힌다"
       },
       {
         "en": "term",
@@ -585,17 +585,17 @@
       {
         "en": "term",
         "ko": "⑧ (수학) 항",
-        "ex": "In 3x + 2, the first {{BLANK}} is 3x.",
-        "tr": "3x + 2에서 첫 번째 항은 3x야.",
+        "ex": "3x and 5x are like {{BLANK}}s, so we can add them.",
+        "tr": "3x와 5x는 동류항이라 더할 수 있어.",
         "ipa": "tɝm",
         "pos": "n.",
         "word": "term",
-        "c": "3x와 5x처럼 문자 부분이 같은 항은 like terms(동류항).",
+        "c": "3x+2에는 term이 둘: 3x와 2.",
         "si": 8,
         "sn": 10,
         "motif": "Ⅰ 끝을 그어 테두리를 정한 것",
         "motifHi": "끝을 그어",
-        "motifLink": "덧셈·뺄셈 기호로 나뉜 식의 한 부분"
+        "motifLink": "+·−로 끝을 그어 나눈 한 덩어리"
       },
       {
         "en": "term",
@@ -605,7 +605,7 @@
         "ipa": "tɝm",
         "pos": "n.",
         "word": "term",
-        "c": "in simple terms는 쉬운 말로. 이 문장에는 word도 들어간다.",
+        "c": "늘 복수로 쓴다. 이 문장에는 word도 들어간다.",
         "si": 9,
         "sn": 10,
         "motif": "Ⅱ 뜻을 딱 정해 부르는 말",
@@ -620,12 +620,12 @@
         "ipa": "tɝm",
         "pos": "n.",
         "word": "term",
-        "c": "협상에서는 서로 합의에 이른다는 뜻도 있어.",
+        "c": "with+사람이면 '타협하다'.",
         "si": 10,
         "sn": 10,
         "motifOut": true,
         "motifOutType": "굳은 표현",
-        "motifLink": "come to terms with는 힘든 현실을 받아들이다"
+        "motifLink": "네 낱말이 묶여 ‘받아들이다’로 굳었다"
       }
     ]
   },
@@ -686,7 +686,7 @@
         "sn": 11,
         "motifOut": true,
         "motifOutType": "문법 용어",
-        "motifLink": "We won에서 이긴 쪽은 we"
+        "motifLink": "문장이 다루는 주제 → 문법의 주어"
       },
       {
         "en": "subject",

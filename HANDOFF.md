@@ -7,6 +7,12 @@
 - `codex/motif-review-20261211`에서 main `f5f07cc` 기준 135개 표제어·표현 239장 교정. 공개 배포 전이다. [판정·검증과 전후 대조표](reviews/codex-motif-20261211/README.md).
 - 뜻을 억지로 잇던 갈래, 구동사 up 꼬리줄과 예문 5개 등을 고쳤다. 52세트 506연습 3,582장 크롬 자동 완주. 표제어·정답·순서·게임 규칙은 유지했다. FABLE 통합 전에 본편에 없는 7개 표제어를 확인한다.
 
+## 2026-12-11 · Codex MOTIF 직검수 반영
+
+- Codex 직검수 239장을 팀이 판정해 반영(받음 34·손봐 받음 88·돌려놓음 84). 답장: [reviews/codex-motif-20261211/RESPONSE.md](reviews/codex-motif-20261211/RESPONSE.md). MOTIF 기준은 [MOTIF 안내 '쓰는 기준'](pipeline/motif/README.md)에 모았고 AGENTS.md 3이 가리킨다.
+- 꼬리줄은 불변화사 MOTIF 그대로, 켜지는 성분만 굵게(tailHi). FABLE 정리로 뺀 7단어는 MOTIF에서 거른다. 책 52세트·505연습·3,568장.
+- 영신 결정: 한 연습 = 한 단어는 그대로(FABLE과 합칠 때 섞인다).
+
 ## 2026-12-10 · MOTIF 전체와 구동사 시범
 
 - MOTIF 단어장에 FABLE 다의어 1,539단어 전부(FABLE 뜻만)와 구동사 off·up 시범(31개)을 넣었다. 52세트·3,582장(WORK_LOG 12-10, [pipeline/motif/README.md](pipeline/motif/README.md)).

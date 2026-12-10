@@ -23,21 +23,18 @@
   "word": "chemical",
   "status": "checked",
   "motifs": [
-   "물질의 성질과 변화에 관련된"
+   "서로 반응해 아예 딴 물질로 바뀌는"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1,
-    "hi": "물질",
-    "link": "세제에 든 성분도 그 예야"
+    "tier": 1
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1,
-    "hi": "성질과 변화"
+    "tier": 1
    }
   ],
   "confidence": "낮음",
@@ -169,14 +166,14 @@
     "motif": 0,
     "tier": 1,
     "hi": "납작하게 고른",
-    "link": "한 층에 펼쳐진 집을 떠올려"
+    "link": "한 층에 펼쳐진 집"
    },
    {
     "fable": 3,
     "motif": 0,
     "tier": 1,
     "hi": "솟은 데 없이 납작하게",
-    "link": "바람이 빠져 납작해진 타이어"
+    "link": "바람·김이 빠져 푹 꺼졌다"
    }
   ],
   "confidence": "중간",
@@ -209,19 +206,22 @@
   "word": "fortune",
   "status": "checked",
   "motifs": [
-   "내 뜻과 상관없이 찾아오는 운",
-   "한 사람이 모은 큰 재산"
+   "뜻밖에 굴러 들어오는 큰 복",
+   "뜻밖에 굴러 들어오는 큰 복"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "뜻밖에 굴러 들어오는"
    },
    {
     "fable": 2,
     "motif": 1,
-    "tier": 1
+    "tier": 1,
+    "hi": "큰 복",
+    "link": "큰 복으로 여겨 온 큰돈"
    }
   ],
   "confidence": "중간",
@@ -411,7 +411,7 @@
     "motif": 0,
     "tier": 1,
     "hi": "다른 것과 이어진",
-    "link": "혈연이나 결혼으로 이어진 사람"
+    "link": "나와 한 집안으로 이어진 사람"
    },
    {
     "fable": 2,

@@ -30,10 +30,14 @@ console.log('PASS 빈칸 정답은 표제어 꼴, 부득이하면 빈칸 옆 꼴
   assert(/<b>take off<\/b>떼어 내고 떠나다<span class="mt-sub"><b>off<\/b>붙어 있던 데서 떨어져 나가다<\/span><span class="mt-link">/.test(html),'구동사 꼬리줄');
   assert(!h.ctx.rvMotif({word:'hold',term:'hold',motif:'손에 쥐고 놓지 않다'}).includes('mt-sub'),'꼬리줄은 구동사에만');
   for(const w of cards)if(w.motifSub)assert(w.motifSubWord&&w.motif,w.word+': 꼬리줄은 MOTIF 문장과 함께');}
-for(const [term,si,tail] of [['show up',1,'보이지 않던 것이 드러나게'],['clean up',1,'끝까지'],['give up',1,'남김없이 다'],['look up',1,undefined],['look up',2,'아래에서 위로']]){
-  const card=cards.find(w=>w.word===term&&w.si===si);
-  assert(card&&card.motifSub===tail,term+' '+si+': 뜻에 맞는 꼬리줄');
-}
+// 꼬리줄은 같은 불변화사 MOTIF를 되풀이하고, 카드에서 켜지는 성분만 꼬리줄 안에서 굵게(26.12.11 Codex 검수 뒤 머레이).
+{const tails={};for(const w of cards)if(w.motifSub){tails[w.motifSubWord]=tails[w.motifSubWord]||w.motifSub;assert.equal(w.motifSub,tails[w.motifSubWord],w.word+' '+w.si+': 꼬리줄은 불변화사 MOTIF 그대로');
+  if(w.motifSubHi)assert(w.motifSub.includes(w.motifSubHi),w.word+': 꼬리줄 굵게는 꼬리줄 안 글자');}
+ for(const [term,si,hi] of [['clean up',1,'끝까지'],['give up',1,'끝까지'],['look up',2,'아래에서 위로']]){
+  const card=cards.find(w=>w.word===term&&w.si===si);assert(card&&card.motifSubHi===hi,term+' '+si+': 꼬리줄 속 굵게');}
+ const lu=cards.find(w=>w.word==='look up'&&w.si===1);assert(lu&&lu.motifOut&&!lu.motifSub,'look up ① 찾아보다는 MOTIF 밖');
+ const html=h.ctx.rvMotif({word:'give up',term:'give up',motif:'다 내주고 손을 떼다',motifSubWord:'up',motifSub:'아래에서 위로 끝까지',motifSubHi:'끝까지'});
+ assert(html.includes('<span class="mt-sub"><b>up</b>아래에서 위로 <strong>끝까지</strong></span>'),'꼬리줄 굵게 그리기');}
 console.log('PASS 구동사 불변화사 꼬리줄');
 assert(cards.every(w=>w.motif||w.motifOut),'모든 카드에 MOTIF 문장이나 MOTIF 밖 표시');
 function reveal(li,ei,wi,typed){
