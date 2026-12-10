@@ -452,6 +452,8 @@ body.roaring{animation:roarshake .5s .15s;}
 .ov-motif .mt-link::before{content:"→ ";color:var(--gold);}
 .ov-motif.out .mt-k{color:var(--muted);}
 .ov-motif .mt-type{display:inline-block;margin-right:6px;padding:0 5px;border:1px solid rgba(255,255,255,.25);border-radius:6px;font-size:.78em;color:var(--muted);line-height:1.35;vertical-align:.08em;}
+.ov-motif .mt-other{display:block;margin-top:3px;font-size:.8em;color:var(--muted);opacity:.75;} /* 다른 갈래 문장(26.12.11) */
+.ov-motif.rep{opacity:.5;} /* 같은 단어 앞 카드와 똑같은 MOTIF 줄은 옅게(26.12.11) */
 .ov-motif .mt-br{display:inline-block;min-width:1.3em;margin-right:5px;padding:0 4px;border:1px solid var(--gold);border-radius:6px;color:var(--gold);font-size:.78em;font-weight:900;text-align:center;line-height:1.35;vertical-align:.1em;}
 .ov-c{margin-top:12px;font-size:1.05rem;color:#fff;line-height:1.6;text-align:left;overflow-wrap:anywhere;
   background:rgba(124,255,178,.09);border:1px solid var(--mint);border-radius:12px;padding:11px 13px;}
@@ -2121,7 +2123,7 @@ function buildLessons(){
       title:(ex.scope==='fable'?"FABLE 뜻 ":"Exercise ")+ex.ex+(ex.name?" · "+ex.name:""),
       ex:ex.ex, scope:ex.scope||'main', progressId:ex.progressId, progressTitle:ex.progressTitle, legacyLocation:ex.legacyLocation, unitIds:ex.unitIds||[], legacyWords:ex.legacyWords,
       practiceParts:ex.practiceParts,topicPreviousWords:ex.topicPreviousWords,relocatedFrom:ex.relocatedFrom,placementRegrouped:ex.placementRegrouped,preDeletion:ex.preDeletion,preDeletionParts:ex.preDeletionParts,deployedWords:ex.deployedWords,deployedParts:ex.deployedParts,deployedLayout:ex.deployedLayout,
-      words:ex.words.map(w=>({term:w.en,meaning:w.ko,ex:w.ex,tr:w.tr,c:w.c,ipa:w.ipa,pos:w.pos,word:w.word,si:w.si,sn:w.sn,unitId:w.unitId,constructionId:w.constructionId,acceptedAnswers:w.acceptedAnswers,topicReviewOf:w.topicReviewOf,savedId:w.savedId,priorKeys:w.priorKeys,resumeFrom:w.resumeFrom,meow:w.meow||'',motif:w.motif,motifHi:w.motifHi,motifLink:w.motifLink,motifOut:w.motifOut,motifOutType:w.motifOutType,motifSub:w.motifSub,motifSubWord:w.motifSubWord,motifSubHi:w.motifSubHi,form:w.form}))
+      words:ex.words.map(w=>({term:w.en,meaning:w.ko,ex:w.ex,tr:w.tr,c:w.c,ipa:w.ipa,pos:w.pos,word:w.word,si:w.si,sn:w.sn,unitId:w.unitId,constructionId:w.constructionId,acceptedAnswers:w.acceptedAnswers,topicReviewOf:w.topicReviewOf,savedId:w.savedId,priorKeys:w.priorKeys,resumeFrom:w.resumeFrom,meow:w.meow||'',motif:w.motif,motifHi:w.motifHi,motifLink:w.motifLink,motifOut:w.motifOut,motifOutType:w.motifOutType,motifSub:w.motifSub,motifSubWord:w.motifSubWord,motifSubHi:w.motifSubHi,motifOther:w.motifOther,form:w.form}))
     }))
   }));
 }
@@ -2752,6 +2754,9 @@ function rvBody(w,line,always){
   return `${say}${w.c||m?`<div class="ov-c rv-note">${m}${w.c?esc(w.c):""}</div>`:""}`;}
 /* MOTIF(26.12.09 영신, pipeline/motif): 카드 칸 motif(의미꼴 문장, 뜻이 갈라진 단어는 ①②가 붙음), motifHi(이 뜻이 드러내는 성분, 문장 안에서 굵게),
    motifLink(문장에서 이 뜻으로 가는 한 줄), motifOut(MOTIF 밖 뜻: 문장을 띄우지 않는다, 영신 "예외적 뜻은 아예 따로"). MOTIF 단어장에만 있다. */
+/* 26.12.11 영신 "전부 추천대로"(팀 직검수 개선점): 같은 단어의 앞 카드와 MOTIF 줄(문장·굵게·이어 주는 줄·꼬리줄)이 똑같으면
+   새로 읽을 것이 없으니 옅게 그린다(품사만 다른 짝 등). 처음 본 카드는 언제 다시 그려도 진하게. */
+const motifSeen=new Map();
 function rvMotif(w){
   if(w.motifOut)return `<div class="ov-motif out${w.c?" with-c":""}"><span class="mt-k">MOTIF 밖</span>${w.motifOutType?`<span class="mt-type">${esc(w.motifOutType)}</span>`:""}${esc(w.motifLink||"이 뜻은 MOTIF와 따로 익힌다.")}</div>`;
   if(!w.motif)return "";
@@ -2762,7 +2767,12 @@ function rvMotif(w){
   /* 꼬리줄은 불변화사 MOTIF 그대로 되풀이하고, 이 카드에서 켜지는 성분만 굵게(26.12.11 Codex 검수 뒤 머레이: 문구를 카드마다 바꾸면 같은 화소가 되풀이되지 않는다) */
   let st=esc(w.motifSub||"");if(w.motifSubHi){const h=esc(w.motifSubHi),i=st.indexOf(h);if(i>=0)st=st.slice(0,i)+`<strong>${h}</strong>`+st.slice(i+h.length);}
   const sub=w.motifSub?`<span class="mt-sub"><b>${esc(w.motifSubWord||"")}</b>${st}</span>`:"";
-  return `<div class="ov-motif${w.c?" with-c":""}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${br}${m}${sub}${w.motifLink?`<span class="mt-link">${esc(w.motifLink)}</span>`:""}</div>`;}
+  const key=[w.word||w.term,w.motif,w.motifHi,w.motifLink,w.motifSub,w.motifSubHi].join("|"),id=`${w.word||w.term}|${w.si}`;
+  if(!motifSeen.has(key))motifSeen.set(key,id);
+  const rep=motifSeen.get(key)!==id?" rep":"";
+  /* 갈래 카드는 다른 갈래 문장을 옅게 한 줄(26.12.11): Ⅰ만 보이면 뿌리가 둘인 줄 모른다. MOTIF 문장이라 읽을 시간 셈에서 뺀다. */
+  const other=w.motifOther?`<span class="mt-other">${esc(w.motifOther)}</span>`:"";
+  return `<div class="ov-motif${w.c?" with-c":""}${rep}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${br}${m}${sub}${w.motifLink?`<span class="mt-link">${esc(w.motifLink)}</span>`:""}${other}</div>`;}
 
 /* 정답·오답 순간 카드가 182px쯤 한 프레임에 늘어나 화면이 통째로 찢어지듯 밀렸다.
    높이를 고정하는 건 답이 아니다 — 문제 상태 157~284px, 공개 상태 254~501px로

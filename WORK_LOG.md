@@ -2423,3 +2423,24 @@
 - 기록: `reviews/motif-team-20261211/`(구간 판정 8, 교차 검토 4, 지시문 2, README).
 - 검증(새로 실행): book --check 오류 0·알림 0, assemble 문제 0, deepcheck motif A1~A8 중 A6 8(기준선)·A8 0, linecheck 0/0, 전체 검사 58개 통과, 직검수 페이지 390px 확인.
 - 영신 결정 대기: 한 장짜리 전문 용어 갈래(prime Ⅱ·regression Ⅱ·draw ③), 2층이 뒤 카드를 거칠 때 순서, up 갈래 Ⅱ, 제품 개선점 넷(HANDOFF).
+
+## 2026-12-11 · MOTIF 직검수 결정 반영(영신 "전부 추천대로 갑시다")
+
+- 결정(머레이 추천을 영신이 모두 받음):
+  - prime ② 소수와 regression ② 회귀는 MOTIF 밖 '과학 용어'로 뺐다. 갈래 Ⅱ 문장은 지웠다.
+  - draw ③ 무승부는 새 예외 유형 '유래 모름'으로 바꿨다. 이솝의 '옛 승부 용어' 줄은 사전에서 확인되지 않아 쓰지 않았다.
+  - 2층 카드의 연습 안 순서는 FABLE 뜻 번호대로 둔다.
+  - draw는 내가 두 안만 내고 추천을 붙이지 않았던 건이다. 모든 예외 카드에 유형을 다는 규칙을 지키는 쪽으로 골랐다.
+- 화면(엔진 `vocagoyangtoeic.html` `rvMotif`, sync로 toefl·gre·motif):
+  - 같은 단어의 앞 카드와 MOTIF 줄(문장·굵게·이어 주는 줄·꼬리줄)이 똑같으면 MOTIF 칸을 옅게(`.ov-motif.rep`) 그린다. 처음 본 카드는 다시 그려도 진하다. 연습 순서대로 풀면 479장이 해당한다.
+  - 갈래 카드에는 다른 갈래 문장을 옅게 한 줄 단다(`motifOther`, 127단어 325장).
+  - 추천은 '한 장짜리 갈래에'였지만 모든 갈래 카드로 넓혔다. 여러 장인 갈래 쪽에서도 Ⅱ가 있는 줄 모르기 때문이다.
+- 도구:
+  - book.py는 갈래 문장에 MOTIF 안 카드가 없으면 오류를 낸다. 갈래 카드에는 motifOther를 만든다.
+  - assemble.py에 motifOther 칸과 그 검사를 더했다.
+  - motif.test에 다른 갈래 줄, 옅게, prime·draw 검사를 더했다.
+- 문서: PRINCIPLES 16(결정과 이유), UI_STANDARD(MOTIF 줄), MOTIF 안내(유형, 2층 순서), 팀 직검수 기록.
+- 검증(새로 실행):
+  - book --check 오류 0. deepcheck motif A6 8(기준선), A8 0. linecheck 0/0.
+  - 전체 검사 58개 통과.
+  - 화면 확인: cook ①→② 옅게, match Ⅱ에 Ⅰ 문장.

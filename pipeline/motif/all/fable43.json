@@ -665,8 +665,7 @@
   "word": "regression",
   "status": "checked",
   "motifs": [
-   "이전 상태로 되돌아감",
-   "변수 사이의 관계를 추정하는 통계 방법"
+   "이전 상태로 되돌아감"
   ],
   "cards": [
    {
@@ -676,9 +675,10 @@
    },
    {
     "fable": 2,
-    "motif": 1,
-    "tier": 1,
-    "c": "regression analysis는 회귀 분석."
+    "c": "regression analysis는 회귀 분석.",
+    "out": true,
+    "type": "과학 용어",
+    "link": "통계에서 뜻을 따로 정한 말"
    }
   ],
   "confidence": "중간"

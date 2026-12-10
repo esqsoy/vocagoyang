@@ -39,6 +39,19 @@ console.log('PASS 빈칸 정답은 표제어 꼴, 부득이하면 빈칸 옆 꼴
  const html=h.ctx.rvMotif({word:'give up',term:'give up',motif:'다 내주고 손을 떼다',motifSubWord:'up',motifSub:'아래에서 위로 끝까지',motifSubHi:'끝까지'});
  assert(html.includes('<span class="mt-sub"><b>up</b>아래에서 위로 <strong>끝까지</strong></span>'),'꼬리줄 굵게 그리기');}
 console.log('PASS 구동사 불변화사 꼬리줄');
+// 26.12.11 영신 "전부 추천대로"(팀 직검수 개선점): 갈래 카드는 다른 갈래 문장을 옅게, 같은 단어 앞 카드와 똑같은 MOTIF 줄은 옅게.
+{for(const w of cards){const g=/^([ⅠⅡⅢⅣ]) /.exec(w.motif||'');
+   if(g){assert(w.motifOther&&!w.motifOther.includes(w.motif),w.word+' '+w.si+': 갈래 카드에 다른 갈래 문장');}
+   else assert(!w.motifOther,w.word+' '+w.si+': 갈래가 아니면 다른 갈래 줄 없음');}
+ const m=cards.find(w=>w.word==='match'&&/^Ⅱ /.test(w.motif||''));assert(m&&/^Ⅰ /.test(m.motifOther),'match Ⅱ 카드에 Ⅰ 문장');
+ const p=cards.filter(w=>w.word==='prime');assert(p.length===2&&p[1].motifOut&&p[1].motifOutType==='과학 용어'&&!/^Ⅰ/.test(p[0].motif),'prime ② 소수는 MOTIF 밖 과학 용어, 갈래 없음');
+ const d=cards.find(w=>w.word==='draw'&&w.si===3);assert(d&&d.motifOutType==='유래 모름','draw ③ 무승부는 유래 모름');
+ const a={word:'pairtest',term:'pairtest',si:1,motif:'같은 그림'},b={...a,si:2};
+ assert(!h.ctx.rvMotif(a).includes(' rep"'),'처음 본 MOTIF 줄은 진하게');
+ assert(h.ctx.rvMotif(b).includes('class="ov-motif rep"'),'같은 단어 앞 카드와 똑같은 줄은 옅게');
+ assert(!h.ctx.rvMotif(a).includes(' rep"'),'처음 본 카드는 다시 그려도 진하게');
+ assert(!h.ctx.rvMotif({...a,si:3,motifHi:'그림'}).includes(' rep"'),'굵게가 다르면 진하게');}
+console.log('PASS 다른 갈래 문장, 되풀이 MOTIF 옅게');
 assert(cards.every(w=>w.motif||w.motifOut),'모든 카드에 MOTIF 문장이나 MOTIF 밖 표시');
 function reveal(li,ei,wi,typed){
   h.start(li,ei);const s=h.state.session;s.queue=[wi];h.ctx.nextCard();const w=s.words[s.currentId];
@@ -48,7 +61,8 @@ function reveal(li,ei,wi,typed){
 let seenOut=false,n=0;
 h.state.lessons.forEach((L,li)=>h.ctx.visEx(L).forEach((e,ei)=>e.words.forEach((card,wi)=>{
   const {w,html}=reveal(li,ei,wi);n++;
-  assert(/<div class="ov-c rv-note"><div class="ov-motif( out)?( with-c)?">/.test(html),w.term+' '+w.si+': 해설 칸 맨 위');
+  assert(/<div class="ov-c rv-note"><div class="ov-motif( out)?( with-c)?( rep)?">/.test(html),w.term+' '+w.si+': 해설 칸 맨 위');
+  if(w.motifOther)assert(html.includes(`<span class="mt-other">${w.motifOther}</span>`),w.term+' '+w.si+': 다른 갈래 문장');
   if(w.motifOut){seenOut=true;assert(html.includes('MOTIF 밖')&&!html.includes('class="mt-k">MOTIF</span>'),w.term+': MOTIF 밖');}
   else{
     assert(html.includes(`<span class="mt-k">MOTIF</span><b>${w.word}</b>`),w.term+' '+w.si+': MOTIF 줄');

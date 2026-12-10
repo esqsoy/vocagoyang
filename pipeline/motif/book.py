@@ -108,6 +108,9 @@ def build(include_draft=False):
             problems.append(f'{word}: motifs·cards가 비었다')
             continue
         numbered = len(motifs) > 1
+        for gi in range(len(motifs) if numbered else 0):   # 갈래 문장마다 MOTIF 안 카드가 있어야 한다(prime Ⅱ를 MOTIF 밖으로 뺄 때처럼, 12-11)
+            if not any(not c.get('out') and c.get('motif', 0) == gi for c in plan):
+                problems.append(f'{word}: 갈래 {"ⅠⅡⅢⅣ"[gi]} 문장에 카드가 없다(문장을 빼거나 갈래를 합친다)')
         sn = len(plan)
         new_si = max([c['fable'] for c in plan if 'fable' in c] or [0])
         cards = []
@@ -164,6 +167,8 @@ def build(include_draft=False):
             else:
                 m = motifs[c.get('motif', 0)]
                 card['motif'] = ('ⅠⅡⅢⅣ'[c.get('motif', 0)] + ' ' if numbered else '') + m   # 갈래 번호는 Ⅰ Ⅱ(뜻 번호 ①②와 겹치지 않게)
+                if numbered:   # 다른 갈래 문장을 옅게 한 줄(26.12.11 영신 "전부 추천대로", 팀 직검수: Ⅰ만 덩그러니 보이면 뿌리가 둘인 줄 모른다)
+                    card['motifOther'] = ' / '.join(f'{"ⅠⅡⅢⅣ"[i]} {s}' for i, s in enumerate(motifs) if i != c.get('motif', 0))
                 if c.get('hi'):
                     card['motifHi'] = c['hi']
                 if c.get('link'):
