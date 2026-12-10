@@ -19,19 +19,21 @@ FABLE 안의 단어장(26.12.09 영신). 뜻이 여럿인 단어마다 의미 �
 - 확인 절차(보고서 8-6): A1 뜻 목록 → A2 이솝 도출표 → A3 톨킨 블라인드 재도출 → A4 톨킨 역방향(이솝 초안을 보지 않고) → A5·A6 과잉·과소 추상 → A7 고전 말뭉치 점검(`kwic.py`) → 책에 넣고 영신 플레이 검수(⚑ 고칠 점).
 - 따로 만든 단어장(26.12.09 영신 "아예 fable과 별도의 MOTIF단어장으로 작업하고(FABLE 밑에 놓는걸로) 배포까지하고 나중에 내가 플레이 마치면 FABLE과 적절히 합치는거"): `vocagoyangmotif.html`(시험 단어장 엔진, id motif), 원본 `pipeline/exam/motif/setNN.json`은 `book.py`가 만든다. 한 연습 = 한 단어. 첫 화면 FABLE 밑.
 
-## 지금 단계(26.12.09)
+## 지금 단계(26.12.10)
 
-1. 자료·연구 모으기: 마침. `research_notes/MOTIF 핵심 의미 연구 자료/`(5갈래), 보고서 `reports/MOTIF 핵심 의미 연구 자료.md`.
-2. 쓰는 법: 위 '설계 원칙'과 '정한 것', [PRINCIPLES 16](../../PRINCIPLES.md#16-motif-단어의-의미꼴은-한-문장으로).
-3. 시범 20단어: 이솝 1~3차 → 톨킨 역방향(A4)·블라인드 재도출(A3)·빈칸 경쟁어 검산 → 이솝 3차 → 톨킨 A3b(바뀐 8단어) → 머레이 마무리. 20단어 checked(cast는 approved), 책 4세트 153장(FABLE 끌어옴 81·책 밖 72). 12-09 배포. **지금: 영신 플레이 검수(✏️ 고칠 점)** → 통과한 단어는 approved. 12-10 영신 기준(빈칸 정답은 표제어 꼴, 인지 부하 덜기, 명문만 출처)으로 책 밖 뜻 72장을 다시 손질했다(이솝 쓰기·톨킨 블라인드 검산).
-4. 넓히기: 뜻 3개 이상 270단어 → 뜻 2개 1,289단어(0~45세트 기준). 시범 결과를 보고 정한다.
-5. FABLE과 합치기: 영신 플레이를 마친 뒤(영신 12-09).
+1. 자료·연구: 마침(`research_notes/MOTIF 핵심 의미 연구 자료/`, `reports/MOTIF 핵심 의미 연구 자료.md`).
+2. 시범 20단어(1~4세트): 책 밖 뜻 카드 포함, 12-10 새 기준(표제어 꼴 답·인지 부하·명문만 출처)으로 다시 손질.
+3. **전체(12-10 영신 "전체 작업을 해버리자!")**: FABLE 0~45세트 다의어 1,539단어(시범 20과 불변화사 빼고), FABLE 뜻만. 16묶음을 이솝이 쓰고 톨킨이 블라인드 검산(MOTIF 문장만 보고 뜻마다 층·성분을 먼저 판정한 뒤 대조). 검산 고침 171단어, 갈래 117단어, MOTIF 밖 27장, 2층 52장. 원본 `all/fableNN.json`(처음 나온 FABLE 세트별), 책 세트 15+N.
+4. **구동사 시범(5~6세트)**: off 14·up 17개, 불변화사 off·up MOTIF. 톨킨 쓰기 → 이솝 블라인드 검산 → 톨킨 재검산. 원본 `particles.json`.
+5. 남은 일: 영신 플레이 검수(✏️ 고칠 점), 나머지 불변화사(down·out·in·on·away·back) 세트와 그 FABLE 카드 MOTIF, up 갈래 Ⅱ('드러남': show up·bring up·look up) 여부, FABLE과 합치기.
 
 ## 파일
 
 | 파일 | 무엇 |
 |---|---|
-| `motif.json` | 원본. 단어마다 `motifs`(문장, 갈래면 둘 이상)와 `cards`(카드 계획: `fable` 뜻 번호를 끌어오거나 `new` 책 밖 뜻, `out` 예외, `hi` 굵게 할 성분, `link` 이어 주는 줄). status draft → checked(톨킨 검산 통과, 책에 들어감) → approved(영신 플레이 검수). 나머지 칸은 검수 기록 |
+| `all/fableNN.json` | 원본(전체). FABLE 다의어를 처음 나온 FABLE 세트별로. 카드 계획은 motif.json과 같고, FABLE 카드만(책 밖 뜻 없음). `check`는 톨킨 검산 고침 사유 |
+| `particles.json` | 원본(구동사). 불변화사 MOTIF(`particles`)와 불변화사별 구동사(`sets[].verbs`). 50세트 FABLE 구동사 카드는 `fable`로 끌어오고, 없으면 `new` 카드 |
+| `motif.json` | 원본(시범). 단어마다 `motifs`(문장, 갈래면 둘 이상)와 `cards`(카드 계획: `fable` 뜻 번호를 끌어오거나 `new` 책 밖 뜻, `out` 예외, `hi` 굵게 할 성분, `link` 이어 주는 줄). status draft → checked(톨킨 검산 통과, 책에 들어감) → approved(영신 플레이 검수). 나머지 칸은 검수 기록 |
 | `book.py` | motif.json + FABLE 원본(0~45세트, ALT는 acceptedAnswers로) → `pipeline/exam/motif/setNN.json`. checked·approved만(`--all`은 draft도 미리보기). `--check` |
 | `kwic.py` | 고전 말뭉치(구텐베르크, 미국 1930년 이전·한국 작가 1962년 이전 사망)에서 단어의 쓰임 문장 뽑기. 원문은 저장소에 넣지 않는다 |
 | `drafts/` | 초안과 쓰기 지시 |

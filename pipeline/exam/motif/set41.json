@@ -1,8 +1,147 @@
 [
   {
     "ex": 1,
-    "name": "delivery · derive · drama 외 3",
+    "name": "academy · assault · cable 외 3",
     "words": [
+      {
+        "en": "academy",
+        "ko": "① 학원, 전문 학교",
+        "ex": "The word {{BLANK}} comes from Plato's school in ancient Athens.",
+        "tr": "academy라는 말은 고대 아테네에 있던 플라톤의 학교에서 왔어.",
+        "c": "military academy는 사관학교.",
+        "ipa": "əˈkædəmi",
+        "pos": "n.",
+        "word": "academy",
+        "meow": "STUDY1도 academy, 학원이라고양. 학원비 값 하라고양.",
+        "fableSrc": {
+          "set": 26,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "한 분야를 깊이 파는 이들이 모인 곳"
+      },
+      {
+        "en": "academy",
+        "ko": "② 학술원, 예술원",
+        "ex": "The {{BLANK}} gave her a prize for the movie.",
+        "tr": "그 예술원은 그녀가 출연한 영화로 그녀에게 상을 줬어.",
+        "c": "학자·예술가 단체. 이름에 들어가면 대문자로 씀.",
+        "ipa": "əˈkædəmi",
+        "pos": "n.",
+        "word": "academy",
+        "fableSrc": {
+          "set": 26,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "한 분야를 깊이 파는 이들이 모인 곳"
+      },
+      {
+        "en": "assault",
+        "ko": "① 폭행, 공격",
+        "ex": "The man was arrested for {{BLANK}} last night.",
+        "tr": "그 남자는 어젯밤 폭행으로 체포됐어.",
+        "c": "an assault on ~ = ~에 대한 공격.",
+        "ipa": "əˈsɔlt",
+        "pos": "n.",
+        "word": "assault",
+        "fableSrc": {
+          "set": 26,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "와락 달려들어 몸을 해치다"
+      },
+      {
+        "en": "assault",
+        "ko": "② 폭행하다, 공격하다",
+        "ex": "It is a crime to {{BLANK}} a police officer.",
+        "tr": "경찰관을 폭행하는 건 범죄야.",
+        "ipa": "əˈsɔlt",
+        "pos": "v.",
+        "word": "assault",
+        "fableSrc": {
+          "set": 26,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "와락 달려들어 몸을 해치다"
+      },
+      {
+        "en": "cable",
+        "ko": "① 전선, 굵은 줄",
+        "ex": "This {{BLANK}} is too short to reach my bed.",
+        "tr": "이 케이블은 내 침대까지 닿기엔 너무 짧아.",
+        "c": "충전선은 a charging cable.",
+        "ipa": "ˈkeɪbəl",
+        "pos": "n.",
+        "word": "cable",
+        "fableSrc": {
+          "set": 26,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "여러 가닥을 꼬아 만든 굵은 줄"
+      },
+      {
+        "en": "cable",
+        "ko": "② 케이블 방송",
+        "ex": "We watch that show on {{BLANK}} every Friday.",
+        "tr": "우리는 금요일마다 그 프로를 케이블로 봐.",
+        "c": "cable TV의 줄임. on cable처럼 전치사 on을 쓴다.",
+        "ipa": "ˈkeɪbəl",
+        "pos": "n.",
+        "word": "cable",
+        "fableSrc": {
+          "set": 26,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "여러 가닥을 꼬아 만든 굵은 줄",
+        "motifHi": "굵은 줄",
+        "motifLink": "굵은 줄로 집까지 들어오는 방송"
+      },
+      {
+        "en": "consideration",
+        "ko": "① 고려, 숙고",
+        "ex": "Please take my plan into {{BLANK}} too.",
+        "tr": "제 계획도 고려해 주세요.",
+        "c": "consider+-ation. take ~ into consideration = ~을 고려하다.",
+        "ipa": "kənˌsɪdɚˈeɪʃən",
+        "pos": "n.",
+        "word": "consideration",
+        "fableSrc": {
+          "set": 26,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "찬찬히 뜯어보며 마음에 두는 일"
+      },
+      {
+        "en": "consideration",
+        "ko": "② 배려",
+        "ex": "Please show {{BLANK}} for other passengers.",
+        "tr": "다른 승객들을 배려해 줘.",
+        "c": "show consideration for~=~을 배려하다.",
+        "ipa": "kənˌsɪdɚˈeɪʃən",
+        "pos": "n.",
+        "word": "consideration",
+        "fableSrc": {
+          "set": 26,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "찬찬히 뜯어보며 마음에 두는 일",
+        "motifHi": "마음에 두는 일"
+      },
       {
         "en": "delivery",
         "ko": "① 배달, 배송",
@@ -72,7 +211,89 @@
         "si": 2,
         "sn": 2,
         "motif": "샘에서 물줄기를 끌어오듯 얻어 내다"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "name": "clip",
+    "words": [
+      {
+        "en": "clip",
+        "ko": "① 클립, 집게",
+        "ex": "Can I borrow a paper {{BLANK}}?",
+        "tr": "종이 클립 하나 빌려줄래?",
+        "c": "머리 집게는 hair clip.",
+        "ipa": "klɪp",
+        "pos": "n.",
+        "word": "clip",
+        "fableSrc": {
+          "set": 26,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 4,
+        "motif": "Ⅰ 양쪽에서 꽉 물어 붙들다"
       },
+      {
+        "en": "clip",
+        "ko": "② (영상의) 한 토막",
+        "ex": "She sent me a short {{BLANK}} of the concert.",
+        "tr": "그 애가 그 공연의 짧은 한 토막을 보내 줬어.",
+        "c": "a video clip, a movie clip처럼 짧은 장면을 뜻한다.",
+        "ipa": "klɪp",
+        "pos": "n.",
+        "word": "clip",
+        "fableSrc": {
+          "set": 26,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 4,
+        "motif": "Ⅱ 끝을 싹둑 잘라 내다",
+        "motifHi": "잘라 내다",
+        "motifLink": "긴 영상에서 잘라 낸 한 토막"
+      },
+      {
+        "en": "clip",
+        "ko": "③ 집게로 고정하다",
+        "ex": "{{BLANK}} these papers together.",
+        "tr": "이 종이들을 클립으로 묶어 줘.",
+        "c": "clip A to B=A를 B에 집게로 고정하다.",
+        "ipa": "klɪp",
+        "pos": "v.",
+        "word": "clip",
+        "fableSrc": {
+          "set": 26,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 4,
+        "motif": "Ⅰ 양쪽에서 꽉 물어 붙들다"
+      },
+      {
+        "en": "clip",
+        "ko": "④ 잘라 내다, 깎다",
+        "ex": "Please {{BLANK}} your nails before practice.",
+        "tr": "연습 전에 손톱을 깎아 줘.",
+        "c": "이 문장에는 trim도 들어간다. clip은 잘라 내기, trim은 다듬기에 초점.",
+        "ipa": "klɪp",
+        "pos": "v.",
+        "word": "clip",
+        "fableSrc": {
+          "set": 26,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 4,
+        "motif": "Ⅱ 끝을 싹둑 잘라 내다"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "drama · fiction · giant 외 3",
+    "words": [
       {
         "en": "drama",
         "ko": "① 연극, 드라마",
@@ -214,13 +435,7 @@
         "motif": "(집게손가락처럼) 어디인지 짚어 주는 것",
         "motifHi": "짚어 주는 것",
         "motifLink": "물가가 어디쯤인지 짚어 주는 숫자"
-      }
-    ]
-  },
-  {
-    "ex": 2,
-    "name": "junior · lane · license 외 3",
-    "words": [
+      },
       {
         "en": "junior",
         "ko": "① 손아래의, 하급의",
@@ -291,7 +506,13 @@
         "sn": 2,
         "motif": "한 줄로 지나가는 좁고 긴 길",
         "motifHi": "좁고 긴 길"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "name": "license · minor · mode 외 3",
+    "words": [
       {
         "en": "license",
         "ko": "① 면허(증), 허가증",
@@ -432,75 +653,7 @@
         "sn": 2,
         "motif": "그때 그 자리에 감도는 마음의 날씨",
         "motifHi": "그 자리에 감도는"
-      }
-    ]
-  },
-  {
-    "ex": 3,
-    "name": "mess",
-    "words": [
-      {
-        "en": "mess",
-        "ko": "① 엉망, 지저분함",
-        "ex": "Your room is a total {{BLANK}} again.",
-        "tr": "네 방 또 완전 엉망이야.",
-        "c": "a mess처럼 관사를 붙여 쓴다. mess up은 망치다.",
-        "ipa": "mɛs",
-        "pos": "n.",
-        "word": "mess",
-        "meow": "네 답이 mess, 엉망이라고양. 치우고 다시 쓰라고양.",
-        "fableSrc": {
-          "set": 26,
-          "si": 1
-        },
-        "si": 1,
-        "sn": 3,
-        "motif": "뒤죽박죽 엉켜 손대기 난감한 꼴",
-        "motifHi": "뒤죽박죽 엉켜"
       },
-      {
-        "en": "mess",
-        "ko": "② 곤란한 상황",
-        "ex": "You got us into a real {{BLANK}} this time.",
-        "tr": "너 이번엔 우리를 진짜 곤란한 상황에 빠뜨렸어.",
-        "c": "in a mess처럼 in과 함께 쓴다.",
-        "ipa": "mɛs",
-        "pos": "n.",
-        "word": "mess",
-        "fableSrc": {
-          "set": 26,
-          "si": 2
-        },
-        "si": 2,
-        "sn": 3,
-        "motif": "뒤죽박죽 엉켜 손대기 난감한 꼴",
-        "motifHi": "손대기 난감한 꼴"
-      },
-      {
-        "en": "mess",
-        "ko": "③ 망치다, 어지럽히다",
-        "ex": "Don't {{BLANK}} up my room.",
-        "tr": "내 방 어지럽히지 마.",
-        "c": "mess up은 방을 어지럽히거나 일을 망칠 때 쓴다.",
-        "ipa": "mɛs",
-        "pos": "v.",
-        "word": "mess",
-        "fableSrc": {
-          "set": 26,
-          "si": 3
-        },
-        "si": 3,
-        "sn": 3,
-        "motif": "뒤죽박죽 엉켜 손대기 난감한 꼴",
-        "motifHi": "뒤죽박죽 엉켜",
-        "motifLink": "멀쩡한 것을 그 꼴로 만들다"
-      }
-    ]
-  },
-  {
-    "ex": 4,
-    "name": "musical · muslim · normally 외 3",
-    "words": [
       {
         "en": "musical",
         "ko": "① 음악의, 음악적인",
@@ -570,7 +723,75 @@
         "sn": 2,
         "motif": "이슬람의 가르침을 믿고 따르는 사람",
         "motifHi": "이슬람의 가르침을 믿고 따르는"
+      }
+    ]
+  },
+  {
+    "ex": 5,
+    "name": "mess",
+    "words": [
+      {
+        "en": "mess",
+        "ko": "① 엉망, 지저분함",
+        "ex": "Your room is a total {{BLANK}} again.",
+        "tr": "네 방 또 완전 엉망이야.",
+        "c": "a mess처럼 관사를 붙여 쓴다. mess up은 망치다.",
+        "ipa": "mɛs",
+        "pos": "n.",
+        "word": "mess",
+        "meow": "네 답이 mess, 엉망이라고양. 치우고 다시 쓰라고양.",
+        "fableSrc": {
+          "set": 26,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "뒤죽박죽 엉켜 손대기 난감한 꼴",
+        "motifHi": "뒤죽박죽 엉켜"
       },
+      {
+        "en": "mess",
+        "ko": "② 곤란한 상황",
+        "ex": "You got us into a real {{BLANK}} this time.",
+        "tr": "너 이번엔 우리를 진짜 곤란한 상황에 빠뜨렸어.",
+        "c": "in a mess처럼 in과 함께 쓴다.",
+        "ipa": "mɛs",
+        "pos": "n.",
+        "word": "mess",
+        "fableSrc": {
+          "set": 26,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "뒤죽박죽 엉켜 손대기 난감한 꼴",
+        "motifHi": "손대기 난감한 꼴"
+      },
+      {
+        "en": "mess",
+        "ko": "③ 망치다, 어지럽히다",
+        "ex": "Don't {{BLANK}} up my room.",
+        "tr": "내 방 어지럽히지 마.",
+        "c": "mess up은 방을 어지럽히거나 일을 망칠 때 쓴다.",
+        "ipa": "mɛs",
+        "pos": "v.",
+        "word": "mess",
+        "fableSrc": {
+          "set": 26,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "뒤죽박죽 엉켜 손대기 난감한 꼴",
+        "motifHi": "뒤죽박죽 엉켜",
+        "motifLink": "멀쩡한 것을 그 꼴로 만들다"
+      }
+    ]
+  },
+  {
+    "ex": 6,
+    "name": "normally · occupy · pant 외 3",
+    "words": [
       {
         "en": "normally",
         "ko": "① 보통, 평소에",
@@ -707,13 +928,7 @@
         "si": 2,
         "sn": 2,
         "motif": "동의 없이 힘으로 성행위를 강요하다"
-      }
-    ]
-  },
-  {
-    "ex": 5,
-    "name": "spanish · stir · symbol 외 3",
-    "words": [
+      },
       {
         "en": "Spanish",
         "ko": "① 스페인의, 스페인어의",
@@ -785,7 +1000,13 @@
         "sn": 2,
         "motif": "가라앉은 것을 휘저어 일으키다",
         "motifLink": "마음 밑에 가라앉은 것을 휘젓는다"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 7,
+    "name": "symbol · teen · trace 외 3",
+    "words": [
       {
         "en": "symbol",
         "ko": "① 상징",
@@ -924,13 +1145,7 @@
         "si": 2,
         "sn": 2,
         "motif": "접힌 것을 펴서 속이 드러나게 하다"
-      }
-    ]
-  },
-  {
-    "ex": 6,
-    "name": "virus · volunteer",
-    "words": [
+      },
       {
         "en": "virus",
         "ko": "① 바이러스",

@@ -2,6 +2,13 @@
 
 갱신: 2026-12-10 KST. 다음 작업은 이 문서와 `git status`를 함께 확인하고 시작한다. 오래된 상태를 누적하는 대신 이 문서는 최신 상태로 교체하고, 경위는 [WORK_LOG.md](WORK_LOG.md)에 남긴다.
 
+## 2026-12-10 · MOTIF 전체와 구동사 시범
+
+- MOTIF 단어장에 FABLE 다의어 1,539단어 전부(FABLE 뜻만)와 구동사 off·up 시범(31개)을 넣었다. 52세트·3,582장(WORK_LOG 12-10, [pipeline/motif/README.md](pipeline/motif/README.md)).
+  - 원본: 시범 `motif.json`, 전체 `all/fableNN.json`, 구동사 `particles.json` → `python3 pipeline/motif/book.py` → `python3 pipeline/exam/assemble.py motif` → 모듈 빌드(ipa-effects·saved-cards·milestones·pace·pronunciation-audio·fix-report)·`node pipeline/index-stats.cjs`.
+  - 쓰기·검산 작업 파일(지시문·블라인드·검산)은 스크래치에만 있었다. 기준은 PRINCIPLES 16과 README '정한 것'에 남겼다.
+- 지금: 영신 플레이 검수(✏️ 고칠 점). 다음: 나머지 불변화사 세트, up 갈래 Ⅱ('드러남'), FABLE과 합치기.
+
 ## 2026-12-10 · 빈칸 정답은 표제어 꼴, 고전 예문은 명문만
 
 - 영신이 MOTIF를 플레이하다 정한 두 기준을 전 단어장에 적용했다(WORK_LOG 12-10). [PRINCIPLES 2-14](PRINCIPLES.md#2-14-빈칸-정답은-표제어-꼴-그대로)(빈칸 정답은 표제어 꼴, 부득이하면 빈칸 옆 "(복수형)"), [2-11](PRINCIPLES.md#2-11-소설-명문장)(명문만 출처).

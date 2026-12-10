@@ -2378,3 +2378,13 @@
 - 꼴 표시 자리: 빈칸 옆은 긴 답(antiquities)에서 화면 밖으로 넘치고 마침표만 다음 줄로 가서 빈칸 바로 밑 가운데로 옮김(머레이, PRINCIPLES 2-14).
 - 배포: 71ba780을 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-10 05:38 KST). 전체 검사 58개 통과.
 - 남은 일: 영신 MOTIF 플레이 검수(✏️ 고칠 점), talent ↔ genius ② 해설 짝 맞출지(톨킨 제안, 지금은 뜻 줄로 갈려 둠).
+
+## 2026-12-10 · MOTIF 전체(FABLE 다의어 1,539단어)와 구동사 off·up 시범
+
+- 영신: "전체 작업을 해버리자!" → 범위 "전부, FABLE 뜻만", 자리 "MOTIF 단어장에 계속". 이어서 "구동사 break through, set up, look out, take off 이런애들이 motif작업할 때 잘 정리해보면 유용할것같아" → 머레이 제안(불변화사 MOTIF·불변화사별 세트·PHaVE 150·화면 A·off·up 시범 먼저)에 "모두 네 추천대로 진행하자". PRINCIPLES 16.
+- 쓰기·검산: FABLE 0~45세트 다의어 1,539단어(시범 20·불변화사 빼고, 카드 3,380장)를 16묶음으로 나눠 이솝이 쓰고 톨킨이 블라인드 검산(MOTIF 문장과 뜻만 보고 뜻마다 층·성분·MOTIF 밖을 먼저 판정해 저장한 뒤 대조). 고침 171단어(묶음마다 3~26). 검산에서 나온 공통 기준(갈래냐 한 문장이냐, 뜻 둘인 단어의 예외, 역사 지식 선, link는 정의가 아니라 건너가는 그림, 토막말·흐린 가리킴말 금지, 자리가 없으면 MOTIF용 해설 c로 자리 내기, 나라 이름 형용사 한 틀 등)을 지시문에 쌓아 다음 묶음에 적용했다. 결과: 갈래 117단어, MOTIF 밖 27장(유형에 '줄임말' 더함), 2층 52장.
+- 구동사 시범: 톨킨 쓰기(PHaVE 원문 대조, off 15·up 17, 새 카드 28·50세트 FABLE 18) → 이솝 블라인드 검산(고침 18) → 톨킨 재검산(이솝이 새로 쓴 7개, 고침 1). 머레이: take off 이륙 1층, look up 찾아보다 MOTIF 밖, wear off 뺌(기준 'PHaVE 150 + FABLE에 있는 구동사'), 불변화사 꼬리줄은 부사 꼴(off "붙어 있던 데서 떨어져", up "아래에서 위로 끝까지"), 같은 구동사 안 IPA 표기 맞춤, clean up 예문(FABLE clean ②와 겹침).
+- 엔진·조립: 구동사 꼬리줄(motifSub·motifSubWord), MOTIF 밖 유형 표지(motifOutType, 읽을 시간 셈에서 뺌), book.py 원본 셋(motif.json·particles.json·all/fableNN.json)·세트 번호 고정(시범 1~4, 구동사 5~14, FABLE 순서 15+세트)·연습 묶기(4~12장)·config 세트 목록 자동·50세트 구동사 끌어오기·FABLE others는 빈칸 밑 '(복수형)'.
+- 책: 52세트, 연습 506, 카드 3,582장, 표제어 1,592.
+- 검증(새로 실행): book --check, assemble 문제 0, deepcheck motif A1·A2·A3·A5·A7·A8 0(A6 8은 FABLE에서 끌어온 해설·대사 길이 그대로), linecheck 3,582장 0/0, 전체 검사 58개 통과. Chromium 390px로 take off ③·pay off ①·show off ①·light ②·watch ② 화면 확인.
+- 남은 일: 영신 플레이 검수(✏️ 고칠 점), 나머지 불변화사 세트(down·out·in·on·away·back)와 그 FABLE 카드, up 갈래 Ⅱ '드러남' 여부, FABLE과 합치기.

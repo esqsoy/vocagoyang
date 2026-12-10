@@ -63,5 +63,684 @@
   ],
   "confidence": "높음",
   "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "coach",
+  "status": "checked",
+  "motifs": [
+   "곁에 붙어서 실력을 끌어올리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻. teach와는 '곁에 붙어'로 갈린다"
+ },
+ {
+  "word": "crazy",
+  "status": "checked",
+  "motifs": [
+   "제정신이 나갈 만큼 지나친"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "제정신이 나갈 만큼",
+    "link": "좋아서 제정신이 나갈 지경"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "credit",
+  "status": "checked",
+  "motifs": [
+   "믿고 그 사람 몫으로 쳐 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "믿고",
+    "link": "갚으리라 믿고 먼저 내준다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 사람 몫으로 쳐 주다",
+    "link": "네가 해낸 일이라고 쳐 준다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "쳐 주다",
+    "link": "수업을 마쳤다고 쳐 주는 점수"
+   }
+  ],
+  "confidence": "중간",
+  "note": "세 뜻이 성분을 나눠 켠다. ③ 학점은 ② 인정을 거친 2층으로 볼 수도"
+ },
+ {
+  "word": "debate",
+  "status": "checked",
+  "motifs": [
+   "찬반으로 편을 갈라 말로 겨루다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "due",
+  "status": "checked",
+  "motifs": [
+   "(빚처럼) 정한 때에 마땅히 들어와야 할"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "out": true,
+    "type": "굳은 표현",
+    "link": "due to 한 덩어리로 '~ 때문에'"
+   }
+  ],
+  "confidence": "중간",
+  "note": "'빚진'이 지금도 산 뜻이라 괄호 그림. ② due to는 굳은 표현 예외로 뺄 수도",
+  "check": "'그리로'는 흐린 가리킴말이고 ② link '탓은 큰비로 가야 한다'는 서지 않는 우리말. due to는 굳은 복합 전치사라 예외로 빼고, 문장은 마감·예정(c의 bus is due)을 함께 담는 '들어와야 할'로"
+ },
+ {
+  "word": "environment",
+  "status": "checked",
+  "motifs": [
+   "빙 에워싸고 삶에 스며드는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "world(온 둘레)와는 '스며드는'으로 갈랐다"
+ },
+ {
+  "word": "fan",
+  "status": "checked",
+  "motifs": [
+   "한쪽에 푹 빠져 응원하는 사람",
+   "움직여서 바람을 일으키는 물건"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어(fanatic / 부채)라 갈래"
+ },
+ {
+  "word": "finally",
+  "status": "checked",
+  "motifs": [
+   "죽 이어진 것의 맨 끝에 와서"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맨 끝에 와서"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "focus",
+  "status": "checked",
+  "motifs": [
+   "흩어진 것을 한 점에 모으다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 점"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "goal",
+  "status": "checked",
+  "motifs": [
+   "애써 달려가 닿으려는 끝 지점"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "닿으려는 끝 지점",
+    "link": "끝 지점에 공을 넣어 얻은 점수"
+   }
+  ],
+  "confidence": "높음",
+  "check": "② 카드 뜻은 득점인데 link가 골대(넣으려는 끝 지점)에서 멈춤. 득점까지 건너가게"
+ },
+ {
+  "word": "guy",
+  "status": "checked",
+  "motifs": [
+   "허물없이 편하게 가리키는 사람"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "편하게 가리키는"
+   }
+  ],
+  "confidence": "높음",
+  "note": "②는 linkRoom 8이라 link 없이. 남녀 안 가림은 해설이 말한다"
+ },
+ {
+  "word": "kid",
+  "status": "checked",
+  "motifs": [
+   "장난치며 뛰노는 어린아이",
+   "장난삼아 정말인 척 속이다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "② 농담하다를 '아이 대하듯'으로 이었다. 안 닿으면 갈래",
+  "check": "② link '아이에게 하듯'이 '듯'에 기대고, 장난치며/어린아이 성분이 뜻 하나씩만 켜는 나열(b02·b07). 갈래로. Ⅱ는 예문 Are you kidding me?(장난해?)에 맞춤"
+ },
+ {
+  "word": "major",
+  "status": "checked",
+  "motifs": [
+   "여럿 가운데 더 크고 무거운 쪽"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "더 크고 무거운 쪽",
+    "link": "무게를 가장 크게 둔 과목"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "더 크고 무거운 쪽",
+    "link": "무게를 가장 크게 둔 과목"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "okay",
+  "status": "checked",
+  "motifs": [
+   "그러자고 고개를 끄덕일 만한"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "고개를 끄덕일"
+   }
+  ],
+  "confidence": "높음",
+  "note": "fine(걸리는 데 없이 괜찮은)과는 '끄덕임'으로 갈랐다"
+ },
+ {
+  "word": "program",
+  "status": "checked",
+  "motifs": [
+   "할 일을 차례대로 미리 짜 놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "plan(미리 그려 놓다)과는 '차례대로 짜다'로 갈린다. ②는 linkRoom 9"
+ },
+ {
+  "word": "relate",
+  "status": "checked",
+  "motifs": [
+   "서로 닿는 데를 찾아 잇다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "서로 닿는 데",
+    "link": "그 마음이 내 경험과 닿는다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "relationship",
+  "status": "checked",
+  "motifs": [
+   "둘이 서로 이어져 있는 사이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "②는 좁혀 쓴 뜻이라 문장 그대로 닿는다"
+ },
+ {
+  "word": "remote",
+  "status": "checked",
+  "motifs": [
+   "닿기 어렵게 멀리 뚝 떨어진"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "멀리 뚝 떨어진"
+   }
+  ],
+  "confidence": "높음",
+  "note": "두 카드 모두 linkRoom 0~1. ②는 굵게만으로 닿는다"
+ },
+ {
+  "word": "republican",
+  "status": "checked",
+  "motifs": [
+   "미국의 두 큰 당 가운데 보수 쪽"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "republic(왕 없는 나라)으로 풀면 민주당과 안 갈려 당의 자리로 썼다"
+ },
+ {
+  "word": "research",
+  "status": "checked",
+  "motifs": [
+   "샅샅이 뒤져 새 사실을 캐내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "sample",
+  "status": "checked",
+  "motifs": [
+   "전체를 알려고 조금 떼어 낸 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "전체를 알려고 조금"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "scan",
+  "status": "checked",
+  "motifs": [
+   "끝에서 끝까지 빠르게 훑다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "screen",
+  "status": "checked",
+  "motifs": [
+   "그림과 글자가 떠오르는 반반한 면",
+   "들이기 전에 가로막아 걸러 내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "대표 뜻(가림막·체)이 FABLE에 없어 두 카드 다 link에 기댄다",
+  "check": "가장 흔한 뜻 화면이 hi '막' 한 글자와 역사 link('막이 화면이 됐다')에 기댐. 비추는 막과 거르는 막은 다른 막이라 소리 겹침. 갈래로(b01·b06)"
+ },
+ {
+  "word": "throughout",
+  "status": "checked",
+  "motifs": [
+   "~의 이 끝에서 저 끝까지 빠짐없이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "시간·장소만 다른 두 뜻"
+ },
+ {
+  "word": "tough",
+  "status": "checked",
+  "motifs": [
+   "물고 늘어져도 끊기지 않고 버티는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "끊기지 않고 버티는",
+    "link": "풀려고 물고 늘어져도 버티는 문제"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "끊기지 않고 버티는"
+   }
+  ],
+  "confidence": "높음",
+  "note": "대표는 ② 질긴. hard(밀어도 안 뚫리는)와는 '당겨도 안 끊기는'으로"
+ },
+ {
+  "word": "toward",
+  "status": "checked",
+  "motifs": [
+   "~쪽으로 몸을 돌려 향하는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "향하는"
+   }
+  ],
+  "confidence": "높음",
+  "note": "to(가서 닿는)와 달리 닿음이 없다",
+  "check": "'몸을 돌려'가 감정이 향하는 ②에는 안 켜짐. 다 켜짐으로 두지 않고 hi(b04·b05)"
+ },
+ {
+  "word": "trial",
+  "status": "checked",
+  "motifs": [
+   "한번 해 보고 판가름하는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "판가름하는 일"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한번 해 보고"
+   }
+  ],
+  "confidence": "중간",
+  "note": "①은 linkRoom 0. '판가름'만으로 재판에 닿는지 볼 것"
+ },
+ {
+  "word": "understanding",
+  "status": "checked",
+  "motifs": [
+   "겉만 보지 않고 속까지 헤아려 알다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "속까지 헤아려"
+   }
+  ],
+  "confidence": "높음",
+  "check": "'겉말'은 드문 말이고 '말'로 좁혀 이야기 이해력(①)과 어긋남. '겉만 보지 않고'로"
+ },
+ {
+  "word": "upon",
+  "status": "checked",
+  "motifs": [
+   "~의 겉에 틈 없이 딱 닿아"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "틈 없이 딱 닿아",
+    "link": "앞선 일에 틈 없이 바로 이어진다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "on이 아직 없어 따로 썼다. on MOTIF가 정해지면 맞출 것",
+  "check": "link의 '앞일'은 우리말로 '앞으로 닥칠 일'이라 거꾸로 읽힘, '곧바로'로 끝나는 토막말. on MOTIF가 정해지면 다시 맞출 것"
+ },
+ {
+  "word": "web",
+  "status": "checked",
+  "motifs": [
+   "가는 줄이 사방으로 얽혀 이어진 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "사방으로 얽혀 이어진 것",
+    "link": "사이트끼리 얽힌 거미줄"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
  }
 ]

@@ -1,0 +1,853 @@
+[
+ {
+  "word": "album",
+  "status": "checked",
+  "motifs": [
+   "아끼는 것을 한데 모아 담은 묶음"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한데 모아 담은 묶음",
+    "link": "노래 여러 곡을 한데 모아 담았다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "appeal",
+  "status": "checked",
+  "motifs": [
+   "마음을 움직이려고 간절히 부르다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "마음을 움직이려고",
+    "link": "마음을 움직여 끌어당긴다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 4,
+    "motif": 0,
+    "tier": 2,
+    "hi": "간절히 부르다",
+    "link": "① 호소를 거쳐: 위 법원에 다시 봐 달라는 것"
+   }
+  ],
+  "confidence": "높음",
+  "check": "④ link가 '봐 달라고'로 끝나는 토막말이고 '윗법원'은 붙여 쓰지 않음"
+ },
+ {
+  "word": "arrest",
+  "status": "checked",
+  "motifs": [
+   "법의 이름으로 붙잡아 세우다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻. catch와는 '법의 이름으로'로 갈린다"
+ },
+ {
+  "word": "bet",
+  "status": "checked",
+  "motifs": [
+   "맞다고 믿는 쪽에 돈을 걸다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맞다고 믿는 쪽에",
+    "link": "돈을 걸어도 될 만큼 믿는다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bother",
+  "status": "checked",
+  "motifs": [
+   "가만있는 사람을 성가시게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 2,
+    "hi": "성가시게 하다",
+    "link": "① 귀찮게 함을 거쳐: 귀찮음을 무릅쓰고 하다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "②는 '제 몸을 귀찮게 하다'를 거친 2층",
+  "check": "② link '귀찮아도 굳이'는 서술어 없는 토막말(b03)"
+ },
+ {
+  "word": "buck",
+  "status": "checked",
+  "motifs": [
+   "뿔 달린 사슴 같은 짐승의 수컷"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "out": true,
+    "type": "역사 지식",
+    "link": "아마 사슴 가죽을 돈으로 쓰던 데서",
+    "c": "dollar 대신 쓰는 구어. 숫자 뒤에 복수로 붙인다."
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "달러는 옛이야기(가죽 거래)가 있어야 닿아 예외. 어원이 확실치 않아 '아마'",
+  "check": "① 예외의 유형+link가 25자로 linkRoom 17을 넘음. c에서 'informal.'(구어와 겹침)을 빼 자리를 내고 '돈 삼던'을 풀어 씀"
+ },
+ {
+  "word": "channel",
+  "status": "checked",
+  "motifs": [
+   "물이 흐르도록 낸 좁고 긴 길"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "흐르도록 낸 좁고 긴 길",
+    "link": "전파가 흘러오는 길 하나하나"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "흐르도록 낸 좁고 긴 길",
+    "link": "말과 물건이 흘러가는 정해진 길"
+   }
+  ],
+  "confidence": "높음",
+  "note": "대표 뜻(물길·해협)은 FABLE 해설에만 있다"
+ },
+ {
+  "word": "chip",
+  "status": "checked",
+  "motifs": [
+   "톡 떼어 낸 얇고 작은 조각"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "closely",
+  "status": "checked",
+  "motifs": [
+   "틈이 없을 만큼 바짝 다가가서"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "바짝 다가가서",
+    "link": "눈을 바짝 대고 들여다본다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "틈이 없을 만큼 바짝"
+   }
+  ],
+  "confidence": "높음",
+  "note": "close(틈이 없게 바짝 붙다)와 이어지게 썼다",
+  "check": "① '틈이 없을 만큼'은 ②의 성분이라 link가 있어도 hi를 따로(b08)"
+ },
+ {
+  "word": "column",
+  "status": "checked",
+  "motifs": [
+   "위에서 아래로 곧게 선 기둥"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "위에서 아래로 곧게",
+    "link": "표에서 위아래로 곧게 선 줄"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 2,
+    "hi": "위에서 아래로 곧게",
+    "link": "① 세로줄을 거쳐: 신문의 세로 한 단"
+   }
+  ],
+  "confidence": "높음",
+  "check": "① link '기둥처럼'이 '처럼'에 기댐. hi로 이미 닿으니 표의 줄로 바로"
+ },
+ {
+  "word": "depression",
+  "status": "checked",
+  "motifs": [
+   "꾹 눌려 아래로 푹 꺼진 상태"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "마음이 꺼지면 우울, 경기가 꺼지면 불황. link 없이 닿는다"
+ },
+ {
+  "word": "disorder",
+  "status": "checked",
+  "motifs": [
+   "제자리와 차례가 흐트러진 상태"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "흐트러진 상태",
+    "link": "몸과 마음의 움직임이 흐트러졌다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "display",
+  "status": "checked",
+  "motifs": [
+   "잘 보이게 쫙 펼쳐 놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "잘 보이게 쫙 펼쳐"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "show(눈앞에 내놓다)와는 '펼쳐'로 갈린다"
+ },
+ {
+  "word": "e-mail",
+  "status": "checked",
+  "motifs": [
+   "종이 없이 화면에서 바로 부치는 편지"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "estate",
+  "status": "checked",
+  "motifs": [
+   "한 사람 앞으로 된 땅과 재산 전부"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 사람 앞으로 된 땅"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "재산 전부"
+   }
+  ],
+  "confidence": "중간",
+  "note": "property(임자에게 딸린 것)와는 '전부'로 갈랐다"
+ },
+ {
+  "word": "experiment",
+  "status": "checked",
+  "motifs": [
+   "조건을 바꿔 가며 어찌 되나 보다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "expose",
+  "status": "checked",
+  "motifs": [
+   "가린 것을 걷어 밖에 내놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "밖에 내놓다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "german",
+  "status": "checked",
+  "motifs": [
+   "독일 땅과 그 사람들에게 딸린"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 사람들에게 딸린"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "hearing",
+  "status": "checked",
+  "motifs": [
+   "귀를 기울여 다 듣는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "듣는 일"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "양쪽 말을 다 들어 보는 자리"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "household",
+  "status": "checked",
+  "motifs": [
+   "한 지붕 아래 함께 꾸리는 살림"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 지붕 아래 함께"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "살림"
+   }
+  ],
+  "confidence": "높음",
+  "note": "family와는 '한 지붕·살림'으로 갈린다"
+ },
+ {
+  "word": "invest",
+  "status": "checked",
+  "motifs": [
+   "뒷날 불어나길 바라고 미리 넣다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "미리 넣다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "japanese",
+  "status": "checked",
+  "motifs": [
+   "일본 땅과 그 사람들에게 딸린"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 사람들에게 딸린"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "liberal",
+  "status": "checked",
+  "motifs": [
+   "묶어 두지 않고 넉넉히 풀어 주는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "묶어 두지 않고",
+    "link": "옛 틀에 묶이지 않는 생각"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "넉넉히 풀어 주는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "motion",
+  "status": "checked",
+  "motifs": [
+   "가만있던 것이 움직여 가는 것",
+   "회의에 정식으로 올려놓는 안"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "② 동의안은 move(안건을 내다)에 기댄 줄. 안 닿으면 예외",
+  "check": "② link '회의를 움직이려고'는 우리말로 서지 않고 영어 move(안을 내다) 관습에 기댐. 역사 지식도 아니라 갈래(우리말 '안건을 올리다' 그림)"
+ },
+ {
+  "word": "perfectly",
+  "status": "checked",
+  "motifs": [
+   "흠 하나 없이 끝까지 다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "끝까지 다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "pop",
+  "status": "checked",
+  "motifs": [
+   "많은 사람이 두루 좋아하는 것",
+   "펑 소리와 함께 튀어나오다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "popular의 줄임과 소리 흉내말, 뿌리가 달라 갈래"
+ },
+ {
+  "word": "rating",
+  "status": "checked",
+  "motifs": [
+   "눈금에 대어 매긴 값"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "매긴 값"
+   }
+  ],
+  "confidence": "높음",
+  "note": "rate(하나당 얼마로 값을 매기다)와 이어지게 썼다"
+ },
+ {
+  "word": "recover",
+  "status": "checked",
+  "motifs": [
+   "잃었던 것을 도로 제 손에 넣다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "잃었던 것을 도로"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "relief",
+  "status": "checked",
+  "motifs": [
+   "누르던 짐을 덜어 가볍게 함"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "누르던 짐을 덜어",
+    "link": "재난의 짐을 덜어 주는 도움"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "revolution",
+  "status": "checked",
+  "motifs": [
+   "크게 한 바퀴 돌아 뒤바뀌다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "돌아 뒤바뀌다",
+    "link": "세상의 위아래가 돌아 뒤바뀐다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "크게 한 바퀴 돌아"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "scream",
+  "status": "checked",
+  "motifs": [
+   "찢어질 듯 높고 날카롭게 소리치다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻. cry(북받쳐 터뜨리다)와는 '날카롭게'로"
+ },
+ {
+  "word": "shift",
+  "status": "checked",
+  "motifs": [
+   "있던 자리에서 옆 자리로 옮겨 가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "옮겨 가다",
+    "link": "다음 사람에게 자리가 옮겨 가는 근무"
+   }
+  ],
+  "confidence": "중간",
+  "note": "①은 linkRoom 13이라 link 없이. change(갈다)와는 '옆 자리로'로"
+ },
+ {
+  "word": "speaker",
+  "status": "checked",
+  "motifs": [
+   "듣는 이들을 향해 소리를 내는 쪽"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "소리를 내는 쪽"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "super",
+  "status": "checked",
+  "motifs": [
+   "다른 것들 위로 훌쩍 솟은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "훌쩍"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "tank",
+  "status": "checked",
+  "motifs": [
+   "물이나 기름을 담는 커다란 통"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "out": true,
+    "type": "역사 지식",
+    "link": "1차대전 때 '물탱크'라고 숨겨 부르던 데서"
+   }
+  ],
+  "confidence": "중간",
+  "note": "전차는 '물탱크'라는 암호명에서 왔다. 생김새 한 줄로 안에 뒀다",
+  "check": "② link '큰 쇠통처럼'은 '처럼'에 기댄 생김새 기억 다리이고 실제 유래(암호명)가 아님(b02·b06). 앞 묶음 선대로 예외"
+ },
+ {
+  "word": "veteran",
+  "status": "checked",
+  "motifs": [
+   "한 가지 일을 오래 겪어 본 사람"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "오래 겪어 본 사람"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "vice",
+  "status": "checked",
+  "motifs": [
+   "바로 아래에서 대신 맡는 자리",
+   "끊지 못하고 되풀이하는 나쁜 짓"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어(대신 / 흠)라 갈래"
+ }
+]
