@@ -10,7 +10,7 @@
 
 검사(하나라도 걸리면 쓰지 않고 종료 코드 1):
   - 카드 칸: en·ko·ex·tr·ipa·pos·word·si·sn 필수, c·meow·meowKo·acceptedAnswers·fable은 있을 때만. 모르는 칸은 오타로 본다.
-  - MOTIF 단어장(26.12.09) 칸: motif(의미꼴 문장)·motifHi(문장 속 이 뜻의 성분)·motifLink(이어 주는 한 줄)·motifOut(MOTIF 밖 뜻)·fableSrc(끌어온 FABLE 카드 {set, si}).
+  - MOTIF 단어장(26.12.09) 칸: motif(의미꼴 문장)·motifHi(문장 속 이 뜻의 성분)·motifLink(이어 주는 한 줄)·motifOut(MOTIF 밖 뜻)·motifSub·motifSubWord(구동사 카드의 불변화사 MOTIF 꼬리줄, 26.12.10)·fableSrc(끌어온 FABLE 카드 {set, si}).
     meowKo는 영어 대사 책(lines.json lang en)의 카드 대사 해석이다. 말풍선을 누르면 보인다.
   - 꼴 표시 form(26.12.10 영신): 빈칸 정답(en)은 표제어(word) 꼴 그대로가 원칙이다(규칙 어미는 칸 밖 {{BLANK}}ed).
     그 뜻이 변형 꼴로만 쓰여 부득이하면 form에 꼴 이름(FORMS)을 두고, 화면에서 빈칸 옆에 "(과거형)"처럼 뜬다.
@@ -34,8 +34,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'
 REQUIRED = ('en', 'ko', 'ex', 'tr', 'ipa', 'pos', 'word', 'si', 'sn')
-OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'fableSrc')
-CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'fableSrc')
+OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifSub', 'motifSubWord', 'fableSrc')
+CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifSub', 'motifSubWord', 'fableSrc')
 EX_KEYS = {'ex', 'name', 'scope', 'words'}
 FORMS = ('과거형', '과거분사', '복수형', '-ing형', '3인칭 -s', '비교급', '최상급')
 
@@ -159,7 +159,9 @@ def check_course(lessons, fable_cards, book_id=None):
                 if 'acceptedAnswers' in w and (not isinstance(w['acceptedAnswers'], list) or not w['acceptedAnswers']
                                                or not all(isinstance(a, str) and a.strip() for a in w['acceptedAnswers'])):
                     problems.append(f'{where}: acceptedAnswers는 글자 목록')
-                for k in ('motif', 'motifHi', 'motifLink'):
+                if ('motifSub' in w) != ('motifSubWord' in w) or ('motifSub' in w and 'motif' not in w):
+                    problems.append(f'{where}: motifSub(불변화사 MOTIF 꼬리줄)·motifSubWord(불변화사)는 함께, MOTIF 문장이 있는 카드에만')
+                for k in ('motif', 'motifHi', 'motifLink', 'motifSub', 'motifSubWord'):
                     if k in w and (not isinstance(w[k], str) or not w[k].strip()):
                         problems.append(f'{where}: {k}는 있을 때만 쓴다(빈 글자 금지)')
                 if 'motifHi' in w and w['motifHi'] not in (w.get('motif') or ''):

@@ -445,6 +445,8 @@ body.roaring{animation:roarshake .5s .15s;}
 .ov-motif .mt-k{font-size:.62em;letter-spacing:.08em;color:var(--gold);font-weight:900;margin-right:6px;vertical-align:.12em;}
 .ov-motif b{color:var(--gold);margin-right:5px;}
 .ov-motif strong{color:var(--gold);font-weight:900;text-decoration:underline;text-decoration-color:rgba(255,211,77,.55);text-underline-offset:3px;}
+.ov-motif .mt-sub{display:block;margin-top:1px;font-size:.86em;color:var(--muted);}
+.ov-motif .mt-sub b{color:var(--gold);opacity:.85;margin-right:5px;}
 .ov-motif .mt-link{display:block;margin-top:2px;color:var(--muted);font-size:.92em;}
 .ov-motif .mt-link::before{content:"→ ";color:var(--gold);}
 .ov-motif.out .mt-k{color:var(--muted);}
@@ -2117,7 +2119,7 @@ function buildLessons(){
       title:(ex.scope==='fable'?"FABLE 뜻 ":"Exercise ")+ex.ex+(ex.name?" · "+ex.name:""),
       ex:ex.ex, scope:ex.scope||'main', progressId:ex.progressId, progressTitle:ex.progressTitle, legacyLocation:ex.legacyLocation, unitIds:ex.unitIds||[], legacyWords:ex.legacyWords,
       practiceParts:ex.practiceParts,topicPreviousWords:ex.topicPreviousWords,relocatedFrom:ex.relocatedFrom,placementRegrouped:ex.placementRegrouped,preDeletion:ex.preDeletion,preDeletionParts:ex.preDeletionParts,deployedWords:ex.deployedWords,deployedParts:ex.deployedParts,deployedLayout:ex.deployedLayout,
-      words:ex.words.map(w=>({term:w.en,meaning:w.ko,ex:w.ex,tr:w.tr,c:w.c,ipa:w.ipa,pos:w.pos,word:w.word,si:w.si,sn:w.sn,unitId:w.unitId,constructionId:w.constructionId,acceptedAnswers:w.acceptedAnswers,topicReviewOf:w.topicReviewOf,savedId:w.savedId,priorKeys:w.priorKeys,resumeFrom:w.resumeFrom,meow:w.meow||'',motif:w.motif,motifHi:w.motifHi,motifLink:w.motifLink,motifOut:w.motifOut,form:w.form}))
+      words:ex.words.map(w=>({term:w.en,meaning:w.ko,ex:w.ex,tr:w.tr,c:w.c,ipa:w.ipa,pos:w.pos,word:w.word,si:w.si,sn:w.sn,unitId:w.unitId,constructionId:w.constructionId,acceptedAnswers:w.acceptedAnswers,topicReviewOf:w.topicReviewOf,savedId:w.savedId,priorKeys:w.priorKeys,resumeFrom:w.resumeFrom,meow:w.meow||'',motif:w.motif,motifHi:w.motifHi,motifLink:w.motifLink,motifOut:w.motifOut,motifSub:w.motifSub,motifSubWord:w.motifSubWord,form:w.form}))
     }))
   }));
 }
@@ -2754,7 +2756,9 @@ function rvMotif(w){
   let m=esc(w.motif),br="";
   const g=m.match(/^([ⅠⅡⅢⅣ])\s*/);if(g){br=`<span class="mt-br">${g[1]}</span>`;m=m.slice(g[0].length);} /* 갈래 번호(뜻이 갈라진 단어) */
   if(w.motifHi){const h=esc(w.motifHi),i=m.indexOf(h);if(i>=0)m=m.slice(0,i)+`<strong>${h}</strong>`+m.slice(i+h.length);}
-  return `<div class="ov-motif${w.c?" with-c":""}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${br}${m}${w.motifLink?`<span class="mt-link">${esc(w.motifLink)}</span>`:""}</div>`;}
+  /* 구동사(26.12.10 영신 "모두 네 추천대로", 화면 A): 구동사 MOTIF 밑에 불변화사 MOTIF 꼬리줄. 읽을 시간 셈에서 뺀다(MOTIF 문장과 같음). */
+  const sub=w.motifSub?`<span class="mt-sub"><b>${esc(w.motifSubWord||"")}</b>${esc(w.motifSub)}</span>`:"";
+  return `<div class="ov-motif${w.c?" with-c":""}"><span class="mt-k">MOTIF</span><b>${esc(w.word||w.term)}</b>${br}${m}${sub}${w.motifLink?`<span class="mt-link">${esc(w.motifLink)}</span>`:""}</div>`;}
 
 /* 정답·오답 순간 카드가 182px쯤 한 프레임에 늘어나 화면이 통째로 찢어지듯 밀렸다.
    높이를 고정하는 건 답이 아니다 — 문제 상태 157~284px, 공개 상태 254~501px로

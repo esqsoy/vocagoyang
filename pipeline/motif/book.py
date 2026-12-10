@@ -33,12 +33,12 @@ def fable_cards():
     files = sorted(glob.glob(f'{P}/out/lesson0[0-4].json')) + sorted(glob.glob(f'{P}/out/set*.json'), key=lambda f: int(re.search(r'set(\d+)', f).group(1)))
     for f in files:
         n = int(re.search(r'(\d+)', os.path.basename(f)).group(1))
-        if n > 45:
-            continue
         d = json.load(open(f, encoding='utf-8'))
         for ex in (d['exercises'] if isinstance(d, dict) else d):
             for w in ex.get('words', []):
                 k = (w.get('word') or w['en'], w.get('si', 1))
+                if n > 45 and ' ' not in k[0]:   # 46세트부터는 구동사(50세트 set up 등)만 끌어온다
+                    continue
                 if k not in out:
                     out[k] = dict(w, _set=n)
     return out
@@ -50,14 +50,49 @@ def fable_alt():
     return json.loads(s[i + len('const ALT='):s.index('};', i) + 1]) if i >= 0 else {}
 
 
+PARTICLES = ['off', 'up', 'down', 'out', 'in', 'on', 'away', 'back', 'over', 'through']   # 불변화사 세트 번호: 5부터 이 순서(번호가 기록 열쇠라 바꾸지 않는다)
+FABLE_BASE = 15   # FABLE 세트 순서 묶음: MOTIF 세트 번호 = 15 + FABLE 세트
+
+
+def entries():
+    """(세트 번호, 세트 이름, 묶는 법, 단어 항목) 목록. 원본 셋:
+    motif.json(시범 1~4세트, 한 단어 = 한 연습), particles.json(구동사: 불변화사별 세트),
+    all/fableNN.json(FABLE 다의어 전체, 26.12.10 영신 "전체 작업을 해버리자!": 처음 나온 FABLE 세트 순서)."""
+    out = []
+    names = {s['lesson']: s['name'] for s in json.load(open(os.path.join(P, 'motif', 'motif.json'), encoding='utf-8')).get('setNames', [])}
+    for w in json.load(open(os.path.join(P, 'motif', 'motif.json'), encoding='utf-8'))['words']:
+        out.append((w.get('set', 1), names.get(w.get('set', 1)), 'word', w))
+    pf = os.path.join(P, 'motif', 'particles.json')
+    if os.path.exists(pf):
+        pd = json.load(open(pf, encoding='utf-8'))
+        pm = {p['word']: p for p in pd.get('particles', [])}
+        for st in pd.get('sets', []):
+            lesson = 5 + PARTICLES.index(st['particle'])
+            p = pm.get(st['particle'])
+            if p:
+                out.append((lesson, f"구동사 {st['particle']}", 'group', dict(p, _particle=True)))
+            for v in st['verbs']:
+                out.append((lesson, f"구동사 {st['particle']}", 'group', dict(v, _sub=(st['particle'], (p or {}).get('motifs', [None])[0], (p or {}).get('status')))))
+    for f in sorted(glob.glob(os.path.join(P, 'motif', 'all', 'fable*.json'))):
+        n = int(re.search(r'fable(\d+)', f).group(1))
+        for w in json.load(open(f, encoding='utf-8')):
+            out.append((FABLE_BASE + n, f"FABLE {n}세트 낱말", 'group', w))
+    return out
+
+
 def build(include_draft=False):
-    src = json.load(open(os.path.join(P, 'motif', 'motif.json'), encoding='utf-8'))
     F, ALT = fable_cards(), fable_alt()
     sets = {}
+    setnames = {}
     problems = []
-    for w in src['words']:
+    for lesson, setname, how, w in entries():
+        if setname:
+            setnames[lesson] = setname
         if w.get('status') not in ('checked', 'approved') and not include_draft:
             continue
+        sub = w.get('_sub')
+        if sub and sub[2] not in ('checked', 'approved') and not include_draft:
+            continue   # 불변화사 MOTIF가 검산 전이면 그 세트의 구동사도 넣지 않는다(꼬리줄이 비므로)
         word, motifs, plan = w['word'], w.get('motifs') or [], w.get('cards') or []
         if not motifs or not plan:
             problems.append(f'{word}: motifs·cards가 비었다')
@@ -117,27 +152,65 @@ def build(include_draft=False):
                     card['motifHi'] = c['hi']
                 if c.get('link'):
                     card['motifLink'] = c['link']
+                if sub and sub[1]:   # 화면 A: 구동사 MOTIF 밑에 불변화사 MOTIF 꼬리줄(26.12.10 영신 "모두 네 추천대로")
+                    card['motifSubWord'], card['motifSub'] = sub[0], sub[1]
             cards.append(card)
         # 뜻 번호는 FABLE 번호 그대로라 새 뜻 번호가 sn을 넘지 않게 sn을 맞춘다.
         top = max(x['si'] for x in cards) if cards else 0
         for x in cards:
             x['sn'] = top
-        sets.setdefault(w.get('set', 1), []).append({'name': word, 'words': cards})
+        sets.setdefault(lesson, []).append({'name': word, 'words': cards, '_how': how})
     if problems:
         sys.exit('\n'.join(problems))
-    return sets
+    # 묶는 법: 시범은 한 단어 = 한 연습. 나머지는 단어를 차례로 모아 한 연습 4~12장(뜻 셋 이상인 단어는 혼자 한 연습).
+    out = {}
+    for lesson, items in sets.items():
+        exs, cur = [], None
+        for it in items:
+            how = it.pop('_how')
+            if how == 'word' or len(it['words']) >= 3:
+                if cur: exs.append(cur); cur = None
+                exs.append({'name': it['name'], 'words': it['words']})
+                continue
+            if cur and len(cur['words']) + len(it['words']) > 12:
+                exs.append(cur); cur = None
+            if not cur:
+                cur = {'name': it['name'], 'words': [], '_names': []}
+            cur['words'] += it['words']; cur['_names'].append(it['name'])
+        if cur: exs.append(cur)
+        for e in exs:
+            ns = e.pop('_names', None)
+            if ns:
+                e['name'] = ' · '.join(ns[:3]) + (f' 외 {len(ns) - 3}' if len(ns) > 3 else '')
+        out[lesson] = exs
+    return out, setnames
 
 
 def main():
     include = '--all' in sys.argv
     check = '--check' in sys.argv
-    sets = build(include)
-    cfg = json.load(open(os.path.join(OUT, 'config.json'), encoding='utf-8'))
+    sets, setnames = build(include)
+    cpath = os.path.join(OUT, 'config.json')
+    cfg = json.load(open(cpath, encoding='utf-8'))
+    known = {s['lesson']: s['name'] for s in cfg['sets']}
+    cfg_sets = [{'lesson': n, 'name': known.get(n) or setnames.get(n) or f'{n}세트'} for n in sorted(sets) if sets[n]]
     want = {}
-    for s in cfg['sets']:
+    for s in cfg_sets:
         exs = sets.get(s['lesson'], [])
         want[f"set{s['lesson']:02d}.json"] = [dict(ex=i + 1, **e) for i, e in enumerate(exs)]
     bad = 0
+    if cfg_sets != cfg['sets']:   # 세트 목록은 원본에서 정해진다(기록 열쇠인 번호는 고정: 시범 1~4, 구동사 5~14, FABLE 순서 15+세트)
+        if check:
+            print('motif book: config.json 세트 목록이 원본과 다르다. python3 pipeline/motif/book.py', file=sys.stderr); bad += 1
+        else:
+            cfg['sets'] = cfg_sets
+            open(cpath, 'w', encoding='utf-8').write(json.dumps(cfg, ensure_ascii=False, indent=2) + '\n')
+    for name in sorted(os.path.basename(f) for f in glob.glob(os.path.join(OUT, 'set*.json'))):
+        if name not in want:
+            if check:
+                print(f'motif book: {name}는 이제 원본에 없다', file=sys.stderr); bad += 1
+            else:
+                os.remove(os.path.join(OUT, name))
     for name, data in want.items():
         path = os.path.join(OUT, name)
         text = json.dumps(data, ensure_ascii=False, indent=2) + '\n'

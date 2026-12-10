@@ -25,6 +25,12 @@ for(const w of cards)assert(w.term.toLowerCase()===w.word.toLowerCase()||w.form,
   assert(/<span class="blank-form"><span class="blanks">[\s\S]*<\/span><span class="form-tag">\(과거분사\)<\/span><\/span> a brother\./.test(html),'꼴 표시는 빈칸 바로 옆, 빈칸과 한 덩어리');
   assert(!h.ctx.hoeCtxHtml({ex:'Please {{BLANK}} my hand.',term:'hold'}).includes('form-tag'),'꼴 표시는 form이 있을 때만');}
 console.log('PASS 빈칸 정답은 표제어 꼴, 부득이하면 빈칸 옆 꼴 표시');
+// 구동사(26.12.10, 화면 A): 구동사 MOTIF 밑에 불변화사 MOTIF 꼬리줄, 이어 주는 줄은 그 밑.
+{const html=h.ctx.rvMotif({word:'take off',term:'take off',motif:'떼어 내고 떠나다',motifSubWord:'off',motifSub:'붙어 있던 데서 떨어져 나가다',motifLink:'땅에서 떨어져 나가 날아오른다'});
+  assert(/<b>take off<\/b>떼어 내고 떠나다<span class="mt-sub"><b>off<\/b>붙어 있던 데서 떨어져 나가다<\/span><span class="mt-link">/.test(html),'구동사 꼬리줄');
+  assert(!h.ctx.rvMotif({word:'hold',term:'hold',motif:'손에 쥐고 놓지 않다'}).includes('mt-sub'),'꼬리줄은 구동사에만');
+  for(const w of cards)if(w.motifSub)assert(w.motifSubWord&&w.motif,w.word+': 꼬리줄은 MOTIF 문장과 함께');}
+console.log('PASS 구동사 불변화사 꼬리줄');
 assert(cards.every(w=>w.motif||w.motifOut),'모든 카드에 MOTIF 문장이나 MOTIF 밖 표시');
 function reveal(li,ei,wi,typed){
   h.start(li,ei);const s=h.state.session;s.queue=[wi];h.ctx.nextCard();const w=s.words[s.currentId];
