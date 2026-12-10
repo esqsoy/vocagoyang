@@ -321,9 +321,9 @@
       "c": "끄다는 turn off. 대명사는 가운데: turn it on.",
       "why": "헤밍웨이 문장은 명문이 아니라 출처를 뗐고, can 뒤 원형으로 써서 칸 밖 -ed를 없앴다. 끄다(turn off)는 원형 자리에서 shut off(4칸)가 들어가서 켜다 쪽으로 썼다. put on은 3칸."
      },
-     "out": true,
-     "type": "역사 지식",
-     "link": "꼭지를 돌려 열고 잠그던 데서 온 말"
+     "motif": 0,
+     "tier": 1,
+     "link": "스위치를 돌려 켜짐·꺼짐 쪽을 향하게 한다"
     },
     {
      "new": {
@@ -742,9 +742,10 @@
       "c": "take a picture도 같은 말. 이 문장에는 snap도 들어간다.",
       "why": "피츠제럴드 문장은 명문이 아니고 I guess 꼬리가 붙어 있었다. 가장 흔한 부탁 말로 새로 썼다. picture면 draw(4칸, 그리다)가 들어가서 photo로. snap은 전처럼 해설에."
      },
-     "out": true,
-     "type": "가벼운 동사",
-     "link": "뜻은 명사가 정한다"
+     "motif": 0,
+     "tier": 1,
+     "hi": "잡아 제 것으로 삼다",
+     "link": "눈앞 장면을 잡아 사진으로 가진다"
     },
     {
      "new": {
@@ -895,14 +896,14 @@
       "pos": "v.",
       "use": "put off the meeting",
       "en": "put",
-      "ex": "Don't {{BLANK}} off your homework until Sunday night.",
-      "tr": "숙제를 일요일 밤까지 미루지 마.",
+      "ex": "Can we {{BLANK}} off the test until next week?",
+      "tr": "시험을 다음 주로 미루면 안 될까?",
       "c": "격식체는 postpone.",
       "why": "개츠비 대사는 명문이 아니고 would rather가 무거웠다. 학생 생활 문장으로 새로 썼다. cut·set off(3칸)는 until 앞에서 안 선다. 다른 안: 속담 'Never put off till tomorrow what you can do today.'(목적어가 뒤로 밀려 꼬여서 쓰지 않음)."
      },
      "motif": 0,
      "tier": 1,
-     "hi": "옮겨서"
+     "link": "할 일을 뒷날 자리로 옮겨 둔다"
     },
     {
      "new": {
@@ -1129,7 +1130,7 @@
      "motif": 0,
      "tier": 2,
      "hi": "그대로 이어 가다",
-     "link": "④ 그대로 두다를 거쳐: 하려던 일에서 떼어 둔다"
+     "link": "④ 그대로 두다를 거쳐: 하려던 일에서 떨어진 채로 둔다"
     }
    ],
    "neighbors": "hold: 손에 쥐고 놓지 않는 것(지금, 손). keep은 곁에 두고 그대로 가는 시간. continue는 하던 일을 잇기만(격식), keep -ing는 자꾸·계속. stay·remain은 주어 자신이 그대로 있는 것. save는 나중에 쓰려고 남겨 두는 것.",
@@ -1156,7 +1157,7 @@
      "fable": 2,
      "out": true,
      "type": "굳은 표현",
-     "link": "meeting·party·election과 쓴다"
+     "link": "손에 쥐는 그림 없이 행사 이름과 묶여 굳었다"
     },
     {
      "fable": 3,
@@ -1651,7 +1652,7 @@
      "fable": 3,
      "out": true,
      "type": "문법 용어",
-     "link": "문장이 다루는 주제 → 문법의 주어",
+     "link": "문법에서 뜻을 따로 정한 말",
      "c": "명령문에서는 주어 you가 보통 생략된다."
     },
     {

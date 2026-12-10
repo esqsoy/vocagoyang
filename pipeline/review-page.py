@@ -17,7 +17,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HTML = ROOT / 'vocagoyangfable.html'
-FIELDS = [('ko', '뜻'), ('ex', '예문'), ('tr', '해석'), ('c', '해설'), ('meow', '고양'), ('ipa', '발음'), ('pos', '품사')]
+FIELDS = [('ko', '뜻'), ('ex', '예문'), ('tr', '해석'), ('c', '해설'), ('meow', '고양'), ('ipa', '발음'), ('pos', '품사'),
+          # 26.12.11 MOTIF 단어장(--course motif): MOTIF 칸도 바뀜 표시·전 내용을 보인다. 다른 책 카드에는 이 칸이 없어 영향이 없다.
+          ('motif', 'MOTIF'), ('motifHi', '굵게'), ('motifLink', '이어 주는 줄'), ('motifOut', 'MOTIF 밖'), ('motifOutType', 'MOTIF 밖 유형'),
+          ('motifSub', '꼬리줄'), ('motifSubHi', '꼬리줄 굵게')]
 e = html.escape
 
 
@@ -29,6 +32,28 @@ def alts_of(src):
     i = src.index('const ALT={')
     j = src.index('};', i)
     return json.loads(re.sub(r'//.*', '', src[i + len('const ALT='):j + 1]))
+
+
+def motif_html(w):
+    """MOTIF 줄을 게임 정답 공개 화면처럼: 문장(굵게), 꼬리줄, 이어 주는 줄, MOTIF 밖 표지."""
+    out = []
+    if w.get('motifOut'):
+        t = f'<span class="mt-type">{e(w["motifOutType"])}</span>' if w.get('motifOutType') else ''
+        out.append(f'<p class="mt ln"><b>MOTIF 밖</b>{t}{e(w.get("motifLink") or "")}</p>')
+        return out
+    m = w.get('motif')
+    if not m:
+        return out
+    hi = w.get('motifHi')
+    body = e(m).replace(e(hi), f'<strong>{e(hi)}</strong>', 1) if hi and hi in m else e(m)
+    out.append(f'<p class="mt ln"><b>MOTIF</b>{body}</p>')
+    if w.get('motifSub'):
+        sub, shi = w['motifSub'], w.get('motifSubHi')
+        sb = e(sub).replace(e(shi), f'<strong>{e(shi)}</strong>', 1) if shi and shi in sub else e(sub)
+        out.append(f'<p class="mt sub ln"><b>{e(w.get("motifSubWord") or "")}</b>{sb}</p>')
+    if w.get('motifLink'):
+        out.append(f'<p class="mt link ln">↳ {e(w["motifLink"])}</p>')
+    return out
 
 
 def sentence(w, ex=None):
@@ -79,6 +104,8 @@ ol.cards li{display:grid;gap:3px;padding:12px 0;border-bottom:1px solid var(--li
 mark{background:var(--answer-bg);color:var(--answer);padding:0 2px;border-radius:3px;font-weight:600}
 .tr{color:var(--muted);font-size:.92rem}
 .c{font-size:.9rem}
+.mt{font-size:.9rem}.mt b{font-size:.72rem;color:var(--accent);margin-right:6px}.mt strong{color:var(--accent)}
+.mt.sub,.mt.link{color:var(--muted);font-size:.86rem}.mt-type{font-size:.72rem;border:1px solid var(--line);border-radius:5px;padding:0 6px;margin-right:6px}
 .meow{font-size:.86rem;color:var(--muted)}
 .meow b,.alt b{font-weight:500;font-size:.72rem;letter-spacing:.03em;margin-right:6px;color:var(--accent)}
 .alt{font-size:.84rem;color:var(--muted)}
@@ -245,6 +272,7 @@ def main():
                  f'<p class="sen ln">{sentence(w)}</p>']
         if w.get('tr'):
             parts.append(f'<p class="tr ln">{e(w["tr"])}</p>')
+        parts += motif_html(w)
         parts.append(f'<p class="c ln">{e(w.get("c") or "") or "<span class=none>(해설 없음)</span>"}</p>')
         if w.get('meow'):
             parts.append(f'<p class="meow ln"><b>고양</b>{e(w["meow"])}</p>')
@@ -259,7 +287,8 @@ def main():
         if diff:
             tags.append(f'<span class="tag">바뀜 · {"·".join(label for _, label in diff)}</span>')
             for k, label in diff:
-                val = sentence(w, b.get(k)) if k == 'ex' else e(b.get(k) or '(없음)')
+                v = b.get(k)
+                val = sentence(w, v) if k == 'ex' else ('예' if v is True else e(str(v or '(없음)')))
                 olds.append(f'<p class="old"><b>전 {label}</b>{val}</p>')
         return tags, olds
 

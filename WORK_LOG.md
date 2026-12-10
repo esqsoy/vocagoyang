@@ -2406,3 +2406,20 @@
 - 원칙 알리기: 검산에서 쌓인 MOTIF 기준(작업 지시문에만 있었다)을 [MOTIF 안내 '쓰는 기준'](pipeline/motif/README.md)에 모으고, AGENTS.md 3에서 가리키게 했다(Codex가 읽는 파일). 카드별 답장은 `reviews/codex-motif-20261211/RESPONSE.md`. PRINCIPLES 16에 경위.
 - 검증(새로 실행): book --check, assemble 문제 0, deepcheck motif A8 0(A6 8은 FABLE 해설·대사 그대로라 기준선), linecheck 3,568장 0/0, 전체 검사 58개 통과, give up·prime 화면 확인.
 - 배포: 6b406cf를 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-11 01:43 KST).
+
+## 2026-12-11 · MOTIF 팀 직검수(학생 눈) 반영
+
+- 영신: "팀원들과 직검수한번 돌려보는게 어때? 개선점도 찾고", 범위는 "모티프 작업부분에 대해서". 머레이가 배포본 3,568장을 8구간으로 나눠 톨킨(c1·c3·c5·c7)과 이솝(c2·c4·c6·c8)에게 학생·선생님 눈으로 읽게 했다(높음). 결과는 도움 3,204·그냥 332·헷갈림 26·틀림 6. 틀림은 Codex 반영 때 생긴 중복 문장 세 단어였고, 도중에 a0938df에서 고쳤다.
+- 교차 검토: 제안 279건을 쓴 팀원이 아닌 쪽이 판정했다(톨킨 구간 → 이솝, 이솝 구간 → 톨킨, 높음). 결과는 받음 149·손봐 받음 71·돌림 58·영신 1. 머레이는 draw ③의 새 유래 줄('옛 승부 용어')을 Merriam-Webster·위키낱말사전에서 확인하지 못해 돌렸다(Etymonline은 403).
+- 반영: patch를 원본(motif.json·particles.json·all/ 41파일)에 스크립트로 넣었다. 주요 변경:
+  - how·her 갈래 나눔, kind 갈래 순서, suck ② 갈래 Ⅱ.
+  - turn ④·take ⑧·swear ②·seller ②를 MOTIF 안으로.
+  - 짝말 그림(plus/minus, then/now, his/her) 맞춤.
+  - record와 save 가름. wood·peculiar·nerve 등 헷갈리던 굵게와 줄.
+  - put ③ 새 예문(5세트 put off ①과 같던 문장).
+  - link 금지 꼴 26곳.
+  - 반영 뒤 deepcheck A8이 6장(c2 구간 줄)에서 넘어, 머레이가 줄을 다시 줄였다(case ④, deal ②③, fire ②, film ①, do ②).
+- 도구: `pipeline/review-page.py`가 MOTIF 칸(motif·motifHi·motifLink·motifOut·유형·꼬리줄)도 그리고 바뀜을 표시한다(다른 책은 이 칸이 없어 그대로). MOTIF 안내 '쓰는 기준'에 이번에 쌓인 것을 더했다(짝말, 이웃 단어 문장 끝, link 읽을 시간 재기, 가리킴말·등호, take a photo, 같은 뜻 두 곳 처리, 새 카드 예문 겹침).
+- 기록: `reviews/motif-team-20261211/`(구간 판정 8, 교차 검토 4, 지시문 2, README).
+- 검증(새로 실행): book --check 오류 0·알림 0, assemble 문제 0, deepcheck motif A1~A8 중 A6 8(기준선)·A8 0, linecheck 0/0, 전체 검사 58개 통과, 직검수 페이지 390px 확인.
+- 영신 결정 대기: 한 장짜리 전문 용어 갈래(prime Ⅱ·regression Ⅱ·draw ③), 2층이 뒤 카드를 거칠 때 순서, up 갈래 Ⅱ, 제품 개선점 넷(HANDOFF).
