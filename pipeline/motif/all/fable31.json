@@ -787,5 +787,72 @@
    }
   ],
   "confidence": "높음"
+ },
+ {
+  "word": "treasure",
+  "status": "checked",
+  "motifs": [
+   "잃을까 봐 깊이 간직하는 귀한 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "잃을까 봐 깊이 간직하는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "treasury",
+  "status": "checked",
+  "motifs": [
+   "나랏돈을 모아 두고 맡아보는 곳"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "나랏돈을 모아 두고"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맡아보는 곳"
+   }
+  ],
+  "confidence": "높음",
+  "check": "'나라 살림 돈'이 어색해 '나랏돈'으로. 성분 나눔은 그대로"
+ },
+ {
+  "word": "volume",
+  "status": "checked",
+  "motifs": [
+   "덩치가 공간을 채우는 크기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "공간을 채우는 크기",
+    "link": "소리가 방을 채우는 크기"
+   }
+  ],
+  "confidence": "중간",
+  "note": "음량을 '소리가 공간을 채우는 크기'로 이었다. 책의 '권'(뿌리 뜻)은 FABLE 밖"
  }
 ]

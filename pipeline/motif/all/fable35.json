@@ -1,0 +1,463 @@
+[
+ {
+  "word": "align",
+  "status": "checked",
+  "motifs": [
+   "한 줄에 맞춰 같은 쪽을 보게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 줄에 맞춰"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "같은 쪽을 보게 하다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "based",
+  "status": "checked",
+  "motifs": [
+   "~을 받침대 삼아 그 위에 선"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "받침대 삼아",
+    "link": "그곳을 터전 삼아 일한다"
+   }
+  ],
+  "confidence": "높음",
+  "check": "'그것을'이 가리킬 데가 없다. 뜻 줄과 같은 '~을'로 자리만 표시"
+ },
+ {
+  "word": "breeze",
+  "status": "checked",
+  "motifs": [
+   "살랑살랑 가볍게 스치는 바람"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가볍게 스치는",
+    "link": "산들바람처럼 힘 안 드는 일"
+   }
+  ],
+  "confidence": "중간",
+  "note": "a breeze(쉬운 일)는 굳은 표현 대안. 줄 하나로 닿아 안에 뒀다"
+ },
+ {
+  "word": "concrete",
+  "status": "checked",
+  "motifs": [
+   "뭉쳐 굳어서 손에 잡히는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "손에 잡히는"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뭉쳐 굳어서"
+   }
+  ],
+  "confidence": "높음",
+  "note": "해설의 라틴어 '굳어진'과 같은 길. specific에는 없는 '굳어서'"
+ },
+ {
+  "word": "convention",
+  "status": "checked",
+  "motifs": [
+   "여럿이 함께 따르자고 맞춘 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "함께 따르자고 맞춘 것",
+    "link": "다들 따르기로 굳어진 것"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "check": "'그렇게 하자고'의 '그렇게'가 가리킬 데가 없다(흐린 가리킴말). '함께 따르자고'로, ① link도 맞춤"
+ },
+ {
+  "word": "decline",
+  "status": "checked",
+  "motifs": [
+   "아래쪽으로 기울어 내려가다",
+   "내민 것을 받지 않고 한 발 비켜서다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "거절을 '고개 숙여 사양'으로 이었다(실제는 '옆으로 비키다'). 갈래 대안",
+  "check": "② '고개 숙여 물린다'는 지어낸 다리(실제 declinare는 옆으로 비키다). 갈래로 나누고 Ⅱ에 비켜서는 그림"
+ },
+ {
+  "word": "depressed",
+  "status": "checked",
+  "motifs": [
+   "위에서 눌려 푹 가라앉은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "engaged",
+  "status": "checked",
+  "motifs": [
+   "단단히 묶여 빠져나가지 않는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "단단히 묶여",
+    "link": "결혼 약속에 묶인 사이"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "마음이 수업에 묶여 딴 데로 안 샌다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "약혼·몰두를 '맞물림'으로. 괄호 톱니는 engage gears에 기댄 그림",
+  "check": "괄호 톱니는 어원이 아니고(gage 약속) '결혼하기로 맞물린'은 우리말이 안 선다. '묶여'면 약혼·몰두 둘 다 정직하게 닿음"
+ },
+ {
+  "word": "intellectual",
+  "status": "checked",
+  "motifs": [
+   "머리를 써서 깊이 따지고 생각하는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "intelligent(머리 좋은)와는 '깊이 따지고'로 갈린다"
+ },
+ {
+  "word": "make-up",
+  "status": "checked",
+  "motifs": [
+   "얼굴에 덧발라 꾸며 낸 모습",
+   "여럿을 더해 하나로 지어 놓은 꼴"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "낮음",
+  "note": "① 화장은 link 자리 7이라 hi뿐. 화장/구성 갈래 대안",
+  "check": "① 화장은 '지어 놓은 꼴'에서 혼자 못 닿고 link 자리 7. 지금 학생에게 한 그림이 아니라 갈래"
+ },
+ {
+  "word": "mount",
+  "status": "checked",
+  "motifs": [
+   "차츰 높아져 그 위에 올라서다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "차츰 높아져"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 위에 올라서다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "organized",
+  "status": "checked",
+  "motifs": [
+   "제자리와 차례를 정해 짜 놓은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "제 물건·할 일을 그렇게 짜 두는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "premier",
+  "status": "checked",
+  "motifs": [
+   "급을 매기면 맨 꼭대기에 오는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "나라 일꾼 가운데 맨 꼭대기"
+   }
+  ],
+  "confidence": "높음",
+  "note": "principal(가장 큰 몫)과 겹치지 않게 '급·꼭대기'로 썼다"
+ },
+ {
+  "word": "prepared",
+  "status": "checked",
+  "motifs": [
+   "닥치기 전에 미리 다 갖춰 둔"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "미리 다 갖춰 둔",
+    "link": "마음까지 미리 갖춰 둔"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "ray",
+  "status": "checked",
+  "motifs": [
+   "한 곳에서 곧게 뻗어 나오는 가는 빛"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가는 빛",
+    "link": "어둠 속에 비쳐 든 가는 빛 같은"
+   }
+  ],
+  "confidence": "높음",
+  "check": "② '곧게 뻗어 나오는' 성분은 꺼진다. link가 있어도 hi를 단다(b08)"
+ },
+ {
+  "word": "streak",
+  "status": "checked",
+  "motifs": [
+   "쭉 그어져 길게 이어진 한 줄"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "길게 이어진 한 줄",
+    "link": "이긴 판이 끊김 없이 한 줄로"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "stunning",
+  "status": "checked",
+  "motifs": [
+   "한 대 맞은 듯 멍해질 만큼 대단한"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "sub",
+  "status": "checked",
+  "motifs": [
+   "다른 것의 아래쪽에 자리한"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "out": true,
+    "type": "줄임말",
+    "link": "아래가 아니라 '대신'의 줄임말"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 2,
+    "hi": "아래쪽에",
+    "link": "④ 잠수함을 거쳐: 잠수함 닮은 긴 빵",
+    "c": "길쭉한 빵에 속을 채운 샌드위치. submarine sandwich의 줄임말."
+   },
+   {
+    "fable": 4,
+    "motif": 0,
+    "tier": 1,
+    "hi": "아래쪽에",
+    "link": "바다 아래로 다니는 배"
+   }
+  ],
+  "confidence": "중간",
+  "note": "③은 ④ 잠수함을 거친 2층인데 link 자리 3. 해설이 경유를 밝힌다. ②는 갈래 대안",
+  "check": "② link '주전 아래'는 예문(대체 교사)에 안 맞고 substitute 줄임말이라 예외. ③ 2층인데 경유 link가 없어 c를 줄여 자리를 냄. ④ hi"
+ },
+ {
+  "word": "tab",
+  "status": "checked",
+  "motifs": [
+   "잡거나 알아보라고 삐죽 내민 작은 조각",
+   "먹고 마신 값을 적어 둔 쪽지"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "계산서 tab은 유래가 불확실해 갈래. '작은 쪽지' 한 문장 대안(② link 자리 7)"
+ },
+ {
+  "word": "testament",
+  "status": "checked",
+  "motifs": [
+   "참이라고 증인처럼 서서 밝혀 주는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "밝혀 주는 것",
+    "link": "하느님과 맺은 약속을 밝힌 글"
+   }
+  ],
+  "confidence": "중간",
+  "note": "② 성서는 고유 이름이라 예외(역사 지식) 대안. 줄 하나로 안에 뒀다"
+ }
+]
