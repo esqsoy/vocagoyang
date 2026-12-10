@@ -173,7 +173,7 @@
     "fable": 2,
     "motif": 0,
     "tier": 2,
-    "link": "① 춥다를 거쳐: 찬 기운에 드는 병"
+    "link": "① 추운 날처럼 감기로 으슬으슬한 느낌"
    }
   ],
   "confidence": "높음"
@@ -534,8 +534,8 @@
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "일을 해 나감",
-    "link": "몸을 열어 순서대로 하는 일"
+    "hi": "짜인 순서대로",
+    "link": "치료를 위해 정해진 절차를 밟아"
    },
    {
     "fable": 2,
@@ -571,19 +571,20 @@
   "word": "physical",
   "status": "checked",
   "motifs": [
-   "마음이 아니라 손에 만져지는 쪽의"
+   "몸이나 물질의 세계에 속하는"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "몸"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "손에 만져지는 쪽의"
+    "hi": "물질의 세계"
    }
   ],
   "confidence": "높음"
@@ -614,18 +615,21 @@
   "word": "property",
   "status": "checked",
   "motifs": [
-   "그 임자에게만 딸려 있는 것"
+   "사람이나 사물이 지닌 것"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "사람",
+    "link": "사람이 지닌 재산"
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "사물이 지닌 것"
    }
   ],
   "confidence": "높음",
@@ -749,7 +753,7 @@
   "word": "sleep",
   "status": "checked",
   "motifs": [
-   "눈을 감고 정신을 놓은 채 몸을 쉬다"
+   "잠이 들어 몸과 마음이 쉬다"
   ],
   "cards": [
    {

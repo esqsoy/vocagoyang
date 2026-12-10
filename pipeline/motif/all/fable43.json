@@ -153,7 +153,8 @@
   "word": "chemist",
   "status": "checked",
   "motifs": [
-   "물질을 달아 섞어 새것을 짓는 사람"
+   "물질의 성질과 변화를 연구하는 사람",
+   "약을 짓는 사람이나 그 가게"
   ],
   "cards": [
    {
@@ -163,13 +164,11 @@
    },
    {
     "fable": 2,
-    "motif": 0,
-    "tier": 1,
-    "hi": "달아 섞어 새것을 짓는 사람"
+    "motif": 1,
+    "tier": 1
    }
   ],
-  "confidence": "중간",
-  "note": "② linkRoom 6. '약을 짓는 사람'은 hi로만. 약국(곳)은 그 사람의 가게"
+  "confidence": "중간"
  },
  {
   "word": "consolidate",
@@ -378,7 +377,8 @@
   "word": "implicit",
   "status": "checked",
   "motifs": [
-   "말로 따지지 않아도 속에 다 든"
+   "말로 밝히지 않아도 뜻이 담긴",
+   "한 치의 의심도 없이 온전한"
   ],
   "cards": [
    {
@@ -388,13 +388,12 @@
    },
    {
     "fable": 2,
-    "motif": 0,
+    "motif": 1,
     "tier": 1,
-    "hi": "따지지 않아도 속에 다 든"
+    "c": "implicit trust에서 implicit은 complete·absolute로 바꿔 쓸 수 있다."
    }
   ],
-  "confidence": "낮음",
-  "note": "② 전적인: linkRoom 7이라 짧은 줄뿐. 이음이 약하다",
+  "confidence": "높음",
   "check": "② hi '속에 다 든'+'따질 것 없이'는 전적인 신뢰에 약하게 닿음. 문장에 '따지지'를 넣어 자리 7에서도 hi만으로 닿게"
  },
  {
@@ -665,7 +664,8 @@
   "word": "regression",
   "status": "checked",
   "motifs": [
-   "앞으로 가다 뒤로 되돌아가는 것"
+   "이전 상태로 되돌아감",
+   "변수 사이의 관계를 추정하는 통계 방법"
   ],
   "cards": [
    {
@@ -675,13 +675,12 @@
    },
    {
     "fable": 2,
-    "motif": 0,
+    "motif": 1,
     "tier": 1,
-    "hi": "되돌아가는 것"
+    "c": "regression analysis는 회귀 분석."
    }
   ],
-  "confidence": "중간",
-  "note": "② linkRoom 2. '평균 쪽으로 되돌아감'을 못 단다. 한국어 '회귀'가 같은 확장"
+  "confidence": "중간"
  },
  {
   "word": "resolution",

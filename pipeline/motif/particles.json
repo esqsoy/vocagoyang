@@ -19,7 +19,7 @@
      "motif": 0,
      "tier": 2,
      "hi": "떨어져",
-     "link": "① 떨어져를 거쳐: 전기가 떨어져 끊긴 상태",
+     "link": "① 떨어져를 거쳐: 전기가 흐르던 연결이 끊긴다",
      "c": "turn off ↔ turn on."
     }
    ],
@@ -44,7 +44,15 @@
      "hi": "끝까지"
     }
    ],
-   "status": "checked"
+   "status": "checked",
+   "tails": {
+    "rise": "아래에서 위로",
+    "finish": "끝까지",
+    "appear": "보이지 않던 것이 드러나게",
+    "all": "남김없이 다",
+    "level": "같은 수준까지",
+    "ready": "제대로 갖춰지게"
+   }
   }
  ],
  "sets": [
@@ -132,7 +140,7 @@
     {
      "word": "go off",
      "motifs": [
-      "있던 자리를 떠나 확 튀어 나가다"
+      "자리를 떠나거나 갑자기 터져 나오다"
      ],
      "phave": "60위. (어디로) 떠나다 44.5% · (알람이) 울리다 22% · 터지다 14%",
      "cards": [
@@ -149,7 +157,7 @@
        },
        "motif": 0,
        "tier": 1,
-       "hi": "있던 자리를 떠나"
+       "hi": "자리를 떠나"
       },
       {
        "new": {
@@ -163,7 +171,7 @@
        },
        "motif": 0,
        "tier": 1,
-       "hi": "확 튀어 나가다"
+       "hi": "갑자기 터져 나오다"
       },
       {
        "new": {
@@ -177,7 +185,7 @@
        },
        "motif": 0,
        "tier": 2,
-       "hi": "확 튀어 나가다",
+       "hi": "갑자기 터져 나오다",
        "link": "② 터지다를 거쳐: 소리가 확 터져 나온다"
       }
      ],
@@ -223,7 +231,7 @@
     {
      "word": "pay off",
      "motifs": [
-      "끝까지 갚아 빚을 떼어 내다"
+      "갚을 몫을 다 치르다"
      ],
      "phave": "78위. 다 갚다 49% · 노력이 성과를 내다 48.5%",
      "cards": [
@@ -231,7 +239,7 @@
        "fable": 1,
        "motif": 0,
        "tier": 2,
-       "link": "② 빚 갚기를 거쳐: 들인 노력을 다 돌려받는다",
+       "link": "② 빚을 갚듯, 들인 노력이 성과로 돌아온다",
        "c": ""
       },
       {
@@ -340,7 +348,7 @@
     {
      "word": "put off",
      "motifs": [
-      "떼어 옮겨서 저만치 두다"
+      "지금 할 일을 뒤로 밀어 두다"
      ],
      "phave": "146위. 미루다 68% · 정 떨어지게 하다 27.5%",
      "cards": [
@@ -357,7 +365,7 @@
        },
        "motif": 0,
        "tier": 2,
-       "link": "할 일을 지금에서 떼어 뒷날로 옮긴다"
+       "link": "오늘 할 일에서 떼어 내 나중으로 옮긴다"
       }
      ],
      "status": "checked"
@@ -365,7 +373,7 @@
     {
      "word": "call off",
      "motifs": [
-      "그만하자고 외쳐서 떼어 내다"
+      "하기로 한 일을 일정에서 빼다"
      ],
      "phave": "PHaVE 150 밖. FABLE 50세트 카드가 있어 넣었다",
      "cards": [
@@ -373,7 +381,7 @@
        "fable": 1,
        "motif": 0,
        "tier": 1,
-       "c": "give up은 하던 시도 등을 포기하다."
+       "c": "call off는 취소하다. put off는 나중으로 미루다."
       }
      ],
      "status": "checked"
@@ -381,7 +389,7 @@
     {
      "word": "give off",
      "motifs": [
-      "제 몸에서 떼어 밖으로 내보내다"
+      "안에서 생긴 것이 밖으로 퍼져 나가게 하다"
      ],
      "phave": "PHaVE 150 밖. FABLE 50세트 카드가 있어 넣었다",
      "cards": [
@@ -396,7 +404,7 @@
     {
      "word": "drop off",
      "motifs": [
-      "태워 가서 툭 떼어 내려놓다"
+      "태우고 가다가 목적지에 내려 주다"
      ],
      "phave": "PHaVE 150 밖(학생 생활에서 흔해서 넣음)",
      "cards": [
@@ -457,7 +465,8 @@
        "motif": 0,
        "tier": 2,
        "link": "② 집어 들다를 거쳐: 주워 담듯 익힌다",
-       "c": ""
+       "c": "",
+       "tail": "rise"
       },
       {
        "new": {
@@ -471,7 +480,8 @@
         "why": "PHaVE 1뜻(물건). on the floor가 있어 hold up(4+2, 들어 보이다)이 안 선다. FABLE stick 예문(picked up a stick)과 다르게."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "rise"
       },
       {
        "new": {
@@ -486,7 +496,8 @@
        },
        "motif": 0,
        "tier": 2,
-       "link": "② 집어 들다를 거쳐: 사람을 집어 올리듯 태운다"
+       "link": "② 집어 들다를 거쳐: 가는 길에 사람을 태워 함께 간다",
+       "tail": "rise"
       }
      ],
      "status": "checked"
@@ -494,14 +505,15 @@
     {
      "word": "come up with",
      "motifs": [
-      "위로 떠올라 손에 들고 나오다"
+      "머릿속에 새 생각을 떠올리다"
      ],
      "phave": "come up 4위의 1뜻 (+ with) 34%",
      "cards": [
       {
        "fable": 1,
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "appear"
       }
      ],
      "status": "checked"
@@ -509,7 +521,7 @@
     {
      "word": "grow up",
      "motifs": [
-      "자라서 위로 다 크다"
+      "자라서 어른이 되다"
      ],
      "phave": "10위. 자라다 98%",
      "cards": [
@@ -525,7 +537,8 @@
         "why": "PHaVE 1뜻. FABLE grow ③·except의 'when I grow up'과 겹치지 않게."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "rise"
       }
      ],
      "status": "checked"
@@ -541,7 +554,8 @@
        "fable": 1,
        "motif": 0,
        "tier": 1,
-       "hi": "위로 세워"
+       "hi": "위로 세워",
+       "tail": "ready"
       },
       {
        "new": {
@@ -555,7 +569,8 @@
         "why": "PHaVE 2뜻. FABLE tent 예문(We set up our tent before dark)과 겹치지 않게 컴퓨터로. 3+2칸에 fix up은 컴퓨터에 어색하다."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "ready"
       }
      ],
      "status": "checked"
@@ -570,7 +585,8 @@
       {
        "fable": 1,
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "all"
       }
      ],
      "status": "checked"
@@ -587,7 +603,8 @@
        "motif": 0,
        "tier": 1,
        "hi": "다 채우다",
-       "ipa": "ˌmeɪk ˈʌp"
+       "ipa": "ˌmeɪk ˈʌp",
+       "tail": "finish"
       },
       {
        "fable": 2,
@@ -600,7 +617,8 @@
        "motif": 0,
        "tier": 1,
        "hi": "빈 데를 다 채우다",
-       "c": "make up for+손실: 손실을 메우다."
+       "c": "make up for+손실: 손실을 메우다.",
+       "tail": "finish"
       }
      ],
      "status": "checked"
@@ -608,14 +626,15 @@
     {
      "word": "end up",
      "motifs": [
-      "가다 보니 끝에 가서 닿다"
+      "여러 일을 거쳐 결국 한 지점에 이르다"
      ],
      "phave": "18위. 결국 ~하게 되다 100%",
      "cards": [
       {
        "fable": 1,
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "finish"
       }
      ],
      "status": "checked"
@@ -644,7 +663,8 @@
         "why": "PHaVE 1뜻. FABLE up ①(Look up at the sky!)·briefly 예문과 장면을 달리했다. 4+2칸에 다른 말 없음."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "rise"
       }
      ],
      "status": "checked"
@@ -668,7 +688,8 @@
         "why": "PHaVE 1뜻. FABLE에 get up 예문이 7장(usually·have·habit …)이라 주말 질문으로. wake up은 4+2칸이라 모양이 다르다."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "rise"
       }
      ],
      "status": "checked"
@@ -676,7 +697,7 @@
     {
      "word": "show up",
      "motifs": [
-      "위로 올라와 모습을 드러내다"
+      "약속한 곳에 모습을 드러내다"
      ],
      "phave": "27위. (모임에) 나타나다 81%",
      "cards": [
@@ -692,7 +713,8 @@
         "why": "PHaVE 1뜻. didn't 뒤 원형. turn up(4+2, 같은 뜻)이 들어가 해설에 적었다. come in은 '안 들어왔다'라 뜻 줄과 다르다."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "appear"
       }
      ],
      "status": "checked"
@@ -716,7 +738,8 @@
         "why": "PHaVE 1뜻. FABLE go up 예문 7장(prices·expenses·usage·bills …)과 겹치지 않게 버스 요금으로. 2+2칸에 다른 말 없음(rise는 4칸)."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "rise"
       }
      ],
      "status": "checked"
@@ -724,7 +747,7 @@
     {
      "word": "wake up",
      "motifs": [
-      "깊은 잠에서 깨어 올라오다"
+      "잠에서 깨어 정신이 들다"
      ],
      "phave": "35위. (잠에서) 깨다·깨우다 92%",
      "cards": [
@@ -739,7 +762,8 @@
         "why": "PHaVE 1뜻. 명령이라 원형. 4+2칸에 come on도 문법은 서지만 뜻 줄 '깨다'와 다르다."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "rise"
       }
      ],
      "status": "checked"
@@ -747,22 +771,21 @@
     {
      "word": "take up",
      "motifs": [
-      "들어 올려 제 것으로 차지하다"
+      "시간이나 공간의 일부를 차지하다"
      ],
      "phave": "41위. (공간·시간을) 차지하다 25.5% · 다루다 17.5% · (취미를) 시작하다 10.5% · 집어 들다 10%",
      "cards": [
       {
        "fable": 1,
        "motif": 0,
-       "tier": 1,
-       "hi": "제 것으로 차지하다"
+       "tier": 1
       },
       {
        "fable": 2,
        "motif": 0,
        "tier": 2,
-       "hi": "들어 올려",
-       "link": "새 취미를 손에 들어 올린다",
+       "hi": "시간",
+       "link": "① 시간을 차지하다를 거쳐: 새 활동에 시간을 쓰기 시작한다",
        "c": "이 문장에는 pick up도 들어간다."
       }
      ],
@@ -785,7 +808,8 @@
     {
      "word": "bring up",
      "motifs": [
-      "위로 끌어올려 앞에 내놓다"
+      "화제를 꺼내 대화에 올리다",
+      "아이를 돌보며 키우다"
      ],
      "phave": "45위. (화제를) 꺼내다 59.5% · (아이를) 기르다 17.5%",
      "cards": [
@@ -793,7 +817,7 @@
        "fable": 1,
        "motif": 0,
        "tier": 1,
-       "hi": "끌어올려 앞에 내놓다"
+       "tail": "appear"
       },
       {
        "new": {
@@ -803,13 +827,11 @@
         "ipa": "ˌbrɪŋ ˈʌp",
         "ex": "It's not easy to {{BLANK}} three kids.",
         "tr": "아이 셋 키우기는 쉽지 않아.",
-        "c": "be brought up: 자라다.",
+        "c": "be brought up은 ‘양육을 받다’, grow up은 ‘자라다’.",
         "why": "PHaVE 2뜻. 대명사 목적어를 피해 three kids로. 5+2칸에 다른 말 없음(raise는 5칸)."
        },
-       "motif": 0,
-       "tier": 2,
-       "hi": "위로 끌어올려",
-       "link": "아이를 어른 키까지 끌어올린다"
+       "motif": 1,
+       "tier": 1
       }
      ],
      "status": "checked"
@@ -817,14 +839,15 @@
     {
      "word": "keep up with",
      "motifs": [
-      "뒤처지지 않게 같은 높이로 붙어 이어 가다"
+      "뒤처지지 않게 보조를 맞추다"
      ],
      "phave": "keep up 57위의 1뜻(같은 속도로 따라가다) 46%",
      "cards": [
       {
        "fable": 1,
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "level"
       }
      ],
      "status": "checked"
@@ -848,7 +871,8 @@
         "why": "PHaVE 1뜻. please는 '치워 줘'로(2-13). clear up(5+2, 영국에서 '치우다')이 들어가 해설에. tidy up은 4+2라 모양이 다르다. / 머레이: FABLE clean ② 예문(Please clean your room before dinner.)과 겹쳐(A5) 교실 장면으로."
        },
        "motif": 0,
-       "tier": 1
+       "tier": 1,
+       "tail": "finish"
       }
      ],
      "status": "checked"

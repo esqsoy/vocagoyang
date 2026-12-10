@@ -54,9 +54,9 @@
         },
         "si": 1,
         "sn": 2,
-        "motif": "그 둘레 가까이를 맴돌아",
-        "motifHi": "맴돌아",
-        "motifLink": "여행이라는 주제 둘레를 맴돌다"
+        "motif": "하나를 중심으로 그 둘레에",
+        "motifHi": "하나를 중심으로",
+        "motifLink": "여행을 이야기의 중심에 두고"
       },
       {
         "en": "about",
@@ -73,9 +73,9 @@
         },
         "si": 2,
         "sn": 2,
-        "motif": "그 둘레 가까이를 맴돌아",
-        "motifHi": "그 둘레 가까이",
-        "motifLink": "10분 둘레 어디쯤, 곧 10분쯤"
+        "motif": "하나를 중심으로 그 둘레에",
+        "motifHi": "그 둘레에",
+        "motifLink": "10분보다 조금 더 걸리거나 덜 걸려"
       },
       {
         "en": "all",
@@ -238,7 +238,8 @@
         "si": 1,
         "sn": 5,
         "motif": "둘을 나란히 놓고 꼭 같게",
-        "motifHi": "꼭 같게"
+        "motifHi": "둘을 나란히 놓고",
+        "motifLink": "사람과 그가 맡은 역할을 짝지어"
       },
       {
         "en": "as",
@@ -256,7 +257,7 @@
         "si": 2,
         "sn": 5,
         "motif": "둘을 나란히 놓고 꼭 같게",
-        "motifLink": "③ 만큼을 거쳐: 도착하는 그때만큼 빨리"
+        "motifLink": "③ 만큼 → 도착하자마자 바로"
       },
       {
         "en": "as",
@@ -281,7 +282,7 @@
         "ko": "④ (이유) ~해서, ~때문에",
         "ex": "{{BLANK}} the line was long, we left the store.",
         "tr": "줄이 길어서 우린 그 가게에서 나왔어.",
-        "c": "이유를 나타내는 as. because보다 이유를 덜 강조하며, 이미 알려진 이유를 말할 때도 쓴다.",
+        "c": "because보다 이유를 덜 강조해. 이미 아는 이유를 덧붙일 때도 써.",
         "ipa": "æz",
         "pos": "conj.",
         "word": "as",
@@ -293,7 +294,7 @@
         "sn": 5,
         "motif": "둘을 나란히 놓고 꼭 같게",
         "motifHi": "둘을 나란히 놓고",
-        "motifLink": "⑤를 거쳐: 그때라서"
+        "motifLink": "⑤ 함께 놓인 상황이 이유가 돼"
       },
       {
         "en": "as",
@@ -730,7 +731,7 @@
         "sn": 4,
         "motif": "바로 곁에서 그 힘으로",
         "motifHi": "바로 곁에서",
-        "motifLink": "금요일 바로 곁까지는"
+        "motifLink": "금요일을 넘기지 않고"
       },
       {
         "en": "by",
@@ -1068,7 +1069,8 @@
         "si": 3,
         "sn": 3,
         "motif": "~을 바라보고 그 몫만큼",
-        "motifLink": "도와준 일을 보고 그 몫으로 고맙다"
+        "motifHi": "~을 바라보고",
+        "motifLink": "무엇이 고마운지 짚어 줘"
       }
     ]
   },
@@ -1129,7 +1131,7 @@
         "sn": 4,
         "motif": "제 테두리 안에 들여 두고 있다",
         "motifHi": "두고 있다",
-        "motifLink": "본 일을 지닌다"
+        "motifLink": "남아 있는 경험"
       },
       {
         "en": "have",
@@ -1629,7 +1631,7 @@
         "ko": "② 유일한, 하나뿐인",
         "ex": "He is an {{BLANK}} child.",
         "tr": "걔는 외동이야.",
-        "c": "an only child: 외동. the only survivor: 유일한 생존자. 두 번째 표현은 the sole survivor로도 쓴다.",
+        "c": "an only child는 외동. the only survivor는 유일한 생존자. 후자는 sole도 써.",
         "ipa": "ˈoʊnli",
         "pos": "adj.",
         "word": "only",
@@ -1775,7 +1777,7 @@
         "ipa": "ðə",
         "pos": "det.",
         "word": "the",
-        "meow": "해는 하나뿐이라 the sun이라고양. 해가 두 개로 보이면 문법 말고 눈을 걱정하라고양.",
+        "meow": "해가 두 개로 보이면 문법보다 눈을 걱정하라고양.",
         "fableSrc": {
           "set": 5,
           "si": 2
@@ -2480,7 +2482,7 @@
         },
         "si": 1,
         "sn": 4,
-        "motif": "굳힌 마음에서 한 걸음 물러서서",
+        "motif": "지금 여기에서 한 걸음 물러서서",
         "motifHi": "한 걸음 물러서서",
         "motifLink": "말한 그때로 물러선 '~할 것이다'"
       },
@@ -2499,7 +2501,7 @@
         },
         "si": 2,
         "sn": 4,
-        "motif": "굳힌 마음에서 한 걸음 물러서서",
+        "motif": "지금 여기에서 한 걸음 물러서서",
         "motifHi": "한 걸음 물러서서",
         "motifLink": "몰아붙이지 않고 물러서서 권한다"
       },
@@ -2508,7 +2510,7 @@
         "ko": "③ (if절과 함께) ~할 텐데 (가정)",
         "ex": "If I were you, I {{BLANK}} take the job.",
         "tr": "내가 너라면 난 그 일을 맡을 텐데.",
-        "c": "If I were you, I would ~: 현실이 아닌 가정. if절은 과거형(were), 주절은 would.",
+        "c": "If I were you는 ‘내가 너라면’. 주절에는 would를 써.",
         "ipa": "wʊd",
         "pos": "aux.",
         "word": "would",
@@ -2518,8 +2520,9 @@
         },
         "si": 3,
         "sn": 4,
-        "motif": "굳힌 마음에서 한 걸음 물러서서",
-        "motifHi": "한 걸음 물러서서"
+        "motif": "지금 여기에서 한 걸음 물러서서",
+        "motifHi": "한 걸음 물러서서",
+        "motifLink": "현실에서 물러나 상상해"
       },
       {
         "en": "would",
@@ -2536,9 +2539,9 @@
         },
         "si": 4,
         "sn": 4,
-        "motif": "굳힌 마음에서 한 걸음 물러서서",
-        "motifHi": "굳힌 마음",
-        "motifLink": "그때는 으레 그럴 마음이었다"
+        "motif": "지금 여기에서 한 걸음 물러서서",
+        "motifHi": "한 걸음 물러서서",
+        "motifLink": "그 시절에 반복한 일을 떠올려"
       }
     ]
   },
@@ -2588,7 +2591,7 @@
         "ko": "③ (접속사) 그런데도, 그렇지만",
         "ex": "It's so cold, and {{BLANK}} she wears shorts.",
         "tr": "엄청 추운데, 그런데도 걔는 반바지를 입어.",
-        "c": "접속사 yet은 but보다 '놀랍게도'가 강한 그런데도. and yet, simple yet strong.",
+        "c": "and yet은 ‘그런데도’. simple yet strong은 ‘단순하지만 강한’.",
         "ipa": "jɛt",
         "pos": "conj.",
         "word": "yet",
@@ -2599,7 +2602,8 @@
         "si": 3,
         "sn": 3,
         "motif": "올 것을 기다리며 지금 이때까지",
-        "motifHi": "지금 이때까지"
+        "motifHi": "지금 이때까지",
+        "motifLink": "① 아직 → 그래도 여전히"
       }
     ]
   }

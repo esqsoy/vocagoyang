@@ -58,7 +58,7 @@
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "link": "못 뛰는 선수들이 나란히 앉는 자리"
+    "link": "선수들이 출전을 기다리는 자리"
    }
   ],
   "confidence": "높음"
@@ -706,7 +706,7 @@
   "word": "odds",
   "status": "checked",
   "motifs": [
-   "될지 안 될지를 단 저울의 기울기"
+   "될 쪽과 안 될 쪽을 견주는 저울"
   ],
   "cards": [
    {
@@ -718,7 +718,7 @@
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "link": "저울이 안 되는 쪽으로 기운 판"
+    "link": "저울이 불리한 쪽으로 기울었다"
    }
   ],
   "confidence": "높음",
@@ -728,23 +728,24 @@
   "word": "physically",
   "status": "checked",
   "motifs": [
-   "마음이 아니라 손에 만져지는 쪽으로"
+   "몸이나 물질세계의 조건으로 볼 때"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "몸"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "손에 만져지는 쪽으로"
+    "hi": "물질세계의 조건"
    }
   ],
   "confidence": "높음",
-  "note": "physical 문장과 맞췄다. 자리 12·15라 줄 없음"
+  "note": "축구는 몸의 부담, 두 곳에 동시에 있을 수 없는 건 물리적 한계."
  },
  {
   "word": "resort",

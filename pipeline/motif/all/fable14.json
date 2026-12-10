@@ -198,14 +198,14 @@
   "word": "load",
   "status": "checked",
   "motifs": [
-   "나를 것을 한가득 올려 얹다"
+   "옮길 짐을 차나 등에 싣다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "나를 것"
+    "hi": "옮길 짐"
    },
    {
     "fable": 2,
@@ -213,7 +213,8 @@
     "tier": 1
    }
   ],
-  "confidence": "높음"
+  "confidence": "높음",
+  "check": "12-11 직검수. 가득 채울 필요는 없다. 나를 것을 주어로 오해하지 않게 한다."
  },
  {
   "word": "lost",
@@ -322,7 +323,8 @@
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "c": "the opposite of A는 A의 반대. quite the opposite는 정반대."
    },
    {
     "fable": 3,
@@ -406,7 +408,7 @@
   "word": "permit",
   "status": "checked",
   "motifs": [
-   "문을 열어 지나가게 해 주다"
+   "막지 않고 할 수 있게 해 주다"
   ],
   "cards": [
    {
@@ -418,16 +420,17 @@
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "link": "지나가도 된다고 적어 준 종이"
+    "link": "해도 좋다고 적어 준 증서"
    },
    {
     "fable": 3,
     "motif": 0,
     "tier": 1,
-    "hi": "지나가게 해 주다"
+    "hi": "할 수 있게 해 주다"
    }
   ],
-  "confidence": "높음"
+  "confidence": "높음",
+  "check": "12-11 직검수. 주차 허가증은 통행증이 아니다. 허락의 대상에 초점을 둔다."
  },
  {
   "word": "pot",
@@ -583,24 +586,25 @@
   "word": "sharp",
   "status": "checked",
   "motifs": [
-   "끝이 뾰족해 한 점에 딱 닿는"
+   "날이 서서 한 점을 정확히 짚는"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "끝이 뾰족해"
+    "hi": "날이 서서"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "한 점에 딱 닿는",
+    "hi": "한 점을 정확히 짚는",
     "link": "9시라는 한 점에 딱"
    }
   ],
-  "confidence": "높음"
+  "confidence": "높음",
+  "check": "12-11 직검수. 날이 잘 드는 것과 끝이 뾰족함을 구별한다."
  },
  {
   "word": "smoke",

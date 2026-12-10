@@ -166,7 +166,7 @@
   "word": "communist",
   "status": "checked",
   "motifs": [
-   "네 것 내 것 없이 함께 갖자는 쪽"
+   "생산 수단을 함께 소유하자는 쪽"
   ],
   "cards": [
    {
@@ -579,22 +579,24 @@
   "word": "ounce",
   "status": "checked",
   "motifs": [
-   "두어 숟갈쯤 되는 적은 양을 재는 단위"
+   "무게나 액체의 부피를 재는 단위"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "무게"
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "액체의 부피"
    }
   ],
   "confidence": "중간",
-  "note": "무게(약 28g)·부피(약 30mL, 큰술 둘)는 재는 대상만 달라 굵게 없음"
+  "note": "두 숟갈은 액량 온스에만 통하는 어림값이다."
  },
  {
   "word": "rail",
@@ -728,7 +730,7 @@
   "word": "till",
   "status": "checked",
   "motifs": [
-   "그때에 닿기 전까지 죽 이어서"
+   "어느 시점까지 쭉 이어서"
   ],
   "cards": [
    {

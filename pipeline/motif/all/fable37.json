@@ -272,7 +272,7 @@
   "word": "fusion",
   "status": "checked",
   "motifs": [
-   "녹여서 하나로 섞어 붙임"
+   "여럿이 합쳐져 하나가 됨"
   ],
   "cards": [
    {
@@ -283,8 +283,7 @@
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1,
-    "hi": "하나로 섞어"
+    "tier": 1
    }
   ],
   "confidence": "높음"
@@ -358,21 +357,21 @@
   "word": "provincial",
   "status": "checked",
   "motifs": [
-   "수도에서 멀리 떨어진 지방의"
+   "한 지방의 테두리 안에 있는"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "지방의"
+    "hi": "한 지방의"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "수도에서 멀리 떨어진",
-    "link": "지방에만 살아 시야가 좁다는 낮춤말"
+    "link": "생각의 폭이 좁다는 비유",
+    "hi": "테두리 안에 있는"
    }
   ],
   "confidence": "높음"
@@ -699,7 +698,7 @@
     "motif": 0,
     "tier": 1,
     "hi": "공기마저 빼내",
-    "link": "속을 비워 먼지를 빨아들이는 기계"
+    "link": "공기와 함께 먼지를 빨아들이는 기계"
    }
   ],
   "confidence": "높음"
@@ -731,7 +730,8 @@
   "word": "withdrawal",
   "status": "checked",
   "motifs": [
-   "내놓았던 것을 뒤로 도로 빼는 일"
+   "있던 자리에서 물러나거나 빼내는 일",
+   "의존하던 것을 끊을 때 나타나는 반응"
   ],
   "cards": [
    {
@@ -743,20 +743,18 @@
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "도로 빼는 일",
-    "link": "맡겨 둔 돈을 도로 뺀다"
+    "link": "맡겨 둔 돈을 도로 뺀다",
+    "hi": "빼내는 일"
    },
    {
     "fable": 3,
-    "motif": 0,
+    "motif": 1,
     "tier": 1,
-    "hi": "도로 빼는 일",
-    "c": "withdrawal symptoms는 금단 증상.",
-    "link": "몸에 늘 들이던 것을 도로 빼는 일"
+    "c": "withdrawal symptoms는 금단 증상."
    }
   ],
   "confidence": "높음",
-  "note": "③ linkRoom 6이라 link 없음. hi '빼는 일'과 해설(끊을 때)로 닿는다",
+  "note": "금단 증상은 몸에서 물질을 빼낸다는 그림으로 설명하지 않는다.",
   "check": "③ 금단은 '내놓았던 것'과 어긋나 hi '빼는 일'만으론 약함. 해설 앞 문장(사전 풀이)을 c로 덜어(room 6→37) MOTIF에서 건너가는 줄을 단다"
  }
 ]

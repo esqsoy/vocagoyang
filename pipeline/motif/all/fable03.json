@@ -198,7 +198,8 @@
     "motif": 0,
     "tier": 1,
     "hi": "틈이 없게",
-    "link": "문틈이 없게 한다"
+    "link": "문틈이 없게 한다",
+    "c": "close the door는 문을 닫다. The door closed는 문이 닫혔다. 이 문장에는 shut도 들어간다."
    },
    {
     "fable": 2,
@@ -569,7 +570,8 @@
    {
     "fable": 2,
     "motif": 1,
-    "tier": 1
+    "tier": 1,
+    "meow": "3월에 행진하면 March와 march를 둘 다 만나고양!"
    }
   ],
   "confidence": "높음",
@@ -601,7 +603,8 @@
   "word": "matter",
   "status": "checked",
   "motifs": [
-   "무게가 있어 다뤄야 하는 것"
+   "무게가 있어 다뤄야 하는 것",
+   "질량이 있고 공간을 차지하는 것"
   ],
   "cards": [
    {
@@ -619,10 +622,9 @@
    },
    {
     "fable": 3,
-    "motif": 0,
+    "motif": 1,
     "tier": 1,
-    "hi": "무게가 있어",
-    "link": "질량(무게)이 있는 것이 물질"
+    "link": "눈에 안 보이는 공기도 물질이야"
    },
    {
     "fable": 4,
@@ -633,7 +635,7 @@
    }
   ],
   "confidence": "중간",
-  "note": "물질과 일·문제를 한 문장에 묶었다. ④ no matter는 굳은 표현으로 뺄 수도"
+  "note": "③ 물질은 별도 갈래로 분리해 질량과 무게의 혼동을 막는다."
  },
  {
   "word": "meet",

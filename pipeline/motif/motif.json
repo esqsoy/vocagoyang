@@ -160,7 +160,7 @@
      "motif": 0,
      "tier": 1,
      "hi": "나아가다",
-     "link": "그 일로 가는 중이니 곧 그렇게 된다"
+     "link": "앞으로 일어날 일 쪽으로 나아가는 그림"
     },
     {
      "new": {
@@ -170,12 +170,12 @@
       "en": "go",
       "ex": "Does this hat {{BLANK}} with my coat?",
       "tr": "이 모자, 내 코트랑 어울려?",
-      "c": "둘이 서로 어울릴 때는 go together.",
+      "c": "둘이 어울리면 The two go together.",
       "why": "버컨 문장은 명문이 아니고 It이 무엇인지 앞뒤가 있어야 했다. does 뒤 원형으로 써서 칸 밖 -es를 없앴다. 2칸은 go뿐(work는 4칸)."
      },
      "out": true,
      "type": "굳은 표현",
-     "link": "'어울림'은 with가 준다"
+     "link": "go with를 묶어 ‘~와 어울리다’"
     }
    ],
    "neighbors": "come: 말하는 사람·듣는 사람 쪽으로. go는 있던 데서 멀어진다. leave는 떠나는 순간만. get (to)는 닿는 데 눈이 간다. 변화: go+형용사는 대개 나쁜 쪽(go bad·wrong), turn은 눈에 띄는 바뀜, get은 두루.",
@@ -266,15 +266,15 @@
       "pos": "v.",
       "use": "run out of time",
       "en": "run",
-      "ex": "My phone is about to {{BLANK}} out of battery.",
-      "tr": "내 폰 배터리가 곧 바닥나.",
-      "c": "run out of+바닥난 것.",
+      "ex": "We're about to {{BLANK}} out of water.",
+      "tr": "물이 곧 바닥나겠어.",
+      "c": "run out of water는 물을 다 쓰다. 물이 주어면 The water ran out.",
       "why": "답이 ran(불규칙 꼴)이었다. 말뭉치에 run out of+바닥난 것의 원형 문장이 없어(쫓겨나다·뛰어나가다뿐) 직접 썼다. to 뒤 원형. 3칸 경쟁어 없음(be는 2칸)."
      },
      "motif": 0,
      "tier": 2,
      "hi": "멈추지 않고 죽",
-     "link": "④ 흐르다를 거쳐: 다 흘러 나가 바닥난다"
+     "link": "④ 흐르다를 거쳐: 남은 양이 다 빠져나간다"
     }
    ],
    "neighbors": "go: 있던 데를 떠나 옮겨 감(빠르기가 없다). continue·last: 그대로 이어지기만. run은 멈추지 않고 빠르게 죽. flow는 액체만. 기계는 work(제구실을 하다)와 run(돌아가다) 둘 다 쓴다. manage는 run a shop의 격식 있는 말.",
@@ -302,7 +302,7 @@
      "motif": 0,
      "tier": 1,
      "hi": "돌아서",
-     "link": "차례가 돌아오다의 그 돌다"
+     "link": "여럿이 돌아가며 하다 내게 돌아온 차례"
     },
     {
      "fable": 3,
@@ -318,12 +318,12 @@
       "en": "turn",
       "ex": "Can you {{BLANK}} on the light?",
       "tr": "불 좀 켜 줄래?",
-      "c": "끄다는 turn off. 대명사는 가운데: turn it on.",
+      "c": "대명사는 사이에 넣어 turn it on.",
       "why": "헤밍웨이 문장은 명문이 아니라 출처를 뗐고, can 뒤 원형으로 써서 칸 밖 -ed를 없앴다. 끄다(turn off)는 원형 자리에서 shut off(4칸)가 들어가서 켜다 쪽으로 썼다. put on은 3칸."
      },
      "out": true,
-     "type": "역사 지식",
-     "link": "꼭지를 돌려 열고 잠그던 데서 온 말"
+     "type": "굳은 표현",
+     "link": "turn on은 켜다, turn off는 끄다"
     },
     {
      "new": {
@@ -415,7 +415,7 @@
      "motif": 0,
      "tier": 1,
      "hi": "깨서 끊어 놓다",
-     "link": "깨져서 하던 일이 끊기다"
+     "link": "기계가 하던 일이 뚝 끊긴다"
     },
     {
      "new": {
@@ -423,8 +423,8 @@
       "pos": "v.",
       "use": "break the world record",
       "en": "break",
-      "ex": "The heat in my room {{BLANK}}s all records.",
-      "tr": "내 방 더위는 기록이란 기록은 다 깬다.",
+      "ex": "Can she {{BLANK}} the world record in the 100 meters?",
+      "tr": "그 선수가 100미터 세계 기록을 깰 수 있을까?",
       "c": "기록을 세우다는 set a record.",
       "why": "문장이 쉽고 우스워서 그대로 두고(칸 밖 -s), 명문이 아니라 출처만 뗐다. 원형 자리는 match(5칸, 타이 기록)가 들어가서 바꾸지 않았다. breaks는 beats(4+s)와 칸이 다르다."
      },
@@ -493,9 +493,9 @@
     {
      "fable": 3,
      "out": true,
-     "type": "역사 지식",
-     "link": "왜 무승부인지는 사전도 확실히 모른다",
-     "c": "미국에서는 tie도 흔히 쓴다."
+     "type": "경기 용어",
+     "link": "두 팀이 1 대 1로 경기를 마치면 무승부",
+     "c": "end in a draw는 비기다. 이 문장에는 tie도 들어간다."
     },
     {
      "new": {
@@ -505,7 +505,7 @@
       "en": "draw",
       "ex": "What conclusion can we {{BLANK}} from this?",
       "tr": "여기서 어떤 결론을 끌어낼 수 있을까?",
-      "c": "교훈도 draw a lesson. 이 문장에는 make도 들어간다.",
+      "c": "draw a conclusion은 결론을 내리다. draw a lesson은 교훈을 얻다.",
       "why": "답이 drawn(불규칙 꼴)이었다. 콜린스 『노 네임』 'I draw two conclusions from this little document.'가 원형이지만 명문이 아니라 쓰지 않고, from이 '끌어내다'를 보여 주는 쉬운 물음으로 썼다. can 뒤 원형. reach는 5칸, make a conclusion은 표준이 아니다."
      },
      "motif": 0,
@@ -606,7 +606,7 @@
      "motif": 0,
      "tier": 2,
      "hi": "가 닿아서",
-     "link": "④ 이르다를 거쳐: 돕는 데 이르게 한다",
+     "link": "④ 이르다를 거쳐: 상대가 행동에 나서게 한다",
      "c": "get+사람+to부정사. make와 달리 to를 쓴다."
     },
     {
@@ -647,13 +647,13 @@
       "en": "got",
       "ex": "Have you {{BLANK}} a pen I can use?",
       "tr": "내가 쓸 펜 있어?",
-      "c": "주로 말할 때 쓴다.",
+      "c": "Have you got a pen? = Do you have a pen?",
       "why": "have got은 과거분사 got으로만 쓰는 굳은 꼴이라 꼴 표시(form: 과거분사)를 달았다. 와일드 대사는 명문이 아니라 출처만 떼고 문장은 그대로 뒀다(쉽고 짧다).",
       "form": "과거분사"
      },
      "out": true,
      "type": "굳은 표현",
-     "link": "'얻다'가 아니다. have와 같은 말"
+     "link": "have got 전체가 ‘가지고 있다’"
     }
    ],
    "neighbors": "take: 내가 손을 뻗어 골라잡는다. get은 결과로 내 손에 들어온다(편지·감기처럼 내 뜻과 상관없어도). become·arrive·obtain은 get의 한 조각씩만 맡는 격식 있는 말. have는 갖고 있는 상태, get은 그리로 바뀌는 순간.",
@@ -700,7 +700,7 @@
      "fable": 5,
      "out": true,
      "type": "가벼운 동사",
-     "link": "뜻은 명사가 정한다"
+     "link": "break가 행동의 뜻을 맡고 take는 동사 역할"
     },
     {
      "new": {
@@ -744,7 +744,7 @@
      },
      "out": true,
      "type": "가벼운 동사",
-     "link": "뜻은 명사가 정한다"
+     "link": "사진을 찍을 때는 take와 photo가 한 짝"
     },
     {
      "new": {
@@ -853,7 +853,7 @@
      },
      "out": true,
      "type": "굳은 표현",
-     "link": "주어 스스로 그렇게 된다"
+     "link": "어떤 역할을 잘 해낼 사람이라고 내다본다"
     }
    ],
    "neighbors": "do: 일 그 자체(do homework). make는 하고 나면 무엇이 생겨 남는다(make a plan). create는 없던 것을 새로 짓는 격식 있는 말, build는 쌓아서 짓기. 시키기: make는 억지로, let은 허락, get은 구슬려서.",
@@ -1129,7 +1129,7 @@
      "motif": 0,
      "tier": 2,
      "hi": "그대로 이어 가다",
-     "link": "④ 그대로 두다를 거쳐: 떼어 둔다"
+     "link": "④ 그대로 두다를 거쳐: 행동으로 옮기지 못하게 붙잡아 둔다"
     }
    ],
    "neighbors": "hold: 손에 쥐고 놓지 않는 것(지금, 손). keep은 곁에 두고 그대로 가는 시간. continue는 하던 일을 잇기만(격식), keep -ing는 자꾸·계속. stay·remain은 주어 자신이 그대로 있는 것. save는 나중에 쓰려고 남겨 두는 것.",
@@ -1184,9 +1184,9 @@
       "pos": "v.",
       "use": "Hold on, please.",
       "en": "hold",
-      "ex": "One moment—{{BLANK}} the line.",
-      "tr": "잠깐만, 끊지 말고 기다려.",
-      "c": "전화에서 쓰는 말. Hold on, please.도 같은 말.",
+      "ex": "Please {{BLANK}} the line while I check.",
+      "tr": "확인하는 동안 전화를 끊지 말고 기다려 주세요.",
+      "c": "전화에서 Hold on, please도 같은 뜻.",
       "why": "문장이 짧고 명령문 원형이라 그대로 두고, 맨스필드 대사지만 명문은 아니라 출처만 뗐다. Hold on은 hang on(4칸)이 들어가서 the line 꼴을 지켰다."
      },
      "motif": 0,
@@ -1215,7 +1215,7 @@
       "use": "We hold these truths to be self-evident.",
       "en": "hold",
       "ex": "We {{BLANK}} these truths to be self-evident.",
-      "tr": "우리는 이 진리가 자명하다고 여긴다.",
+      "tr": "우리는 이 진리들이 자명하다고 여긴다.",
       "c": "미국 독립선언문. 이 문장에는 find·deem도 들어간다.",
       "source": {
        "author": "Jefferson, Thomas, 1743-1826",
@@ -1242,14 +1242,15 @@
    "set": 3,
    "status": "checked",
    "motifs": [
-    "가득 채워 그 무게를 짊어지게 하다"
+    "속을 채워 그 무게를 짊어지게 하다",
+    "물체가 띠는 전기의 양"
    ],
    "cards": [
     {
      "fable": 1,
      "motif": 0,
      "tier": 1,
-     "hi": "그 무게를 짊어지게"
+     "hi": "그 무게를 짊어지게 하다"
     },
     {
      "fable": 2,
@@ -1261,19 +1262,19 @@
      "fable": 3,
      "motif": 0,
      "tier": 1,
-     "hi": "그 무게를 짊어지게"
+     "hi": "그 무게를 짊어지게 하다"
     },
     {
      "fable": 4,
      "out": true,
-     "type": "역사 지식",
-     "link": "이으려면 옛 무기 이야기가 있어야 한다"
+     "type": "별도 의미",
+     "link": "across는 가로지른 길을, at은 돌진한 대상을 가리킨다"
     },
     {
      "fable": 5,
      "motif": 0,
      "tier": 1,
-     "hi": "가득 채워"
+     "hi": "속을 채워"
     },
     {
      "fable": 6,
@@ -1309,23 +1310,22 @@
      },
      "motif": 0,
      "tier": 1,
-     "hi": "그 무게를 짊어지게"
+     "hi": "그 무게를 짊어지게 하다"
     },
     {
      "new": {
-      "ko": "(전기의) 전하, 충전",
+      "ko": "(물리) 전하",
       "pos": "n.",
       "use": "an electric charge · on a full charge",
       "en": "charge",
       "ex": "An electron carries a negative {{BLANK}}.",
       "tr": "전자는 음(−)전하를 띤다.",
-      "c": "양전하는 positive charge. on a full charge: 가득 충전해서.",
+      "c": "negative charge는 음전하, positive charge는 양전하.",
       "source": null,
       "why": "직접 씀. 말뭉치에 명사 '전하'가 없었다(동사 'charged with electricity'뿐). 과학 지식 예문."
      },
-     "motif": 0,
-     "tier": 1,
-     "hi": "가득 채워"
+     "motif": 1,
+     "tier": 1
     }
    ],
    "neighbors": "load: 실제 짐·화물·총알을 싣는다. charge는 값·책임·죄·전기처럼 '떠맡는 것'을 채워 지운다. burden은 무거워 괴로운 짐. accuse A of B는 비난·고발 일반, charge A with B는 정식 기소. fee·fare·price는 값의 종류, charge는 서비스에 물리는 값.",
@@ -1341,7 +1341,7 @@
    "status": "checked",
    "motifs": [
     "눈에 보이게 빚어낸 꼴",
-    "숫자를 따져 답을 짐작해 내다"
+    "숫자나 단서를 따져 답을 내다"
    ],
    "cards": [
     {
@@ -1362,14 +1362,15 @@
      "fable": 3,
      "motif": 1,
      "tier": 1,
-     "hi": "따져 답을 짐작해 내다"
+     "hi": "단서를 따져 답을 내다"
     },
     {
      "fable": 4,
      "motif": 1,
      "tier": 1,
-     "hi": "짐작해 내다",
-     "c": "미국 회화 표현. out 없이 쓴다. 이 문장에는 reckon도 들어간다(영국식)."
+     "hi": "따져 답을 내다",
+     "c": "미국 회화 표현. out 없이 쓴다. 이 문장에는 reckon도 들어간다(영국식).",
+     "link": "내가 따져 본 바로는 그렇다고 생각한다"
     },
     {
      "fable": 5,
@@ -1420,7 +1421,7 @@
       "en": "figure",
       "ex": "'Time is money' is a {{BLANK}} of speech.",
       "tr": "'시간은 돈이다'는 비유적 표현이다.",
-      "c": "of speech와 쓴다.",
+      "c": "비유를 쓸 때는 말 그대로의 뜻과 실제 뜻이 달라.",
       "why": "바움 문장은 명문이 아니고 To 'climb down' is…가 꼬여 있었다(읽을 시간도 김). 비유가 무엇인지 문장 안에서 보이는 예로 새로 썼다. manner of speech(6칸)는 뜻 줄과 안 맞는다."
      },
      "out": true,
@@ -1448,7 +1449,7 @@
      "motif": 0,
      "tier": 2,
      "hi": "하나하나 세어서",
-     "link": "⑦ 장부를 거쳐: 은행에 둔 내 돈의 장부"
+     "link": "⑦ 장부를 거쳐: 내 돈이 오간 기록을 모아 둔 곳"
     },
     {
      "fable": 2,
@@ -1478,11 +1479,10 @@
     },
     {
      "fable": 6,
-     "motif": 0,
-     "tier": 2,
-     "hi": "하나하나 세어서",
-     "link": "⑤ 고려를 거쳐: 폭설을 셈에 넣은 탓에",
-     "c": "on account of+명사=~ 때문에."
+     "link": "on account of 뒤에는 일이 생긴 이유가 온다",
+     "c": "on account of는 because of와 같은 뜻.",
+     "out": true,
+     "type": "굳은 표현"
     },
     {
      "new": {
@@ -1555,7 +1555,7 @@
      "motif": 0,
      "tier": 2,
      "hi": "테두리를 정한 것",
-     "link": "④ 조건을 거쳐: 서로 대하는 조건 → 사이",
+     "link": "④ 조건을 거쳐: 서로 어떤 사이로 지내는지",
      "c": "be on good terms with+사람."
     },
     {
@@ -1563,7 +1563,7 @@
      "motif": 1,
      "tier": 2,
      "hi": "말",
-     "link": "① 용어를 거쳐: 비용이라는 말로 따지면",
+     "link": "① 용어를 거쳐: 무엇을 기준으로 말하는지",
      "c": "in terms of+명사. 비교·판단의 기준을 밝힌다."
     },
     {
@@ -1578,16 +1578,16 @@
       "pos": "n.",
       "use": "the first term · like terms",
       "en": "term",
-      "ex": "3x and 5x are like {{BLANK}}s, so we can add them.",
-      "tr": "3x와 5x는 동류항이라 더할 수 있어.",
-      "c": "3x+2에는 term이 둘: 3x와 2.",
+      "ex": "In 3x + 2, the first {{BLANK}} is 3x.",
+      "tr": "3x + 2에서 첫 번째 항은 3x야.",
+      "c": "3x와 5x처럼 문자 부분이 같은 항은 like terms(동류항).",
       "source": null,
       "why": "직접 씀. 말뭉치(문학)에 수학 '항' 쓰임이 없다. like 뒤라 part(4칸)가 못 들어간다('has two ___s'로 쓰면 parts가 들어감)."
      },
      "motif": 0,
      "tier": 1,
      "hi": "끝을 그어",
-     "link": "+·−로 끝을 그어 나눈 한 덩어리"
+     "link": "덧셈·뺄셈 기호로 나뉜 식의 한 부분"
     },
     {
      "new": {
@@ -1597,7 +1597,7 @@
       "en": "term",
       "ex": "Can you explain that in simple {{BLANK}}s?",
       "tr": "그거 쉬운 말로 설명해 줄래?",
-      "c": "늘 복수로 쓴다. 이 문장에는 word도 들어간다.",
+      "c": "in simple terms는 쉬운 말로. 이 문장에는 word도 들어간다.",
       "why": "트롤럽 문장은 명문이 아니고 이름(Lady Lufton)과 드문 꼴(in the highest terms)이었다. 가장 흔한 in simple terms로 새로 쓰고, 같은 칸 수로 맞는 word는 해설에 적었다(전에는 word를 피하려고 highest를 골랐다)."
      },
      "motif": 1,
@@ -1607,19 +1607,18 @@
     },
     {
      "new": {
-      "ko": "(복수로) 타협, 받아들임",
+      "ko": "(현실을) 받아들임, 수용",
       "pos": "n.",
       "use": "come to terms with",
       "en": "term",
       "ex": "He slowly came to {{BLANK}}s with the bad news.",
       "tr": "그는 그 나쁜 소식을 서서히 받아들였다.",
-      "c": "with+사람이면 '타협하다'.",
+      "c": "협상에서는 서로 합의에 이른다는 뜻도 있어.",
       "why": "하디 문장은 명문이 아니고 her가 누구인지 앞뒤가 있어야 했다. 요즘 더 흔한 '받아들이다' 쪽으로 새로 썼다. 명사(복수 -s 칸 밖). come to grips with(4칸)는 '맞붙다'라 뜻 줄과 다르다."
      },
-     "motif": 0,
-     "tier": 2,
-     "hi": "테두리를 정한 것",
-     "link": "④ 조건을 거쳐: 맞는 조건에 닿다"
+     "link": "come to terms with는 힘든 현실을 받아들이다",
+     "out": true,
+     "type": "굳은 표현"
     }
    ],
    "neighbors": "word: 낱말 일반, term은 뜻을 딱 정해 둔 전문 말. period: 기간 일반, term은 제도가 그어 둔 임기·학기. condition: 상태·조건 일반, terms는 계약에 적힌 조건들. limit은 끝 그 자체, term은 끝이 그어진 안쪽 덩어리.",
@@ -1653,7 +1652,7 @@
      "fable": 3,
      "out": true,
      "type": "문법 용어",
-     "link": "문장이 다루는 주제 → 문법의 주어",
+     "link": "We won에서 이긴 쪽은 we",
      "c": "명령문에서는 주어 you가 보통 생략된다."
     },
     {
@@ -1760,8 +1759,8 @@
       "pos": "prep.",
       "use": "all through the night",
       "en": "through",
-      "ex": "There was music from my neighbor's house {{BLANK}} the summer nights.",
-      "tr": "여름밤 내내 이웃집에서 음악이 흘러나왔다.",
+      "ex": "The baby slept {{BLANK}} the night.",
+      "tr": "아기가 밤새 깨지 않고 잤어.",
       "why": "명문장. 구텐베르크 판 철자가 neighbour(영국식)라 그대로 뒀다. during(6)은 칸이 다르다."
      },
      "motif": 0,

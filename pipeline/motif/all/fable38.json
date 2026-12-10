@@ -37,11 +37,11 @@
     "motif": 0,
     "tier": 1,
     "hi": "안으로 들이는 일",
-    "link": "버티던 사실을 마음 안에 들인다"
+    "link": "사실을 받아들여 인정한다"
    }
   ],
   "confidence": "높음",
-  "note": "admit(b05)과 같은 그림·같은 link"
+  "note": "사실을 받아들임과 문 안으로 들임을 잇는다."
  },
  {
   "word": "bargain",
@@ -157,25 +157,23 @@
   "word": "consistency",
   "status": "checked",
   "motifs": [
-   "흩어지지 않고 고르게 뭉쳐 있음"
+   "앞뒤가 달라지지 않고 한결같음",
+   "얼마나 묽거나 걸쭉한지"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1,
-    "hi": "흩어지지 않고 고르게"
+    "tier": 1
    },
    {
     "fable": 2,
-    "motif": 0,
+    "motif": 1,
     "tier": 1,
-    "hi": "뭉쳐 있음",
-    "link": "얼마나 되게 뭉쳤나"
+    "c": "thick consistency는 걸쭉한 농도."
    }
   ],
-  "confidence": "중간",
-  "note": "일관성과 농도를 '고르게 뭉침'으로 묶었다. 갈래로 볼 수도 있다"
+  "confidence": "중간"
  },
  {
   "word": "coup",

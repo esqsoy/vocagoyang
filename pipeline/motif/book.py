@@ -72,7 +72,7 @@ def entries():
             if p:
                 out.append((lesson, f"구동사 {st['particle']}", 'group', dict(p, _particle=True)))
             for v in st['verbs']:
-                out.append((lesson, f"구동사 {st['particle']}", 'group', dict(v, _sub=(st['particle'], (p or {}).get('motifs', [None])[0], (p or {}).get('status')))))
+                out.append((lesson, f"구동사 {st['particle']}", 'group', dict(v, _sub=(st['particle'], (p or {}).get('motifs', [None])[0], (p or {}).get('status'), (p or {}).get('tails', {})))))
     for f in sorted(glob.glob(os.path.join(P, 'motif', 'all', 'fable*.json'))):
         n = int(re.search(r'fable(\d+)', f).group(1))
         for w in json.load(open(f, encoding='utf-8')):
@@ -110,8 +110,9 @@ def build(include_draft=False):
                 si = c['fable']
                 card = {k: fw[k] for k in ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word') if fw.get(k) not in (None, '')}
                 card['word'] = word
-                if fw.get('meow'):
-                    card['meow'] = fw['meow']
+                meow = c.get('meow', fw.get('meow'))
+                if meow:
+                    card['meow'] = meow
                 acc = list(fw.get('acceptedAnswers') or []) + list(ALT.get(f"{fw['en']}/{si}", []))
                 if acc:
                     card['acceptedAnswers'] = sorted(set(acc), key=acc.index)
@@ -158,7 +159,9 @@ def build(include_draft=False):
                 if c.get('link'):
                     card['motifLink'] = c['link']
                 if sub and sub[1]:   # 화면 A: 구동사 MOTIF 밑에 불변화사 MOTIF 꼬리줄(26.12.10 영신 "모두 네 추천대로")
-                    card['motifSubWord'], card['motifSub'] = sub[0], sub[1]
+                    # 같은 동사에서도 뜻에 따라 불변화사의 다른 성분이 보인다.
+                    tail = sub[3][c['tail']] if 'tail' in c else sub[1]
+                    card['motifSubWord'], card['motifSub'] = sub[0], tail
             cards.append(card)
         # 뜻 번호는 FABLE 번호 그대로라 새 뜻 번호가 sn을 넘지 않게 sn을 맞춘다.
         top = max(x['si'] for x in cards) if cards else 0
@@ -229,7 +232,8 @@ def main():
         elif old != text:
             open(path, 'w', encoding='utf-8').write(text)
     n = sum(len(e['words']) for v in want.values() for e in v)
-    print(json.dumps({'sets': len(want), 'words': sum(len(v) for v in want.values()), 'cards': n, 'draft': include}, ensure_ascii=False))
+    words = {w['word'] for es in want.values() for e in es for w in e['words']}
+    print(json.dumps({'sets': len(want), 'exercises': sum(len(v) for v in want.values()), 'words': len(words), 'cards': n, 'draft': include}, ensure_ascii=False))
     sys.exit(1 if bad else 0)
 
 

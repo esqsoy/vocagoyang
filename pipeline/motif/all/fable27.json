@@ -170,7 +170,7 @@
     "motif": 0,
     "tier": 1,
     "hi": "날카롭게",
-    "link": "잘잘못을 가르며"
+    "link": "근거를 따지며"
    },
    {
     "fable": 2,
@@ -183,7 +183,7 @@
   ],
   "confidence": "중간",
   "note": "② linkRoom 4라 줄 없음. hi '갈릴 만큼'(사느냐 죽느냐)만으로 닿아야 한다",
-  "check": "② 위독하게는 hi '갈릴 만큼'만으론 약하다. c를 줄여(critically important 설명은 critical ②가 맡음) 자리를 내고 link '살지 죽을지 갈릴 만큼'"
+  "check": "② 위독하게는 hi '갈릴 만큼'만으론 약하다. c를 줄여(critically important 설명은 critical ②가 맡음) 자리를 내고 link '살지 죽을지 갈릴 만큼' 12-11 직검수. 기사의 출처를 따지는 비판적 읽기는 잘잘못 가리기와 다르다."
  },
  {
   "word": "curious",
@@ -551,23 +551,23 @@
   "word": "random",
   "status": "checked",
   "motifs": [
-   "정한 차례도 까닭도 없이 튀어나온"
+   "미리 정한 순서 없이 뽑힌",
+   "앞뒤 맥락과 상관없이 불쑥 나온"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1,
-    "hi": "정한 차례도 까닭도 없이"
+    "tier": 1
    },
    {
     "fable": 2,
-    "motif": 0,
-    "tier": 1,
-    "hi": "까닭도 없이 튀어나온"
+    "motif": 1,
+    "tier": 1
    }
   ],
-  "confidence": "높음"
+  "confidence": "높음",
+  "check": "12-11 직검수. 무작위로 뽑는 데도 이유가 있을 수 있다. 순서와 맥락을 구분한다."
  },
  {
   "word": "reasonably",
