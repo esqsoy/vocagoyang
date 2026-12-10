@@ -1,0 +1,141 @@
+[
+ {
+  "word": "a",
+  "status": "checked",
+  "motifs": [
+   "여럿 가운데 콕 집지 않은 하나"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "콕 집지 않은 하나",
+    "link": "어느 주든 한 주에 한 번 → 주마다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "기능어. ② ~마다가 '하나'로 닿는지 볼 것",
+  "check": "\"아무거나 하나\"는 any(MOTIF \"어느 것이든 가리지 않고\", 뜻 줄 \"아무\")와 겹치고 I have a dog를 \"아무 개\"로 읽게 함. 처음 꺼내 아직 콕 집지 않은 하나(↔the)로"
+ },
+ {
+  "word": "about",
+  "status": "checked",
+  "motifs": [
+   "그 둘레 가까이를 맴돌아"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맴돌아",
+    "link": "여행이라는 주제 둘레를 맴돌다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 둘레 가까이",
+    "link": "10분 둘레 어디쯤, 곧 10분쯤"
+   }
+  ],
+  "confidence": "중간",
+  "note": "전치사 도식(둘레) 문장. 대표 뜻 없이 두 카드가 성분을 나눠 켠다"
+ },
+ {
+  "word": "all",
+  "status": "checked",
+  "motifs": [
+   "하나도 빠짐없이 다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "and",
+  "status": "checked",
+  "motifs": [
+   "앞의 것에 뒤의 것을 잇대어"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뒤의 것을 잇대어",
+    "link": "앞의 일을 하면 뒤의 일이 따라온다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "기능어. ② 그러면이 link로 닿는지 볼 것",
+  "check": "② link가 \"하면 …\"으로 주어 없이 시작해 어색. 앞의 일을 밝혀 MOTIF의 앞·뒤와 맞춤"
+ },
+ {
+  "word": "another",
+  "status": "checked",
+  "motifs": [
+   "지금 것 말고 하나 더"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "하나 더"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "지금 것 말고"
+   }
+  ],
+  "confidence": "높음",
+  "note": "an+other 두 성분을 한 문장에"
+ },
+ {
+  "word": "any",
+  "status": "checked",
+  "motifs": [
+   "어느 것이든 가리지 않고"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "어느 것이든 없다 → 하나도 없다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "기능어. ①(부정·의문)은 link로 이었다"
+ }
+]

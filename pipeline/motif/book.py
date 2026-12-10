@@ -94,7 +94,7 @@ def build(include_draft=False):
         if sub and sub[2] not in ('checked', 'approved') and not include_draft:
             continue   # 불변화사 MOTIF가 검산 전이면 그 세트의 구동사도 넣지 않는다(꼬리줄이 비므로)
         word, motifs, plan = w['word'], w.get('motifs') or [], w.get('cards') or []
-        if not motifs or not plan:
+        if not plan or (not motifs and not all(c.get('out') for c in plan)):   # 모든 카드가 MOTIF 밖인 굳은 구동사(show off 등)는 문장 없이 둔다
             problems.append(f'{word}: motifs·cards가 비었다')
             continue
         numbered = len(motifs) > 1
@@ -116,6 +116,8 @@ def build(include_draft=False):
                 if acc:
                     card['acceptedAnswers'] = sorted(set(acc), key=acc.index)
                 card['fableSrc'] = {'set': fw['_set'], 'si': si}
+                if card['en'].lower() != word.lower() and '(복수형)' in card.get('ko', ''):   # FABLE other ③④ 'others': 뜻 줄의 (복수형)을 빈칸 밑 꼴 표시로(2-14)
+                    card['ko'] = re.sub(r'\s*\(복수형\)', '', card['ko']); card['form'] = '복수형'
                 if 'c' in c:   # MOTIF 단어장용 해설(이어 주는 줄 때문에 읽을 시간이 넘으면 FABLE 해설을 덜어 냄). FABLE 원본은 그대로
                     card['c'] = c['c']
                     if not card['c']:
@@ -142,9 +144,10 @@ def build(include_draft=False):
                 card['ko'] = f'{NUM[si - 1]} {card["ko"]}'
             if c.get('out'):
                 card['motifOut'] = True
-                link = ' · '.join(x for x in (c.get('type'), c.get('link')) if x)   # 예외 유형(가벼운 동사 등) · 왜 따로인지
-                if link:
-                    card['motifLink'] = link
+                if c.get('type'):   # 예외 유형(가벼운 동사 등)은 표지로 따로 그린다(읽을 시간 셈에서 뺀다, 26.12.10)
+                    card['motifOutType'] = c['type']
+                if c.get('link'):
+                    card['motifLink'] = c['link']
             else:
                 m = motifs[c.get('motif', 0)]
                 card['motif'] = ('ⅠⅡⅢⅣ'[c.get('motif', 0)] + ' ' if numbered else '') + m   # 갈래 번호는 Ⅰ Ⅱ(뜻 번호 ①②와 겹치지 않게)
@@ -168,16 +171,18 @@ def build(include_draft=False):
         exs, cur = [], None
         for it in items:
             how = it.pop('_how')
-            if how == 'word' or len(it['words']) >= 3:
-                if cur: exs.append(cur); cur = None
+            if how == 'word' or len(it['words']) >= 3:   # 뜻 셋 이상은 혼자 한 연습(작은 단어 묶음은 끊지 않고 이어 모은다)
                 exs.append({'name': it['name'], 'words': it['words']})
                 continue
             if cur and len(cur['words']) + len(it['words']) > 12:
-                exs.append(cur); cur = None
+                cur = None
             if not cur:
                 cur = {'name': it['name'], 'words': [], '_names': []}
+                exs.append(cur)
             cur['words'] += it['words']; cur['_names'].append(it['name'])
-        if cur: exs.append(cur)
+        small = [e for e in exs if '_names' in e]
+        if len(small) >= 2 and len(small[-1]['words']) < 4:   # 끝에 남은 작은 묶음은 앞 묶음에 붙인다
+            small[-2]['words'] += small[-1]['words']; small[-2]['_names'] += small[-1]['_names']; exs.remove(small[-1])
         for e in exs:
             ns = e.pop('_names', None)
             if ns:

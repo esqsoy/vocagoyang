@@ -1,0 +1,1921 @@
+[
+  {
+    "ex": 1,
+    "name": "act",
+    "words": [
+      {
+        "en": "act",
+        "ko": "① 행동하다",
+        "ex": "We must {{BLANK}} now before it's too late.",
+        "tr": "너무 늦기 전에 지금 행동해야 해.",
+        "c": "act quickly는 신속하게 행동하다. take action도 ‘행동을 취하다’.",
+        "ipa": "ækt",
+        "pos": "v.",
+        "word": "act",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "몸을 움직여 실제로 해 보이다"
+      },
+      {
+        "en": "act",
+        "ko": "② 연기하다",
+        "ex": "She wants to {{BLANK}} in movies.",
+        "tr": "그녀는 영화에서 연기하고 싶어 해.",
+        "c": "actor(배우)·actress(여배우)가 여기에서 나온 말이다.",
+        "ipa": "ækt",
+        "pos": "v.",
+        "word": "act",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "몸을 움직여 실제로 해 보이다",
+        "motifHi": "해 보이다",
+        "motifLink": "남이 된 듯 몸짓으로 해 보인다"
+      },
+      {
+        "en": "act",
+        "ko": "③ 행위",
+        "ex": "Cooking for my mother was an {{BLANK}} of love.",
+        "tr": "엄마 밥 해 드린 건 사랑의 행위였지.",
+        "c": "하나의 행위로 셀 때 an act라고 한다. an act of kindness는 친절한 행동 하나.",
+        "ipa": "ækt",
+        "pos": "n.",
+        "word": "act",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "몸을 움직여 실제로 해 보이다"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "name": "age · anyone · ask 외 3",
+    "words": [
+      {
+        "en": "age",
+        "ko": "① 나이",
+        "ex": "She learned to swim at the {{BLANK}} of five.",
+        "tr": "그녀는 다섯 살에 수영을 배웠어.",
+        "c": "at the age of+숫자: ~살에.",
+        "ipa": "eɪdʒ",
+        "pos": "n.",
+        "word": "age",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "흘러 쌓인 세월의 한 토막",
+        "motifHi": "흘러 쌓인 세월"
+      },
+      {
+        "en": "age",
+        "ko": "② 시대",
+        "ex": "We live in the digital {{BLANK}}.",
+        "tr": "우리는 디지털 시대에 살아.",
+        "c": "the Ice Age(빙하기). 이 뜻에서는 era와 바꿔 쓸 수 있다.",
+        "ipa": "eɪdʒ",
+        "pos": "n.",
+        "word": "age",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "흘러 쌓인 세월의 한 토막",
+        "motifHi": "세월의 한 토막"
+      },
+      {
+        "en": "anyone",
+        "ko": "① (의문문) 누구, (부정문) 아무도 ~않다",
+        "ex": "Is {{BLANK}} there?",
+        "tr": "거기 누구 있어요?",
+        "c": "anybody와 같은 뜻. 긍정문에서는 '누구나'라는 뜻으로도 쓴다.",
+        "ipa": "ˈɛniwʌn",
+        "pos": "pron.",
+        "word": "anyone",
+        "acceptedAnswers": [
+          "anybody"
+        ],
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "가리지 않고, 어느 누구든",
+        "motifHi": "어느 누구든",
+        "motifLink": "물을 땐 '누구든 한 사람이라도'"
+      },
+      {
+        "en": "anyone",
+        "ko": "② 누구나, 아무나",
+        "ex": "{{BLANK}} can join our reading club.",
+        "tr": "누구나 우리 독서 동아리에 가입할 수 있어.",
+        "c": "긍정문에서 이 뜻이 된다.",
+        "ipa": "ˈɛniwʌn",
+        "pos": "pron.",
+        "word": "anyone",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "가리지 않고, 어느 누구든"
+      },
+      {
+        "en": "ask",
+        "ko": "① 묻다, 물어보다 (↔ answer)",
+        "ex": "Can I {{BLANK}} you something?",
+        "tr": "뭐 좀 물어봐도 돼?",
+        "c": "묻는 상대는 바로 뒤에 — ask me(O) / ask to me(X). ask me a question처럼 사람+내용 순.",
+        "ipa": "æsk",
+        "pos": "v.",
+        "word": "ask",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "바라는 것을 달라고 말을 건네다",
+        "motifLink": "답을 달라고 말을 건넨다"
+      },
+      {
+        "en": "ask",
+        "ko": "② 부탁하다, 요청하다",
+        "ex": "She {{BLANK}}ed for help.",
+        "tr": "그녀는 도움을 요청했어.",
+        "c": "요청할 땐 for — ask for help[money]. 사람에게 시킬 땐 ask him to wait처럼 to부정사.",
+        "ipa": "æsk",
+        "pos": "v.",
+        "word": "ask",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "바라는 것을 달라고 말을 건네다"
+      },
+      {
+        "en": "chance",
+        "ko": "① 기회",
+        "ex": "He got a {{BLANK}} to study abroad.",
+        "tr": "그는 유학할 기회를 얻었어.",
+        "ipa": "tʃæns",
+        "pos": "n.",
+        "word": "chance",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "(주사위처럼) 어쩌다 내 앞에 떨어지는 운",
+        "motifHi": "내 앞에 떨어지는 운"
+      },
+      {
+        "en": "chance",
+        "ko": "② 가능성, 우연",
+        "ex": "There is little {{BLANK}} that he will win.",
+        "tr": "그가 이길 가능성은 거의 없어.",
+        "c": "by chance(우연히). ①기회는 '얻는 것', ②가능성은 '높고 낮은 것'이다.",
+        "ipa": "tʃæns",
+        "pos": "n.",
+        "word": "chance",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "(주사위처럼) 어쩌다 내 앞에 떨어지는 운",
+        "motifHi": "어쩌다"
+      },
+      {
+        "en": "check",
+        "ko": "① 확인하다, 점검하다",
+        "ex": "Please {{BLANK}} your answers again.",
+        "tr": "답을 다시 확인해 줘.",
+        "c": "check in(투숙 절차를 밟다), check out(확인하다·계산하고 나가다).",
+        "ipa": "tʃɛk",
+        "pos": "v.",
+        "word": "check",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "잠깐 세워 놓고 맞는지 살피다"
+      },
+      {
+        "en": "check",
+        "ko": "② 수표",
+        "ex": "He paid by {{BLANK}}.",
+        "tr": "그는 수표로 냈어.",
+        "c": "영국식 철자는 cheque. 식당 계산서도 check: Can I get the check?",
+        "ipa": "tʃɛk",
+        "pos": "n.",
+        "word": "check",
+        "meow": "check, 수표라고양. 확인하고 돈 주는 종이니까양.",
+        "acceptedAnswers": [
+          "cheque"
+        ],
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motifOut": true,
+        "motifOutType": "역사 지식",
+        "motifLink": "위조를 막으려 맞춰 보던 쪽지에서"
+      },
+      {
+        "en": "class",
+        "ko": "① 수업, 반",
+        "ex": "Our English {{BLANK}} starts at nine.",
+        "tr": "우리 영어 수업은 9시에 시작해.",
+        "c": "have/take a class는 수업을 듣다. class는 함께 수업받는 반을 뜻하기도 한다.",
+        "ipa": "klæs",
+        "pos": "n.",
+        "word": "class",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "수준에 따라 갈라 묶은 한 무리",
+        "motifHi": "갈라 묶은 한 무리",
+        "motifLink": "같이 배우게 묶은 반, 그 반의 수업"
+      },
+      {
+        "en": "class",
+        "ko": "② 계층, 등급",
+        "ex": "They traveled in first {{BLANK}}.",
+        "tr": "그들은 일등석으로 여행했어.",
+        "c": "first class(일등급)처럼, '등급·계층'을 뜻한다.",
+        "ipa": "klæs",
+        "pos": "n.",
+        "word": "class",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "수준에 따라 갈라 묶은 한 무리"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "cause",
+    "words": [
+      {
+        "en": "cause",
+        "ko": "① 원인 (↔ effect/result)",
+        "ex": "What was the {{BLANK}} of the fire?",
+        "tr": "그 불의 원인이 뭐였어?",
+        "c": "cause and effect(원인과 결과) — cause는 원인, effect·result는 결과다.",
+        "ipa": "kɔz",
+        "pos": "n.",
+        "word": "cause",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "어떤 일이 벌어지게 만드는 까닭"
+      },
+      {
+        "en": "cause",
+        "ko": "② (~을) 일으키다, 유발하다, 초래하다",
+        "ex": "Lack of sleep can {{BLANK}} people to make mistakes.",
+        "tr": "수면 부족은 사람들이 실수하게 만들 수 있어.",
+        "c": "특히 나쁜 일을 일으킬 때 자주 쓴다. cause + 목적어 + to부정사 = ~가 …하게 하다.",
+        "ipa": "kɔz",
+        "pos": "v.",
+        "word": "cause",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "어떤 일이 벌어지게 만드는 까닭",
+        "motifHi": "어떤 일이 벌어지게 만드는"
+      },
+      {
+        "en": "cause",
+        "ko": "③ 대의, (지지하는) 목표",
+        "ex": "It's for a good {{BLANK}}.",
+        "tr": "좋은 일에 쓰이는 거야.",
+        "c": "for a good cause: 기부·자선처럼 좋은 목적을 위해.",
+        "ipa": "kɔz",
+        "pos": "n.",
+        "word": "cause",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "어떤 일이 벌어지게 만드는 까닭",
+        "motifHi": "까닭",
+        "motifLink": "사람들이 나서게 만드는 까닭"
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "name": "close · control · current 외 3",
+    "words": [
+      {
+        "en": "close",
+        "ko": "① 닫다, 닫히다 (↔ open)",
+        "ex": "Please {{BLANK}} the door quietly.",
+        "tr": "문을 조용히 닫아 줘.",
+        "c": "close the door: 문을 닫다. shut the door로도 표현한다. The door closed에서는 ‘닫히다’라는 뜻.",
+        "ipa": "kloʊz",
+        "pos": "v.",
+        "word": "close",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "사이에 틈이 없게 바짝 붙다",
+        "motifHi": "틈이 없게",
+        "motifLink": "문틈이 없게 한다"
+      },
+      {
+        "en": "close",
+        "ko": "② 가까운, 친한",
+        "ex": "She is a {{BLANK}} friend of mine.",
+        "tr": "그녀는 내 친한 친구야.",
+        "c": "형용사는 [클로우스], 동사 '닫다'는 [클로우즈].",
+        "ipa": "kloʊs",
+        "pos": "adj.",
+        "word": "close",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "사이에 틈이 없게 바짝 붙다",
+        "motifHi": "바짝 붙다"
+      },
+      {
+        "en": "control",
+        "ko": "① 통제하다, 조절하다",
+        "ex": "You can {{BLANK}} how loud the TV is.",
+        "tr": "TV 소리가 얼마나 클지 조절할 수 있어.",
+        "ipa": "kənˈtroʊl",
+        "pos": "v.",
+        "word": "control",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "고삐를 쥐고 뜻대로 부리다"
+      },
+      {
+        "en": "control",
+        "ko": "② 통제, 지배",
+        "ex": "The pilot lost {{BLANK}} of the plane.",
+        "tr": "조종사가 비행기 통제력을 잃었어.",
+        "c": "lose control = 통제력을 잃다. under control = 통제되는 상태; out of control = 통제 불능.",
+        "ipa": "kənˈtroʊl",
+        "pos": "n.",
+        "word": "control",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "고삐를 쥐고 뜻대로 부리다"
+      },
+      {
+        "en": "current",
+        "ko": "① 현재의, 지금의",
+        "ex": "What is the {{BLANK}} situation?",
+        "tr": "현재 상황이 어때?",
+        "c": "라틴어 currere(달리다)에서 '지금 흐르는'. 부사는 currently. 이 뜻에서는 present와 바꿔 쓸 수 있다.",
+        "ipa": "ˈkɝənt",
+        "pos": "adj.",
+        "word": "current",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "지금 눈앞을 흐르고 있는",
+        "motifHi": "지금 눈앞을"
+      },
+      {
+        "en": "current",
+        "ko": "② (물·전기의) 흐름",
+        "ex": "The river has a strong {{BLANK}}.",
+        "tr": "그 강은 물살이 세.",
+        "ipa": "ˈkɝənt",
+        "pos": "n.",
+        "word": "current",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "지금 눈앞을 흐르고 있는",
+        "motifHi": "흐르고 있는"
+      },
+      {
+        "en": "experience",
+        "ko": "① 경험",
+        "ex": "Travel gives you new {{BLANK}}s.",
+        "tr": "여행은 새로운 경험을 줘.",
+        "c": "겪은 일 하나는 셀 수 있다 — a new experience. '경력'을 뜻할 땐 셀 수 없다(work experience).",
+        "ipa": "ɪkˈspɪriəns",
+        "pos": "n.",
+        "word": "experience",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "몸으로 직접 부딪쳐 겪다"
+      },
+      {
+        "en": "experience",
+        "ko": "② 경험하다, 겪다",
+        "ex": "We learn best when we {{BLANK}} things for ourselves.",
+        "tr": "우리는 직접 겪어 볼 때 가장 잘 배워.",
+        "ipa": "ɪkˈspɪriəns",
+        "pos": "v.",
+        "word": "experience",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "몸으로 직접 부딪쳐 겪다"
+      },
+      {
+        "en": "further",
+        "ko": "① 더 멀리 (거리)",
+        "ex": "We can't walk any {{BLANK}} today.",
+        "tr": "오늘은 더 멀리는 못 걷겠어.",
+        "c": "far의 비교급. 거리엔 farther도 쓰지만 '추가의·더 나아가'는 further만 — further information.",
+        "ipa": "ˈfɝðɚ",
+        "pos": "adv.",
+        "word": "further",
+        "acceptedAnswers": [
+          "farther"
+        ],
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "지금 닿은 데서 더 나아가"
+      },
+      {
+        "en": "further",
+        "ko": "② 추가의, 그 이상의",
+        "ex": "For {{BLANK}} information, visit our website.",
+        "tr": "더 자세한 정보는 우리 웹사이트를 보세요.",
+        "c": "until further notice(추후 공지까지), further information(추가 정보).",
+        "ipa": "ˈfɝðɚ",
+        "pos": "adj.",
+        "word": "further",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "지금 닿은 데서 더 나아가",
+        "motifHi": "더 나아가"
+      },
+      {
+        "en": "heart",
+        "ko": "① 심장",
+        "ex": "My {{BLANK}} beats fast when I run.",
+        "tr": "달리면 심장이 빨리 뛰어.",
+        "ipa": "hɑrt",
+        "pos": "n.",
+        "word": "heart",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "가슴 한가운데에서 뛰는 것"
+      },
+      {
+        "en": "heart",
+        "ko": "② 마음, 핵심",
+        "ex": "She has a kind {{BLANK}}.",
+        "tr": "걔는 마음씨가 고와.",
+        "c": "the heart of the city(도시의 중심부).",
+        "ipa": "hɑrt",
+        "pos": "n.",
+        "word": "heart",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "가슴 한가운데에서 뛰는 것",
+        "motifHi": "한가운데",
+        "motifLink": "가슴이 뛰는 곳이 마음, 한가운데가 핵심"
+      }
+    ]
+  },
+  {
+    "ex": 5,
+    "name": "deal",
+    "words": [
+      {
+        "en": "deal",
+        "ko": "① 거래, 합의",
+        "ex": "They made a good business {{BLANK}}.",
+        "tr": "그들은 좋은 사업 거래를 맺었어.",
+        "c": "It's a deal(그렇게 하자).",
+        "ipa": "dil",
+        "pos": "n.",
+        "word": "deal",
+        "meow": "Deal! 거래 성립이라고양. 츄르 하나에 단어 열 개고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "몫을 떼어 서로 주고받다",
+        "motifHi": "서로 주고받다"
+      },
+      {
+        "en": "deal",
+        "ko": "② 다루다, 처리하다",
+        "ex": "She knows how to {{BLANK}} with problems.",
+        "tr": "그녀는 문제를 다룰 줄 알아.",
+        "c": "deal with ~: ~을 처리하다(deal-dealt-dealt). 이 문장에는 cope도 들어간다.",
+        "ipa": "dil",
+        "pos": "v.",
+        "word": "deal",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "몫을 떼어 서로 주고받다",
+        "motifHi": "서로 주고받다",
+        "motifLink": "① 거래를 거쳐: 상대해 처리하다"
+      },
+      {
+        "en": "deal",
+        "ko": "③ 많은 양(의)",
+        "ex": "He spent a great {{BLANK}} of money on it.",
+        "tr": "걔 거기다 돈을 엄청 많이 썼어.",
+        "c": "a great deal of+셀 수 없는 명사: 많은 양의. a great deal of money는 많은 돈.",
+        "ipa": "dil",
+        "pos": "n.",
+        "word": "deal",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "몫을 떼어 서로 주고받다",
+        "motifHi": "몫",
+        "motifLink": "큰 몫=많은 양"
+      }
+    ]
+  },
+  {
+    "ex": 6,
+    "name": "fire",
+    "words": [
+      {
+        "en": "fire",
+        "ko": "① 불, 화재",
+        "ex": "They sat around the {{BLANK}} to keep warm.",
+        "tr": "그들은 몸을 녹이려고 불 주위에 앉았어.",
+        "c": "catch fire(불붙다).",
+        "ipa": "ˈfaɪɚ",
+        "pos": "n.",
+        "word": "fire",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "불을 붙여 확 쏘아 내보내다",
+        "motifHi": "불"
+      },
+      {
+        "en": "fire",
+        "ko": "② 해고하다",
+        "ex": "The boss had to {{BLANK}} three workers.",
+        "tr": "사장은 직원 세 명을 해고해야 했어.",
+        "c": "이 문장에는 sack도 들어간다. sack은 영국식 비격식 표현.",
+        "ipa": "ˈfaɪɚ",
+        "pos": "v.",
+        "word": "fire",
+        "meow": "You're fired, 해고라고양. 불처럼 확 끝난다고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "불을 붙여 확 쏘아 내보내다",
+        "motifHi": "내보내다",
+        "motifLink": "③ 쏘다를 거쳐: 총알처럼 내보내다"
+      },
+      {
+        "en": "fire",
+        "ko": "③ (총 등을) 쏘다, 발사하다",
+        "ex": "Don't {{BLANK}} until I say so!",
+        "tr": "내가 말할 때까지 쏘지 마!",
+        "c": "fire a gun = 총을 쏘다. fire at ~ = ~을 향해 쏘다.",
+        "ipa": "ˈfaɪɚ",
+        "pos": "v.",
+        "word": "fire",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "불을 붙여 확 쏘아 내보내다"
+      }
+    ]
+  },
+  {
+    "ex": 7,
+    "name": "form",
+    "words": [
+      {
+        "en": "form",
+        "ko": "① 형태, 모양",
+        "ex": "Water can take the {{BLANK}} of ice or steam.",
+        "tr": "물은 얼음이나 수증기 형태를 띨 수 있어.",
+        "ipa": "fɔrm",
+        "pos": "n.",
+        "word": "form",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "틀이 잡혀 꼴을 갖추다",
+        "motifHi": "꼴"
+      },
+      {
+        "en": "form",
+        "ko": "② 서식, 양식",
+        "ex": "Please fill out this {{BLANK}}.",
+        "tr": "이 양식을 작성해 주세요.",
+        "c": "fill out/in a form = 양식을 작성하다. out은 미국에서, in은 영국에서 더 흔해.",
+        "ipa": "fɔrm",
+        "pos": "n.",
+        "word": "form",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "틀이 잡혀 꼴을 갖추다",
+        "motifHi": "틀",
+        "motifLink": "채울 칸을 짜 놓은 틀"
+      },
+      {
+        "en": "form",
+        "ko": "③ 형성하다, 형성되다",
+        "ex": "These rocks {{BLANK}}ed over millions of years.",
+        "tr": "이 바위들은 수백만 년에 걸쳐 형성됐어.",
+        "c": "자동사와 타동사로 다 쓰인다 — The rocks formed(형성되었다) / form a team(팀을 이루다).",
+        "ipa": "fɔrm",
+        "pos": "v.",
+        "word": "form",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "틀이 잡혀 꼴을 갖추다",
+        "motifHi": "꼴을 갖추다"
+      }
+    ]
+  },
+  {
+    "ex": 8,
+    "name": "hit · human · late 외 3",
+    "words": [
+      {
+        "en": "hit",
+        "ko": "① 치다, 때리다 / 부딪치다",
+        "ex": "The ball {{BLANK}} the window.",
+        "tr": "공이 창문에 맞았어.",
+        "c": "hit-hit-hit: 과거·과거분사도 모양이 그대로다.",
+        "ipa": "hɪt",
+        "pos": "v.",
+        "word": "hit",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "세게 가서 딱 맞다"
+      },
+      {
+        "en": "hit",
+        "ko": "② 큰 인기, 히트",
+        "ex": "The song was a big {{BLANK}}.",
+        "tr": "그 노래는 큰 히트였어.",
+        "ipa": "hɪt",
+        "pos": "n.",
+        "word": "hit",
+        "meow": "hit, 큰 인기라고양. 때리는 게 아니라 터진 거고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "세게 가서 딱 맞다",
+        "motifHi": "딱 맞다",
+        "motifLink": "사람들 마음에 딱 맞은 것"
+      },
+      {
+        "en": "human",
+        "ko": "① 인간, 사람",
+        "ex": "Modern {{BLANK}}s first appeared in Africa about 300,000 years ago.",
+        "tr": "현생 인류는 약 30만 년 전 아프리카에서 처음 나타났어.",
+        "c": "사람 한 명은 a human, 여러 명은 humans. human being도 ‘인간’이다.",
+        "ipa": "ˈhjumən",
+        "pos": "n.",
+        "word": "human",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "신도 짐승도 아닌 사람"
+      },
+      {
+        "en": "human",
+        "ko": "② 인간의, 인간적인",
+        "ex": "To make mistakes is {{BLANK}}.",
+        "tr": "실수하는 건 인간적인 거야.",
+        "c": "human rights = 인권.",
+        "ipa": "ˈhjumən",
+        "pos": "adj.",
+        "word": "human",
+        "meow": "human, 고양이로 사는 게 인간보다 낫다고양. 깨끗하고… 탄수화물 다이어트도 하고…",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "신도 짐승도 아닌 사람"
+      },
+      {
+        "en": "late",
+        "ko": "① 늦은 (↔ early)",
+        "ex": "Oh dear! Oh dear! I shall be {{BLANK}}!",
+        "tr": "이런! 이런! 늦겠어!",
+        "c": "『이상한 나라의 앨리스』의 흰토끼. 늦은 상태라 형용사.",
+        "ipa": "leɪt",
+        "pos": "adj.",
+        "word": "late",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "맞출 때를 지나 뒤에"
+      },
+      {
+        "en": "late",
+        "ko": "② 늦게 (↔ early)",
+        "ex": "I stayed up {{BLANK}} last night.",
+        "tr": "어젯밤에 늦게까지 안 잤어.",
+        "c": "stay up late는 늦게까지 안 자다. late는 ‘늦게’, lately는 ‘최근에’로 뜻이 다르다.",
+        "ipa": "leɪt",
+        "pos": "adv.",
+        "word": "late",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "맞출 때를 지나 뒤에"
+      },
+      {
+        "en": "leave",
+        "ko": "① 떠나다, 출발하다",
+        "ex": "The train {{BLANK}}s at noon.",
+        "tr": "기차는 정오에 떠나.",
+        "c": "불규칙 leave-left-left.",
+        "ipa": "liv",
+        "pos": "v.",
+        "word": "leave",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "그 자리에 두고 떠나다",
+        "motifHi": "떠나다"
+      },
+      {
+        "en": "leave",
+        "ko": "② 남겨 두다, 두고 가다",
+        "ex": "Don't {{BLANK}} your bag on the bus.",
+        "tr": "버스에 가방 두고 내리지 마.",
+        "c": "left(남은)가 여기에서 나온 말이다.",
+        "ipa": "liv",
+        "pos": "v.",
+        "word": "leave",
+        "meow": "Leave me alone, 날 내버려 두라고양. 떠나라는 뜻도 있고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "그 자리에 두고 떠나다",
+        "motifHi": "그 자리에 두고"
+      },
+      {
+        "en": "list",
+        "ko": "① 목록, 명단",
+        "ex": "Make a {{BLANK}} of things to buy.",
+        "tr": "살 것 목록을 만들어.",
+        "ipa": "lɪst",
+        "pos": "n.",
+        "word": "list",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "한 줄에 하나씩 죽 적다"
+      },
+      {
+        "en": "list",
+        "ko": "② 열거하다, 목록에 넣다",
+        "ex": "Please {{BLANK}} all the members' names.",
+        "tr": "모든 회원의 이름을 열거해 줘.",
+        "ipa": "lɪst",
+        "pos": "v.",
+        "word": "list",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "한 줄에 하나씩 죽 적다"
+      },
+      {
+        "en": "March",
+        "ko": "① 3월 (대문자)",
+        "ex": "International Women's Day is on {{BLANK}} 8.",
+        "tr": "세계 여성의 날은 3월 8일이야.",
+        "c": "3월은 대문자 March. ② 행진하다와는 뿌리가 다른 별개 단어로, 전쟁의 신 Mars의 달에서 왔다. 달·요일은 늘 대문자.",
+        "ipa": "mɑrtʃ",
+        "pos": "n.",
+        "word": "march",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "Ⅰ 한 해의 셋째 달"
+      },
+      {
+        "en": "march",
+        "ko": "② 행진하다",
+        "ex": "In 1930, Gandhi {{BLANK}}ed to the sea to make his own salt.",
+        "tr": "1930년 간디는 직접 소금을 만들려고 바다까지 행진했어.",
+        "ipa": "mɑrtʃ",
+        "pos": "v.",
+        "word": "march",
+        "meow": "달 이름 March는 대문자, 행진하는 march는 소문자라고양. 3월에 행진하면 둘 다 만나고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "Ⅱ 발을 맞춰 줄지어 걷다"
+      }
+    ]
+  },
+  {
+    "ex": 9,
+    "name": "light",
+    "words": [
+      {
+        "en": "light",
+        "ko": "① 빛, 전등 (↔ dark)",
+        "ex": "Please turn on the {{BLANK}}.",
+        "tr": "불 좀 켜 줘.",
+        "ipa": "laɪt",
+        "pos": "n.",
+        "word": "light",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 5,
+        "motif": "Ⅰ 어둠을 밀어내 환하게 밝히다"
+      },
+      {
+        "en": "light",
+        "ko": "② 가벼운 (↔ heavy)",
+        "ex": "I am as {{BLANK}} as a feather.",
+        "tr": "나는 깃털처럼 가볍다.",
+        "c": "반대는 heavy. ① ‘빛’과는 뿌리가 다른 단어.",
+        "ipa": "laɪt",
+        "pos": "adj.",
+        "word": "light",
+        "meow": "light, 빛도 가벼운도 같은 단어라고양. 내 몸은 안 가볍고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 5,
+        "motif": "Ⅱ 무게가 적어 가뿐히 들리는"
+      },
+      {
+        "en": "light",
+        "ko": "③ 불을 붙이다, 켜다",
+        "ex": "Let's {{BLANK}} the candles on the cake.",
+        "tr": "케이크 초에 불 붙이자.",
+        "c": "light–lit–lit. light a candle: 불을 붙이다. light up: 환하게 밝히다.",
+        "ipa": "laɪt",
+        "pos": "v.",
+        "word": "light",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 5,
+        "motif": "Ⅰ 어둠을 밀어내 환하게 밝히다",
+        "motifHi": "환하게 밝히다"
+      },
+      {
+        "en": "light",
+        "ko": "④ 밝은",
+        "ex": "This room stays {{BLANK}} until late afternoon.",
+        "tr": "이 방은 늦은 오후까지 밝아.",
+        "c": "light colors = 연한 색. 밝기·색에서 반대는 dark.",
+        "ipa": "laɪt",
+        "pos": "adj.",
+        "word": "light",
+        "fableSrc": {
+          "set": 3,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 5,
+        "motif": "Ⅰ 어둠을 밀어내 환하게 밝히다",
+        "motifHi": "환하게"
+      },
+      {
+        "en": "light",
+        "ko": "⑤ (색이) 연한",
+        "ex": "She painted the walls {{BLANK}} blue.",
+        "tr": "그녀는 벽을 연한 파란색으로 칠했어.",
+        "c": "light blue = 연한 파랑. 색이 짙으면 dark blue라고 해.",
+        "ipa": "laɪt",
+        "pos": "adj.",
+        "word": "light",
+        "fableSrc": {
+          "set": 3,
+          "si": 5
+        },
+        "si": 5,
+        "sn": 5,
+        "motif": "Ⅰ 어둠을 밀어내 환하게 밝히다",
+        "motifHi": "환하게",
+        "motifLink": "④ 밝은을 거쳐: 빛이 많아 옅은 색"
+      }
+    ]
+  },
+  {
+    "ex": 10,
+    "name": "market · meet · office 외 3",
+    "words": [
+      {
+        "en": "market",
+        "ko": "① 시장 (장터)",
+        "ex": "She buys fresh fruit at the {{BLANK}}.",
+        "tr": "그녀는 시장에서 신선한 과일을 사.",
+        "ipa": "ˈmɑrkɪt",
+        "pos": "n.",
+        "word": "market",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "사려는 이와 팔려는 이가 만나는 곳"
+      },
+      {
+        "en": "market",
+        "ko": "② 시장 (경제)",
+        "ex": "In a free {{BLANK}}, prices can rise when many people want the same thing.",
+        "tr": "자유 시장에선 많은 사람이 같은 물건을 원하면 값이 오를 수 있어.",
+        "c": "job market 취업 시장, stock market 주식 시장.",
+        "ipa": "ˈmɑrkɪt",
+        "pos": "n.",
+        "word": "market",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "사려는 이와 팔려는 이가 만나는 곳",
+        "motifHi": "사려는 이와 팔려는 이가 만나는"
+      },
+      {
+        "en": "meet",
+        "ko": "① 만나다",
+        "ex": "Let's {{BLANK}} at the station at noon.",
+        "tr": "정오에 역에서 만나자.",
+        "c": "meet-met-met. 처음 보는 사람뿐 아니라 아는 사람과 만날 때도 쓴다.",
+        "ipa": "mit",
+        "pos": "v.",
+        "word": "meet",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "마주 다가가 딱 맞닿다"
+      },
+      {
+        "en": "meet",
+        "ko": "② (요구·조건 등을) 충족시키다",
+        "ex": "This plan will {{BLANK}} our needs.",
+        "tr": "이 계획은 우리의 필요를 충족할 거야.",
+        "c": "meet needs/requirements = 필요·요구를 충족시키다. 이 문장에는 suit도 들어간다.",
+        "ipa": "mit",
+        "pos": "v.",
+        "word": "meet",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "마주 다가가 딱 맞닿다",
+        "motifHi": "딱 맞닿다",
+        "motifLink": "요구한 선에 딱 맞닿다"
+      },
+      {
+        "en": "office",
+        "ko": "① 사무실",
+        "ex": "She works in an {{BLANK}} downtown.",
+        "tr": "그녀는 시내 사무실에서 일해.",
+        "ipa": "ˈɔfɪs",
+        "pos": "n.",
+        "word": "office",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "맡은 일을 보는 자리",
+        "motifHi": "일을 보는 자리"
+      },
+      {
+        "en": "office",
+        "ko": "② 관직, 공직",
+        "ex": "He held {{BLANK}} for ten years.",
+        "tr": "그는 10년간 공직에 있었어.",
+        "c": "take office(취임하다).",
+        "ipa": "ˈɔfɪs",
+        "pos": "n.",
+        "word": "office",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "맡은 일을 보는 자리",
+        "motifHi": "맡은 일",
+        "motifLink": "나랏일을 맡은 자리가 관직"
+      },
+      {
+        "en": "plan",
+        "ko": "① 계획",
+        "ex": "What are your {{BLANK}}s for the weekend?",
+        "tr": "주말 계획이 뭐야?",
+        "ipa": "plæn",
+        "pos": "n.",
+        "word": "plan",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "할 일을 미리 그려 놓다"
+      },
+      {
+        "en": "plan",
+        "ko": "② 계획하다",
+        "ex": "We're {{BLANK}}ning a trip to Japan.",
+        "tr": "우리는 일본 여행을 계획 중이야.",
+        "c": "plan to visit(방문할 계획이다)처럼 plan + to부정사로 자주 쓴다. 명사로는 make a plan[plans].",
+        "ipa": "plæn",
+        "pos": "v.",
+        "word": "plan",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "할 일을 미리 그려 놓다"
+      },
+      {
+        "en": "pretty",
+        "ko": "① 예쁜",
+        "ex": "She has a {{BLANK}} smile.",
+        "tr": "그녀는 미소가 예뻐.",
+        "c": "이 뜻에서는 lovely와 바꿔 쓸 수 있다.",
+        "ipa": "ˈprɪti",
+        "pos": "adj.",
+        "word": "pretty",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "보기에 제법 괜찮은"
+      },
+      {
+        "en": "pretty",
+        "ko": "② 꽤, 상당히",
+        "ex": "The test was {{BLANK}} hard.",
+        "tr": "시험이 꽤 어려웠어.",
+        "c": "rather·fairly와 같은 말. pretty가 더 회화적이다. 이 문장에는 fairly·rather도 들어간다.",
+        "ipa": "ˈprɪti",
+        "pos": "adv.",
+        "word": "pretty",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "보기에 제법 괜찮은",
+        "motifHi": "제법",
+        "motifLink": "제법 괜찮다의 그 제법"
+      },
+      {
+        "en": "reason",
+        "ko": "① 이유, 까닭",
+        "ex": "What's the {{BLANK}} for your decision?",
+        "tr": "네 결정의 이유가 뭐야?",
+        "c": "reason for + 명사, reason why + 절. 이유를 설명할 땐 The reason is that ~.",
+        "ipa": "ˈrizən",
+        "pos": "n.",
+        "word": "reason",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "왜 그런지 앞뒤를 따지다",
+        "motifHi": "왜 그런지"
+      },
+      {
+        "en": "reason",
+        "ko": "② 이성, 사고력",
+        "ex": "Use your {{BLANK}}, not your feelings.",
+        "tr": "감정 말고 이성을 써.",
+        "c": "'이성'은 reason. use your head·brain은 '머리를 써'.",
+        "ipa": "ˈrizən",
+        "pos": "n.",
+        "word": "reason",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "왜 그런지 앞뒤를 따지다",
+        "motifHi": "앞뒤를 따지다",
+        "motifLink": "앞뒤를 따지는 힘이 이성"
+      }
+    ]
+  },
+  {
+    "ex": 11,
+    "name": "matter",
+    "words": [
+      {
+        "en": "matter",
+        "ko": "① 중요하다",
+        "ex": "It doesn't {{BLANK}} if we're late.",
+        "tr": "우리가 늦어도 상관없어.",
+        "c": "what matters=중요한 것. It doesn't matter=상관없다.",
+        "ipa": "ˈmætɚ",
+        "pos": "v.",
+        "word": "matter",
+        "meow": "It doesn't matter, 상관없다고양. 진짜 상관없는 건 아니고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 4,
+        "motif": "무게가 있어 다뤄야 하는 것",
+        "motifHi": "무게가 있어",
+        "motifLink": "무게가 있다=중요하다"
+      },
+      {
+        "en": "matter",
+        "ko": "② 문제, 일",
+        "ex": "It's only a {{BLANK}} of time.",
+        "tr": "그건 시간문제일 뿐이야.",
+        "c": "What's the matter?(무슨 일이야?)도 이 뜻이다.",
+        "ipa": "ˈmætɚ",
+        "pos": "n.",
+        "word": "matter",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 4,
+        "motif": "무게가 있어 다뤄야 하는 것",
+        "motifHi": "다뤄야 하는 것"
+      },
+      {
+        "en": "matter",
+        "ko": "③ 물질",
+        "ex": "Air is a form of {{BLANK}}.",
+        "tr": "공기는 물질의 한 형태야.",
+        "c": "물질이라는 뜻으로는 셀 수 없다.",
+        "ipa": "ˈmætɚ",
+        "pos": "n.",
+        "word": "matter",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 4,
+        "motif": "무게가 있어 다뤄야 하는 것",
+        "motifHi": "무게가 있어",
+        "motifLink": "질량(무게)이 있는 것이 물질"
+      },
+      {
+        "en": "matter",
+        "ko": "④ ~하든 상관없이",
+        "ex": "No {{BLANK}} how hard it is, keep trying.",
+        "tr": "아무리 어렵더라도 계속 시도해.",
+        "c": "no matter+의문사절: 어떤 상황이어도 뒤 내용은 달라지지 않음.",
+        "ipa": "ˈmætɚ",
+        "pos": "n.",
+        "word": "matter",
+        "fableSrc": {
+          "set": 3,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 4,
+        "motif": "무게가 있어 다뤄야 하는 것",
+        "motifHi": "무게가 있어",
+        "motifLink": "① 중요하다를 거쳐: 어떻든 상관없이"
+      }
+    ]
+  },
+  {
+    "ex": 12,
+    "name": "move",
+    "words": [
+      {
+        "en": "move",
+        "ko": "① 움직이다, 옮기다",
+        "ex": "Don't {{BLANK}}; stay still.",
+        "tr": "움직이지 마, 가만히 있어.",
+        "ipa": "muv",
+        "pos": "v.",
+        "word": "move",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "가만있던 데서 자리를 옮기다"
+      },
+      {
+        "en": "move",
+        "ko": "② 이사하다",
+        "ex": "Before you {{BLANK}} for higher pay, check the cost of living.",
+        "tr": "급여가 더 높은 곳으로 이사하기 전에 생활비를 확인해 봐.",
+        "ipa": "muv",
+        "pos": "v.",
+        "word": "move",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "가만있던 데서 자리를 옮기다",
+        "motifHi": "자리를 옮기다"
+      },
+      {
+        "en": "move",
+        "ko": "③ 감동시키다, 마음을 움직이다",
+        "ex": "Her story {{BLANK}}d everyone in the room.",
+        "tr": "그녀의 이야기는 방에 있던 모두의 마음을 움직였어.",
+        "c": "be moved by ~ = ~에 감동받다.",
+        "ipa": "muv",
+        "pos": "v.",
+        "word": "move",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "가만있던 데서 자리를 옮기다",
+        "motifHi": "가만있던 데서"
+      }
+    ]
+  },
+  {
+    "ex": 13,
+    "name": "past",
+    "words": [
+      {
+        "en": "past",
+        "ko": "① 과거 (↔ future)",
+        "ex": "Don't worry about the {{BLANK}}.",
+        "tr": "과거는 걱정하지 마.",
+        "c": "past=과거 / present=현재 / future=미래.",
+        "ipa": "pæst",
+        "pos": "n.",
+        "word": "past",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "곁을 지나쳐 뒤로 넘어가다",
+        "motifHi": "뒤로 넘어가다"
+      },
+      {
+        "en": "past",
+        "ko": "② 지나서, ~을 지나",
+        "ex": "We walked {{BLANK}} the school.",
+        "tr": "우리는 학교를 지나쳐 걸어갔어.",
+        "c": "'~을 지나'가 핵심. 시각 ten past three(3시 10분)는 미국에선 ten after three가 더 흔하다.",
+        "ipa": "pæst",
+        "pos": "prep.",
+        "word": "past",
+        "meow": "half past six, 여섯 시 반이라고양. 지나갔다는 뜻이고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "곁을 지나쳐 뒤로 넘어가다",
+        "motifHi": "곁을 지나쳐"
+      },
+      {
+        "en": "past",
+        "ko": "③ 과거의, 지난",
+        "ex": "Don't let {{BLANK}} mistakes stop you.",
+        "tr": "과거의 실수가 널 막게 두지 마.",
+        "c": "past mistakes는 과거의 실수, the past few years는 지난 몇 년.",
+        "ipa": "pæst",
+        "pos": "adj.",
+        "word": "past",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "곁을 지나쳐 뒤로 넘어가다",
+        "motifHi": "뒤로 넘어가다"
+      }
+    ]
+  },
+  {
+    "ex": 14,
+    "name": "question",
+    "words": [
+      {
+        "en": "question",
+        "ko": "① 질문, 문제",
+        "ex": "May I ask you a {{BLANK}}?",
+        "tr": "질문 하나 해도 될까요?",
+        "c": "ask a question = 질문하다. 질문뿐 아니라 생각하거나 해결할 문제도 question이다.",
+        "ipa": "ˈkwɛstʃən",
+        "pos": "n.",
+        "word": "question",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "답을 얻으려고 따져 묻다",
+        "motifHi": "답을 얻으려고"
+      },
+      {
+        "en": "question",
+        "ko": "② 의문을 제기하다, 의심하다",
+        "ex": "We should {{BLANK}} our own beliefs, not just other people's.",
+        "tr": "남의 신념뿐 아니라 자신의 신념에도 의문을 제기해야 해.",
+        "c": "주장·판단이 옳은지 따져 묻는 뜻. 단순히 질문한다는 뜻과 구별해.",
+        "ipa": "ˈkwɛstʃən",
+        "pos": "v.",
+        "word": "question",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "답을 얻으려고 따져 묻다",
+        "motifHi": "따져 묻다"
+      },
+      {
+        "en": "question",
+        "ko": "③ 질문하다, 심문하다",
+        "ex": "The police will {{BLANK}} the driver.",
+        "tr": "경찰이 그 운전자에게 질문할 거야.",
+        "c": "question+사람은 그 사람에게 질문하다. 수사에서는 심문하다라는 뜻으로도 써.",
+        "ipa": "ˈkwɛstʃən",
+        "pos": "v.",
+        "word": "question",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "답을 얻으려고 따져 묻다"
+      }
+    ]
+  },
+  {
+    "ex": 15,
+    "name": "rather",
+    "words": [
+      {
+        "en": "rather",
+        "ko": "① 차라리",
+        "ex": "I would {{BLANK}} stay home tonight.",
+        "tr": "오늘 밤엔 차라리 집에 있을래.",
+        "c": "would rather + 동사원형 = 차라리 ~하겠다.",
+        "ipa": "ˈræðɚ",
+        "pos": "adv.",
+        "word": "rather",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 4,
+        "motif": "둘을 견줘 한쪽으로 더 기울어",
+        "motifHi": "한쪽으로 더 기울어"
+      },
+      {
+        "en": "rather",
+        "ko": "② ~보다는, ~ 대신",
+        "ex": "They study causes {{BLANK}} than effects.",
+        "tr": "그들은 결과보다는 원인을 연구해.",
+        "c": "A rather than B=B보다는 A, B 대신 A. 두 대상·행동을 비교한다.",
+        "ipa": "ˈræðɚ",
+        "pos": "adv.",
+        "word": "rather",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 4,
+        "motif": "둘을 견줘 한쪽으로 더 기울어"
+      },
+      {
+        "en": "rather",
+        "ko": "③ 꽤, 다소",
+        "ex": "The water feels {{BLANK}} cold today.",
+        "tr": "오늘 물이 꽤 차갑게 느껴져.",
+        "c": "pretty·fairly와 바꿔 쓸 수 있다. pretty가 더 회화적이다.",
+        "ipa": "ˈræðɚ",
+        "pos": "adv.",
+        "word": "rather",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 4,
+        "motif": "둘을 견줘 한쪽으로 더 기울어",
+        "motifHi": "더 기울어",
+        "motifLink": "차가운 쪽으로 제법 기울었다"
+      },
+      {
+        "en": "rather",
+        "ko": "④ 더 정확히 말하면",
+        "ex": "She is a writer, or {{BLANK}}, a poet.",
+        "tr": "그녀는 작가야. 더 정확히 말하면 시인이지.",
+        "c": "or rather는 앞말을 더 정확한 표현으로 고쳐 말할 때 쓴다.",
+        "ipa": "ˈræðɚ",
+        "pos": "adv.",
+        "word": "rather",
+        "fableSrc": {
+          "set": 3,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 4,
+        "motif": "둘을 견줘 한쪽으로 더 기울어",
+        "motifHi": "한쪽으로 더 기울어",
+        "motifLink": "앞말보다 뒷말이 더 맞다"
+      }
+    ]
+  },
+  {
+    "ex": 16,
+    "name": "report · room · stay 외 4",
+    "words": [
+      {
+        "en": "report",
+        "ko": "① 보고서, 보도",
+        "ex": "I have to write a {{BLANK}} on world history.",
+        "tr": "세계 역사에 관한 보고서를 써야 해.",
+        "ipa": "rɪˈpɔrt",
+        "pos": "n.",
+        "word": "report",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "보고 들은 것을 가져와 알리다"
+      },
+      {
+        "en": "report",
+        "ko": "② 보고하다, 알리다",
+        "ex": "Please {{BLANK}} the accident to the police.",
+        "tr": "그 사고를 경찰에 신고해 줘.",
+        "ipa": "rɪˈpɔrt",
+        "pos": "v.",
+        "word": "report",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "보고 들은 것을 가져와 알리다"
+      },
+      {
+        "en": "room",
+        "ko": "① 방",
+        "ex": "My {{BLANK}} has a big window.",
+        "tr": "내 방엔 큰 창문이 있어.",
+        "ipa": "rum",
+        "pos": "n.",
+        "word": "room",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "벽을 둘러 비워 둔 자리"
+      },
+      {
+        "en": "room",
+        "ko": "② 여지, 자리",
+        "ex": "Is there {{BLANK}} for one more chair?",
+        "tr": "의자 하나 더 놓을 자리 있어?",
+        "c": "make room(자리를 내다)처럼 '공간'을 뜻할 때는 셀 수 없어 a를 붙이지 않는다.",
+        "ipa": "rum",
+        "pos": "n.",
+        "word": "room",
+        "meow": "방 말고 여지도 room이라고양. 개선의 여지는 네가 많다고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "벽을 둘러 비워 둔 자리",
+        "motifHi": "비워 둔 자리"
+      },
+      {
+        "en": "stay",
+        "ko": "① 머무르다, 그대로 있다",
+        "ex": "Please {{BLANK}} here until I come back.",
+        "tr": "내가 돌아올 때까지 여기 머물러 있어 줘.",
+        "ipa": "steɪ",
+        "pos": "v.",
+        "word": "stay",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "떠나지 않고 그 자리에 그대로 있다"
+      },
+      {
+        "en": "stay",
+        "ko": "② 묵다; (상태를) 유지하다",
+        "ex": "We {{BLANK}}ed at a hotel near the beach.",
+        "tr": "우린 해변 근처 호텔에 묵었어.",
+        "c": "호텔에 '묵다'도 stay. stay+형용사(stay calm)는 상태 유지.",
+        "ipa": "steɪ",
+        "pos": "v.",
+        "word": "stay",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "떠나지 않고 그 자리에 그대로 있다",
+        "motifLink": "한동안 그곳을 떠나지 않으니 묵다"
+      },
+      {
+        "en": "study",
+        "ko": "① 공부하다",
+        "ex": "You must {{BLANK}} hard to become a doctor.",
+        "tr": "의사가 되려면 열심히 공부해야 해.",
+        "c": "철자 y → i: study → studied",
+        "ipa": "ˈstʌdi",
+        "pos": "v.",
+        "word": "study",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "알려고 애써 파고들다"
+      },
+      {
+        "en": "study",
+        "ko": "② 연구, 조사",
+        "ex": "The {{BLANK}} followed 100 children for ten years.",
+        "tr": "그 연구는 아이 100명을 10년간 추적했어.",
+        "c": "학술의 '연구'. studies(연구들)로 자주 쓴다. 한국어 '스터디(모임)'는 영어로 a study group.",
+        "ipa": "ˈstʌdi",
+        "pos": "n.",
+        "word": "study",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "알려고 애써 파고들다"
+      },
+      {
+        "en": "type",
+        "ko": "① 종류, 유형",
+        "ex": "What is your blood {{BLANK}}?",
+        "tr": "네 혈액형은 뭐야?",
+        "c": "a type of: ~의 한 유형. blood type: 혈액형.",
+        "ipa": "taɪp",
+        "pos": "n.",
+        "word": "type",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "같은 틀로 찍어 내다",
+        "motifHi": "같은 틀",
+        "motifLink": "같은 틀에서 나온 것끼리 한 종류"
+      },
+      {
+        "en": "type",
+        "ko": "② 타자 치다, 입력하다",
+        "ex": "She can {{BLANK}} very fast.",
+        "tr": "그녀는 타자를 아주 빨리 쳐.",
+        "ipa": "taɪp",
+        "pos": "v.",
+        "word": "type",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "같은 틀로 찍어 내다",
+        "motifHi": "찍어 내다",
+        "motifLink": "글자를 하나씩 찍어 내다"
+      },
+      {
+        "en": "watch",
+        "ko": "① 지켜보다, 시청하다",
+        "ex": "I {{BLANK}} TV after dinner.",
+        "tr": "난 저녁 먹고 TV 봐.",
+        "c": "see는 눈으로 보다, look at은 시선을 두다, watch는 주의 깊게 지켜보다.",
+        "ipa": "wɑtʃ",
+        "pos": "v.",
+        "word": "watch",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "눈을 떼지 않고 지켜보다"
+      },
+      {
+        "en": "watch",
+        "ko": "② 손목시계",
+        "ex": "He looked at his {{BLANK}} to check the time.",
+        "tr": "그는 시간을 보려고 손목시계를 봤어.",
+        "ipa": "wɑtʃ",
+        "pos": "n.",
+        "word": "watch",
+        "meow": "watch, 손목시계라고양. 지켜보는 물건이니까양. 나도 지켜본다고양.",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motifOut": true,
+        "motifOutType": "역사 지식",
+        "motifLink": "'깨어 지키다'라는 옛 뜻에서 온 말"
+      },
+      {
+        "en": "wrong",
+        "ko": "① 틀린, 잘못된 (↔ right)",
+        "ex": "Sorry, I called the {{BLANK}} number.",
+        "tr": "죄송해요, 번호를 잘못 눌렀어요.",
+        "ipa": "rɔŋ",
+        "pos": "adj.",
+        "word": "wrong",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "바른 데서 비틀려 어긋난"
+      },
+      {
+        "en": "wrong",
+        "ko": "② (상태가) 잘못된, 문제 있는",
+        "ex": "Something is {{BLANK}} with my phone.",
+        "tr": "내 폰에 뭔가 문제가 있어.",
+        "ipa": "rɔŋ",
+        "pos": "adj.",
+        "word": "wrong",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "바른 데서 비틀려 어긋난"
+      }
+    ]
+  },
+  {
+    "ex": 17,
+    "name": "short",
+    "words": [
+      {
+        "en": "short",
+        "ko": "① 짧은 (↔ long)",
+        "ex": "She has {{BLANK}} hair.",
+        "tr": "그녀는 머리가 짧아.",
+        "ipa": "ʃɔrt",
+        "pos": "adj.",
+        "word": "short",
+        "fableSrc": {
+          "set": 3,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "길이가 얼마 안 돼 모자라는",
+        "motifHi": "길이가 얼마 안 돼"
+      },
+      {
+        "en": "short",
+        "ko": "② 키가 작은 (↔ tall)",
+        "ex": "My dad is tall, but my mom is {{BLANK}}.",
+        "tr": "아빠는 키가 큰데 엄마는 작아.",
+        "c": "키는 short(↔ tall), 크기는 small(↔ big).",
+        "ipa": "ʃɔrt",
+        "pos": "adj.",
+        "word": "short",
+        "fableSrc": {
+          "set": 3,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "길이가 얼마 안 돼 모자라는",
+        "motifHi": "길이가 얼마 안 돼",
+        "motifLink": "위아래로 잰 길이가 키"
+      },
+      {
+        "en": "short",
+        "ko": "③ 부족한",
+        "ex": "We are {{BLANK}} of time today.",
+        "tr": "우리는 오늘 시간이 부족해.",
+        "c": "be short of/on ~ = ~이 부족하다.",
+        "ipa": "ʃɔrt",
+        "pos": "adj.",
+        "word": "short",
+        "fableSrc": {
+          "set": 3,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "길이가 얼마 안 돼 모자라는",
+        "motifHi": "모자라는",
+        "motifLink": "시간이 얼마 안 돼 모자라다"
+      }
+    ]
+  }
+]

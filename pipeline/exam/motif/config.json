@@ -5,9 +5,41 @@
   "heading": "MOTIF · 단어마다 하나의 그림",
   "about": "MOTIF 단어장(26.12.09 영신): FABLE 안의 단어장. 뜻이 여럿인 단어마다 의미꼴 한 문장(MOTIF)을 두고, 그 단어의 뜻 카드를 한 연습에 모은다. 세트 원본 setNN.json은 pipeline/motif/book.py가 pipeline/motif/motif.json과 FABLE 원본에서 만든다(손으로 고치지 않는다). 플레이 검수(⚑ 고칠 점) 뒤 FABLE과 합친다.",
   "sets": [
-    {"lesson": 1, "name": "움직이는 동사"},
-    {"lesson": 2, "name": "잡고 두는 동사"},
-    {"lesson": 3, "name": "뜻 많은 낱말"},
-    {"lesson": 4, "name": "전치사"}
+    {
+      "lesson": 1,
+      "name": "움직이는 동사"
+    },
+    {
+      "lesson": 2,
+      "name": "잡고 두는 동사"
+    },
+    {
+      "lesson": 3,
+      "name": "뜻 많은 낱말"
+    },
+    {
+      "lesson": 4,
+      "name": "전치사"
+    },
+    {
+      "lesson": 16,
+      "name": "FABLE 1세트 낱말"
+    },
+    {
+      "lesson": 17,
+      "name": "FABLE 2세트 낱말"
+    },
+    {
+      "lesson": 18,
+      "name": "FABLE 3세트 낱말"
+    },
+    {
+      "lesson": 19,
+      "name": "FABLE 4세트 낱말"
+    },
+    {
+      "lesson": 20,
+      "name": "FABLE 5세트 낱말"
+    }
   ]
 }
