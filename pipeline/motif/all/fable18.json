@@ -287,5 +287,248 @@
    }
   ],
   "confidence": "높음"
+ },
+ {
+  "word": "hook",
+  "status": "checked",
+  "motifs": [
+   "굽은 끝에 걸어 붙들다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "굽은 끝"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "horn",
+  "status": "checked",
+  "motifs": [
+   "불면 울리는 짐승의 뿔"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "짐승의 뿔"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "불면 울리는",
+    "link": "옛날엔 짐승 뿔을 불어 알렸다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "경적을 뿔나팔 그림으로 이었다. '불면 울리는'이 ① 염소 뿔을 흐리지 않는지 볼 것",
+  "check": "② link '뿔나팔처럼 … 소리'는 '처럼'으로만 잇고 경적(기기)을 소리로 적음. 뿔나팔 그림은 한 줄 역사로 닿으니 안에 두고 link를 그 한 줄로"
+ },
+ {
+  "word": "pump",
+  "status": "checked",
+  "motifs": [
+   "눌렀다 놓으며 밀어 보내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "repair",
+  "status": "checked",
+  "motifs": [
+   "망가진 데를 손봐 다시 쓰게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "spell",
+  "status": "checked",
+  "motifs": [
+   "한 자 한 자 틀림없이 외다",
+   "같은 날씨나 상태가 죽 이어지는 한동안"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 자 한 자"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "틀림없이 외다",
+    "link": "한 자도 틀리면 안 되는 말이 주문"
+   },
+   {
+    "fable": 3,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "철자·주문은 '말하다' 한 뿌리라 묶고, ③ 기간은 뿌리가 다른 말이라 갈래",
+  "check": "Ⅱ의 '잠깐 이어지다 그치는'이 예문 a long spell of dry weather와 어긋남(꾸밈말이 뜻을 좁힘). '죽 이어지는 한동안'으로"
+ },
+ {
+  "word": "stem",
+  "status": "checked",
+  "motifs": [
+   "뿌리에서 뻗어 올라온 줄기",
+   "흘러가는 것을 둑처럼 막아 세우다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뿌리에서 뻗어 올라온"
+   },
+   {
+    "fable": 3,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "③ 막다는 뿌리가 다른 말(둑을 쌓다)이라 갈래. ②는 linkRoom 9라 굵게만"
+ },
+ {
+  "word": "sum",
+  "status": "checked",
+  "motifs": [
+   "낱낱을 더해 나온 값"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "값",
+    "link": "돈이 얼마인지 더해 나온 값"
+   }
+  ],
+  "confidence": "높음",
+  "note": "total(빠짐없이 다 더한)과는 '나온 값'으로 갈린다"
+ },
+ {
+  "word": "swallow",
+  "status": "checked",
+  "motifs": [
+   "목구멍 너머로 꿀꺽 넘기다",
+   "봄에 와 처마 밑에 집 짓는 새"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어라 갈래"
+ },
+ {
+  "word": "trunk",
+  "status": "checked",
+  "motifs": [
+   "가지를 뺀 굵고 긴 몸통"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "out": true,
+    "type": "역사 지식",
+    "link": "통나무 궤짝이 짐 상자를 거쳐 짐칸으로"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "굵고 긴"
+   }
+  ],
+  "confidence": "중간",
+  "note": "② 짐칸은 통나무 궤짝 그림 한 줄로 이었다. 역사 지식 예외로 뺄지 볼 것",
+  "check": "② 짐칸: 궤짝→여행 상자→차 짐칸 두 단계 옛이야기라 한 줄로 못 닿음(post 우편과 같은 선), hi '몸통'은 짐칸을 그리지 못함 → 예외(역사 지식). ①③에 MOTIF가 남음"
+ },
+ {
+  "word": "tune",
+  "status": "checked",
+  "motifs": [
+   "음 높이를 맞춰 가락이 되게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가락"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "음 높이를 맞춰"
+   }
+  ],
+  "confidence": "높음"
  }
 ]

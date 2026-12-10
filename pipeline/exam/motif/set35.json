@@ -1,0 +1,960 @@
+[
+  {
+    "ex": 1,
+    "name": "breed · carriage · commit 외 3",
+    "words": [
+      {
+        "en": "breed",
+        "ko": "① 기르다, 번식시키다",
+        "ex": "They {{BLANK}} sheep on this farm.",
+        "tr": "여기 농장에서는 양을 번식시켜.",
+        "c": "동물을 새끼 낳게 해 기르는 것. breed-bred-bred. 이 문장에는 raise도 들어간다.",
+        "ipa": "brid",
+        "pos": "v.",
+        "word": "breed",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "새끼를 낳게 해 핏줄을 잇다"
+      },
+      {
+        "en": "breed",
+        "ko": "② 품종",
+        "ex": "What {{BLANK}} is your dog?",
+        "tr": "너네 개는 무슨 품종이야?",
+        "c": "진돗개, 푸들 같은 '종류'를 말한다.",
+        "ipa": "brid",
+        "pos": "n.",
+        "word": "breed",
+        "meow": "내 breed, 품종? 일산 최강 BIG MOUNTAIN 출신이라고양.",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "새끼를 낳게 해 핏줄을 잇다",
+        "motifHi": "핏줄",
+        "motifLink": "같은 핏줄로 이어진 한 갈래"
+      },
+      {
+        "en": "carriage",
+        "ko": "① 마차",
+        "ex": "A horse pulled the {{BLANK}} slowly.",
+        "tr": "말이 마차를 천천히 끌었어.",
+        "c": "말이 끄는 승객용 마차. a horse-drawn carriage라고도 한다.",
+        "ipa": "ˈkærɪdʒ",
+        "pos": "n.",
+        "word": "carriage",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "사람을 태우고 끌려가는 칸"
+      },
+      {
+        "en": "carriage",
+        "ko": "② (영) 객차",
+        "ex": "This train has six {{BLANK}}s.",
+        "tr": "이 기차에는 객차가 여섯 칸 있어.",
+        "c": "영국식 기차 객차. 미국에서는 train car라고 한다.",
+        "ipa": "ˈkærɪdʒ",
+        "pos": "n.",
+        "word": "carriage",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "사람을 태우고 끌려가는 칸"
+      },
+      {
+        "en": "commit",
+        "ko": "① (범죄를) 저지르다",
+        "ex": "He went to prison for a crime he didn't {{BLANK}}.",
+        "tr": "걔는 저지르지도 않은 죄로 감옥에 갔어.",
+        "c": "commit a crime 범죄를 저지르다. 실수를 저지르다는 make a mistake.",
+        "ipa": "kəˈmɪt",
+        "pos": "v.",
+        "word": "commit",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "되돌릴 수 없게 몸을 던져 넣다",
+        "motifHi": "되돌릴 수 없게",
+        "motifLink": "되돌릴 수 없는 짓을 하다"
+      },
+      {
+        "en": "commit",
+        "ko": "② 전념하다, 헌신하다",
+        "ex": "Players whose dream is an Olympic medal must {{BLANK}} to training every day.",
+        "tr": "올림픽 메달이 꿈인 선수들은 매일 훈련에 전념해야 해.",
+        "c": "commit to -ing: 이 to 뒤엔 -ing. 명사 commitment.",
+        "ipa": "kəˈmɪt",
+        "pos": "v.",
+        "word": "commit",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "되돌릴 수 없게 몸을 던져 넣다",
+        "motifHi": "몸을 던져 넣다"
+      },
+      {
+        "en": "curl",
+        "ko": "① 곱슬머리",
+        "ex": "Her hair falls in soft {{BLANK}}s.",
+        "tr": "걔 머리는 부드러운 곱슬로 흘러내려.",
+        "c": "curly hair도 곱슬머리.",
+        "ipa": "kɝl",
+        "pos": "n.",
+        "word": "curl",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "동그랗게 돌돌 말리다"
+      },
+      {
+        "en": "curl",
+        "ko": "② 동그랗게 말(리)다",
+        "ex": "The cat {{BLANK}}ed up on my bed.",
+        "tr": "고양이가 내 침대에서 몸을 동그랗게 말았어.",
+        "c": "curl up=몸을 동그랗게 말다. 종이·연기·고양이가 curl한다.",
+        "ipa": "kɝl",
+        "pos": "v.",
+        "word": "curl",
+        "meow": "curl up, 동그랗게 말고 자는 건 내 전공이라고양. 침대는 내 거고양.",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "동그랗게 돌돌 말리다"
+      },
+      {
+        "en": "delight",
+        "ko": "① 큰 기쁨",
+        "ex": "Heidi's eyes shone with {{BLANK}}.",
+        "tr": "하이디의 눈이 기쁨으로 반짝였어.",
+        "c": "to my delight: 기쁘게도.",
+        "ipa": "dɪˈlaɪt",
+        "pos": "n.",
+        "word": "delight",
+        "meow": "새끼 고양이 보고 눈 안 반짝이면 사람도 아니라고양.",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "얼굴이 환해질 만큼 기쁘게 하다"
+      },
+      {
+        "en": "delight",
+        "ko": "② 기쁘게 하다",
+        "ex": "I was {{BLANK}}ed to hear the news.",
+        "tr": "그 소식 듣고 얼마나 기뻤는지 몰라.",
+        "c": "be delighted: 아주 기쁘다. 기쁨을 주는 것은 delightful. 이 문장에는 overjoy도 들어간다.",
+        "ipa": "dɪˈlaɪt",
+        "pos": "v.",
+        "word": "delight",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "얼굴이 환해질 만큼 기쁘게 하다"
+      },
+      {
+        "en": "dull",
+        "ko": "① 지루한, 따분한",
+        "ex": "The movie was long and {{BLANK}}, so I got bored.",
+        "tr": "영화가 길고 따분해서 난 지루해졌어.",
+        "c": "boring과 같은 뜻. 지루해진 사람은 bored. 날씨에 쓰면 '흐린'.",
+        "ipa": "dʌl",
+        "pos": "adj.",
+        "word": "dull",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "날이 서지 않아 뭉툭하고 둔한",
+        "motifHi": "날이 서지 않아",
+        "motifLink": "날 선 맛이 없어 밋밋하고 따분하다"
+      },
+      {
+        "en": "dull",
+        "ko": "② 무딘",
+        "ex": "This knife is too {{BLANK}} to cut meat.",
+        "tr": "이 칼은 너무 무뎌서 고기가 안 썰려.",
+        "c": "날이 안 선 것. 반대는 sharp(날카로운). 머리가 dull하면 둔한 것.",
+        "ipa": "dʌl",
+        "pos": "adj.",
+        "word": "dull",
+        "meow": "수업이 아니라 네 연필이 dull, 무딘 거라고양. 깎으라고양.",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "날이 서지 않아 뭉툭하고 둔한"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "name": "enclose · faint · furnish 외 3",
+    "words": [
+      {
+        "en": "enclose",
+        "ko": "① 동봉하다",
+        "ex": "I {{BLANK}}d a photograph with my letter.",
+        "tr": "편지에 사진 한 장을 동봉했어.",
+        "c": "명사 enclosure는 동봉물. 이 문장에는 include도 들어간다.",
+        "ipa": "ɪnˈkloʊz",
+        "pos": "v.",
+        "word": "enclose",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "빙 둘러 막아 그 안에 넣다",
+        "motifHi": "그 안에 넣다",
+        "motifLink": "봉투 안에 함께 넣다"
+      },
+      {
+        "en": "enclose",
+        "ko": "② 둘러싸다, 에워싸다",
+        "ex": "A tall fence {{BLANK}}s the garden.",
+        "tr": "높은 울타리가 정원을 둘러싸고 있어.",
+        "c": "명사 enclosure는 울타리 친 구역.",
+        "ipa": "ɪnˈkloʊz",
+        "pos": "v.",
+        "word": "enclose",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "빙 둘러 막아 그 안에 넣다",
+        "motifHi": "빙 둘러 막아"
+      },
+      {
+        "en": "faint",
+        "ko": "① 희미한",
+        "ex": "I heard a {{BLANK}} sound outside.",
+        "tr": "밖에서 희미한 소리가 들렸어.",
+        "c": "빛·소리·기억이 흐릿하고 약한 것. a faint hope(희미한 희망).",
+        "ipa": "feɪnt",
+        "pos": "adj.",
+        "word": "faint",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "힘이 빠져 가물가물 꺼져 가는",
+        "motifHi": "가물가물 꺼져 가는"
+      },
+      {
+        "en": "faint",
+        "ko": "② 기절하다",
+        "ex": "She {{BLANK}}ed in the hot sun.",
+        "tr": "걔 뙤약볕에 기절했어.",
+        "c": "feel faint는 '어지럽다'.",
+        "ipa": "feɪnt",
+        "pos": "v.",
+        "word": "faint",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "힘이 빠져 가물가물 꺼져 가는",
+        "motifLink": "정신이 가물가물 꺼져 쓰러진다"
+      },
+      {
+        "en": "furnish",
+        "ko": "① 가구를 갖추다",
+        "ex": "They {{BLANK}}ed the room with a bed and a desk.",
+        "tr": "그들은 방에 침대와 책상을 들여놨어.",
+        "c": "furniture(가구)를 들이는 것. a furnished room=가구 딸린 방.",
+        "ipa": "ˈfɝnɪʃ",
+        "pos": "v.",
+        "word": "furnish",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "있어야 할 것을 갖춰 넣어 주다",
+        "motifLink": "방에 있어야 할 가구를 넣다"
+      },
+      {
+        "en": "furnish",
+        "ko": "② (정보·증거 등을) 제공하다",
+        "ex": "The witness can {{BLANK}} us with more details.",
+        "tr": "그 증인은 우리에게 더 자세한 정보를 제공할 수 있어.",
+        "c": "furnish/provide A with B는 같은 뜻: A에게 B를 제공하다.",
+        "ipa": "ˈfɝnɪʃ",
+        "pos": "v.",
+        "word": "furnish",
+        "acceptedAnswers": [
+          "provide"
+        ],
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "있어야 할 것을 갖춰 넣어 주다"
+      },
+      {
+        "en": "issue",
+        "ko": "① 문제, 쟁점",
+        "ex": "School violence is an {{BLANK}} that every school must deal with.",
+        "tr": "학교 폭력은 모든 학교가 다뤄야 할 문제야.",
+        "c": "논의해야 할 사회 문제·쟁점. 잡지의 '호'(the May issue)도 issue.",
+        "ipa": "ˈɪʃu",
+        "pos": "n.",
+        "word": "issue",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "밖으로 내어 모두 앞에 놓다",
+        "motifHi": "모두 앞에 놓다",
+        "motifLink": "모두 앞에 놓인 문젯거리"
+      },
+      {
+        "en": "issue",
+        "ko": "② (공식적으로) 발표하다, 발급하다",
+        "ex": "The city {{BLANK}}d a warning to people whose homes are near the river.",
+        "tr": "시는 강 근처에 사는 사람들에게 경보를 발령했어.",
+        "c": "경보·성명을 내다. 여권·표를 '발급하다'에도 쓴다.",
+        "ipa": "ˈɪʃu",
+        "pos": "v.",
+        "word": "issue",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "밖으로 내어 모두 앞에 놓다"
+      },
+      {
+        "en": "lamb",
+        "ko": "① 새끼 양",
+        "ex": "A little {{BLANK}} followed its mother.",
+        "tr": "새끼 양이 어미를 졸졸 따라갔어.",
+        "c": "발음 주의: b는 묵음, [램]. 어른 양은 sheep, 새끼 양은 lamb.",
+        "ipa": "læm",
+        "pos": "n.",
+        "word": "lamb",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "아직 다 자라지 않은 어린 양"
+      },
+      {
+        "en": "lamb",
+        "ko": "② 양고기",
+        "ex": "We had some {{BLANK}} for dinner.",
+        "tr": "우리는 저녁으로 양고기를 좀 먹었어.",
+        "c": "어린 양의 고기. 음식으로 말할 때는 보통 셀 수 없는 명사.",
+        "ipa": "læm",
+        "pos": "n.",
+        "word": "lamb",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "아직 다 자라지 않은 어린 양",
+        "motifHi": "어린 양",
+        "motifLink": "그 어린 양의 고기"
+      },
+      {
+        "en": "liquid",
+        "ko": "① 액체",
+        "ex": "Water is a {{BLANK}} at room temperature.",
+        "tr": "물은 실온에서 액체야.",
+        "ipa": "ˈlɪkwɪd",
+        "pos": "n.",
+        "word": "liquid",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "굳지 않아 그릇 모양대로 흐르는"
+      },
+      {
+        "en": "liquid",
+        "ko": "② 액체의, 액체 상태의",
+        "ex": "Ice turns into {{BLANK}} water when it melts.",
+        "tr": "얼음은 녹으면 액체 상태의 물이 돼.",
+        "c": "고체는 solid, 기체는 gas.",
+        "ipa": "ˈlɪkwɪd",
+        "pos": "adj.",
+        "word": "liquid",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "굳지 않아 그릇 모양대로 흐르는"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "entertain",
+    "words": [
+      {
+        "en": "entertain",
+        "ko": "① 즐겁게 하다",
+        "ex": "The magician {{BLANK}}ed the children for an hour.",
+        "tr": "마술사가 한 시간 동안 애들을 즐겁게 해 줬어.",
+        "c": "명사는 entertainment(오락).",
+        "ipa": "ˌɛntɚˈteɪn",
+        "pos": "v.",
+        "word": "entertain",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "안으로 맞아들여 즐겁게 붙들어 두다",
+        "motifHi": "즐겁게 붙들어 두다"
+      },
+      {
+        "en": "entertain",
+        "ko": "② 손님을 대접하다",
+        "ex": "My parents are used to {{BLANK}}ing guests.",
+        "tr": "우리 부모님은 손님 대접하는 데 익숙해.",
+        "ipa": "ˌɛntɚˈteɪn",
+        "pos": "v.",
+        "word": "entertain",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "안으로 맞아들여 즐겁게 붙들어 두다"
+      },
+      {
+        "en": "entertain",
+        "ko": "③ (생각·가능성을) 고려하다",
+        "ex": "We should {{BLANK}} the possibility that we are wrong.",
+        "tr": "우리가 틀렸을 가능성도 고려해야 해.",
+        "c": "entertain an idea: 따져 볼 뿐, 동의한다는 뜻은 아니다.",
+        "ipa": "ˌɛntɚˈteɪn",
+        "pos": "v.",
+        "word": "entertain",
+        "fableSrc": {
+          "set": 20,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "안으로 맞아들여 즐겁게 붙들어 두다",
+        "motifHi": "안으로 맞아들여",
+        "motifLink": "② 대접을 거쳐: 생각을 손님처럼 맞다"
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "name": "mineral · multiply · noble 외 3",
+    "words": [
+      {
+        "en": "mineral",
+        "ko": "① 미네랄, 무기질",
+        "ex": "This water is rich in {{BLANK}}s.",
+        "tr": "이 물엔 미네랄이 풍부해.",
+        "ipa": "ˈmɪnərəl",
+        "pos": "n.",
+        "word": "mineral",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "땅속 바위를 이루는 알갱이",
+        "motifHi": "알갱이",
+        "motifLink": "② 광물을 거쳐: 몸에 드는 그 알갱이"
+      },
+      {
+        "en": "mineral",
+        "ko": "② 광물",
+        "ex": "This rock contains several {{BLANK}}s.",
+        "tr": "이 바위에는 여러 광물이 들어 있어.",
+        "c": "자연에서 생기는 일정한 성질의 무기질 물질. quartz는 석영이라는 광물이다.",
+        "ipa": "ˈmɪnərəl",
+        "pos": "n.",
+        "word": "mineral",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "땅속 바위를 이루는 알갱이"
+      },
+      {
+        "en": "multiply",
+        "ko": "① 곱하다",
+        "ex": "{{BLANK}} six by four and you get twenty-four.",
+        "tr": "6 곱하기 4 하면 24야.",
+        "c": "multiply A by B=A에 B를 곱하다. 나누기는 divide.",
+        "ipa": "ˈmʌltəˌplaɪ",
+        "pos": "v.",
+        "word": "multiply",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "같은 것을 여러 겹으로 불리다",
+        "motifLink": "같은 수를 여러 번 겹쳐 더하는 셈"
+      },
+      {
+        "en": "multiply",
+        "ko": "② 늘어나다, 증가시키다",
+        "ex": "Problems {{BLANK}} when we ignore them.",
+        "tr": "문제를 무시하면 문제가 늘어나.",
+        "c": "곱셈에서 온 뜻으로, 몇 배로 불어나는 느낌이다. 이 뜻에서는 increase와 바꿔 쓸 수 있다.",
+        "ipa": "ˈmʌltəˌplaɪ",
+        "pos": "v.",
+        "word": "multiply",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "같은 것을 여러 겹으로 불리다",
+        "motifHi": "여러 겹으로 불리다"
+      },
+      {
+        "en": "noble",
+        "ko": "① 고결한, 숭고한",
+        "ex": "Saving the child was a {{BLANK}} act.",
+        "tr": "그 아이를 구한 건 고결한 행동이었어.",
+        "ipa": "ˈnoʊbəl",
+        "pos": "adj.",
+        "word": "noble",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "남들이 우러러볼 만큼 높고 귀한"
+      },
+      {
+        "en": "noble",
+        "ko": "② 귀족의",
+        "ex": "She was born into a {{BLANK}} family.",
+        "tr": "그녀는 귀족 가문에서 태어났어.",
+        "c": "명사로는 '귀족': a noble, the nobles.",
+        "ipa": "ˈnoʊbəl",
+        "pos": "adj.",
+        "word": "noble",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "남들이 우러러볼 만큼 높고 귀한",
+        "motifHi": "높고 귀한",
+        "motifLink": "태어난 신분이 높고 귀하다"
+      },
+      {
+        "en": "release",
+        "ko": "① 풀어 주다, 석방하다",
+        "ex": "Nelson Mandela was {{BLANK}}d from prison in 1990 after 27 years.",
+        "tr": "넬슨 만델라는 27년 만인 1990년에 감옥에서 풀려났어.",
+        "c": "동물을 '놓아주다'도 release.",
+        "ipa": "rɪˈlis",
+        "pos": "v.",
+        "word": "release",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "쥐고 있던 것을 놓아 내보내다"
+      },
+      {
+        "en": "release",
+        "ko": "② 공개하다, 발매하다",
+        "ex": "The band, whose last song was a big hit, will {{BLANK}} a new one in May.",
+        "tr": "지난 노래가 대박 난 그 밴드가 5월에 신곡을 낼 거야.",
+        "c": "a new release는 신곡·신작. 영화 '개봉'도 release.",
+        "ipa": "rɪˈlis",
+        "pos": "v.",
+        "word": "release",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "쥐고 있던 것을 놓아 내보내다",
+        "motifHi": "내보내다"
+      },
+      {
+        "en": "rubber",
+        "ko": "① 고무",
+        "ex": "{{BLANK}} is used to make car tires.",
+        "tr": "고무는 자동차 타이어를 만드는 데 쓰여.",
+        "ipa": "ˈrʌbɚ",
+        "pos": "n.",
+        "word": "rubber",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "문질러 지우는 말랑하고 질긴 것",
+        "motifHi": "말랑하고 질긴 것"
+      },
+      {
+        "en": "rubber",
+        "ko": "② (영) 지우개",
+        "ex": "May I borrow your {{BLANK}} for a moment?",
+        "tr": "지우개 잠깐 빌려도 돼?",
+        "c": "영국식 rubber는 지우개. 미국에서는 eraser가 보통이고, rubber는 콘돔을 뜻하는 속어로도 쓰인다.",
+        "ipa": "ˈrʌbɚ",
+        "pos": "n.",
+        "word": "rubber",
+        "acceptedAnswers": [
+          "eraser"
+        ],
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "문질러 지우는 말랑하고 질긴 것"
+      },
+      {
+        "en": "ruler",
+        "ko": "① 자",
+        "ex": "Draw a line with your {{BLANK}}.",
+        "tr": "자 대고 선 그어.",
+        "c": "rule에는 '선을 긋다'라는 뜻도 있다. 선 긋는 도구=자.",
+        "ipa": "ˈrulɚ",
+        "pos": "n.",
+        "word": "ruler",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "곧은 금을 긋고 따르게 하는 것",
+        "motifHi": "곧은 금을 긋고"
+      },
+      {
+        "en": "ruler",
+        "ko": "② 통치자",
+        "ex": "The king was a wise {{BLANK}}.",
+        "tr": "그 왕은 현명한 통치자였어.",
+        "c": "rule(다스리다)+er=다스리는 사람. 자와 통치자, 둘 다 ruler.",
+        "ipa": "ˈrulɚ",
+        "pos": "n.",
+        "word": "ruler",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "곧은 금을 긋고 따르게 하는 것",
+        "motifHi": "따르게 하는 것",
+        "motifLink": "법이라는 금을 긋고 다스리는 사람"
+      }
+    ]
+  },
+  {
+    "ex": 5,
+    "name": "pity",
+    "words": [
+      {
+        "en": "pity",
+        "ko": "① 유감스러운 일",
+        "ex": "What a {{BLANK}} you missed the party!",
+        "tr": "네가 파티에 못 오다니 아쉽다!",
+        "c": "It's a pity (that)~로도 쓴다.",
+        "ipa": "ˈpɪti",
+        "pos": "n.",
+        "word": "pity",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "딱한 것을 보고 안쓰러워하다",
+        "motifHi": "안쓰러워하다",
+        "motifLink": "안쓰러울 만큼 아쉬운 일"
+      },
+      {
+        "en": "pity",
+        "ko": "② 동정, 연민",
+        "ex": "Take {{BLANK}} on the poor cat and feed it.",
+        "tr": "불쌍한 고양이 가엾게 여겨서 밥 좀 줘.",
+        "c": "take pity on, feel pity for: ~를 불쌍히 여기다.",
+        "ipa": "ˈpɪti",
+        "pos": "n.",
+        "word": "pity",
+        "meow": "불쌍한 척은 고양이 필살기라고양. 또 넘어갔다고양.",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "딱한 것을 보고 안쓰러워하다"
+      },
+      {
+        "en": "pity",
+        "ko": "③ 불쌍히 여기다, 동정하다",
+        "ex": "I {{BLANK}} anyone who has no friends.",
+        "tr": "친구가 하나도 없는 사람은 안타까워.",
+        "c": "동사로는 전치사 없이 바로 사람을 목적어로 쓴다.",
+        "ipa": "ˈpɪti",
+        "pos": "v.",
+        "word": "pity",
+        "fableSrc": {
+          "set": 20,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "딱한 것을 보고 안쓰러워하다"
+      }
+    ]
+  },
+  {
+    "ex": 6,
+    "name": "spoil",
+    "words": [
+      {
+        "en": "spoil",
+        "ko": "① 망치다",
+        "ex": "The rain {{BLANK}}ed our camping trip.",
+        "tr": "비가 우리 캠핑 여행을 망쳤어.",
+        "c": "다 된 일을 못 쓰게 망치다. Don't spoil the fun(초 치지 마). 이 문장에는 wreck도 들어간다.",
+        "ipa": "spɔɪl",
+        "pos": "v.",
+        "word": "spoil",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "좋던 것을 못 쓰게 버려 놓다"
+      },
+      {
+        "en": "spoil",
+        "ko": "② (음식이) 상하다",
+        "ex": "Milk {{BLANK}}s fast in hot weather.",
+        "tr": "더운 날씨엔 우유가 금방 상해.",
+        "ipa": "spɔɪl",
+        "pos": "v.",
+        "word": "spoil",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "좋던 것을 못 쓰게 버려 놓다",
+        "motifHi": "못 쓰게",
+        "motifLink": "음식이 못 쓰게 되면 상한 것"
+      },
+      {
+        "en": "spoil",
+        "ko": "③ 버릇없이 키우다",
+        "ex": "Don't {{BLANK}} the child with too many gifts.",
+        "tr": "선물을 너무 많이 줘서 아이를 버릇없이 키우지 마.",
+        "c": "a spoiled child는 버릇없는 아이.",
+        "ipa": "spɔɪl",
+        "pos": "v.",
+        "word": "spoil",
+        "fableSrc": {
+          "set": 20,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "좋던 것을 못 쓰게 버려 놓다",
+        "motifHi": "버려 놓다",
+        "motifLink": "오냐오냐해서 아이를 버려 놓다"
+      }
+    ]
+  },
+  {
+    "ex": 7,
+    "name": "stitch · tin · whose",
+    "words": [
+      {
+        "en": "stitch",
+        "ko": "① 바늘땀, 한 땀",
+        "ex": "The doctor closed the cut with six {{BLANK}}es.",
+        "tr": "의사가 상처를 여섯 바늘로 꿰맸어.",
+        "ipa": "stɪtʃ",
+        "pos": "n.",
+        "word": "stitch",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "바늘로 한 땀 한 땀 떠서 잇다",
+        "motifHi": "한 땀 한 땀"
+      },
+      {
+        "en": "stitch",
+        "ko": "② 꿰매다",
+        "ex": "She {{BLANK}}ed the torn shirt by hand.",
+        "tr": "그녀는 찢어진 셔츠를 손으로 꿰맸어.",
+        "ipa": "stɪtʃ",
+        "pos": "v.",
+        "word": "stitch",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "바늘로 한 땀 한 땀 떠서 잇다"
+      },
+      {
+        "en": "tin",
+        "ko": "① 주석, 양철",
+        "ex": "This toy is made of {{BLANK}}.",
+        "tr": "이 장난감은 양철로 만든 거야.",
+        "c": "금속 원소인 주석. 양철은 철판에 주석을 입힌 재료로, tin이라 부르기도 한다.",
+        "ipa": "tɪn",
+        "pos": "n.",
+        "word": "tin",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "녹슬지 않게 입히는 은빛 금속"
+      },
+      {
+        "en": "tin",
+        "ko": "② (영) 깡통, 통조림",
+        "ex": "Open a {{BLANK}} of bean soup.",
+        "tr": "콩 수프 통조림 하나 따.",
+        "c": "영국에선 통조림 깡통을 tin, 미국에선 can이라 부른다.",
+        "ipa": "tɪn",
+        "pos": "n.",
+        "word": "tin",
+        "acceptedAnswers": [
+          "can"
+        ],
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "녹슬지 않게 입히는 은빛 금속",
+        "motifHi": "금속",
+        "motifLink": "양철로 만든 통이 깡통"
+      },
+      {
+        "en": "whose",
+        "ko": "① 누구의",
+        "ex": "{{BLANK}} phone is this? Someone left it on my desk.",
+        "tr": "이거 누구 폰이야? 누가 내 책상에 두고 갔어.",
+        "c": "who's(who is)와 발음이 같다. Whose is this?처럼 명사 없이도 쓴다.",
+        "ipa": "huz",
+        "pos": "det.",
+        "word": "whose",
+        "meow": "수업 중에 울리면 누구 폰이든 압수라고양.",
+        "fableSrc": {
+          "set": 20,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "누구에게 딸린 것인지 짚는 말"
+      },
+      {
+        "en": "whose",
+        "ko": "② (사람·사물 뒤) 그의 (관계대명사)",
+        "ex": "I have a friend {{BLANK}} mom runs a small restaurant.",
+        "tr": "나한테 엄마가 작은 식당을 하는 친구가 있어.",
+        "c": "whose 뒤엔 명사가 바로 온다: a friend whose mom = 엄마가 ~인 친구.",
+        "ipa": "huz",
+        "pos": "pron.",
+        "word": "whose",
+        "fableSrc": {
+          "set": 20,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "누구에게 딸린 것인지 짚는 말",
+        "motifHi": "누구에게 딸린 것인지",
+        "motifLink": "앞말에 딸린 것"
+      }
+    ]
+  }
+]

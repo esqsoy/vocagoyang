@@ -1,0 +1,350 @@
+[
+ {
+  "word": "absolutely",
+  "status": "checked",
+  "motifs": [
+   "조금도 남김없이 온전히"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "온전히",
+    "link": "온전히 그렇다는 대답"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "fairly",
+  "status": "checked",
+  "motifs": [
+   "아주는 아니어도 제법 되는 만큼",
+   "어느 쪽으로도 치우치지 않고 고르게"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "'꽤'를 '알맞게'로 이었다. 갈래로 볼 수도 있다",
+  "check": "'알맞게 → 꽤'는 화살표 토막말이고 알맞음에서 꽤(제법 많이)로 학생이 못 건넘. 가장 흔한 ① 꽤가 link에만 기대므로 갈래"
+ },
+ {
+  "word": "metric",
+  "status": "checked",
+  "motifs": [
+   "정해 둔 잣대에 대어 재는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "미터를 잣대로 정해 재는 방식"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "잣대"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "plural",
+  "status": "checked",
+  "motifs": [
+   "하나보다 많음을 나타내는 꼴"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "quarrel",
+  "status": "checked",
+  "motifs": [
+   "화가 나서 말로 맞붙어 다투다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻. fight와는 '말로'로 갈린다"
+ },
+ {
+  "word": "singular",
+  "status": "checked",
+  "motifs": [
+   "딱 하나뿐임을 나타내는 꼴"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "sting",
+  "status": "checked",
+  "motifs": [
+   "뾰족한 침으로 콕 찔러 따갑게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "침으로 콕 찔러"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "따갑게 하다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "tense",
+  "status": "checked",
+  "motifs": [
+   "줄을 잡아당긴 듯 팽팽한",
+   "동사가 때를 나타내는 꼴"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어라 갈래(FABLE 해설도 그렇게 적음)"
+ },
+ {
+  "word": "tidy",
+  "status": "checked",
+  "motifs": [
+   "저마다 제자리에 가지런히 놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻. clean과는 '제자리에'로 갈린다"
+ },
+ {
+  "word": "undo",
+  "status": "checked",
+  "motifs": [
+   "해 놓은 것을 거꾸로 돌려 없애다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "거꾸로 돌려",
+    "link": "묶어 놓은 것을 거꾸로 돌려 풀다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "upright",
+  "status": "checked",
+  "motifs": [
+   "기울지 않고 위로 곧게 선 채"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "whistle",
+  "status": "checked",
+  "motifs": [
+   "좁은 틈으로 숨을 불어 삑 울리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "worse",
+  "status": "checked",
+  "motifs": [
+   "둘을 견주어 더 나쁜 쪽으로"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "worst",
+  "status": "checked",
+  "motifs": [
+   "모두를 견주어 가장 나쁜 쪽으로"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ },
+ {
+  "word": "wreck",
+  "status": "checked",
+  "motifs": [
+   "크게 부숴 못 쓰는 덩어리로 만들다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "못 쓰는 덩어리"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "spoil(좋던 것을 버려 놓다)과는 '크게 부숴'로 갈린다"
+ },
+ {
+  "word": "yearly",
+  "status": "checked",
+  "motifs": [
+   "한 해가 돌아올 때마다 한 번씩"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 두 뜻"
+ }
+]
