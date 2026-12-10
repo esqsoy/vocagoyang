@@ -12,6 +12,7 @@
 - Codex 직검수 239장을 팀이 판정해 반영(받음 34·손봐 받음 88·돌려놓음 84). 답장: [reviews/codex-motif-20261211/RESPONSE.md](reviews/codex-motif-20261211/RESPONSE.md). MOTIF 기준은 [MOTIF 안내 '쓰는 기준'](pipeline/motif/README.md)에 모았고 AGENTS.md 3이 가리킨다.
 - 꼬리줄은 불변화사 MOTIF 그대로, 켜지는 성분만 굵게(tailHi). FABLE 정리로 뺀 7단어는 MOTIF에서 거른다. 책 52세트·505연습·3,568장.
 - 영신 결정: 한 연습 = 한 단어는 그대로(FABLE과 합칠 때 섞인다).
+- 12-11 배포(6b406cf, 공개 해시 일치).
 
 ## 2026-12-10 · MOTIF 전체와 구동사 시범
 

@@ -2405,3 +2405,4 @@
 - 버그(Codex 지적): book.py가 FABLE 정리(prune-20261010)로 뺀 7단어(alright, buck, e-mail, gig, jumper, ounce, reckon)를 읽었다. 걸러 내고 all/에서도 뺐다. 책 52세트·505연습·3,568장.
 - 원칙 알리기: 검산에서 쌓인 MOTIF 기준(작업 지시문에만 있었다)을 [MOTIF 안내 '쓰는 기준'](pipeline/motif/README.md)에 모으고, AGENTS.md 3에서 가리키게 했다(Codex가 읽는 파일). 카드별 답장은 `reviews/codex-motif-20261211/RESPONSE.md`. PRINCIPLES 16에 경위.
 - 검증(새로 실행): book --check, assemble 문제 0, deepcheck motif A8 0(A6 8은 FABLE 해설·대사 그대로라 기준선), linecheck 3,568장 0/0, 전체 검사 58개 통과, give up·prime 화면 확인.
+- 배포: 6b406cf를 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-11 01:43 KST).

@@ -1,3 +1,12 @@
+# Codex MOTIF 직검수 판정 반영 · 2026-12-11
+
+- 영신 "챗지피티의 검수를 봐줘", "챗지피티도 원칙을 알려줘". Codex d98174f(239장 교정)를 받고 팀 판정(받음 34·손봐 받음 88·돌려놓음 84)을 얹은 [6b406cf](https://github.com/esqsoy/vocagoyang/commit/6b406cf)까지 origin/main에 fast-forward(f5f07cc 다음).
+- 포함: MOTIF 판정 반영, 꼬리줄 속 굵게(motifSubHi), FABLE 정리로 뺀 7단어 거름(52세트·505연습·3,568장), MOTIF 쓰는 기준(pipeline/motif/README.md, AGENTS.md 3), Codex 답장(reviews/codex-motif-20261211/RESPONSE.md).
+- 공개 여덟 HTML 해시가 6b406cf blob과 모두 같다(12-11 01:43 KST 확인). 인덱스 fabbfbf, FABLE 8a29edc, 마더텅 2b82b89, EBS 441665e, 토익 92ba1fd, 토플 9857b9f, GRE 503f762, MOTIF 7ccc2e2. 공개 MOTIF 페이지 52세트·3,568장·페이지 오류 없음.
+- 배포 전 검사(6b406cf 내용으로 새로 실행): 58개 모두 통과, linecheck 0/0, deepcheck motif A8 0. 화면은 Chromium 390px만.
+
+---
+
 # MOTIF 전체(FABLE 다의어 1,539단어)·구동사 off·up 시범 · 2026-12-10
 
 - 영신 "전체 작업을 해버리자!", "모두 네 추천대로 진행하자". 커밋 [6ad4b8d](https://github.com/esqsoy/vocagoyang/commit/6ad4b8d)까지 origin/main에 fast-forward(ab8cf58 다음).
