@@ -1,3 +1,22 @@
+# MOTIF 팀 직검수 반영·영신 결정 · 2026-12-11
+
+- 영신이 "팀원들과 직검수한번 돌려보는게 어때? 개선점도 찾고"라고 해서 팀 직검수를 했고, 결과를 보고 "전부 추천대로 갑시다"라고 했다. [7a8a458](https://github.com/esqsoy/vocagoyang/commit/7a8a458)까지 origin/main에 fast-forward했다(f1583af 다음). a0938df와 a4a9bbf도 함께 들어갔다.
+- 포함된 것:
+  - 직검수 반영: 책 카드 253장, link 금지 꼴 0.
+  - 중복 문장 세 단어 합침과 book.py 검사.
+  - prime·regression ②를 '과학 용어'로, draw ③을 '유래 모름'으로.
+  - 엔진의 MOTIF 표시 둘: 앞 카드와 똑같은 MOTIF 줄은 옅게, 갈래 카드에는 다른 갈래 문장을 옅게 한 줄. 토익·토플·GRE·MOTIF가 같은 엔진이다.
+  - 직검수 페이지 도구의 MOTIF 칸.
+- 공개 여덟 HTML 해시가 7a8a458 blob과 모두 같다(12-11 02:43 KST 확인).
+  - 인덱스 fabbfbf, FABLE 8a29edc, 마더텅 2b82b89, EBS 441665e
+  - 토익 4256499, 토플 777fb38, GRE 3f4a787, MOTIF 0ac14e3
+  - 공개 MOTIF 페이지는 52세트·3,568장이고 페이지 오류가 없다.
+- 배포 전 검사(7a8a458 내용으로 새로 실행):
+  - 58개 모두 통과, book --check 오류 0, deepcheck motif A8 0, linecheck 0/0.
+  - 화면은 Chromium 390px로만 봤다(cook ①→② 옅게, match Ⅱ의 Ⅰ 문장). 실제 iPhone Safari는 보지 않았다.
+
+---
+
 # Codex MOTIF 직검수 판정 반영 · 2026-12-11
 
 - 영신 "챗지피티의 검수를 봐줘", "챗지피티도 원칙을 알려줘". Codex d98174f(239장 교정)를 받고 팀 판정(받음 34·손봐 받음 88·돌려놓음 84)을 얹은 [6b406cf](https://github.com/esqsoy/vocagoyang/commit/6b406cf)까지 origin/main에 fast-forward(f5f07cc 다음).

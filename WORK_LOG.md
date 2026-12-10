@@ -2444,3 +2444,4 @@
   - book --check 오류 0. deepcheck motif A6 8(기준선), A8 0. linecheck 0/0.
   - 전체 검사 58개 통과.
   - 화면 확인: cook ①→② 옅게, match Ⅱ에 Ⅰ 문장.
+- 배포: 7a8a458(a0938df·a4a9bbf 포함)을 main에 fast-forward, 공개 여덟 HTML 해시 일치(12-11 02:43 KST), 공개 MOTIF 52세트·3,568장 오류 없음.
