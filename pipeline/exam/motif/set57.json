@@ -1,8 +1,592 @@
 [
   {
     "ex": 1,
-    "name": "militant · mummy · mushroom 외 3",
+    "name": "adhere · articulate · breakdown 외 3",
     "words": [
+      {
+        "en": "adhere",
+        "ko": "① 들러붙다",
+        "ex": "The sticker won't {{BLANK}} to a wet wall.",
+        "tr": "스티커가 젖은 벽에는 안 붙어.",
+        "c": "이 문장에는 attach도 들어간다. The glue adheres well처럼 to 없이도 쓴다.",
+        "ipa": "ædˈhɪr",
+        "pos": "v.",
+        "word": "adhere",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "빈틈없이 딱 붙어 벗어나지 않다",
+        "motifHi": "빈틈없이 딱 붙어"
+      },
+      {
+        "en": "adhere",
+        "ko": "② (규칙을) 지키다, 따르다",
+        "ex": "Everyone must {{BLANK}} to the school rules.",
+        "tr": "모두가 학교 규칙을 준수해야 해.",
+        "c": "adhere to rules: 규칙을 지키다. follow보다 격식 있는 말이다.",
+        "ipa": "ædˈhɪr",
+        "pos": "v.",
+        "word": "adhere",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "빈틈없이 딱 붙어 벗어나지 않다",
+        "motifHi": "벗어나지 않다",
+        "motifLink": "규칙에 딱 붙어 벗어나지 않는다"
+      },
+      {
+        "en": "articulate",
+        "ko": "① 말을 조리 있게 하는",
+        "ex": "She is clever and very {{BLANK}} in class.",
+        "tr": "걔는 똑똑하고 수업에서 말을 아주 조리 있게 해.",
+        "c": "형용사는 끝을 약하게 [-릿]으로 읽는다. 생각을 잘 표현하는.",
+        "ipa": "ɑrˈtɪkjələt",
+        "pos": "adj.",
+        "word": "articulate",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "마디마디 또렷하게 말로 내놓다"
+      },
+      {
+        "en": "articulate",
+        "ko": "② 또렷이 표현하다",
+        "ex": "He couldn't {{BLANK}} what he really wanted.",
+        "tr": "걔는 자기가 진짜 원하는 걸 또렷이 표현하지 못했어.",
+        "c": "동사는 끝을 [-레이트]로 읽는다. 생각을 말로 또렷이 내놓다.",
+        "ipa": "ɑrˈtɪkjəleɪt",
+        "pos": "v.",
+        "word": "articulate",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "마디마디 또렷하게 말로 내놓다"
+      },
+      {
+        "en": "breakdown",
+        "ko": "① (기계의) 고장",
+        "ex": "Our bus had a {{BLANK}}, so we were two hours late.",
+        "tr": "버스가 고장 나서 우리는 두 시간 늦었어.",
+        "c": "break down(고장 나다)이 한 단어 명사가 된 말.",
+        "ipa": "ˈbreɪkˌdaʊn",
+        "pos": "n.",
+        "word": "breakdown",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "잘 돌아가던 것이 주저앉아 멈춤"
+      },
+      {
+        "en": "breakdown",
+        "ko": "② (관계·협상의) 결렬, 붕괴",
+        "ex": "After the {{BLANK}} of the talks, the two sides no longer spoke.",
+        "tr": "협상이 결렬된 뒤 두 쪽은 더 이상 말을 섞지 않았어.",
+        "c": "결혼 생활의 파탄도 breakdown. 신경 쇠약은 nervous breakdown.",
+        "ipa": "ˈbreɪkˌdaʊn",
+        "pos": "n.",
+        "word": "breakdown",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "잘 돌아가던 것이 주저앉아 멈춤"
+      },
+      {
+        "en": "cater",
+        "ko": "① 음식을 대다, 음식을 맡다",
+        "ex": "They will {{BLANK}} lunch for the whole class.",
+        "tr": "걔네가 반 전체 점심을 출장 음식으로 대 줄 거야.",
+        "c": "catering은 출장 음식 서비스. cater a wedding: 결혼식 음식을 맡다.",
+        "ipa": "ˈkeɪtɚ",
+        "pos": "v.",
+        "word": "cater",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "손님이 바라는 대로 차려 내다"
+      },
+      {
+        "en": "cater",
+        "ko": "② (요구에) 맞추다, 부응하다",
+        "ex": "This shop {{BLANK}}s to young game fans.",
+        "tr": "이 가게는 어린 게임 팬들 요구에 맞춰 부응해.",
+        "c": "cater to/for(~의 요구에 맞추다). cater to children(아이들의 요구에 맞추다).",
+        "ipa": "ˈkeɪtɚ",
+        "pos": "v.",
+        "word": "cater",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "손님이 바라는 대로 차려 내다",
+        "motifHi": "손님이 바라는 대로",
+        "motifLink": "입맛에 맞춰 준다"
+      },
+      {
+        "en": "concession",
+        "ko": "① 양보",
+        "ex": "Dad made one {{BLANK}} and let me stay out.",
+        "tr": "아빠가 한 가지 양보해서 나를 밖에 있게 해 줬어.",
+        "c": "make a concession: 양보하다. 동사는 concede(인정하다).",
+        "ipa": "kənˈsɛʃən",
+        "pos": "n.",
+        "word": "concession",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "버티다 한 발 물러서 내어 주는 것"
+      },
+      {
+        "en": "concession",
+        "ko": "② (영) 할인 요금",
+        "ex": "Students get a {{BLANK}} on movie tickets here.",
+        "tr": "여기서는 학생이 영화표를 할인받아.",
+        "c": "학생·노인에게 주는 할인. 미국 concession stand는 구내매점.",
+        "ipa": "kənˈsɛʃən",
+        "pos": "n.",
+        "word": "concession",
+        "acceptedAnswers": [
+          "discount"
+        ],
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "버티다 한 발 물러서 내어 주는 것",
+        "motifHi": "한 발 물러서 내어 주는 것",
+        "motifLink": "값을 한 발 물려 깎아 준다"
+      },
+      {
+        "en": "cushion",
+        "ko": "① 쿠션, 방석",
+        "ex": "I threw a {{BLANK}} at my brother.",
+        "tr": "나는 동생한테 쿠션을 던졌어.",
+        "c": "의자에 놓는 방석. 돈의 '여유분'이라는 뜻으로도 쓴다.",
+        "ipa": "ˈkʊʃən",
+        "pos": "n.",
+        "word": "cushion",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "푹신하게 받쳐 충격을 줄이다",
+        "motifHi": "푹신하게 받쳐"
+      },
+      {
+        "en": "cushion",
+        "ko": "② 충격을 줄이다, 덜어 주다",
+        "ex": "The thick grass {{BLANK}}ed my fall.",
+        "tr": "두꺼운 풀이 쿠션처럼 넘어질 때 충격을 덜어 줬어.",
+        "c": "cushion the blow/fall: 충격을 덜어 주다.",
+        "ipa": "ˈkʊʃən",
+        "pos": "v.",
+        "word": "cushion",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "푹신하게 받쳐 충격을 줄이다"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "name": "derivative",
+    "words": [
+      {
+        "en": "derivative",
+        "ko": "① 파생물, 파생어",
+        "ex": "This word is a {{BLANK}} of an old Latin verb.",
+        "tr": "이 단어는 옛 라틴어 동사에서 나온 파생어야.",
+        "c": "derive(끌어내다)+-ative. a derivative of ~: ~에서 나온 것.",
+        "ipa": "dɪˈrɪvətɪv",
+        "pos": "n.",
+        "word": "derivative",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 4,
+        "motif": "본줄기에서 갈라져 나온 것"
+      },
+      {
+        "en": "derivative",
+        "ko": "② 독창성 없는, 모방한",
+        "ex": "Everyone said the movie was dull and {{BLANK}}.",
+        "tr": "다들 그 영화가 지루하고 독창성이 없다고 했어.",
+        "c": "예술 평에서 '남의 것을 베낀, 뻔한'이라는 나쁜 뜻으로 쓴다.",
+        "ipa": "dɪˈrɪvətɪv",
+        "pos": "adj.",
+        "word": "derivative",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 4,
+        "motif": "본줄기에서 갈라져 나온 것",
+        "motifLink": "제 것이 없고 남에게서 나왔다"
+      },
+      {
+        "en": "derivative",
+        "ko": "③ 도함수, 미분계수",
+        "ex": "The {{BLANK}} gives the rate of change at a point.",
+        "tr": "미분계수는 한 점에서의 변화율을 나타내.",
+        "c": "미적분에서 함수의 순간 변화율을 나타낸다. 미분하다라는 동사는 differentiate.",
+        "ipa": "dɪˈrɪvətɪv",
+        "pos": "n.",
+        "word": "derivative",
+        "fableSrc": {
+          "set": 42,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 4,
+        "motif": "본줄기에서 갈라져 나온 것",
+        "motifLink": "함수에서 갈라져 나온 함수"
+      },
+      {
+        "en": "derivative",
+        "ko": "④ (금융) 파생상품",
+        "ex": "The bank buys and sells {{BLANK}}s.",
+        "tr": "그 은행은 파생상품을 사고팔아.",
+        "c": "주식·환율 등 다른 자산의 값에 따라 가치가 정해지는 금융 상품.",
+        "ipa": "dɪˈrɪvətɪv",
+        "pos": "n.",
+        "word": "derivative",
+        "fableSrc": {
+          "set": 42,
+          "si": 4
+        },
+        "si": 4,
+        "sn": 4,
+        "motif": "본줄기에서 갈라져 나온 것",
+        "motifLink": "다른 자산의 값에서 갈라져 나온 상품"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "dictate · dub · ethic 외 3",
+    "words": [
+      {
+        "en": "dictate",
+        "ko": "① 받아쓰게 하다, 불러 주다",
+        "ex": "Our teacher {{BLANK}}d ten new words to us.",
+        "tr": "선생님이 우리한테 새 단어 열 개를 불러 주셨어.",
+        "c": "dict-(말하다). 받아쓰기는 dictation. dictate A to B로 쓴다.",
+        "ipa": "ˈdɪkteɪt",
+        "pos": "v.",
+        "word": "dictate",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "말로 불러 주어 그대로 따르게 하다",
+        "motifHi": "말로 불러 주어"
+      },
+      {
+        "en": "dictate",
+        "ko": "② 좌우하다, 지시하다",
+        "ex": "Money should not {{BLANK}} our every choice.",
+        "tr": "돈이 우리 모든 선택을 좌지우지해선 안 돼.",
+        "c": "선택을 좌우한다는 뜻에서는 control과 바꿔 쓴다. dictate는 명령하듯 정한다는 느낌. dictator는 독재자.",
+        "ipa": "ˈdɪkteɪt",
+        "pos": "v.",
+        "word": "dictate",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "말로 불러 주어 그대로 따르게 하다",
+        "motifHi": "그대로 따르게 하다"
+      },
+      {
+        "en": "dub",
+        "ko": "① ~라고 부르다, 별명을 붙이다",
+        "ex": "The papers {{BLANK}}bed him the new king.",
+        "tr": "신문들은 걔를 새로운 왕이라고 불렀어.",
+        "c": "dub A B: A를 B라고 부르다.",
+        "ipa": "dʌb",
+        "pos": "v.",
+        "word": "dub",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "Ⅰ 새 이름을 지어 붙여 부르다"
+      },
+      {
+        "en": "dub",
+        "ko": "② 더빙하다, 다른 언어로 입히다",
+        "ex": "We watched the movie {{BLANK}}bed in Korean.",
+        "tr": "우리는 한국어로 더빙된 그 영화를 봤어.",
+        "c": "원래 음성 위에 다른 언어를 입히는 것. 자막을 다는 건 subtitle.",
+        "ipa": "dʌb",
+        "pos": "v.",
+        "word": "dub",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "Ⅱ 원래 소리 위에 다른 말소리를 입히다"
+      },
+      {
+        "en": "ethic",
+        "ko": "① (일·행동의) 윤리관, 가치관",
+        "ex": "Her work {{BLANK}} is stronger than mine.",
+        "tr": "걔는 일에 대한 윤리관이 나보다 훨씬 강해.",
+        "c": "work ethic: 성실히 일하는 태도. 이 뜻일 때는 단수로 쓴다.",
+        "ipa": "ˈɛθɪk",
+        "pos": "n.",
+        "word": "ethic",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "옳고 그름을 가르는 마음속 잣대"
+      },
+      {
+        "en": "ethic",
+        "ko": "② (복수로) 윤리, 도덕",
+        "ex": "We talked about {{BLANK}}s in science class.",
+        "tr": "우리는 과학 시간에 윤리에 대해 이야기했어.",
+        "c": "ethics는 복수꼴이지만 학문 이름일 때는 단수로 받는다.",
+        "ipa": "ˈɛθɪk",
+        "pos": "n.",
+        "word": "ethic",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "옳고 그름을 가르는 마음속 잣대",
+        "motifHi": "옳고 그름을 가르는"
+      },
+      {
+        "en": "fragment",
+        "ko": "① 조각, 파편",
+        "ex": "I found a {{BLANK}} of glass on the floor.",
+        "tr": "나 바닥에서 유리 파편을 하나 찾았어.",
+        "c": "fract-(깨지다)에서. a fragment of ~. fraction(분수)과 한 뿌리.",
+        "ipa": "ˈfræɡmənt",
+        "pos": "n.",
+        "word": "fragment",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "한 덩이가 깨져 조각으로 흩어지다",
+        "motifHi": "깨져 조각으로"
+      },
+      {
+        "en": "fragment",
+        "ko": "② 조각나다, 갈라지다",
+        "ex": "The group began to {{BLANK}} after the fight.",
+        "tr": "그 무리는 싸움 뒤에 조각조각 갈라지기 시작했어.",
+        "c": "명사는 앞 강세. 동사는 뒤 강세 외에 미국식 앞 강세도 쓴다.",
+        "ipa": "fræɡˈmɛnt",
+        "pos": "v.",
+        "word": "fragment",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "한 덩이가 깨져 조각으로 흩어지다"
+      },
+      {
+        "en": "haunt",
+        "ko": "① (유령이) 나타나다, 출몰하다",
+        "ex": "People say a ghost {{BLANK}}s that old house.",
+        "tr": "사람들 말로는 저 오래된 집에 유령이 나온대.",
+        "c": "haunted house: 귀신 나오는 집. 유령이 주어가 되는 동사.",
+        "ipa": "hɔnt",
+        "pos": "v.",
+        "word": "haunt",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "떠나지 않고 자꾸 나타나 맴돌다"
+      },
+      {
+        "en": "haunt",
+        "ko": "② (생각이) 계속 괴롭히다",
+        "ex": "That mistake still {{BLANK}}s me every night.",
+        "tr": "그 실수가 아직도 매일 밤 유령처럼 나를 괴롭혀.",
+        "c": "나쁜 기억·생각 등이 마음에서 떠나지 않고 계속 괴롭히다.",
+        "ipa": "hɔnt",
+        "pos": "v.",
+        "word": "haunt",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "떠나지 않고 자꾸 나타나 맴돌다"
+      },
+      {
+        "en": "humanity",
+        "ko": "① 인류",
+        "ex": "Climate change is a problem for all of {{BLANK}}, not just one country.",
+        "tr": "기후 변화는 한 나라가 아니라 인류 전체의 문제야.",
+        "c": "human(인간)+-ity. 인류 전체를 뜻할 때는 관사 없이 쓴다.",
+        "ipa": "hjuˈmænəti",
+        "pos": "n.",
+        "word": "humanity",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "사람이면 누구나 함께 지닌 바탕",
+        "motifHi": "사람이면 누구나"
+      },
+      {
+        "en": "humanity",
+        "ko": "② 인간성, 인간다움",
+        "ex": "War can make people lose their {{BLANK}}.",
+        "tr": "전쟁은 사람들이 인간성을 잃게 만들 수 있어.",
+        "c": "형용사 humane(인정 있는, 인도적인)과 뜻이 이어진다.",
+        "ipa": "hjuˈmænəti",
+        "pos": "n.",
+        "word": "humanity",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "사람이면 누구나 함께 지닌 바탕",
+        "motifHi": "함께 지닌 바탕"
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "name": "impatient · indulge · militant 외 3",
+    "words": [
+      {
+        "en": "impatient",
+        "ko": "① 참을성 없는, 조바심 내는",
+        "ex": "The line was slow and Dad got {{BLANK}}.",
+        "tr": "줄이 느려서 아빠가 조바심을 냈어.",
+        "c": "patient(참을성 있는)의 반대. impatient with ~: ~을 답답해하다.",
+        "ipa": "ɪmˈpeɪʃənt",
+        "pos": "adj.",
+        "word": "impatient",
+        "meow": "나 impatient, 조바심 난다고양. 빨리 쓰라고양.",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "기다리지 못해 몸이 다는"
+      },
+      {
+        "en": "impatient",
+        "ko": "② 몹시 기다리는, 간절히 바라는",
+        "ex": "The children were {{BLANK}} to open their gifts.",
+        "tr": "아이들은 선물을 어서 열고 싶어 했어.",
+        "c": "impatient to+동사. 이 뜻에서는 desperate와 바꿔 쓸 수 있다.",
+        "ipa": "ɪmˈpeɪʃənt",
+        "pos": "adj.",
+        "word": "impatient",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "기다리지 못해 몸이 다는",
+        "motifLink": "어서 하고 싶어 몸이 단다"
+      },
+      {
+        "en": "indulge",
+        "ko": "① 마음껏 즐기다, 실컷 하다",
+        "ex": "I {{BLANK}}d in cake all through the holiday.",
+        "tr": "나는 연휴 내내 케이크를 실컷 먹었어.",
+        "c": "indulge in something(~을 마음껏 즐기다). indulge oneself는 자신이 원하는 대로 즐기다.",
+        "ipa": "ɪnˈdʌldʒ",
+        "pos": "v.",
+        "word": "indulge",
+        "fableSrc": {
+          "set": 42,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "바라는 대로 다 하게 풀어 주다"
+      },
+      {
+        "en": "indulge",
+        "ko": "② 응석을 받아 주다",
+        "ex": "My aunt likes to {{BLANK}} her only child.",
+        "tr": "우리 이모는 하나뿐인 자식의 응석을 다 받아 줘.",
+        "c": "사람이 목적어면 '원하는 대로 다 해 주다'라는 뜻이 된다.",
+        "ipa": "ɪnˈdʌldʒ",
+        "pos": "v.",
+        "word": "indulge",
+        "fableSrc": {
+          "set": 42,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "바라는 대로 다 하게 풀어 주다"
+      },
       {
         "en": "militant",
         "ko": "① 전투적인, 과격한",
@@ -146,7 +730,13 @@
         "sn": 2,
         "motif": "이름만 걸어 두고 속은 빈",
         "motifHi": "이름만 걸어 두고"
-      },
+      }
+    ]
+  },
+  {
+    "ex": 5,
+    "name": "prevail · rotate · scrap 외 2",
+    "words": [
       {
         "en": "prevail",
         "ko": "① 이기다, 우세하다",
@@ -218,13 +808,7 @@
         "motif": "가운데를 두고 한 바퀴씩 돌다",
         "motifHi": "한 바퀴씩 돌다",
         "motifLink": "당번이 한 바퀴씩 돌아온다"
-      }
-    ]
-  },
-  {
-    "ex": 2,
-    "name": "scrap · spur · suspicious",
-    "words": [
+      },
       {
         "en": "scrap",
         "ko": "① (종이·음식의) 조각, 찌꺼기",
@@ -333,7 +917,7 @@
     ]
   },
   {
-    "ex": 3,
+    "ex": 6,
     "name": "slash",
     "words": [
       {

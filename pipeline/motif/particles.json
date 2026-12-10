@@ -1,0 +1,859 @@
+{
+ "about": "MOTIF 구동사(26.12.10 영신 \"모두 네 추천대로\"): 불변화사 MOTIF와 불변화사별 세트. PHaVE List(Garnier & Schmitt 2015) 150 + FABLE에 이미 있는 구동사. 화면 A: 구동사 MOTIF 밑에 불변화사 꼬리줄. 톨킨 쓰기·이솝 블라인드 검산·톨킨 재검산.",
+ "source": "PHaVE List 원문 확인함. Schmitt 누리집(norbertschmitt.co.uk/vocabulary-resources)의 PHaVE 목록 PDF(150개, 순위·뜻별 %), 빈도순 부록, 알파벳 색인, 사용자 안내를 내려받아 대조했다(Garnier & Schmitt 2015, Language Teaching Research 19(6)). off는 150개 안에 10개뿐(take 28·get 56·go 60·cut 61·pay 78·set 101·turn 106·come 132·break 145·put 146)이라 전부 넣고, FABLE 50세트 카드가 있는 call off·give off, 2층·학생 생활 본보기로 wear off·drop off, MOTIF 밖 본보기로 show off를 더했다(이 다섯은 PHaVE 밖이라고 phave 칸에 적음). up은 35개 가운데 65위(clean up)까지 빈도순으로 17개를 골랐다. 뺀 것: stand up 30(get up과 겹침)·hold up 38·put up ①43·open up 48·catch up 53·pull up 63과 그 뒤. FABLE 50세트에 있는데 뺀 것: make up for·back up 95·sum up 130·follow up 137·draw up(PHaVE 밖). 목록은 고르는 데만 썼고 뜻풀이·예문은 모두 새로 썼다. 뜻 %는 COCA 표본 200줄 기준이라 목록에 없는 뜻(look up 찾아보다, pick up 익히다)은 FABLE 카드라서 끌어왔다.",
+ "particles": [
+  {
+   "word": "off",
+   "motifs": [
+    "붙어 있던 데서 떨어져"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1,
+     "c": "take off(벗다), get off(내리다)."
+    },
+    {
+     "fable": 2,
+     "motif": 0,
+     "tier": 2,
+     "hi": "떨어져",
+     "link": "① 떨어져를 거쳐: 전기가 떨어져 끊긴 상태",
+     "c": "turn off ↔ turn on."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "word": "up",
+   "motifs": [
+    "아래에서 위로 끝까지"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1,
+     "hi": "아래에서 위로"
+    },
+    {
+     "fable": 2,
+     "motif": 0,
+     "tier": 1,
+     "hi": "끝까지"
+    }
+   ],
+   "status": "checked"
+  }
+ ],
+ "sets": [
+  {
+   "particle": "off",
+   "verbs": [
+    {
+     "word": "take off",
+     "motifs": [
+      "떼어 내고 떠나다"
+     ],
+     "phave": "28위. 벗다·떼어 내다 41% · (갑자기) 떠나다 28.5% · 이륙하다 14%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(옷·신발을) 벗다",
+        "pos": "v.phr.",
+        "en": "take off",
+        "ipa": "teɪk ɔf",
+        "ex": "It's warm inside, so you can {{BLANK}} your coat.",
+        "tr": "안은 따뜻하니까 코트 벗어도 돼.",
+        "c": "반대는 put on(입다).",
+        "why": "PHaVE 1뜻. FABLE off ①(Take off your shoes)과 같은 그림이라 신발 대신 코트로. 4+3칸에 pull off·throw off는 코트에 어색해 안 선다."
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "떼어 내고"
+      },
+      {
+       "new": {
+        "ko": "(서둘러) 떠나다, 자리를 뜨다",
+        "pos": "v.phr.",
+        "en": "take off",
+        "ipa": "teɪk ɔf",
+        "ex": "Sorry, I have to {{BLANK}} now. See you tomorrow!",
+        "tr": "미안, 나 이제 가 봐야 해. 내일 봐!",
+        "c": "이 문장에는 head out·head off·rush off도 들어간다.",
+        "why": "PHaVE 2뜻. 친구 사이 인사 장면. head out(4+3)이 그대로 들어가 해설에 적었다(head는 FABLE 표제어)."
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "떠나다"
+      },
+      {
+       "new": {
+        "ko": "이륙하다",
+        "pos": "v.phr.",
+        "en": "take off",
+        "ipa": "teɪk ɔf",
+        "ex": "Our plane will {{BLANK}} in ten minutes.",
+        "tr": "우리 비행기는 10분 뒤에 이륙해.",
+        "c": "반대는 land(착륙하다). 이 문장에는 lift off도 들어간다.",
+        "why": "PHaVE 3뜻. FABLE plane·domestic 예문(… ready to take off, … takes off and lands)과 겹치지 않게 썼다. lift off(4+3)는 주로 로켓이지만 맞는 영어라 해설에."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "get off",
+     "motifs": [
+      "타고 있던 데서 몸을 떼어 내리다"
+     ],
+     "phave": "56위. 내리다 54% · (출발이) ~하게 되다 12.5% · 벌을 면하다 12%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(버스·지하철에서) 내리다",
+        "pos": "v.phr.",
+        "en": "get off",
+        "ipa": "ɡɛt ɔf",
+        "ex": "We need to {{BLANK}} the subway at Jeongbalsan.",
+        "tr": "우리 정발산역에서 지하철 내려야 해.",
+        "c": "반대는 get on(타다).",
+        "why": "PHaVE 1뜻. FABLE stop ② 'Get off at the next bus stop.'과 겹치지 않게 일산 지하철역(2-10)으로. get out은 of가 있어야 해서 안 선다."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "go off",
+     "motifs": [
+      "있던 자리를 떠나 확 튀어 나가다"
+     ],
+     "phave": "60위. (어디로) 떠나다 44.5% · (알람이) 울리다 22% · 터지다 14%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(어디로) 떠나다, 가 버리다",
+        "pos": "v.phr.",
+        "en": "go off",
+        "ipa": "ɡoʊ ɔf",
+        "ex": "My brother will {{BLANK}} to college next year.",
+        "tr": "형은 내년에 대학 가느라 집을 떠나.",
+        "why": "PHaVE 1뜻(go off to college·to war). 2+3칸에 다른 말이 없다(go away는 2+4).",
+        "c": "이 문장에는 be off도 들어간다."
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "있던 자리를 떠나"
+      },
+      {
+       "new": {
+        "ko": "(폭탄·폭죽이) 터지다",
+        "pos": "v.phr.",
+        "en": "go off",
+        "ipa": "ɡoʊ ɔf",
+        "ex": "The fireworks will {{BLANK}} at nine.",
+        "tr": "불꽃놀이는 9시에 터질 거야.",
+        "why": "PHaVE 3뜻. 폭탄 대신 학생이 보는 불꽃놀이로. go up(2+2)은 칸이 다르다."
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "확 튀어 나가다"
+      },
+      {
+       "new": {
+        "ko": "(알람·경보가) 울리다",
+        "pos": "v.phr.",
+        "en": "go off",
+        "ipa": "ɡoʊ ɔf",
+        "ex": "Did your alarm {{BLANK}} this morning?",
+        "tr": "오늘 아침에 알람 울렸어?",
+        "why": "PHaVE 2뜻. did 뒤 원형이라 답이 표제어 꼴. ring은 칸 모양(4)이 다르다."
+       },
+       "motif": 0,
+       "tier": 2,
+       "hi": "확 튀어 나가다",
+       "link": "② 터지다를 거쳐: 소리가 확 터져 나온다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "cut off",
+     "motifs": [
+      "잘라서 떼어 내다"
+     ],
+     "phave": "61위. 잘라 내다 27% · 말을 끊다 24.5% · 공급을 끊다 23.5%",
+     "cards": [
+      {
+       "new": {
+        "ko": "잘라 내다",
+        "pos": "v.phr.",
+        "en": "cut off",
+        "ipa": "kʌt ɔf",
+        "ex": "I want to {{BLANK}} my long hair this summer.",
+        "tr": "이번 여름엔 긴 머리를 싹둑 자르고 싶어.",
+        "why": "PHaVE 1뜻. cut out(3+3)이 들어가지 않는 머리카락 문장으로 썼다."
+       },
+       "motif": 0,
+       "tier": 1
+      },
+      {
+       "new": {
+        "ko": "(남의 말을) 끊다, 자르다",
+        "pos": "v.phr.",
+        "en": "cut off",
+        "ipa": "kʌt ɔf",
+        "ex": "Don't {{BLANK}} your friends when they're talking.",
+        "tr": "친구가 말하고 있을 때 말을 끊지 마.",
+        "why": "PHaVE 2뜻. 대명사 목적어(cut me off)는 사이에 끼므로 your friends로 썼다. 3+3칸에 put off는 뜻이 안 선다."
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "잘라서"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "pay off",
+     "motifs": [
+      "끝까지 갚아 빚을 떼어 내다"
+     ],
+     "phave": "78위. 다 갚다 49% · 노력이 성과를 내다 48.5%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 2,
+       "link": "② 빚 갚기를 거쳐: 들인 노력을 다 돌려받는다",
+       "c": ""
+      },
+      {
+       "fable": 2,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "set off",
+     "motifs": [
+      "있던 자리에서 발을 떼고 길을 나서다"
+     ],
+     "phave": "101위. 출발하다 30.5% · (경보를) 울리게 하다 27.5% · 일으키다 25.5%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(길을) 나서다, 출발하다",
+        "pos": "v.phr.",
+        "en": "set off",
+        "ipa": "sɛt ɔf",
+        "ex": "Let's {{BLANK}} at six before it gets hot.",
+        "tr": "더워지기 전에 6시에 출발하자.",
+        "c": "이 문장에는 set out도 들어간다.",
+        "why": "PHaVE 1뜻. set out(3+3, 같은 뜻)이 그대로 들어가 해설에 적었다."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "turn off",
+     "motifs": [
+      "돌려서 흐름을 끊다"
+     ],
+     "phave": "106위. (전기·물을) 끄다 69.5% · 정 떨어지게 하다 20.5%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(전기·물을) 끄다, 잠그다",
+        "pos": "v.phr.",
+        "en": "turn off",
+        "ipa": "tɝn ɔf",
+        "ex": "Can you {{BLANK}} the fan? I'm cold.",
+        "tr": "선풍기 좀 꺼 줄래? 추워.",
+        "c": "반대는 turn on. 이 문장에는 shut off도 들어간다.",
+        "why": "PHaVE 1뜻. FABLE에 turn off 예문이 9장(gas·tap·lamp·TV …)이라 선풍기로 피했다. shut off(4+3)는 맞는 영어라 해설에."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "come off",
+     "motifs": [
+      "붙어 있던 것이 떨어져 나오다"
+     ],
+     "phave": "132위. 떨어지다·빠지다 34% · ~하게 보이다 24.5% · 끝내다 17.5%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(붙은 것이) 떨어지다, 빠지다",
+        "pos": "v.phr.",
+        "en": "come off",
+        "ipa": "kʌm ɔf",
+        "ex": "This sticker won't {{BLANK}}. Can you help?",
+        "tr": "이 스티커가 안 떨어져. 좀 도와줄래?",
+        "c": "이 문장에는 peel off·fall off도 들어간다.",
+        "why": "PHaVE 1뜻. peel off(4+3, peel은 FABLE 34세트)와 fall off(4+3)가 들어가 해설에. 둘 다 '떨어지다' 쪽이라 뜻 줄로 못 거른다."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "break off",
+     "motifs": [
+      "이어진 데를 깨서 떼어 내다"
+     ],
+     "phave": "145위. 떼어 내다 40% · 말을 뚝 멈추다 28% · (관계·회담을) 끊다 24%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(조각을) 떼어 내다, 부러뜨리다",
+        "pos": "v.phr.",
+        "en": "break off",
+        "ipa": "breɪk ɔf",
+        "ex": "Can I {{BLANK}} a piece of your chocolate?",
+        "tr": "네 초콜릿 한 조각 떼어 먹어도 돼?",
+        "why": "PHaVE 1뜻. 5+3칸에 다른 말 없음."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "put off",
+     "motifs": [
+      "떼어 옮겨서 저만치 두다"
+     ],
+     "phave": "146위. 미루다 68% · 정 떨어지게 하다 27.5%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(할 일을) 미루다",
+        "pos": "v.phr.",
+        "en": "put off",
+        "ipa": "pʊt ɔf",
+        "ex": "Don't {{BLANK}} your homework until Sunday night.",
+        "tr": "숙제를 일요일 밤까지 미루지 마.",
+        "c": "뒤에 동사가 오면 -ing: put off studying.",
+        "why": "PHaVE 1뜻. 3+3칸에 다른 말 없음(leave는 칸 모양이 다르다)."
+       },
+       "motif": 0,
+       "tier": 2,
+       "link": "할 일을 지금에서 떼어 뒷날로 옮긴다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "call off",
+     "motifs": [
+      "그만하자고 외쳐서 떼어 내다"
+     ],
+     "phave": "PHaVE 150 밖. FABLE 50세트 카드가 있어 넣었다",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "c": "give up은 하던 시도 등을 포기하다."
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "give off",
+     "motifs": [
+      "제 몸에서 떼어 밖으로 내보내다"
+     ],
+     "phave": "PHaVE 150 밖. FABLE 50세트 카드가 있어 넣었다",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "drop off",
+     "motifs": [
+      "태워 가서 툭 떼어 내려놓다"
+     ],
+     "phave": "PHaVE 150 밖(학생 생활에서 흔해서 넣음)",
+     "cards": [
+      {
+       "new": {
+        "ko": "(차로 데려가) 내려 주다",
+        "pos": "v.phr.",
+        "en": "drop off",
+        "ipa": "drɑp ɔf",
+        "ex": "Mom will {{BLANK}} my little brother at school.",
+        "tr": "엄마가 남동생을 학교에 내려 줄 거야.",
+        "c": "반대는 pick up(데리러 가다).",
+        "why": "PHaVE 밖. up 세트 pick up ③과 짝. 4+3칸에 다른 말 없음."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "show off",
+     "motifs": [],
+     "phave": "PHaVE 150 밖(MOTIF 밖 본보기로 넣음)",
+     "cards": [
+      {
+       "new": {
+        "ko": "뽐내다, 자랑하다",
+        "pos": "v.phr.",
+        "en": "show off",
+        "ipa": "ʃoʊ ɔf",
+        "ex": "Don't {{BLANK}} your new phone in class.",
+        "tr": "수업 시간에 새 폰 자랑하지 마.",
+        "c": "뽐내는 사람은 show-off.",
+        "why": "PHaVE 밖. 학생 장면. take out(4+3)은 문법은 서지만 뜻 줄 '자랑하다'와 다르다."
+       },
+       "out": true,
+       "type": "굳은 표현",
+       "link": "off의 '떨어져'로는 풀리지 않는다"
+      }
+     ],
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "particle": "up",
+   "verbs": [
+    {
+     "word": "pick up",
+     "motifs": [
+      "집어서 위로 들어 올리다"
+     ],
+     "phave": "2위. 가져오다·데려오다 70.5%(목록에 이 뜻 하나)",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 2,
+       "link": "② 집어 들다를 거쳐: 주워 담듯 익힌다",
+       "c": ""
+      },
+      {
+       "new": {
+        "ko": "집어 들다, 줍다",
+        "pos": "v.phr.",
+        "en": "pick up",
+        "ipa": "ˌpɪk ˈʌp",
+        "ex": "Can you {{BLANK}} that pencil on the floor?",
+        "tr": "바닥에 있는 저 연필 좀 주워 줄래?",
+        "c": "pick up the phone: 전화를 받다.",
+        "why": "PHaVE 1뜻(물건). on the floor가 있어 hold up(4+2, 들어 보이다)이 안 선다. FABLE stick 예문(picked up a stick)과 다르게."
+       },
+       "motif": 0,
+       "tier": 1
+      },
+      {
+       "new": {
+        "ko": "데리러 가다, 차로 태우러 가다",
+        "pos": "v.phr.",
+        "en": "pick up",
+        "ipa": "ˌpɪk ˈʌp",
+        "ex": "Can you {{BLANK}} my little sister after school?",
+        "tr": "방과 후에 여동생 좀 데리러 가 줄래?",
+        "c": "반대는 drop off(내려 주다).",
+        "why": "PHaVE 1뜻(사람). 대명사(pick me up)는 사이에 끼므로 my little sister로. off 세트 drop off와 짝."
+       },
+       "motif": 0,
+       "tier": 2,
+       "link": "② 집어 들다를 거쳐: 사람을 집어 올리듯 태운다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "come up with",
+     "motifs": [
+      "위로 떠올라 손에 들고 나오다"
+     ],
+     "phave": "come up 4위의 1뜻 (+ with) 34%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "grow up",
+     "motifs": [
+      "자라서 위로 다 크다"
+     ],
+     "phave": "10위. 자라다 98%",
+     "cards": [
+      {
+       "new": {
+        "ko": "자라다, 어른이 되다",
+        "pos": "v.phr.",
+        "en": "grow up",
+        "ipa": "ɡroʊ ʌp",
+        "ex": "Kids {{BLANK}} so fast these days.",
+        "tr": "요즘 애들은 정말 빨리 커.",
+        "c": "다 자란 어른은 grown-up.",
+        "why": "PHaVE 1뜻. FABLE grow ③·except의 'when I grow up'과 겹치지 않게."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "set up",
+     "motifs": [
+      "위로 세워 제자리를 잡게 하다"
+     ],
+     "phave": "11위. 세우다·마련하다 64.5% · 자리에 놓다·설치하다 16.5%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "hi": "위로 세워"
+      },
+      {
+       "new": {
+        "ko": "(장비를) 설치하다, (자리를) 차려 놓다",
+        "pos": "v.phr.",
+        "en": "set up",
+        "ipa": "sɛt ʌp",
+        "ex": "Can you help me {{BLANK}} my new computer?",
+        "tr": "새 컴퓨터 설치하는 것 좀 도와줄래?",
+        "c": "set up a tent: 텐트를 치다.",
+        "why": "PHaVE 2뜻. FABLE tent 예문(We set up our tent before dark)과 겹치지 않게 컴퓨터로. 3+2칸에 fix up은 컴퓨터에 어색하다."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "give up",
+     "motifs": [
+      "다 내주고 손을 놓다"
+     ],
+     "phave": "16위. 그만두다·포기하다 80.5%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "make up",
+     "motifs": [
+      "없던 것을 만들어 빈 데를 다 채우다"
+     ],
+     "phave": "17위. 전체를 이루다 42.5% · (+for) 메우다 18.5% · (make up one's mind) 마음을 정하다 15.5%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "hi": "다 채우다",
+       "ipa": "ˌmeɪk ˈʌp"
+      },
+      {
+       "fable": 2,
+       "motif": 0,
+       "tier": 1,
+       "hi": "없던 것을 만들어"
+      },
+      {
+       "fable": 3,
+       "motif": 0,
+       "tier": 1,
+       "hi": "빈 데를 다 채우다",
+       "c": "make up for+손실: 손실을 메우다."
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "end up",
+     "motifs": [
+      "가다 보니 끝에 가서 닿다"
+     ],
+     "phave": "18위. 결국 ~하게 되다 100%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "look up",
+     "motifs": [
+      "눈을 들어 위를 보다"
+     ],
+     "phave": "20위. 올려다보다 88%(찾아보다는 목록에 없음)",
+     "cards": [
+      {
+       "fable": 1,
+       "out": true,
+       "type": "굳은 표현",
+       "link": "'위를 보다'로는 안 풀린다"
+      },
+      {
+       "new": {
+        "ko": "올려다보다",
+        "pos": "v.phr.",
+        "en": "look up",
+        "ipa": "ˌlʊk ˈʌp",
+        "ex": "Don't {{BLANK}} at the sun. It can hurt your eyes.",
+        "tr": "해를 올려다보지 마. 눈 다칠 수 있어.",
+        "why": "PHaVE 1뜻. FABLE up ①(Look up at the sky!)·briefly 예문과 장면을 달리했다. 4+2칸에 다른 말 없음."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "get up",
+     "motifs": [
+      "누웠던 몸을 위로 일으키다"
+     ],
+     "phave": "23위. (자리·잠자리에서) 일어나다 92%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(잠자리에서) 일어나다",
+        "pos": "v.phr.",
+        "en": "get up",
+        "ipa": "ɡɛt ʌp",
+        "ex": "What time do you {{BLANK}} on weekends?",
+        "tr": "주말엔 몇 시에 일어나?",
+        "c": "wake up은 잠에서 깨다, get up은 몸을 일으키다.",
+        "why": "PHaVE 1뜻. FABLE에 get up 예문이 7장(usually·have·habit …)이라 주말 질문으로. wake up은 4+2칸이라 모양이 다르다."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "show up",
+     "motifs": [
+      "위로 올라와 모습을 드러내다"
+     ],
+     "phave": "27위. (모임에) 나타나다 81%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(약속 자리에) 나타나다, 오다",
+        "pos": "v.phr.",
+        "en": "show up",
+        "ipa": "ʃoʊ ʌp",
+        "ex": "My friend didn't {{BLANK}}, so I watched the movie alone.",
+        "tr": "친구가 안 와서 혼자 영화 봤어.",
+        "c": "이 문장에는 turn up도 들어간다.",
+        "why": "PHaVE 1뜻. didn't 뒤 원형. turn up(4+2, 같은 뜻)이 들어가 해설에 적었다. come in은 '안 들어왔다'라 뜻 줄과 다르다."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "go up",
+     "motifs": [
+      "높은 데로 올라가다"
+     ],
+     "phave": "33위. (값·수가) 오르다 47.5% · 올라가다 20.5%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(값·수가) 오르다",
+        "pos": "v.phr.",
+        "en": "go up",
+        "ipa": "ɡoʊ ʌp",
+        "ex": "Bus fares will {{BLANK}} next year.",
+        "tr": "내년에 버스 요금이 올라.",
+        "c": "반대는 go down.",
+        "why": "PHaVE 1뜻. FABLE go up 예문 7장(prices·expenses·usage·bills …)과 겹치지 않게 버스 요금으로. 2+2칸에 다른 말 없음(rise는 4칸)."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "wake up",
+     "motifs": [
+      "깊은 잠에서 깨어 올라오다"
+     ],
+     "phave": "35위. (잠에서) 깨다·깨우다 92%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(잠에서) 깨다",
+        "pos": "v.phr.",
+        "en": "wake up",
+        "ipa": "weɪk ʌp",
+        "ex": "Hey, {{BLANK}}! You'll be late for school!",
+        "tr": "야, 잠 깨! 학교 늦겠어!",
+        "why": "PHaVE 1뜻. 명령이라 원형. 4+2칸에 come on도 문법은 서지만 뜻 줄 '깨다'와 다르다."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "take up",
+     "motifs": [
+      "들어 올려 제 것으로 차지하다"
+     ],
+     "phave": "41위. (공간·시간을) 차지하다 25.5% · 다루다 17.5% · (취미를) 시작하다 10.5% · 집어 들다 10%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "hi": "제 것으로 차지하다"
+      },
+      {
+       "fable": 2,
+       "motif": 0,
+       "tier": 2,
+       "hi": "들어 올려",
+       "link": "새 취미를 손에 들어 올린다",
+       "c": "이 문장에는 pick up도 들어간다."
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "put up with",
+     "motifs": [],
+     "phave": "put up 43위의 2뜻 (+ with) 19%",
+     "cards": [
+      {
+       "fable": 1,
+       "out": true,
+       "type": "굳은 표현",
+       "link": "셋을 합쳐도 '참다'가 안 나온다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "bring up",
+     "motifs": [
+      "위로 끌어올려 앞에 내놓다"
+     ],
+     "phave": "45위. (화제를) 꺼내다 59.5% · (아이를) 기르다 17.5%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "hi": "끌어올려 앞에 내놓다"
+      },
+      {
+       "new": {
+        "ko": "(아이를) 기르다, 키우다",
+        "pos": "v.phr.",
+        "en": "bring up",
+        "ipa": "ˌbrɪŋ ˈʌp",
+        "ex": "It's not easy to {{BLANK}} three kids.",
+        "tr": "아이 셋 키우기는 쉽지 않아.",
+        "c": "be brought up: 자라다.",
+        "why": "PHaVE 2뜻. 대명사 목적어를 피해 three kids로. 5+2칸에 다른 말 없음(raise는 5칸)."
+       },
+       "motif": 0,
+       "tier": 2,
+       "hi": "위로 끌어올려",
+       "link": "아이를 어른 키까지 끌어올린다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "keep up with",
+     "motifs": [
+      "뒤처지지 않게 같은 높이로 붙어 이어 가다"
+     ],
+     "phave": "keep up 57위의 1뜻(같은 속도로 따라가다) 46%",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "clean up",
+     "motifs": [
+      "구석구석 끝까지 깨끗이 치우다"
+     ],
+     "phave": "65위. 치우다·청소하다 74%",
+     "cards": [
+      {
+       "new": {
+        "ko": "(깨끗이) 치우다, 청소하다",
+        "pos": "v.phr.",
+        "en": "clean up",
+        "ipa": "klin ʌp",
+        "ex": "Let's {{BLANK}} the classroom after the party.",
+        "tr": "파티 끝나고 교실 치우자.",
+        "c": "이 문장에는 clear up도 들어간다.",
+        "why": "PHaVE 1뜻. please는 '치워 줘'로(2-13). clear up(5+2, 영국에서 '치우다')이 들어가 해설에. tidy up은 4+2라 모양이 다르다. / 머레이: FABLE clean ② 예문(Please clean your room before dinner.)과 겹쳐(A5) 교실 장면으로."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    }
+   ]
+  }
+ ]
+}

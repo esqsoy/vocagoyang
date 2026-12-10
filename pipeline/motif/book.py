@@ -118,6 +118,8 @@ def build(include_draft=False):
                 card['fableSrc'] = {'set': fw['_set'], 'si': si}
                 if card['en'].lower() != word.lower() and '(복수형)' in card.get('ko', ''):   # FABLE other ③④ 'others': 뜻 줄의 (복수형)을 빈칸 밑 꼴 표시로(2-14)
                     card['ko'] = re.sub(r'\s*\(복수형\)', '', card['ko']); card['form'] = '복수형'
+                if c.get('ipa'):   # 같은 구동사 안 IPA 표기를 맞출 때만(FABLE 원본은 그대로)
+                    card['ipa'] = c['ipa']
                 if 'c' in c:   # MOTIF 단어장용 해설(이어 주는 줄 때문에 읽을 시간이 넘으면 FABLE 해설을 덜어 냄). FABLE 원본은 그대로
                     card['c'] = c['c']
                     if not card['c']:

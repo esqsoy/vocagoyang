@@ -1,5 +1,342 @@
 [
  {
+  "word": "adhere",
+  "status": "checked",
+  "motifs": [
+   "빈틈없이 딱 붙어 벗어나지 않다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "빈틈없이 딱 붙어"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "벗어나지 않다",
+    "link": "규칙에 딱 붙어 벗어나지 않는다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "stick Ⅱ(b05)와 닮았다. '벗어나지 않다'로 ②를 살렸다"
+ },
+ {
+  "word": "articulate",
+  "status": "checked",
+  "motifs": [
+   "마디마디 또렷하게 말로 내놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "breakdown",
+  "status": "checked",
+  "motifs": [
+   "잘 돌아가던 것이 주저앉아 멈춤"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 4"
+ },
+ {
+  "word": "cater",
+  "status": "checked",
+  "motifs": [
+   "손님이 바라는 대로 차려 내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "손님이 바라는 대로",
+    "link": "입맛에 맞춰 준다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "concession",
+  "status": "checked",
+  "motifs": [
+   "버티다 한 발 물러서 내어 주는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 발 물러서 내어 주는 것",
+    "link": "값을 한 발 물려 깎아 준다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "cushion",
+  "status": "checked",
+  "motifs": [
+   "푹신하게 받쳐 충격을 줄이다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "푹신하게 받쳐"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "derivative",
+  "status": "checked",
+  "motifs": [
+   "본줄기에서 갈라져 나온 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "제 것이 없고 남에게서 나왔다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "link": "함수에서 갈라져 나온 함수"
+   },
+   {
+    "fable": 4,
+    "motif": 0,
+    "tier": 1,
+    "link": "다른 자산의 값에서 갈라져 나온 상품"
+   }
+  ],
+  "confidence": "높음",
+  "note": "괄호 그림은 어원(물길을 따 내다). 네 뜻을 다 잇는다",
+  "check": "괄호 '(물줄기처럼)'이 본문 '본줄기'와 겹침(b05). 네 뜻을 잇는 일은 본문이 다 한다 → 괄호를 뺀다"
+ },
+ {
+  "word": "dictate",
+  "status": "checked",
+  "motifs": [
+   "말로 불러 주어 그대로 따르게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "말로 불러 주어"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그대로 따르게 하다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 1"
+ },
+ {
+  "word": "dub",
+  "status": "checked",
+  "motifs": [
+   "새 이름을 지어 붙여 부르다",
+   "원래 소리 위에 다른 말소리를 입히다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "뿌리가 달라 갈래. '본래 것 위에 새것을 덧씌우다' 한 문장도 가능"
+ },
+ {
+  "word": "ethic",
+  "status": "checked",
+  "motifs": [
+   "옳고 그름을 가르는 마음속 잣대"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "옳고 그름을 가르는"
+   }
+  ],
+  "confidence": "높음",
+  "check": "'마음속'이 ②(학문·사회의 윤리, '과학 시간에 윤리를 다뤘다')를 좁힘(b05) → ② hi '옳고 그름을 가르는'"
+ },
+ {
+  "word": "fragment",
+  "status": "checked",
+  "motifs": [
+   "한 덩이가 깨져 조각으로 흩어지다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "깨져 조각으로"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "haunt",
+  "status": "checked",
+  "motifs": [
+   "떠나지 않고 자꾸 나타나 맴돌다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "humanity",
+  "status": "checked",
+  "motifs": [
+   "사람이면 누구나 함께 지닌 바탕"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "사람이면 누구나"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "함께 지닌 바탕"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "impatient",
+  "status": "checked",
+  "motifs": [
+   "기다리지 못해 몸이 다는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "어서 하고 싶어 몸이 단다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "indulge",
+  "status": "checked",
+  "motifs": [
+   "바라는 대로 다 하게 풀어 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "①은 제 욕심을, ②는 남을 풀어 준다. ① linkRoom 3이라 link 없음"
+ },
+ {
   "word": "militant",
   "status": "checked",
   "motifs": [

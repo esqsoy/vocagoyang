@@ -1,0 +1,567 @@
+[
+  {
+    "ex": 1,
+    "name": "up · come up with · grow up 외 6",
+    "words": [
+      {
+        "en": "up",
+        "ko": "① 위로, 위에",
+        "ex": "Look {{BLANK}} at the sky!",
+        "tr": "하늘 좀 올려다봐!",
+        "ipa": "ʌp",
+        "pos": "adv.",
+        "word": "up",
+        "fableSrc": {
+          "set": 5,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "아래에서 위로 끝까지",
+        "motifHi": "아래에서 위로"
+      },
+      {
+        "en": "up",
+        "ko": "② (동사 뒤) 남김없이 다",
+        "ex": "Who used {{BLANK}} all the hot water?",
+        "tr": "뜨거운 물 누가 다 써 버렸어?",
+        "c": "eat up, use up: 동사 뒤 up은 '남김없이 끝까지'라는 뜻.",
+        "ipa": "ʌp",
+        "pos": "adv.",
+        "word": "up",
+        "meow": "츄르는 eat up, 남김없이 다 먹는다고양. 단어도 그렇게 하라고양.",
+        "fableSrc": {
+          "set": 5,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "아래에서 위로 끝까지",
+        "motifHi": "끝까지"
+      },
+      {
+        "en": "come up with",
+        "ko": "① 생각·계획을 떠올리다",
+        "ex": "We need to {{BLANK}} a better plan.",
+        "tr": "더 나은 계획을 생각해 내야 해.",
+        "c": "plan·idea를 떠올리는 결합이야. put forward는 그 생각을 남에게 제시해.",
+        "ipa": "kʌm ʌp wɪð",
+        "pos": "v.phr.",
+        "word": "come up with",
+        "acceptedAnswers": [
+          "devise",
+          "think of"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "위로 떠올라 손에 들고 나오다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "grow up",
+        "ko": "① 자라다, 어른이 되다",
+        "ex": "Kids {{BLANK}} so fast these days.",
+        "tr": "요즘 애들은 정말 빨리 커.",
+        "ipa": "ɡroʊ ʌp",
+        "pos": "v.phr.",
+        "word": "grow up",
+        "c": "다 자란 어른은 grown-up.",
+        "si": 1,
+        "sn": 1,
+        "motif": "자라서 위로 다 크다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "set up",
+        "ko": "① 조직·제도를 세우다",
+        "ex": "They plan to {{BLANK}} a new school.",
+        "tr": "그들은 새 학교를 설립할 계획이야.",
+        "c": "조직·제도 등을 세우다. 명사는 setup 또는 set-up(구성, 설정).",
+        "ipa": "sɛt ʌp",
+        "pos": "v.phr.",
+        "word": "set up",
+        "acceptedAnswers": [
+          "establish",
+          "found",
+          "create"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "위로 세워 제자리를 잡게 하다",
+        "motifHi": "위로 세워",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "set up",
+        "ko": "② (장비를) 설치하다, (자리를) 차려 놓다",
+        "ex": "Can you help me {{BLANK}} my new computer?",
+        "tr": "새 컴퓨터 설치하는 것 좀 도와줄래?",
+        "ipa": "sɛt ʌp",
+        "pos": "v.phr.",
+        "word": "set up",
+        "c": "set up a tent: 텐트를 치다.",
+        "si": 2,
+        "sn": 2,
+        "motif": "위로 세워 제자리를 잡게 하다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "give up",
+        "ko": "① 하던 시도를 포기하다",
+        "ex": "Please don't {{BLANK}} trying after one failure.",
+        "tr": "한 번 실패했다고 포기하지는 말아 줘.",
+        "c": "give up+명사/-ing: ~을 포기하다.",
+        "ipa": "ɡɪv ʌp",
+        "pos": "v.phr.",
+        "word": "give up",
+        "acceptedAnswers": [
+          "stop",
+          "quit"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "다 내주고 손을 놓다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "end up",
+        "ko": "① 결국 어떤 상태에 이르다",
+        "ex": "If we rush, we may {{BLANK}} making more mistakes.",
+        "tr": "서두르면 결국 실수를 더 많이 하게 될 수도 있어.",
+        "c": "최종적으로 어떤 상태에 이르다. 행동 결과는 end up+-ing로 표현한다.",
+        "ipa": "ˌɛnd ˈʌp",
+        "pos": "v.phr.",
+        "word": "end up",
+        "acceptedAnswers": [
+          "wind up",
+          "finish up"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "가다 보니 끝에 가서 닿다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "look up",
+        "ko": "① 자료에서 정보를 찾아보다",
+        "ex": "You can {{BLANK}} this word in an online dictionary.",
+        "tr": "온라인 사전에서 이 단어를 찾아볼 수 있어.",
+        "c": "look up 뒤에는 찾을 정보. refer to 뒤에는 참조할 사전·자료가 와.",
+        "ipa": "ˌlʊk ˈʌp",
+        "pos": "v.phr.",
+        "word": "look up",
+        "acceptedAnswers": [
+          "search for",
+          "check"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motifOut": true,
+        "motifOutType": "굳은 표현",
+        "motifLink": "'위를 보다'로는 안 풀린다"
+      },
+      {
+        "en": "look up",
+        "ko": "② 올려다보다",
+        "ex": "Don't {{BLANK}} at the sun. It can hurt your eyes.",
+        "tr": "해를 올려다보지 마. 눈 다칠 수 있어.",
+        "ipa": "ˌlʊk ˈʌp",
+        "pos": "v.phr.",
+        "word": "look up",
+        "si": 2,
+        "sn": 2,
+        "motif": "눈을 들어 위를 보다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "get up",
+        "ko": "① (잠자리에서) 일어나다",
+        "ex": "What time do you {{BLANK}} on weekends?",
+        "tr": "주말엔 몇 시에 일어나?",
+        "ipa": "ɡɛt ʌp",
+        "pos": "v.phr.",
+        "word": "get up",
+        "c": "wake up은 잠에서 깨다, get up은 몸을 일으키다.",
+        "si": 1,
+        "sn": 1,
+        "motif": "누웠던 몸을 위로 일으키다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "show up",
+        "ko": "① (약속 자리에) 나타나다, 오다",
+        "ex": "My friend didn't {{BLANK}}, so I watched the movie alone.",
+        "tr": "친구가 안 와서 혼자 영화 봤어.",
+        "ipa": "ʃoʊ ʌp",
+        "pos": "v.phr.",
+        "word": "show up",
+        "c": "이 문장에는 turn up도 들어간다.",
+        "si": 1,
+        "sn": 1,
+        "motif": "위로 올라와 모습을 드러내다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "name": "pick up",
+    "words": [
+      {
+        "en": "pick up",
+        "ko": "① 경험을 통해 자연스럽게 익히다",
+        "ex": "Children can {{BLANK}} new words through play.",
+        "tr": "아이들은 놀이를 통해 새 단어를 자연스럽게 익힐 수 있어.",
+        "ipa": "ˌpɪk ˈʌp",
+        "pos": "v.phr.",
+        "word": "pick up",
+        "acceptedAnswers": [
+          "learn",
+          "acquire",
+          "absorb"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "집어서 위로 들어 올리다",
+        "motifLink": "② 집어 들다를 거쳐: 주워 담듯 익힌다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "pick up",
+        "ko": "② 집어 들다, 줍다",
+        "ex": "Can you {{BLANK}} that pencil on the floor?",
+        "tr": "바닥에 있는 저 연필 좀 주워 줄래?",
+        "ipa": "ˌpɪk ˈʌp",
+        "pos": "v.phr.",
+        "word": "pick up",
+        "c": "pick up the phone: 전화를 받다.",
+        "si": 2,
+        "sn": 3,
+        "motif": "집어서 위로 들어 올리다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "pick up",
+        "ko": "③ 데리러 가다, 차로 태우러 가다",
+        "ex": "Can you {{BLANK}} my little sister after school?",
+        "tr": "방과 후에 여동생 좀 데리러 가 줄래?",
+        "ipa": "ˌpɪk ˈʌp",
+        "pos": "v.phr.",
+        "word": "pick up",
+        "c": "반대는 drop off(내려 주다).",
+        "si": 3,
+        "sn": 3,
+        "motif": "집어서 위로 들어 올리다",
+        "motifLink": "② 집어 들다를 거쳐: 사람을 집어 올리듯 태운다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "make up",
+    "words": [
+      {
+        "en": "make up",
+        "ko": "① 전체를 구성하다",
+        "ex": "These ten students {{BLANK}} the whole team.",
+        "tr": "이 학생 열 명이 팀 전체를 구성해.",
+        "c": "부분 + make up + 전체. 전체 + consist of + 부분과 방향이 반대야.",
+        "ipa": "ˌmeɪk ˈʌp",
+        "pos": "v.phr.",
+        "word": "make up",
+        "acceptedAnswers": [
+          "constitute",
+          "form",
+          "comprise"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 3,
+        "motif": "없던 것을 만들어 빈 데를 다 채우다",
+        "motifHi": "다 채우다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "make up",
+        "ko": "② 이야기·핑계를 지어내다",
+        "ex": "Don't {{BLANK}} an excuse for missing class.",
+        "tr": "수업에 빠진 핑계를 지어내지 마.",
+        "c": "invent an excuse와 같은 뜻. made-up은 그렇게 지어낸 것을 꾸미는 형용사야.",
+        "ipa": "ˌmeɪk ˈʌp",
+        "pos": "v.phr.",
+        "word": "make up",
+        "acceptedAnswers": [
+          "invent",
+          "fabricate",
+          "concoct",
+          "think up",
+          "dream up",
+          "come up with"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 3,
+        "motif": "없던 것을 만들어 빈 데를 다 채우다",
+        "motifHi": "없던 것을 만들어",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "make up",
+        "ko": "③ 부족한 수·양을 채우다",
+        "ex": "Two more chairs will {{BLANK}} the required number.",
+        "tr": "의자 두 개가 더 있으면 필요한 수를 채울 수 있어.",
+        "c": "make up for+손실: 손실을 메우다.",
+        "ipa": "ˌmeɪk ˈʌp",
+        "pos": "v.phr.",
+        "word": "make up",
+        "acceptedAnswers": [
+          "complete",
+          "bring us to"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 3
+        },
+        "si": 3,
+        "sn": 3,
+        "motif": "없던 것을 만들어 빈 데를 다 채우다",
+        "motifHi": "빈 데를 다 채우다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      }
+    ]
+  },
+  {
+    "ex": 4,
+    "name": "go up · wake up · take up 외 4",
+    "words": [
+      {
+        "en": "go up",
+        "ko": "① (값·수가) 오르다",
+        "ex": "Bus fares will {{BLANK}} next year.",
+        "tr": "내년에 버스 요금이 올라.",
+        "ipa": "ɡoʊ ʌp",
+        "pos": "v.phr.",
+        "word": "go up",
+        "c": "반대는 go down.",
+        "si": 1,
+        "sn": 1,
+        "motif": "높은 데로 올라가다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "wake up",
+        "ko": "① (잠에서) 깨다",
+        "ex": "Hey, {{BLANK}}! You'll be late for school!",
+        "tr": "야, 잠 깨! 학교 늦겠어!",
+        "ipa": "weɪk ʌp",
+        "pos": "v.phr.",
+        "word": "wake up",
+        "si": 1,
+        "sn": 1,
+        "motif": "깊은 잠에서 깨어 올라오다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "take up",
+        "ko": "① 시간·공간을 차지하다",
+        "ex": "This desk will {{BLANK}} too much space.",
+        "tr": "이 책상은 공간을 너무 많이 차지할 거야.",
+        "c": "take up space: 공간을 차지하다. occupy로도 표현한다.",
+        "ipa": "teɪk ʌp",
+        "pos": "v.phr.",
+        "word": "take up",
+        "acceptedAnswers": [
+          "occupy"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "들어 올려 제 것으로 차지하다",
+        "motifHi": "제 것으로 차지하다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "take up",
+        "ko": "② 새 활동을 시작하다",
+        "ex": "She wants to {{BLANK}} painting this summer.",
+        "tr": "그녀는 이번 여름에 그림 그리기를 시작하고 싶어 해.",
+        "c": "이 문장에는 pick up도 들어간다.",
+        "ipa": "teɪk ʌp",
+        "pos": "v.phr.",
+        "word": "take up",
+        "acceptedAnswers": [
+          "start",
+          "begin"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "들어 올려 제 것으로 차지하다",
+        "motifHi": "들어 올려",
+        "motifLink": "새 취미를 손에 들어 올린다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "put up with",
+        "ko": "① 불쾌한 행동·상황을 참다",
+        "ex": "No one should {{BLANK}} such rude behavior.",
+        "tr": "아무도 그런 무례한 행동을 참고 넘겨서는 안 돼.",
+        "c": "put up with+대상: 대상을 참고 견디다.",
+        "ipa": "ˌpʊt ˈʌp wɪð",
+        "pos": "v.phr.",
+        "word": "put up with",
+        "acceptedAnswers": [
+          "tolerate",
+          "stand",
+          "bear",
+          "endure"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motifOut": true,
+        "motifOutType": "굳은 표현",
+        "motifLink": "셋을 합쳐도 '참다'가 안 나온다"
+      },
+      {
+        "en": "bring up",
+        "ko": "① 화제를 꺼내다",
+        "ex": "We should {{BLANK}} that problem at tomorrow's meeting.",
+        "tr": "우리는 내일 회의에서 그 문제를 화제로 꺼내야 해.",
+        "c": "이야깃거리를 꺼내다. 대명사 목적어는 bring it up처럼 사이에 둔다.",
+        "ipa": "ˌbrɪŋ ˈʌp",
+        "pos": "v.phr.",
+        "word": "bring up",
+        "acceptedAnswers": [
+          "raise",
+          "mention",
+          "broach"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "위로 끌어올려 앞에 내놓다",
+        "motifHi": "끌어올려 앞에 내놓다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "bring up",
+        "ko": "② (아이를) 기르다, 키우다",
+        "ex": "It's not easy to {{BLANK}} three kids.",
+        "tr": "아이 셋 키우기는 쉽지 않아.",
+        "ipa": "ˌbrɪŋ ˈʌp",
+        "pos": "v.phr.",
+        "word": "bring up",
+        "c": "be brought up: 자라다.",
+        "si": 2,
+        "sn": 2,
+        "motif": "위로 끌어올려 앞에 내놓다",
+        "motifHi": "위로 끌어올려",
+        "motifLink": "아이를 어른 키까지 끌어올린다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "keep up with",
+        "ko": "① 변화의 속도·수준을 따라가다",
+        "ex": "We must {{BLANK}} changes in the market.",
+        "tr": "우리는 시장 변화의 속도를 따라가야 해.",
+        "c": "keep up with changes: 변화에 뒤처지지 않고 따라가다.",
+        "ipa": "ˌkip ˈʌp wɪð",
+        "pos": "v.phr.",
+        "word": "keep up with",
+        "acceptedAnswers": [
+          "keep pace with",
+          "stay abreast of"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "뒤처지지 않게 같은 높이로 붙어 이어 가다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      },
+      {
+        "en": "clean up",
+        "ko": "① (깨끗이) 치우다, 청소하다",
+        "ex": "Let's {{BLANK}} the classroom after the party.",
+        "tr": "파티 끝나고 교실 치우자.",
+        "ipa": "klin ʌp",
+        "pos": "v.phr.",
+        "word": "clean up",
+        "c": "이 문장에는 clear up도 들어간다.",
+        "si": 1,
+        "sn": 1,
+        "motif": "구석구석 끝까지 깨끗이 치우다",
+        "motifSubWord": "up",
+        "motifSub": "아래에서 위로 끝까지"
+      }
+    ]
+  }
+]

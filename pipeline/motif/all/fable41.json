@@ -1,0 +1,818 @@
+[
+ {
+  "word": "caption",
+  "status": "checked",
+  "motifs": [
+   "장면에 붙여 무슨 내용인지 알려 주는 글"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 4"
+ },
+ {
+  "word": "circulate",
+  "status": "checked",
+  "motifs": [
+   "한 바퀴 돌며 구석구석 닿다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "구석구석 닿다",
+    "link": "사람들 사이를 돌며 퍼진다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "clone",
+  "status": "checked",
+  "motifs": [
+   "한 조각을 떼어 똑같은 것을 길러 내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "똑같은 것"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "괄호 그림은 어원(그리스어 '잔가지'). 예문 둘 다 식물이라 맞는다",
+  "check": "괄호 '(꺾꽂이처럼)'이 본문 '떼어 낸 데서'와 겹치고(b05), 두 뜻이 품사 차이뿐이라 조건 2(지금 뜻 둘 이상을 이음)를 못 채움 → 괄호를 빼고 '데서'(흐린 가리킴)를 '한 조각을 떼어'로. ① 명사는 hi '똑같은 것'"
+ },
+ {
+  "word": "contention",
+  "status": "checked",
+  "motifs": [
+   "지지 않으려고 맞붙어 겨룸"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "말로 맞붙어 내세우는 제 생각"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "argue·dispute와 겹치지 않게 '겨룸'(contend)으로 썼다"
+ },
+ {
+  "word": "coordination",
+  "status": "checked",
+  "motifs": [
+   "여럿이 어긋나지 않게 손발을 맞춤"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "눈과 손이 서로 맞게 움직인다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "deduction",
+  "status": "checked",
+  "motifs": [
+   "큰 덩어리에서 일부를 끌어내는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "급여에서 세금 몫을 끌어내 뺀다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "deduce·deduct 한 뿌리. ① linkRoom 6, 해설이 '끌어내는'을 말한다"
+ },
+ {
+  "word": "delegate",
+  "status": "checked",
+  "motifs": [
+   "제 대신 하라고 맡겨 보내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "그렇게 맡겨 보낸 사람"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "제 대신 하라고 맡겨"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "dispute",
+  "status": "checked",
+  "motifs": [
+   "그게 맞느냐를 두고 말로 다투다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "friction",
+  "status": "checked",
+  "motifs": [
+   "맞닿은 둘이 비벼지며 서로 걸림"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "사람 사이도 부딪쳐 삐걱댄다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "hedge",
+  "status": "checked",
+  "motifs": [
+   "울타리를 둘러쳐 제 쪽을 지키다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "울타리"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "둘러쳐 제 쪽을 지키다",
+    "link": "말에 울타리를 쳐 책임을 피한다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "얼버무리다는 link에 기댄다. 갈래로 볼 수도 있다"
+ },
+ {
+  "word": "induction",
+  "status": "checked",
+  "motifs": [
+   "안으로 이끌어 들임"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "이끌어 들임",
+    "link": "사례를 모아 규칙으로 이끎",
+    "c": "개별 사례에서 일반 규칙을 얻는 추론. 반대는 deduction(연역)."
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "이끌어"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "세 카드 linkRoom 7~11이라 link가 낱말 둘뿐. 갈래로 나눌지 볼 것",
+  "check": "link '사례에서 법칙에'(8)·'자석이 전기를'(7)이 토막말(b03), '앞에서·거기에'가 흐린 가리킴(b07), ③ 입회의 '안으로'가 없음 → '안으로 이끌어 들임'(deduction '끌어내는'과 짝). ② 유도는 우리말 '유도=이끎'이라 hi만, ① 귀납은 c를 줄여 자리를 내고 link"
+ },
+ {
+  "word": "jumper",
+  "status": "checked",
+  "motifs": [
+   "머리부터 뒤집어써 입는 윗옷",
+   "발을 굴러 높이 뛰어오르는 사람"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "옷 jumper는 jump와 뿌리가 달라 갈래"
+ },
+ {
+  "word": "litter",
+  "status": "checked",
+  "motifs": [
+   "바닥에 깔려 여기저기 흩어진 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "여기저기 흩어진 것"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "여기저기 흩어진"
+   },
+   {
+    "fable": 3,
+    "out": true,
+    "type": "역사 지식",
+    "link": "옛 '짚 잠자리'에서 온 뜻"
+   },
+   {
+    "fable": 4,
+    "motif": 0,
+    "tier": 1,
+    "hi": "바닥에 깔려"
+   }
+  ],
+  "confidence": "중간",
+  "note": "③은 ④ 깔개 경유. linkRoom 16이라 경유 꼴을 줄였다. 예외로 뺄 수도",
+  "check": "③ 경유 '④ 깔개 위에 낳은 새끼들'은 ④가 지금 '고양이 화장실 모래'라 그림이 틀어짐. 실제 다리는 옛 뜻 '짚 잠자리'(litter=bed)라 옛이야기가 있어야 닿음 → 예외(역사 지식). 뜻 넷이라 MOTIF는 셋에 남는다"
+ },
+ {
+  "word": "marginal",
+  "status": "checked",
+  "motifs": [
+   "한가운데서 먼 가장자리에 놓인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "가장자리 것이라 있으나 마나 작다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "mole",
+  "status": "checked",
+  "motifs": [
+   "살갗에 박힌 작고 짙은 점",
+   "땅속에 굴을 파고 사는 작은 짐승",
+   "작디작은 알갱이를 큰 묶음으로 세는 단위"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 2,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 세 낱말이라 갈래 셋"
+ },
+ {
+  "word": "notebook",
+  "status": "checked",
+  "motifs": [
+   "펴서 쓰고 접어 들고 다니는 공책"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "펴서 쓰고 접어 들고 다니는",
+    "link": "공책처럼 접어 드는 컴퓨터"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "peripheral",
+  "status": "checked",
+  "motifs": [
+   "가운데가 아니라 그 둘레에 딸린"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "① linkRoom 5. marginal(가장자리)과는 '둘레에 딸린'으로 가른다"
+ },
+ {
+  "word": "presently",
+  "status": "checked",
+  "motifs": [
+   "바짝 다가와 지금 눈앞에 있는 때에"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "지금 눈앞에 있는 때에"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "바짝 다가와",
+    "link": "바짝 다가온 때 = 곧"
+   }
+  ],
+  "confidence": "높음",
+  "note": "present(b03 '지금 눈앞에 와 있다')에 맞췄다"
+ },
+ {
+  "word": "prime",
+  "status": "checked",
+  "motifs": [
+   "여럿 가운데 맨 먼저 꼽히는",
+   "더 작은 수끼리 곱해서는 나오지 않는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "소수는 linkRoom 4라 hi만(다른 수의 곱에서 안 나옴). 갈래도 가능",
+  "check": "'다른 것에서 나오지 않은'은 ②만, '맨 첫째의'는 ①만 켬 → 성분 하나가 뜻 하나씩인 나열(b07). 학생이 한 그림으로 못 잇는다 → 갈래 Ⅰ 주된 / Ⅱ 소수(② room 4라 문장이 그림을 맡음)"
+ },
+ {
+  "word": "proceeding",
+  "status": "checked",
+  "motifs": [
+   "차례를 밟아 앞으로 나아가는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "차례를 밟아"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "reel",
+  "status": "checked",
+  "motifs": [
+   "실 감는 틀이 빙글빙글 돌다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "실 감는 틀"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "빙글빙글 돌다",
+    "link": "눈앞이 빙글 돈다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "secure",
+  "status": "checked",
+  "motifs": [
+   "흔들리지 않게 단단히 붙들어 매다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "흔들리지 않게 단단히"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "단단히 붙들어 매다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 7"
+ },
+ {
+  "word": "smoothly",
+  "status": "checked",
+  "motifs": [
+   "걸리는 데 없이 매끈하게"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "걸리는 데 없이"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "spontaneous",
+  "status": "checked",
+  "motifs": [
+   "시키지도 짜 놓지도 않았는데 절로 나온"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "짜 놓지도 않았는데"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "절로 나온"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "steer",
+  "status": "checked",
+  "motifs": [
+   "키를 잡고 가는 쪽을 틀어 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가는 쪽을 틀어 주다",
+    "link": "사람·이야기의 방향도 잡아 준다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "① linkRoom 1"
+ },
+ {
+  "word": "stimulate",
+  "status": "checked",
+  "motifs": [
+   "콕 찔러 더 활발히 움직이게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "마음을 콕 찔러 관심이 인다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "strand",
+  "status": "checked",
+  "motifs": [
+   "긴 것을 이루는 가느다란 한 올",
+   "뭍에 얹힌 배처럼 오도 가도 못하게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어(가닥 / 물가)라 갈래"
+ },
+ {
+  "word": "suppress",
+  "status": "checked",
+  "motifs": [
+   "위에서 꾹 눌러 못 올라오게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "takeover",
+  "status": "checked",
+  "motifs": [
+   "남이 쥐던 것을 제 손에 거머쥠"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "check": "'제 손으로 넘겨 쥠'은 우리말로 안 섬('넘기다'는 남에게 줌) → '제 손에 거머쥠'(인수·장악 둘 다)"
+ },
+ {
+  "word": "theatrical",
+  "status": "checked",
+  "motifs": [
+   "무대에서 연극을 하는 것 같은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "무대에서 연극을 하는"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "tract",
+  "status": "checked",
+  "motifs": [
+   "끊기지 않고 죽 뻗어 이어진 자리"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "죽 뻗은 넓은 땅"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "몸속에 죽 이어진 길",
+    "hi": "끊기지 않고 죽 뻗어 이어진"
+   }
+  ],
+  "confidence": "중간",
+  "note": "땅과 몸속 관을 '죽 뻗음'으로. 한국어 대응이 멀어 둘 다 link",
+  "check": "② 몸속 관은 '자리'가 꺼지는데 hi가 없음(b08: link가 있어도 일부 성분이면 hi) → hi '끊기지 않고 죽 뻗어 이어진'"
+ },
+ {
+  "word": "transcript",
+  "status": "checked",
+  "motifs": [
+   "있는 그대로 옮겨 적은 글"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "성적을 그대로 옮겨 적은 서류"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "tutor",
+  "status": "checked",
+  "motifs": [
+   "한 사람 곁에 붙어 따로 가르치다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "vibrant",
+  "status": "checked",
+  "motifs": [
+   "살아서 떨리듯 기운이 넘치는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "색이 살아서 튀어나올 듯하다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "viral",
+  "status": "checked",
+  "motifs": [
+   "바이러스가 옮듯 번져 가는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "바이러스가"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "yield",
+  "status": "checked",
+  "motifs": [
+   "가진 것을 밖으로 내어 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "밭이 곡식을 내듯 결과를 낸다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "내어 주다",
+    "link": "길을 먼저 내어 준다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "산출/양보를 '내어 주다' 하나로. 둘 다 link에 기댄다"
+ }
+]

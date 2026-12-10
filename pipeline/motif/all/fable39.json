@@ -88,5 +88,545 @@
    }
   ],
   "confidence": "높음"
+ },
+ {
+  "word": "antique",
+  "status": "checked",
+  "motifs": [
+   "오래 묵어서 값이 오른 옛 물건"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bracket",
+  "status": "checked",
+  "motifs": [
+   "양쪽에서 막아 한데 묶는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "막아 한데 묶는 것",
+    "link": "위아래 금을 그어 묶은 한 구간"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "cleaner",
+  "status": "checked",
+  "motifs": [
+   "묻은 때를 말끔히 걷어 내는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "-er: 그 일을 하는 사람"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "clean(b06 '묻은 때를 말끔히 걷어 내다')에 맞췄다"
+ },
+ {
+  "word": "cone",
+  "status": "checked",
+  "motifs": [
+   "밑은 둥글고 끝은 뾰족한 꼴"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "conviction",
+  "status": "checked",
+  "motifs": [
+   "따져 본 끝에 틀림없다고 굳힌 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "틀림없다고 굳힌 것",
+    "link": "죄가 있다고 굳힘"
+   }
+  ],
+  "confidence": "중간",
+  "note": "convince·convict 한 뿌리. ② linkRoom 10이라 link 9자"
+ },
+ {
+  "word": "discretion",
+  "status": "checked",
+  "motifs": [
+   "할 일과 안 할 일을 스스로 가리는 힘"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "할 말 안 할 말을 가릴 줄 안다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "재량·신중함을 '스스로 가림'(discern) 하나로 묶었다"
+ },
+ {
+  "word": "displace",
+  "status": "checked",
+  "motifs": [
+   "있던 자리에서 밀어내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 7. 해설이 '밀어내고 차지'를 이미 말해 link 없음"
+ },
+ {
+  "word": "economically",
+  "status": "checked",
+  "motifs": [
+   "살림 형편을 따져서"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "살림 형편을",
+    "link": "나라·동네의 살림 형편으로 보아"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "따져서",
+    "link": "쓸 돈을 따져 아껴 산다"
+   }
+  ],
+  "confidence": "낮음",
+  "note": "economic/economical 두 형용사의 부사라 그림이 약하다. 갈래도 가능",
+  "check": "'알뜰히'가 ②의 말이라 ①(경제 면에서)이 그 성분을 건너뛰어야 하고 '~쪽으로'가 어색 → 두 뜻을 다 담는 '살림 형편을 따져서'(우리말 '경제적'도 두 뜻). ① hi '살림 형편을'+link, ② hi '따져서'+link"
+ },
+ {
+  "word": "inclined",
+  "status": "checked",
+  "motifs": [
+   "한쪽으로 비스듬히 기울어 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "마음이 한쪽으로 기울어 있다",
+    "hi": "한쪽으로"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "check": "① link '그쪽으로'가 흐린 가리킴 → '한쪽으로'. ①은 '비스듬히'(몸의 기울기)가 꺼지니 hi '한쪽으로'(톨킨 b08)"
+ },
+ {
+  "word": "liable",
+  "status": "checked",
+  "motifs": [
+   "안 좋은 일을 떠안게 될 처지인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "물어 줄 책임을 떠안을 처지"
+   }
+  ],
+  "confidence": "중간",
+  "note": "likely와 가르려고 '안 좋은 일'을 넣었다"
+ },
+ {
+  "word": "messy",
+  "status": "checked",
+  "motifs": [
+   "이리저리 어질러져 뒤죽박죽인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뒤죽박죽인",
+    "link": "일이 뒤엉켜 풀기 어렵다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "nursery",
+  "status": "checked",
+  "motifs": [
+   "어린 것을 돌보며 길러 내는 곳"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "어린 나무도 돌봐 길러 낸다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "reproduce",
+  "status": "checked",
+  "motifs": [
+   "똑같은 것을 다시 지어 내놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "저를 닮은 새끼를 다시 낳는다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "produce(b04 '안에서 지어 밖으로 내놓다')에 맞췄다"
+ },
+ {
+  "word": "rubbish",
+  "status": "checked",
+  "motifs": [
+   "쓸모없어 내다 버릴 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "말·글이 내다 버릴 만큼 형편없다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "scroll",
+  "status": "checked",
+  "motifs": [
+   "돌돌 말린 긴 글을 밀어 펴 보다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "긴 글을 밀어 펴 보다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "돌돌 말린 긴 글"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "selective",
+  "status": "checked",
+  "motifs": [
+   "여럿 가운데 일부만 가려 뽑는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가려 뽑는"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "일부만"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "senior",
+  "status": "checked",
+  "motifs": [
+   "먼저 들어와 윗자리에 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "학교에서 맨 윗학년 학생"
+   }
+  ],
+  "confidence": "높음",
+  "note": "① linkRoom 5"
+ },
+ {
+  "word": "settlement",
+  "status": "checked",
+  "motifs": [
+   "떠돌던 것이 내려앉아 자리 잡음"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "내려앉아",
+    "link": "다툼이 가라앉아 끝남"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "자리 잡음"
+   }
+  ],
+  "confidence": "높음",
+  "note": "settle(b06)과 같은 그림"
+ },
+ {
+  "word": "sharply",
+  "status": "checked",
+  "motifs": [
+   "단번에 칼로 베듯"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "단번에"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "칼로 베듯"
+   }
+  ],
+  "confidence": "중간",
+  "note": "① linkRoom 2라 link 없음. 그래프가 뾰족하게 꺾이는 그림이 hi로 닿는지",
+  "check": "linkRoom 2·3이라 hi만으로 닿아야 하는데 '뾰족하게'→급격히가 멀고(우리말로 '뾰족하게 떨어지다'가 안 섬), 칼끝(점)·날(선) 두 그림이 섞임 → '단번에 칼로 베듯': ① 단번에(뚝), ② 칼로 베듯(매섭게)"
+ },
+ {
+  "word": "sustain",
+  "status": "checked",
+  "motifs": [
+   "밑에서 떠받쳐 무게를 받아 내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "밑에서 떠받쳐",
+    "link": "떠받쳐서 이어 가게 한다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "무게를 받아 내다",
+    "link": "충격을 몸으로 받아 다친다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "유지/입다를 '떠받침'으로. 둘 다 link에 기댄다",
+  "check": "② link '부상·피해를 받아 낸다'는 우리말로 안 섬('부상을 받아 내다') → 받아 내는 것은 충격, 그 결과가 다침: '충격을 몸으로 받아 다친다'(14, room 17)"
+ },
+ {
+  "word": "terribly",
+  "status": "checked",
+  "motifs": [
+   "끔찍하다 싶을 만큼"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "싶을 만큼"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "끔찍하다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "① 세기만 남은 것은 해설이 말해 link 없음"
+ },
+ {
+  "word": "trademark",
+  "status": "checked",
+  "motifs": [
+   "누구 것인지 한눈에 알리는 표"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "variable",
+  "status": "checked",
+  "motifs": [
+   "정해져 있지 않고 달라질 수 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "달라질 수 있는 값"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "vet",
+  "status": "checked",
+  "motifs": [
+   "동물의 몸을 구석구석 살피는 의사",
+   "전쟁터를 겪고 돌아온 군인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "구석구석 살피는"
+   }
+  ],
+  "confidence": "중간",
+  "note": "veterinarian/veteran 갈래. ③ linkRoom 11이라 경유 꼴을 11자로 줄임",
+  "check": "③ link '① 수의사의 진찰처럼'은 '처럼'에 기대고 '③ ~을 거쳐:' 꼴도 아님. Ⅰ 문장의 '구석구석 살피는'이 그대로 심사하다라 1층 hi로 닿는다(경유 불필요)"
  }
 ]
