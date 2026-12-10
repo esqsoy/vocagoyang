@@ -98,6 +98,12 @@ def build(include_draft=False):
         if sub and sub[2] not in ('checked', 'approved') and not include_draft:
             continue   # 불변화사 MOTIF가 검산 전이면 그 세트의 구동사도 넣지 않는다(꼬리줄이 비므로)
         word, motifs, plan = w['word'], w.get('motifs') or [], w.get('cards') or []
+        if len(set(motifs)) != len(motifs):   # 같은 문장이 Ⅰ Ⅱ로 두 번 뜬다(26.12.11 직검수에서 mineral 등)
+            problems.append(f'{word}: 같은 MOTIF 문장이 두 번 있다')
+        for c in plan:   # 쓰는 기준: link는 건너가는 그림(→·듯·처럼 다리 금지). 알림만 낸다
+            lk = c.get('link') or ''
+            if any(x in lk for x in ('→', '듯', '처럼')):
+                print(f'알림: {word} link에 금지 꼴(→·듯·처럼): {lk}', file=sys.stderr)
         if not plan or (not motifs and not all(c.get('out') for c in plan)):   # 모든 카드가 MOTIF 밖인 굳은 구동사(show off 등)는 문장 없이 둔다
             problems.append(f'{word}: motifs·cards가 비었다')
             continue
