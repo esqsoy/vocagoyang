@@ -1,0 +1,884 @@
+[
+ {
+  "word": "appendix",
+  "status": "checked",
+  "motifs": [
+   "본체 끝에 덧달린 작은 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "applaud",
+  "status": "checked",
+  "motifs": [
+   "잘했다고 손뼉 쳐 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "잘했다고"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 0"
+ },
+ {
+  "word": "approach",
+  "status": "checked",
+  "motifs": [
+   "길을 잡아 가까이 다가가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가까이 다가가다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "길을 잡아"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 0. 문제에 다가가는 길 = 접근법"
+ },
+ {
+  "word": "betray",
+  "status": "checked",
+  "motifs": [
+   "지켜야 할 것을 밖으로 넘겨 버리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "밖으로 넘겨 버리다",
+    "link": "목소리가 속마음을 밖에 넘겨 버린다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "biscuit",
+  "status": "checked",
+  "motifs": [
+   "밀가루 반죽을 작게 빚어 구운 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bitterness",
+  "status": "checked",
+  "motifs": [
+   "삼킨 뒤에도 오래 남는 쓴 기운"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "오래 남는 쓴 기운"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "boast",
+  "status": "checked",
+  "motifs": [
+   "가진 것을 대단하다고 내세우다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가진 것을"
+   }
+  ],
+  "confidence": "높음",
+  "check": "① 원형(자기 솜씨 자랑)은 '가진 것을'도 켜짐. hi를 빼고 ②만 '가진 것을'로 두어야 나열로 안 보임"
+ },
+ {
+  "word": "chemist",
+  "status": "checked",
+  "motifs": [
+   "물질을 달아 섞어 새것을 짓는 사람"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "달아 섞어 새것을 짓는 사람"
+   }
+  ],
+  "confidence": "중간",
+  "note": "② linkRoom 6. '약을 짓는 사람'은 hi로만. 약국(곳)은 그 사람의 가게"
+ },
+ {
+  "word": "consolidate",
+  "status": "checked",
+  "motifs": [
+   "흩어진 것을 한 덩이로 뭉쳐 굳히다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "흩어진 것을 한 덩이로 뭉쳐"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "굳히다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "constitute",
+  "status": "checked",
+  "motifs": [
+   "모여서 바로 그것을 이루다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "바로 그것을 이루다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "make up·compose와 갈리는 힘이 약하다"
+ },
+ {
+  "word": "contemplate",
+  "status": "checked",
+  "motifs": [
+   "한곳에 눈길을 두고 오래 헤아리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "오래 헤아리다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한곳에 눈길을 두고 오래"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "defy",
+  "status": "checked",
+  "motifs": [
+   "누르려는 힘에 꿋꿋이 맞서다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "꿋꿋이 맞서다",
+    "link": "믿음·설명으로 눌러 담을 수 없다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "②는 믿음·설명이 누르려는 쪽이 되는 비유",
+  "check": "② link가 뜻풀이(안 믿긴다)라 MOTIF '누르려는 힘'에서 건너가는 그림으로"
+ },
+ {
+  "word": "embark",
+  "status": "checked",
+  "motifs": [
+   "배에 올라 먼 길을 떠나다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "먼 길을 떠나다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "배에 올라"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "engage",
+  "status": "checked",
+  "motifs": [
+   "서로 맞물려 붙들다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "서로 맞물려"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "붙들다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "어원(담보) 말고 지금도 쓰는 톱니 맞물림 그림. 둘 다 link 자리 없음",
+  "check": "괄호 (톱니처럼)이 본문 '맞물려'와 겹침(b05: 겹치면 뺀다). 빼도 맞물림 그림 그대로"
+ },
+ {
+  "word": "engagement",
+  "status": "checked",
+  "motifs": [
+   "서로 맞물려 묶이는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "묶이는 일",
+    "link": "결혼 약속으로 서로 묶인다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "서로 맞물려"
+   }
+  ],
+  "confidence": "중간",
+  "note": "engage와 그림을 맞췄다",
+  "check": "괄호 톱니는 ① 약혼을 잇지 못하고 본문 '맞물려'와 겹침. engage와 함께 뺀다"
+ },
+ {
+  "word": "erect",
+  "status": "checked",
+  "motifs": [
+   "곧게 위로 일으켜 세우다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "곧게 위로"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "foster",
+  "status": "checked",
+  "motifs": [
+   "품에 맡아 돌봐 키우다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "돌봐 키우다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "implicit",
+  "status": "checked",
+  "motifs": [
+   "말로 따지지 않아도 속에 다 든"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "따지지 않아도 속에 다 든"
+   }
+  ],
+  "confidence": "낮음",
+  "note": "② 전적인: linkRoom 7이라 짧은 줄뿐. 이음이 약하다",
+  "check": "② hi '속에 다 든'+'따질 것 없이'는 전적인 신뢰에 약하게 닿음. 문장에 '따지지'를 넣어 자리 7에서도 hi만으로 닿게"
+ },
+ {
+  "word": "inhibition",
+  "status": "checked",
+  "motifs": [
+   "나가려는 것을 안에서 붙잡는 힘"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "안에서 붙잡는 힘",
+    "link": "하고픈 걸 마음이 안에서 붙잡는다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "initiation",
+  "status": "checked",
+  "motifs": [
+   "문턱을 넘어 첫발을 들이는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "첫발을 들이는 일"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "inject",
+  "status": "checked",
+  "motifs": [
+   "가는 대롱으로 속에 밀어 넣다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "속에 밀어 넣다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "outlook",
+  "status": "checked",
+  "motifs": [
+   "내 자리에서 멀리 내다본 모습"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "내 자리에서 멀리 내다본"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "멀리 내다본 모습"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "overlook",
+  "status": "checked",
+  "motifs": [
+   "높은 데서 그 위로 눈길이 지나가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 위로 눈길이 지나가다",
+    "link": "눈길이 위로 지나쳐 놓친다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "peculiar",
+  "status": "checked",
+  "motifs": [
+   "딴 데는 없고 그것에만 있어 남다른"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "남다른"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "딴 데는 없고 그것에만 있어"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "planner",
+  "status": "checked",
+  "motifs": [
+   "할 일을 미리 차례대로 짜 두는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그렇게 짜 주는 일을 하는 사람"
+   }
+  ],
+  "confidence": "중간",
+  "note": "-er가 도구·사람 둘 다라 '것'으로 쓰고 사람은 link로"
+ },
+ {
+  "word": "plunge",
+  "status": "checked",
+  "motifs": [
+   "깊은 데로 단숨에 내리꽂히다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "단숨에 내리꽂히다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "soar와 짝"
+ },
+ {
+  "word": "pose",
+  "status": "checked",
+  "motifs": [
+   "눈앞에 떡하니 세워 놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "눈앞에 떡하니",
+    "link": "위협을 눈앞에 놓는다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "put·place와 갈리는 것은 \"떡하니\"(보라고 세움)뿐"
+ },
+ {
+  "word": "primer",
+  "status": "checked",
+  "motifs": [
+   "맨 먼저 깔아 두는 밑바탕"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "배움의 밑바탕을 깔아 주는 책"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "발음은 달라도([프리머]/[프라이머]) 한 뿌리라 한 문장"
+ },
+ {
+  "word": "provoke",
+  "status": "checked",
+  "motifs": [
+   "가만있는 것을 건드려 튀어나오게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가만있는 것을 건드려"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "튀어나오게 하다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "quotation",
+  "status": "checked",
+  "motifs": [
+   "남의 말을 딱 그대로 따 온 것",
+   "일을 맡기 전에 값을 미리 매겨 적어 준 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "견적은 '따서'가 꺼진다. 갈래로 볼 수도 있다",
+  "check": "견적은 '그대로 따서'가 꺼지고 hi '적어 보이는 것'은 아무 문서나 됨(나열). 학생이 한 그림으로 못 이으니 갈래"
+ },
+ {
+  "word": "regression",
+  "status": "checked",
+  "motifs": [
+   "앞으로 가다 뒤로 되돌아가는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "되돌아가는 것"
+   }
+  ],
+  "confidence": "중간",
+  "note": "② linkRoom 2. '평균 쪽으로 되돌아감'을 못 단다. 한국어 '회귀'가 같은 확장"
+ },
+ {
+  "word": "resolution",
+  "status": "checked",
+  "motifs": [
+   "엉킨 것을 풀어 딱 끝맺음"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "딱 끝맺음",
+    "link": "망설임을 풀고 마음을 딱 정함"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "resolve와 그림을 맞췄다"
+ },
+ {
+  "word": "resolve",
+  "status": "checked",
+  "motifs": [
+   "엉킨 것을 풀어 딱 끝맺다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "딱 끝맺다",
+    "link": "망설임을 풀고 마음을 딱 정한다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "solvent",
+  "status": "checked",
+  "motifs": [
+   "다른 물질을 녹여 제 속에 풀어 버리는 것",
+   "빚을 다 갚아 낼 힘이 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "용매와 지급 능력을 solve(풀다) 한 그림으로. 갈래로 볼 수도 있다",
+  "check": "'빚을 풀어 없애다'는 우리말로 안 섬(풀다=solve는 영어 쪽 다리). 갈래로 나누고 Ⅰ은 용매 그림을 또렷이"
+ },
+ {
+  "word": "speculate",
+  "status": "checked",
+  "motifs": [
+   "확실치 않은 것을 어림으로 내다보다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "오를 거라 내다보고 돈을 건다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "statistic",
+  "status": "checked",
+  "motifs": [
+   "많은 것을 세어 모아 얻은 숫자"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그런 숫자를 다루는 학문"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "substitution",
+  "status": "checked",
+  "motifs": [
+   "있던 것을 빼고 그 자리에 딴것 넣기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "turbulent",
+  "status": "checked",
+  "motifs": [
+   "소용돌이치며 이리저리 뒤흔들리는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "역사의 소용돌이에 세상이 뒤흔들린다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "check": "① link '소용돌이치듯'의 '듯'을 우리말 관용 '역사의 소용돌이'로"
+ },
+ {
+  "word": "watershed",
+  "status": "checked",
+  "motifs": [
+   "빗물이 흘러갈 쪽을 가르는 산등성이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "흘러갈 쪽을 가르는",
+    "link": "여기서 흐름이 갈린다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 등성이 안쪽, 물이 모이는 땅"
+   }
+  ],
+  "confidence": "중간",
+  "note": "유역은 등성이가 둘러싼 땅이라 link에 기댄다"
+ },
+ {
+  "word": "wavelength",
+  "status": "checked",
+  "motifs": [
+   "물결 마루에서 다음 마루까지의 길이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "파장이 같아야 신호가 서로 잡힌다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "②는 on the same wavelength로만 쓴다. 굳은 표현 예외로 볼 수도 있다"
+ }
+]
