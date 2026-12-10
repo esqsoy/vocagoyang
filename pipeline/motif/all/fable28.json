@@ -1,0 +1,864 @@
+[
+ {
+  "word": "badly",
+  "status": "checked",
+  "motifs": [
+   "제대로 못 해 엉망이 되게",
+   "속이 바싹 타들어 갈 만큼"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "못하게/몹시 두 뜻. 쉼표 문장이라 갈래로 볼 수도 있다",
+  "check": "'좋지 않게, 그것도 아주 심하게'는 성분 하나가 뜻 하나씩만 켜는 쉼표 나열이고 ② link도 '듯'(심하게 다치듯) 다리 → 갈래. Ⅱ는 want badly의 애타는 그림"
+ },
+ {
+  "word": "ban",
+  "status": "checked",
+  "motifs": [
+   "안 된다고 못 박아 아예 막아 버리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bench",
+  "status": "checked",
+  "motifs": [
+   "여럿이 나란히 앉는 긴 의자"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "못 뛰는 선수들이 나란히 앉는 자리"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bishop",
+  "status": "checked",
+  "motifs": [
+   "여러 교회를 맡아 이끄는 높은 성직자"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "체스 말의 머리가 주교 모자를 닮았다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "체스 말은 모자 그림 한 줄로 이었다. 예외(역사 지식)로 볼 수도",
+  "check": "1층+link 판단은 맞다(모양이 이름의 실제 유래, 지금 보이는 그림). 다만 '말 머리'가 horse(나이트)로 읽혀 '체스 말의 머리'로"
+ },
+ {
+  "word": "boom",
+  "status": "checked",
+  "motifs": [
+   "쾅 하고 울리며 갑자기 크게 터지다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "갑자기 크게 터지다",
+    "link": "장사·일감이 갑자기 크게 터진다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "쾅 하고 울리며"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "갑자기 크게 터지다"
+   }
+  ],
+  "confidence": "높음",
+  "check": "① link '쾅 터지듯'은 '듯' 다리. 우리말 '터지다'가 그대로 호황을 말하므로 '장사·일감이 갑자기 크게 터진다'"
+ },
+ {
+  "word": "cabinet",
+  "status": "checked",
+  "motifs": [
+   "문을 달아 따로 막아 둔 칸",
+   "나랏일을 나눠 맡아 함께 의논하는 장관들"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "내각을 board 선례처럼 줄로 이었다. firm·court처럼 예외로 볼 수도",
+  "check": "내각은 '왕이 작은 방에서 의논했다' 옛이야기가 있어야 닿는다(link가 곧 그 이야기). 괄호 '(작은 방처럼)'은 그 이야기 없이는 두 뜻을 못 잇고 '칸'과 겹쳐 네 조건 못 갖춤. 뜻 둘이라 firm 선례대로 갈래 Ⅱ"
+ },
+ {
+  "word": "carrier",
+  "status": "checked",
+  "motifs": [
+   "제 몸에 싣고 옮겨 다니는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "병균을 제 몸에 싣고 다닌다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "carry(제 몸에 싣고 옮겨 다니다)와 맞췄다"
+ },
+ {
+  "word": "deck",
+  "status": "checked",
+  "motifs": [
+   "배 위를 덮어 평평하게 깐 바닥",
+   "납작한 카드를 가지런히 포갠 한 묶음"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "뿌리는 같다(덮개→층). 학생이 못 이으면 갈래로 나눌 것",
+  "check": "'층층이 포개진 것'은 카드 한 벌 그림이고 ① 갑판(배의 한 바닥, on the deck)을 잘못 그린다. 두 카드 다 link에 기대 MOTIF가 일을 못 함 → 갈래"
+ },
+ {
+  "word": "deposit",
+  "status": "checked",
+  "motifs": [
+   "한곳에 내려놓아 쌓인 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한곳에 내려놓아",
+    "link": "돌려받을 돈을 맡겨 내려놓은 것"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "② linkRoom 6이라 줄 없음. 문장이 퇴적 그림 그대로라 닿는다"
+ },
+ {
+  "word": "desperate",
+  "status": "checked",
+  "motifs": [
+   "막다른 데 몰려 물불 안 가리는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "물불 안 가리는"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 5라 줄 없음. hi '물불 안 가리는'으로 닿는다"
+ },
+ {
+  "word": "divorce",
+  "status": "checked",
+  "motifs": [
+   "부부로 묶인 사이를 법으로 끊다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "drawing",
+  "status": "checked",
+  "motifs": [
+   "제 쪽으로 죽 끌어 얻어 낸 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "연필을 죽 끌어 그은 그림",
+    "hi": "죽 끌어"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "통에서 제비를 끌어 뽑는 일"
+   }
+  ],
+  "confidence": "중간",
+  "note": "draw(제 쪽으로 부드럽게 죽 끌다)에 맞췄다. 두 뜻 다 줄에 기댄다",
+  "check": "① 그림은 '죽 끌어'(선 긋기)만 켜진다(draw ① hi '부드럽게 죽 끌다'와 같은 길) → hi"
+ },
+ {
+  "word": "embrace",
+  "status": "checked",
+  "motifs": [
+   "두 팔을 벌려 품 안에 끌어안다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "새것을 두 팔 벌려 품에 안는다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "entitle",
+  "status": "checked",
+  "motifs": [
+   "받을 몫을 그 사람 앞으로 달아 주다",
+   "앞에 내걸 이름을 달아 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "낮음",
+  "note": "title(이름) 그림으로 자격을 이었는데 억지일 수 있다. 갈래 대안",
+  "check": "가장 흔한 ① 자격이 '받을 사람이라는 이름' 억지 다리에 기댔다(확신 낮음) → 갈래. Ⅰ '그 사람 앞으로'(명의) 그림, Ⅱ는 이솝 문장 그대로"
+ },
+ {
+  "word": "extension",
+  "status": "checked",
+  "motifs": [
+   "끝에서 바깥으로 더 늘여 뻗은 부분"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "더 늘여"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "link": "대표 번호에서 뻗어 나간 안쪽 전화",
+    "hi": "바깥으로 더 늘여 뻗은 부분"
+   },
+   {
+    "fable": 4,
+    "motif": 0,
+    "tier": 1,
+    "link": "파일 이름 끝에 덧붙여 늘인 부분"
+   }
+  ],
+  "confidence": "높음",
+  "check": "① 기한은 '더 늘여'만, ③ 내선은 '끝에서'가 안 켜진다 → hi(link가 있어도 hi, b08)"
+ },
+ {
+  "word": "fake",
+  "status": "checked",
+  "motifs": [
+   "겉만 진짜처럼 보이게 꾸며 내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "fraud와 가름: fake는 꾸며 낸 것, fraud는 속여 빼먹는 짓"
+ },
+ {
+  "word": "grant",
+  "status": "checked",
+  "motifs": [
+   "청한 것을 위에서 들어주어 내주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "나라가 연구에 쓰라고 내준 돈"
+   }
+  ],
+  "confidence": "높음",
+  "note": "give와는 '청한 것을 위에서'로 가른다. ① linkRoom 7"
+ },
+ {
+  "word": "handful",
+  "status": "checked",
+  "motifs": [
+   "한 손에 가득 찰 만큼의 양"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 손에",
+    "link": "한 줌밖에 안 되는 적은 수"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가득 찰 만큼",
+    "link": "손이 가득 차서 버거운 상대"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "horror",
+  "status": "checked",
+  "motifs": [
+   "끔찍하고 오싹한 무서움"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 무서움을 맛보라고 만든 영화·이야기"
+   }
+  ],
+  "confidence": "높음",
+  "note": "괄호 그림: horrere(털이 곤두서다). fear와는 '끔찍하고'로 가른다",
+  "check": "괄호 '(털이 곤두서게)'는 본문 '오싹한'과 겹치고 두 뜻을 잇는 일도 안 한다(네 조건 중 둘째) → 뺀다. ② link에 예문의 영화도 넣음"
+ },
+ {
+  "word": "hunting",
+  "status": "checked",
+  "motifs": [
+   "잡을 때까지 자취를 쫓아 뒤지는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "자취를 쫓아 뒤지는 일"
+   }
+  ],
+  "confidence": "높음",
+  "note": "hunt 문장과 맞췄다"
+ },
+ {
+  "word": "incredibly",
+  "status": "checked",
+  "motifs": [
+   "두 눈을 의심할 만큼 대단하게"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "두 눈을 의심할 만큼"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "italian",
+  "status": "checked",
+  "motifs": [
+   "이탈리아 땅과 그 사람들에게 딸린"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "이탈리아 사람들이 쓰는 말",
+    "hi": "그 사람들에게 딸린"
+   }
+  ],
+  "confidence": "높음",
+  "note": "spanish와 같은 틀",
+  "check": "b10 나라 말 꼴('… 땅과 그 사람들에게 딸린')과 hi에 맞춤"
+ },
+ {
+  "word": "latin",
+  "status": "checked",
+  "motifs": [
+   "옛 로마 사람들이 쓰던 말"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 말에서 갈라져 나온 말과 사람들까지"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② 라틴계의는 '그 말에서 나온 말을 쓰는'으로 닿는다",
+  "check": "② link '그 말에서 뻗어 나온 것까지'는 '것'이 흐려 라틴계가 안 보인다 → '…갈라져 나온 말과 사람들까지'"
+ },
+ {
+  "word": "legend",
+  "status": "checked",
+  "motifs": [
+   "입에서 입으로 오래 전해 오는 이야기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "두고두고 이야기로 전해질 사람",
+    "hi": "입에서 입으로 오래 전해 오는"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "check": "① 사람 카드는 '이야기'가 안 켜진다 → hi '입에서 입으로 오래 전해 오는'"
+ },
+ {
+  "word": "legitimate",
+  "status": "checked",
+  "motifs": [
+   "따져 물어도 떳떳이 설 수 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "legal(법 테두리 안)과는 '따져 물어도 떳떳이'로 가른다"
+ },
+ {
+  "word": "margin",
+  "status": "checked",
+  "motifs": [
+   "가장자리에 남아 있는 폭"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "남아 있는 폭",
+    "link": "이기고도 남은 점수의 폭"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "남아 있는 폭",
+    "link": "비용을 빼고 남는 돈의 폭"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "measurement",
+  "status": "checked",
+  "motifs": [
+   "기준을 대어 크기를 알아내는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 2,
+    "link": "① 측정을 거쳐: 재서 알아낸 크기"
+   }
+  ],
+  "confidence": "높음",
+  "note": "measure 문장과 맞췄다"
+ },
+ {
+  "word": "memorial",
+  "status": "checked",
+  "motifs": [
+   "떠난 이를 잊지 않으려고 세운 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "떠난 이를 잊지 않으려고"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "modest",
+  "status": "checked",
+  "motifs": [
+   "넘치지 않게 스스로 낮춰 잡은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "넘치지 않게",
+    "link": "양이 넘치지 않고 적당하다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "naked",
+  "status": "checked",
+  "motifs": [
+   "가리는 것 하나 없이 맨살 그대로"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가리는 것 하나 없이"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "odds",
+  "status": "checked",
+  "motifs": [
+   "될지 안 될지를 단 저울의 기울기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "저울이 안 되는 쪽으로 기운 판"
+   }
+  ],
+  "confidence": "높음",
+  "note": "chance(어쩌다 떨어지는 운)와는 저울 그림으로 가른다"
+ },
+ {
+  "word": "physically",
+  "status": "checked",
+  "motifs": [
+   "마음이 아니라 손에 만져지는 쪽으로"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "손에 만져지는 쪽으로"
+   }
+  ],
+  "confidence": "높음",
+  "note": "physical 문장과 맞췄다. 자리 12·15라 줄 없음"
+ },
+ {
+  "word": "resort",
+  "status": "checked",
+  "motifs": [
+   "힘들 때 찾아가 몸을 기대다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "지친 몸을 쉬러 찾아가는 곳",
+    "hi": "찾아가 몸을 기대다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "다른 길이 막혀 마지막으로 기댄다",
+    "hi": "힘들 때 찾아가"
+   }
+  ],
+  "confidence": "낮음",
+  "note": "리조트와 '기대다'를 한 그림으로 묶었다. 갈래가 더 정직할 수 있다",
+  "check": "한 문장은 맞다(사람들이 찾아가 기대는 곳 = 실제 유래, 지금도 '찾아가 기대다'로 둘 다 섬). ② link '거기에'는 한 줄로 안 서서 바꾸고 두 카드에 켜지는 성분 hi"
+ },
+ {
+  "word": "running",
+  "status": "checked",
+  "motifs": [
+   "멈추지 않고 죽 내달리는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "멈추지 않고",
+    "link": "가게가 멈추지 않고 돌아가게 함"
+   }
+  ],
+  "confidence": "높음",
+  "note": "run 문장과 맞췄다(run ②는 2층, 여기는 거칠 카드가 없어 1층)"
+ },
+ {
+  "word": "spare",
+  "status": "checked",
+  "motifs": [
+   "쓰지 않고 남겨 둔 데서 떼어 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "쓰지 않고 남겨 둔"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "① linkRoom 2. hi로 닿는다"
+ },
+ {
+  "word": "squeeze",
+  "status": "checked",
+  "motifs": [
+   "사방에서 꽉 눌러 좁히다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "사방에서 눌리며 틈에 끼어든다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "withdraw",
+  "status": "checked",
+  "motifs": [
+   "넣어 둔 데서 뒤로 끌어 빼다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뒤로 끌어 빼다",
+    "link": "내 몸을 경기에서 뒤로 뺀다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "draw(끌다)와 맞췄다"
+ }
+]

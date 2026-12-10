@@ -1,0 +1,602 @@
+[
+ {
+  "word": "delivery",
+  "status": "checked",
+  "motifs": [
+   "품고 온 것을 받을 손에 건네는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "열 달 품은 아기를 세상에 내놓는다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "분만을 '품고 온 것을 내놓음'으로 이었다. 갈래로 볼 수도"
+ },
+ {
+  "word": "derive",
+  "status": "checked",
+  "motifs": [
+   "샘에서 물줄기를 끌어오듯 얻어 내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "샘에서 물줄기를 끌어오듯",
+    "link": "중국어라는 샘에서 흘러나온 말"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "source(샘) 그림. ①은 수동 꼴이라 줄을 달았다"
+ },
+ {
+  "word": "drama",
+  "status": "checked",
+  "motifs": [
+   "울고 웃고 다투는 일을 무대에 올린 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "울고 웃고 다투는 일",
+    "link": "무대 아닌 교실에서 그 일이 벌어진다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "② 소동을 2층(① 연극을 거쳐)으로 둘 수도 있다",
+  "check": "MOTIF 머리말이 '무대'라 drama가 stage로 읽힌다 → '…일을 무대에 올린 것'. ② link '연극 무대처럼'은 '처럼' 다리라 바꿈"
+ },
+ {
+  "word": "fiction",
+  "status": "checked",
+  "motifs": [
+   "없는 일을 있는 듯 지어낸 이야기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "없는 일을 있는 듯 지어낸"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "giant",
+  "status": "checked",
+  "motifs": [
+   "올려다봐야 할 만큼 엄청나게 큰 덩치"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "엄청나게 큰"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "check": "① giant bowl은 올려다볼 크기가 아니다. hi에서 '올려다봐야 할 만큼'을 빼 '엄청나게 큰'만"
+ },
+ {
+  "word": "index",
+  "status": "checked",
+  "motifs": [
+   "(집게손가락처럼) 어디인지 짚어 주는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "짚어 주는 것",
+    "link": "물가가 어디쯤인지 짚어 주는 숫자"
+   }
+  ],
+  "confidence": "높음",
+  "note": "괄호 그림: index finger가 집게손가락. 색인·지수 둘을 잇는다"
+ },
+ {
+  "word": "junior",
+  "status": "checked",
+  "motifs": [
+   "윗자리보다 한 칸 아래에 선"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "맨 위 4학년의 한 칸 아래"
+   }
+  ],
+  "confidence": "중간",
+  "note": "② 3학년생은 senior(4학년) 바로 아래로 이었다"
+ },
+ {
+  "word": "lane",
+  "status": "checked",
+  "motifs": [
+   "한 줄로 지나가는 좁고 긴 길"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 줄로 지나가는"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "좁고 긴 길"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "license",
+  "status": "checked",
+  "motifs": [
+   "해도 좋다고 도장을 찍어 내주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "mess",
+  "status": "checked",
+  "motifs": [
+   "뒤죽박죽 엉켜 손대기 난감한 꼴"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뒤죽박죽 엉켜"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "손대기 난감한 꼴"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뒤죽박죽 엉켜",
+    "link": "멀쩡한 것을 그 꼴로 만들다"
+   }
+  ],
+  "confidence": "높음",
+  "check": "③ 동사(mess up)는 명사 MOTIF '꼴'에서 '그 꼴로 만들다' 한 걸음이 필요하고 '손대기 난감한'은 안 켜진다 → hi·link"
+ },
+ {
+  "word": "minor",
+  "status": "checked",
+  "motifs": [
+   "큰 쪽과 견줘 작은 쪽에 드는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "작은 쪽에 드는",
+    "link": "나이로 어른 쪽에 못 드는 사람"
+   }
+  ],
+  "confidence": "높음",
+  "note": "small과는 '견줘'(major의 짝)로 가른다",
+  "check": "② link '나이가 …작은 사람'은 우리말로 어색(나이가 적다) → '나이로 어른 쪽에 못 드는 사람'"
+ },
+ {
+  "word": "mode",
+  "status": "checked",
+  "motifs": [
+   "여럿 가운데 골라 맞춰 놓은 한 가지 꼴"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "way와 가르려고 '골라 맞춰 놓은'을 넣었다"
+ },
+ {
+  "word": "mood",
+  "status": "checked",
+  "motifs": [
+   "그때 그 자리에 감도는 마음의 날씨"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "마음의 날씨"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 자리에 감도는"
+   }
+  ],
+  "confidence": "높음",
+  "note": "① 사람 안, ② 방 안. ② linkRoom 15라 줄 없이 문장으로",
+  "check": "① 사람 안·② 방 안으로 성분이 갈리는데 hi가 없었다 → ① '마음의 날씨' ② '그 자리에 감도는'"
+ },
+ {
+  "word": "musical",
+  "status": "checked",
+  "motifs": [
+   "음악이 속속들이 배어 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "노래가 속속들이 밴 연극"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "muslim",
+  "status": "checked",
+  "motifs": [
+   "이슬람의 가르침을 믿고 따르는 사람"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "이슬람의 가르침을 믿고 따르는"
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다른 말이라 MOTIF 이득은 작다"
+ },
+ {
+  "word": "normally",
+  "status": "checked",
+  "motifs": [
+   "늘 그러던 틀에서 벗어나지 않고"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "늘 그러던 틀"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "틀에서 벗어나지 않고"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "occupy",
+  "status": "checked",
+  "motifs": [
+   "자리에 들어앉아 내주지 않다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "자리에 들어앉아"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "pant",
+  "status": "checked",
+  "motifs": [
+   "두 다리를 따로 꿰어 입는 아래옷",
+   "숨이 차서 입을 벌리고 가쁘게 쉬다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "바지(pantaloons 줄임)와 헐떡이다는 뿌리가 달라 갈래"
+ },
+ {
+  "word": "rape",
+  "status": "checked",
+  "motifs": [
+   "동의 없이 힘으로 성행위를 강요하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "품사만 다름. 민감한 말이라 그림 대신 담담한 정의로 썼다"
+ },
+ {
+  "word": "spanish",
+  "status": "checked",
+  "motifs": [
+   "스페인 땅과 그 사람들에게 딸린"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "스페인 사람들이 쓰는 말",
+    "hi": "그 사람들에게 딸린"
+   }
+  ],
+  "confidence": "높음",
+  "note": "italian과 같은 틀(나라 이름 말은 틀을 맞췄다)",
+  "check": "b10 english·french·german 등 '… 땅과 그 사람들에게 딸린' 꼴과 hi에 맞춤"
+ },
+ {
+  "word": "stir",
+  "status": "checked",
+  "motifs": [
+   "가라앉은 것을 휘저어 일으키다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "휘저어"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "마음 밑에 가라앉은 것을 휘젓는다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "symbol",
+  "status": "checked",
+  "motifs": [
+   "보이는 꼴 하나로 다른 뜻을 대신하는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "sign(알려 주는 표)과는 '대신하는'으로 가른다"
+ },
+ {
+  "word": "teen",
+  "status": "checked",
+  "motifs": [
+   "어른 문턱에 선 열셋에서 열아홉 살"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "thirteen~nineteen 꼬리 그림. 영어 철자가 문장에 들어간다",
+  "check": "MOTIF는 우리 글(정한 것 13). '-teen' 철자를 빼고 13~19를 '어른 문턱' 그림으로. 철자 이야기는 ① 해설(teenager 줄임말, 13~19세)에 있다"
+ },
+ {
+  "word": "trace",
+  "status": "checked",
+  "motifs": [
+   "지나간 자리에 남은 자국을 따라가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "지나간 자리에 남은 자국"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 7. 문장 전체가 켜져 줄이 필요 없다"
+ },
+ {
+  "word": "unfold",
+  "status": "checked",
+  "motifs": [
+   "접힌 것을 펴서 속이 드러나게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "접힌 것을 펴서"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "virus",
+  "status": "checked",
+  "motifs": [
+   "남의 몸에 숨어들어 저를 베껴 퍼뜨리는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "숨어들어 저를 베껴 퍼뜨리는 것"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "volunteer",
+  "status": "checked",
+  "motifs": [
+   "시키지 않아도 제 발로 나서다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ }
+]

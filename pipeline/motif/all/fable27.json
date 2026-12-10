@@ -1,0 +1,765 @@
+[
+ {
+  "word": "appointment",
+  "status": "checked",
+  "motifs": [
+   "이것이라고 콕 짚어 정해 두는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "만날 때를 콕 짚어 정해 둠"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 자리에 앉힐 사람을 콕 짚음"
+   }
+  ],
+  "confidence": "중간",
+  "note": "appoint의 point(짚다) 그림. 뜻마다 짚는 것이 달라 줄을 달았다"
+ },
+ {
+  "word": "brilliant",
+  "status": "checked",
+  "motifs": [
+   "눈이 부시도록 환하게 빛나는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "환하게 빛나는",
+    "link": "재주·생각이 환하게 빛난다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "burden",
+  "status": "checked",
+  "motifs": [
+   "무거운 짐을 어깨에 지워 내리누르다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "무거운 짐"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "ceiling",
+  "status": "checked",
+  "motifs": [
+   "머리 위를 막아 더 못 올라가게 하는 면"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "머리 위를 막아"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "더 못 올라가게 하는",
+    "link": "값이 더 못 올라가게 막은 선"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "chamber",
+  "status": "checked",
+  "motifs": [
+   "벽으로 둘러막아 한 가지 일에 쓰는 방"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 방에 모여 법을 정하는 의원들",
+    "hi": "한 가지 일에 쓰는 방"
+   }
+  ],
+  "confidence": "높음",
+  "check": "② link의 '→'는 한 줄로 읽히는 우리말이 아니다 → '그 방에 모여 법을 정하는 의원들', 켜지는 성분 hi"
+ },
+ {
+  "word": "champion",
+  "status": "checked",
+  "motifs": [
+   "맨 앞에 나서서 싸워 이기는 이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맨 앞에 나서서 싸워",
+    "link": "평등을 위해 맨 앞에서 싸운다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "옹호하다를 '남을 위해 앞에 나서 싸운다' 한 줄로 이었다"
+ },
+ {
+  "word": "critical",
+  "status": "checked",
+  "motifs": [
+   "어느 쪽인지 날카롭게 가르는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "잘잘못을 가른다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "일의 성패를 가른다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "비판·중대를 '가르다' 하나로 묶었다. 갈래로 볼 수도. 자리 8·11",
+  "check": "② link '이것이 판을 가른다'는 '판을 가르다'가 굳은 말이 아니고 '이것이'가 흐림 → '일의 성패를 가른다'. 한 문장 판단은 맞다(가른다 그림이 비판·결정적 둘에 지금 그대로)"
+ },
+ {
+  "word": "critically",
+  "status": "checked",
+  "motifs": [
+   "어느 쪽인지 갈릴 만큼 날카롭게"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "날카롭게",
+    "link": "잘잘못을 가르며"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "어느 쪽인지 갈릴 만큼",
+    "link": "살지 죽을지 갈릴 만큼",
+    "c": "critically ill은 '위독한'."
+   }
+  ],
+  "confidence": "중간",
+  "note": "② linkRoom 4라 줄 없음. hi '갈릴 만큼'(사느냐 죽느냐)만으로 닿아야 한다",
+  "check": "② 위독하게는 hi '갈릴 만큼'만으론 약하다. c를 줄여(critically important 설명은 critical ②가 맡음) 자리를 내고 link '살지 죽을지 갈릴 만큼'"
+ },
+ {
+  "word": "curious",
+  "status": "checked",
+  "motifs": [
+   "자꾸 들여다보고 싶어지는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "① 그런 마음인 사람, ② 그런 마음이 들게 하는 것. 자리 1·0이라 줄 없음"
+ },
+ {
+  "word": "elite",
+  "status": "checked",
+  "motifs": [
+   "추리고 추려 맨 위에 남은 몇몇"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "fiber",
+  "status": "checked",
+  "motifs": [
+   "가늘고 질긴 실 같은 가닥"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "채소·곡물 속의 질긴 실 가닥"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "fighter",
+  "status": "checked",
+  "motifs": [
+   "물러서지 않고 맞붙어 싸우는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맞붙어 싸우는 것",
+    "link": "맞붙어 싸우는 비행기"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "finance",
+  "status": "checked",
+  "motifs": [
+   "큰일에 쓸 돈을 끌어와 대다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "쓸 돈을 끌어와",
+    "link": "돈을 끌어와 굴리는 일"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "fraud",
+  "status": "checked",
+  "motifs": [
+   "진짜인 척 속여 남의 것을 빼먹는 짓"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "진짜인 척 속여"
+   }
+  ],
+  "confidence": "높음",
+  "note": "fake(꾸며 낸 가짜)와는 '남의 것을 빼먹는'으로 가른다"
+ },
+ {
+  "word": "glance",
+  "status": "checked",
+  "motifs": [
+   "눈길을 휙 한 번 던지다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "highlight",
+  "status": "checked",
+  "motifs": [
+   "거기만 환하게 비춰 눈에 띄게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "가장 환하게 비친 대목"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "honestly",
+  "status": "checked",
+  "motifs": [
+   "속에 있는 그대로 감추지 않고"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "lover",
+  "status": "checked",
+  "motifs": [
+   "마음이 온통 쏠려 아끼는 사람"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "love(마음이 온통 쏠려 아끼다)와 맞췄다"
+ },
+ {
+  "word": "mobile",
+  "status": "checked",
+  "motifs": [
+   "한자리에 매이지 않고 옮겨 다니는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "들고 옮겨 다니며 쓰는 전화"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "naturally",
+  "status": "checked",
+  "motifs": [
+   "애써 꾸미지 않아도 저절로 그렇게"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "애써 꾸미지 않아도"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "저절로 그렇게",
+    "link": "따져 볼 것도 없이 저절로 그렇다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "nearby",
+  "status": "checked",
+  "motifs": [
+   "몇 걸음이면 닿는 가까운 곳에"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "pace",
+  "status": "checked",
+  "motifs": [
+   "한 걸음씩 고르게 내딛는 발걸음"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "고르게 내딛는",
+    "link": "발걸음을 내딛는 빠르기"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 걸음"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "link": "같은 데를 고른 걸음으로 왔다 갔다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "세 뜻 가운데 가장 흔한 ① 속도가 줄에 기댄다",
+  "check": "③ 서성거리다의 '왔다 갔다'가 MOTIF에 없어 혼자 닿기 어렵다 → link(자리 57)"
+ },
+ {
+  "word": "promotion",
+  "status": "checked",
+  "motifs": [
+   "뒤에서 밀어 앞으로 나아가게 하는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "앞으로 나아가게 하는 일",
+    "link": "자리를 한 칸 앞으로 보냄"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "잘 팔리게 밀어 줌",
+    "hi": "뒤에서 밀어"
+   }
+  ],
+  "confidence": "높음",
+  "note": "promote 문장과 맞췄다",
+  "check": "② 판촉은 '뒤에서 밀어'만 켜지는데 hi가 없었다(link가 있어도 hi, b08)"
+ },
+ {
+  "word": "qualify",
+  "status": "checked",
+  "motifs": [
+   "조건의 선을 그어 그 안에 들게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 안에 들게 하다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 2,
+    "hi": "그 안에 들게 하다",
+    "link": "① 자격을 거쳐: 본선에 나갈 자격을 얻다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "조건의 선을 그어",
+    "link": "말에 선을 긋다"
+   }
+  ],
+  "confidence": "중간",
+  "note": "③ 단서를 달다는 갈래로 볼 수도. ① linkRoom 7이라 줄 없이 hi로"
+ },
+ {
+  "word": "random",
+  "status": "checked",
+  "motifs": [
+   "정한 차례도 까닭도 없이 튀어나온"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "정한 차례도 까닭도 없이"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "까닭도 없이 튀어나온"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "reasonably",
+  "status": "checked",
+  "motifs": [
+   "따져 봐도 고개가 끄덕여질 만큼"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "지나치지 않고 받아들일 만큼은",
+    "hi": "고개가 끄덕여질 만큼"
+   }
+  ],
+  "confidence": "높음",
+  "check": "② '꽤'는 '따져 봐도'가 안 켜진다 → hi '고개가 끄덕여질 만큼'"
+ },
+ {
+  "word": "reserve",
+  "status": "checked",
+  "motifs": [
+   "나중을 위해 따로 떼어 잡아 두다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "따로 떼어 잡아 두다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "나중을 위해 따로 떼어"
+   },
+   {
+    "fable": 4,
+    "motif": 0,
+    "tier": 1,
+    "hi": "따로 떼어 잡아 두다",
+    "link": "자연을 지키려고 따로 떼어 둔 땅"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "rocket",
+  "status": "checked",
+  "motifs": [
+   "불을 뿜으며 하늘로 곧장 치솟는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "하늘로 곧장 치솟는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "script",
+  "status": "checked",
+  "motifs": [
+   "그대로 따라 하도록 차례대로 적어 둔 글"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "컴퓨터가 그대로 따라 할 글"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "snap",
+  "status": "checked",
+  "motifs": [
+   "팽팽하던 것이 딱 하고 한순간에 끊기다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "참던 마음이 딱 끊겨 말이 튀어나온다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "딱 하고 한순간에",
+    "link": "셔터를 딱 눌러 한순간에 찍는다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "tap",
+  "status": "checked",
+  "motifs": [
+   "손끝으로 가볍게 톡톡 치다",
+   "돌려서 물을 틀고 잠그는 주둥이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "두드리다와 꼭지는 뿌리가 다른 동음이의어라 갈래"
+ },
+ {
+  "word": "update",
+  "status": "checked",
+  "motifs": [
+   "오늘 날짜에 맞게 새로 고쳐 놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "오늘 날짜에 맞게 새로",
+    "link": "오늘까지 새로 바뀐 내용"
+   }
+  ],
+  "confidence": "높음",
+  "note": "up+date의 date(날짜)를 살렸다"
+ },
+ {
+  "word": "working",
+  "status": "checked",
+  "motifs": [
+   "제 몫의 일을 해내고 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "work(힘을 들여 제 몫의 일을 해내다)와 맞췄다"
+ }
+]
