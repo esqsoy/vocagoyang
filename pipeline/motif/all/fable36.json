@@ -1,0 +1,587 @@
+[
+ {
+  "word": "accused",
+  "status": "checked",
+  "motifs": [
+   "죄를 지었다고 지목받은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "the가 붙으면 그렇게 지목받은 사람"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "aged",
+  "status": "checked",
+  "motifs": [
+   "살아온 세월이 쌓인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "쌓인 햇수를 숫자로 붙인다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "세월이 쌓인"
+   }
+  ],
+  "confidence": "높음",
+  "note": "age(b02 '흘러 쌓인 세월의 한 토막')와 '쌓인 세월'로 맞췄다"
+ },
+ {
+  "word": "appreciation",
+  "status": "checked",
+  "motifs": [
+   "값어치를 제대로 알아주는 마음"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "알아주는 마음",
+    "link": "해 준 일의 값을 알아준다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bass",
+  "status": "checked",
+  "motifs": [
+   "바닥에 깔리는 가장 낮은 소리",
+   "낚시로 즐겨 잡는 농어 닮은 물고기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리도 소리도 다른 동음이의어([베이스]/[배스])라 갈래",
+  "check": "Ⅱ '농어 무리 물고기'가 어색한 우리말. 예문(호수 낚시)에 맞춰 자연스럽게"
+ },
+ {
+  "word": "bound",
+  "status": "checked",
+  "motifs": [
+   "끈에 묶여 벗어날 수 없는",
+   "어디로 가려고 길을 나선"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "벗어날 수 없는",
+    "link": "그렇게 될 길에 묶여 있다"
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "bound for는 뿌리가 다른 말(옛 노르드 '채비한')이라 갈래. '목적지에 묶인'으로 합칠 수도"
+ },
+ {
+  "word": "breach",
+  "status": "checked",
+  "motifs": [
+   "지켜야 할 선을 깨고 뚫다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "지켜야 할 선을 깨고"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bulk",
+  "status": "checked",
+  "motifs": [
+   "한데 뭉친 커다란 덩어리"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "커다란 덩어리"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "① linkRoom 4라 대부분을 잇는 줄을 ② 카드에 달았다",
+  "check": "② 카드에 ① 대부분을 잇는 줄을 넘겨 단 것은 공통 기준(b08) 위반. 줄을 빼고 ① hi '커다란 덩어리'(내 시간의 큰 덩어리)와 해설로 닿게 둠"
+ },
+ {
+  "word": "contrary",
+  "status": "checked",
+  "motifs": [
+   "맞서서 거꾸로 가는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "excess",
+  "status": "checked",
+  "motifs": [
+   "정해 둔 선을 넘어 남는 만큼"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "grasp",
+  "status": "checked",
+  "motifs": [
+   "손아귀를 오므려 꽉 틀어쥐다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "꽉 틀어쥐다",
+    "link": "뜻을 머릿속으로 틀어쥔다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "holder",
+  "status": "checked",
+  "motifs": [
+   "쥐고 놓지 않는 쪽"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "hold '손에 쥐고 놓지 않다'에 맞췄다. 사람·물건을 '쪽'으로 묶음"
+ },
+ {
+  "word": "luxury",
+  "status": "checked",
+  "motifs": [
+   "없어도 되는데 넘치게 누리는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "punk",
+  "status": "checked",
+  "motifs": [
+   "거칠고 삐딱하게 구는 젊은 패"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "거칠고 삐딱하게"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "음악 이름은 불량배 뜻에서 왔다. ①을 2층(② 경유)으로 볼 수도 있다"
+ },
+ {
+  "word": "raid",
+  "status": "checked",
+  "motifs": [
+   "느닷없이 들이닥쳐 덮치다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "rear",
+  "status": "checked",
+  "motifs": [
+   "앞에서 가장 먼 꽁무니 쪽",
+   "어린 것을 먹이고 돌봐 키워 내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어(프랑스어 '뒤' / 옛 영어 '일으키다')라 갈래",
+  "check": "Ⅰ '줄의 꼬리'가 예문(버스 뒤쪽)보다 좁음. Ⅱ '곧추 일으켜 세우듯'은 문장 속 어원 그림인데 Ⅱ에 FABLE 뜻이 하나뿐이라 네 조건(뜻 둘 이음)을 못 갖춤"
+ },
+ {
+  "word": "reflection",
+  "status": "checked",
+  "motifs": [
+   "거울처럼 되돌려 비추는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "되돌려 비추는 것",
+    "link": "지난 일을 되비춰 본다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "resist",
+  "status": "checked",
+  "motifs": [
+   "밀려오는 힘에 맞서 버티다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맞서 버티다",
+    "link": "끌리는 마음에 버틴다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "retreat",
+  "status": "checked",
+  "motifs": [
+   "뒤로 물러나 안전한 데로 들다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뒤로 물러나"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "일상에서 물러나 쉬는 곳·모임",
+    "hi": "물러나 안전한 데로 들다"
+   }
+  ],
+  "confidence": "높음",
+  "check": "② link가 있어도 일부 성분만 켜지므로 hi를 따로 단다(b08). '안전한 데'가 휴양지·수련회로 가는 다리"
+ },
+ {
+  "word": "serial",
+  "status": "checked",
+  "motifs": [
+   "하나씩 차례로 줄줄이 이어지는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "shed",
+  "status": "checked",
+  "motifs": [
+   "연장을 넣어 두는 마당 한쪽 오두막",
+   "몸에 지닌 것을 떨구어 내보내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어라 갈래",
+  "check": "Ⅰ '딴채'는 학생에게 낯선 말. 같은 그림을 쉬운 말로('작은 집'은 '작은집'과 소리가 겹쳐 피함)"
+ },
+ {
+  "word": "spray",
+  "status": "checked",
+  "motifs": [
+   "안개처럼 잘게 흩어 끼얹다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "strictly",
+  "status": "checked",
+  "motifs": [
+   "정한 선에서 한 치도 안 벗어나게"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 치도 안 벗어나게",
+    "link": "말뜻을 한 치 어김없이 따진다"
+   }
+  ],
+  "confidence": "높음",
+  "check": "② link '…안 벗어나면'이 토막말(b03). 한 줄로 서는 꼴로"
+ },
+ {
+  "word": "ton",
+  "status": "checked",
+  "motifs": [
+   "트럭에 실어야 할 엄청난 무게"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "엄청난",
+    "link": "무게로 달 만큼 많다는 과장"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "torture",
+  "status": "checked",
+  "motifs": [
+   "못 견딜 아픔을 일부러 오래 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "못 견딜 아픔"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "torment와는 '일부러'로 가른다. ② 과장 뜻은 '못 견딜 아픔'만 켜진다"
+ },
+ {
+  "word": "underground",
+  "status": "checked",
+  "motifs": [
+   "땅 밑에 있어 눈에 띄지 않는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "땅 밑에 있어"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "땅 밑에",
+    "link": "땅 밑으로 다니는 열차"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "눈에 띄지 않는"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "ward",
+  "status": "checked",
+  "motifs": [
+   "맡아 돌보려고 갈라 놓은 한 구역"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "갈라 놓은 한 구역",
+    "link": "도시를 나눠 맡는 한 구역"
+   }
+  ],
+  "confidence": "중간",
+  "note": "'지키다(guard)' 뿌리를 '맡아 돌보려고'로 옮겼다. 구는 돌봄보다 나눔 쪽"
+ }
+]

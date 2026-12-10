@@ -1,0 +1,792 @@
+[
+ {
+  "word": "acquisition",
+  "status": "checked",
+  "motifs": [
+   "공들여 제 것으로 들여오는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "회사를 사들인다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "admission",
+  "status": "checked",
+  "motifs": [
+   "막던 문을 열어 안으로 들이는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "안으로 들이는 일",
+    "link": "버티던 사실을 마음 안에 들인다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "admit(b05)과 같은 그림·같은 link"
+ },
+ {
+  "word": "bargain",
+  "status": "checked",
+  "motifs": [
+   "값을 밀고 당겨 좋은 거래를 얻다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "좋은 거래",
+    "link": "그렇게 싸게 얻은 물건"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "값을 밀고 당겨"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bent",
+  "status": "checked",
+  "motifs": [
+   "활처럼 한쪽으로 휘어 굳은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한쪽으로 휘어 굳은",
+    "link": "뜻이 쏠려 굳은"
+   }
+  ],
+  "confidence": "높음",
+  "note": "bend(b08 '곧은 것을 활처럼 휘게 하다')에 맞췄다",
+  "check": "② link '마음이 그쪽으로'는 토막말(b03). room 8 안에서 한 줄로 서는 꼴로"
+ },
+ {
+  "word": "bore",
+  "status": "checked",
+  "motifs": [
+   "따분해서 하품이 나게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bump",
+  "status": "checked",
+  "motifs": [
+   "쿵 부딪쳐 불룩 솟아오르다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "쿵 부딪쳐"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "불룩 솟아오르다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "conjunction",
+  "status": "checked",
+  "motifs": [
+   "둘을 한데 이어 붙이는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "접속사가 '이음말'로 바로 닿아 문법 용어 예외로 빼지 않았다"
+ },
+ {
+  "word": "consistency",
+  "status": "checked",
+  "motifs": [
+   "흩어지지 않고 고르게 뭉쳐 있음"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "흩어지지 않고 고르게"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뭉쳐 있음",
+    "link": "얼마나 되게 뭉쳤나"
+   }
+  ],
+  "confidence": "중간",
+  "note": "일관성과 농도를 '고르게 뭉침'으로 묶었다. 갈래로 볼 수도 있다"
+ },
+ {
+  "word": "coup",
+  "status": "checked",
+  "motifs": [
+   "단번에 내리치는 한 방"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "나라를 단번에 뒤엎는 한 방"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "어려운 일을 해낸 통쾌한 한 방"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "crude",
+  "status": "checked",
+  "motifs": [
+   "갓 캐낸 채 거르지도 다듬지도 않은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "다듬지도 않은"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "갓 캐낸 채 거르지도"
+   }
+  ],
+  "confidence": "높음",
+  "note": "raw·rough(b08)와는 '갓 캐낸 채'로 가른다"
+ },
+ {
+  "word": "demonstration",
+  "status": "checked",
+  "motifs": [
+   "여럿 앞에 드러내 보여 주는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "c": "시위를 벌이다는 hold a demonstration.",
+    "link": "여럿이 모여 뜻을 드러내 보인다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "① linkRoom 1이라 시위를 잇는 줄을 ② 카드에 달았다",
+  "check": "② 카드에 ① 시위 줄을 넘겨 단 것은 b08 위반. ① 해설 앞부분 'demonstrate(드러내 보이다)의 명사'는 MOTIF와 겹쳐 c로 덜고(room 1→27) ①에 줄을 단다"
+ },
+ {
+  "word": "dense",
+  "status": "checked",
+  "motifs": [
+   "사이사이 빈틈 없이 꽉 들어찬"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "descent",
+  "status": "checked",
+  "motifs": [
+   "높은 데서 아래로 죽 내려옴"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "아래로 죽 내려옴",
+    "link": "조상에게서 핏줄이 내려왔다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "desktop",
+  "status": "checked",
+  "motifs": [
+   "일거리를 올려놓는 책상 윗면"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "책상 윗면",
+    "link": "책상 위에 올려 두고 쓰는 컴퓨터"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "일거리를 올려놓는",
+    "link": "화면 속의 책상 위"
+   }
+  ],
+  "confidence": "중간",
+  "note": "두 뜻 다 '책상 위'의 환유. MOTIF 자체는 어느 카드의 뜻도 아니다"
+ },
+ {
+  "word": "detention",
+  "status": "checked",
+  "motifs": [
+   "가지 못하게 붙잡아 두는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "directory",
+  "status": "checked",
+  "motifs": [
+   "어디 있는지 찾아가게 모아 적은 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "파일이 어디 있는지 모아 둔 곳"
+   }
+  ],
+  "confidence": "중간",
+  "note": "direct(b06 '그쪽을 향하게 하다')의 '가리킴'을 '찾아가게'로"
+ },
+ {
+  "word": "fluid",
+  "status": "checked",
+  "motifs": [
+   "굳지 않고 물처럼 흐르는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "굳지 않고"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "gig",
+  "status": "checked",
+  "motifs": [
+   "한 번 하고 끝나는 일거리"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "하룻밤 서고 끝나는 무대"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "hail",
+  "status": "checked",
+  "motifs": [
+   "하늘에서 쏟아지는 얼음 알갱이",
+   "소리 높여 부르며 반기다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1,
+    "hi": "소리 높여 부르며"
+   },
+   {
+    "fable": 3,
+    "motif": 1,
+    "tier": 1,
+    "link": "영웅이라 부르며 반긴다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "우박과 부르다는 뿌리가 다른 동음이의어라 갈래"
+ },
+ {
+  "word": "insult",
+  "status": "checked",
+  "motifs": [
+   "깔보며 남의 자존심을 짓밟다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "check": "'말로'가 ② 예문(발바닥 보이기=행동)과 뜻 줄 '말·행동'을 좁힘(b05 꾸밈말)"
+ },
+ {
+  "word": "marble",
+  "status": "checked",
+  "motifs": [
+   "매끈하게 갈면 무늬가 도는 돌"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 돌을 둥글게 깎아 놀던 구슬"
+   }
+  ],
+  "confidence": "중간",
+  "note": "구슬은 옛 재료 이야기지만 한 줄로 닿아 안에 뒀다(second·book 기준)"
+ },
+ {
+  "word": "minus",
+  "status": "checked",
+  "motifs": [
+   "거기서 그만큼을 덜어 낸"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "0에서 그만큼 덜어 낸 쪽"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "overhead",
+  "status": "checked",
+  "motifs": [
+   "머리 위에 늘 얹혀 있는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "머리 위에"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "늘 얹혀 있는",
+    "link": "뭘 팔든 늘 위에 얹히는 비용"
+   }
+  ],
+  "confidence": "중간",
+  "note": "간접비를 '늘 얹히는 비용'으로 이었다. ①(날아 지나감)엔 '늘'이 안 켜진다"
+ },
+ {
+  "word": "overtime",
+  "status": "checked",
+  "motifs": [
+   "정해진 시간을 넘겨 더 하는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "pledge",
+  "status": "checked",
+  "motifs": [
+   "무엇을 걸고 꼭 하겠다고 다짐하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "polar",
+  "status": "checked",
+  "motifs": [
+   "축의 양쪽 맨 끝에 놓인"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "양쪽 맨 끝에 놓인",
+    "link": "남극과 북극만큼 서로 멀다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "pole(b08 Ⅱ '도는 축의 양쪽 맨 끝')에 맞췄다"
+ },
+ {
+  "word": "probe",
+  "status": "checked",
+  "motifs": [
+   "깊숙이 찔러 넣어 속을 살피다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "우주 깊숙이 들여보내 살피는 기계"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "sphere",
+  "status": "checked",
+  "motifs": [
+   "한 점을 고루 둘러싼 둥근 공"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한 점을 고루 둘러싼",
+    "c": "sphere of influence 세력권.",
+    "link": "한 나라의 힘이 고루 둘러싼 범위"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 4라 영역을 잇는 줄을 ① 카드에 달았다",
+  "check": "① 카드에 ② 영역 줄을 넘겨 단 것은 b08 위반. ② 해설 'the public sphere 공적 영역'은 예문 밖이라 c로 덜고(room 4→29) ②에 줄을 단다"
+ },
+ {
+  "word": "stake",
+  "status": "checked",
+  "motifs": [
+   "잃을 수도 있는 판에 걸어 둔 몫"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "걸어 둔 몫",
+    "link": "회사에 걸어 둔 내 몫"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "잃을 수도 있는 판에 걸어 둔"
+   }
+  ],
+  "confidence": "높음",
+  "note": "해설의 '말뚝'은 잇지 않았다(옛이야기). at stake는 MOTIF에 바로 닿아 안에 둠"
+ },
+ {
+  "word": "straw",
+  "status": "checked",
+  "motifs": [
+   "가늘고 속이 빈 마른 풀 줄기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가늘고 속이 빈"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "subscribe",
+  "status": "checked",
+  "motifs": [
+   "나도 끼겠다고 이름을 올리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 의견에 내 이름을 올린다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "sub+scribe(밑에 적다)를 지금 그림 '이름을 올리다'로 옮겼다"
+ },
+ {
+  "word": "tenth",
+  "status": "checked",
+  "motifs": [
+   "차례로 세어 열째에 오는 것",
+   "열로 똑같이 가른 것의 한 몫"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "낮음",
+  "note": "서수와 분수는 그림이 달라 link에 기댄다. 다른 서수(third 등)와 꼴을 맞출 것",
+  "check": "10분의 1은 '열째에 오는 것'에서 못 닿고 link는 새 정의(b02). 영어가 분모를 서수로 쓰는 건 그림이 아니라 관습이라 갈래. Ⅱ는 quarter(b06 '넷으로 똑같이 가른 것의 한 몫')와 꼴을 맞춤"
+ },
+ {
+  "word": "tenure",
+  "status": "checked",
+  "motifs": [
+   "자리를 맡아 쥐고 있는 동안"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "자리를 맡아 쥐고 있는",
+    "link": "교수 자리를 끝까지 쥐는 권리"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "toast",
+  "status": "checked",
+  "motifs": [
+   "빵을 불에 쬐어 노릇하게 굽다",
+   "잔을 들고 잘되라고 빌어 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 4,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리는 같으나 옛이야기(술잔에 띄운 빵)가 있어야 이어져 갈래"
+ },
+ {
+  "word": "venture",
+  "status": "checked",
+  "motifs": [
+   "잃을 각오로 낯선 데 발을 내딛다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "그렇게 벌이는 새 사업"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 0, 대표 뜻이라 link가 필요 없다"
+ }
+]

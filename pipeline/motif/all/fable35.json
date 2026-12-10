@@ -459,5 +459,92 @@
   ],
   "confidence": "중간",
   "note": "② 성서는 고유 이름이라 예외(역사 지식) 대안. 줄 하나로 안에 뒀다"
+ },
+ {
+  "word": "textbook",
+  "status": "checked",
+  "motifs": [
+   "배울 때 본으로 삼는 책"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "본으로 삼는"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 11. hi '본으로 삼는'만으로 닿는다고 봤다"
+ },
+ {
+  "word": "upgrade",
+  "status": "checked",
+  "motifs": [
+   "한 단계 위의 것으로 끌어올리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "warrant",
+  "status": "checked",
+  "motifs": [
+   "해도 된다고 든든히 뒷받침하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "법원이 해도 된다고 써 준 종이"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "영장을 '해도 된다는 뒷받침'으로 이었다",
+  "check": "'그래도 된다고'가 '그런데도(nevertheless)'로도 읽혀 흐린 가리킴말. '해도 된다고'로 바꾸고 link도 맞춤"
+ },
+ {
+  "word": "winning",
+  "status": "checked",
+  "motifs": [
+   "겨루어 제 것으로 따내는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "제 것으로 따내는",
+    "link": "남의 마음을 따낸다"
+   }
+  ],
+  "confidence": "높음"
  }
 ]
