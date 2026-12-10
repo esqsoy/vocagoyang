@@ -1,0 +1,725 @@
+[
+ {
+  "word": "assert",
+  "status": "checked",
+  "motifs": [
+   "움츠리지 않고 힘주어 앞에 세우다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "claim(제 것이라고 내세우다)과는 '움츠리지 않고 힘주어'로 갈린다"
+ },
+ {
+  "word": "attribute",
+  "status": "checked",
+  "motifs": [
+   "나온 데를 짚어 그쪽 몫으로 달아 두다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그쪽 몫으로 달아 두다",
+    "link": "그 사람 몫으로 달려 있는 성질"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "bug",
+  "status": "checked",
+  "motifs": [
+   "작은 벌레가 끼어들어 성가시게 굴다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "작은 벌레"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "끼어들어 성가시게 굴다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "성가시게 굴다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 5라 link 없음. 프로그램에 끼어든 벌레로 hi만으로 닿는다"
+ },
+ {
+  "word": "cabin",
+  "status": "checked",
+  "motifs": [
+   "사람이 들어가 지내는 자그마한 칸"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "communist",
+  "status": "checked",
+  "motifs": [
+   "네 것 내 것 없이 함께 갖자는 쪽"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "downtown",
+  "status": "checked",
+  "motifs": [
+   "가게와 빌딩이 몰린 도시 한복판"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "dump",
+  "status": "checked",
+  "motifs": [
+   "쓸모없다고 한꺼번에 털썩 내버리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "내버리다",
+    "link": "그렇게 내버린 것을 모아 두는 곳"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "execute",
+  "status": "checked",
+  "motifs": [
+   "정해진 것을 끝까지 그대로 해내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 2,
+    "hi": "정해진 것을 끝까지",
+    "link": "① 실행을 거쳐: 사형 판결을 실행한다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "genius",
+  "status": "checked",
+  "motifs": [
+   "타고나 남다르게 빛나는 재주"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "그런 재주를 지닌 사람"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "gesture",
+  "status": "checked",
+  "motifs": [
+   "말 대신 몸을 움직여 마음을 전하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "마음을 전하다",
+    "link": "말 대신 행동으로 마음을 보인다"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "globe",
+  "status": "checked",
+  "motifs": [
+   "공처럼 둥근 땅덩이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 땅덩이를 본떠 만든 공"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "gospel",
+  "status": "checked",
+  "motifs": [
+   "널리 전하는 예수의 기쁜 소식"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "예수의 기쁜 소식",
+    "link": "그 기쁜 소식을 담아 부르는 노래"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "gut",
+  "status": "checked",
+  "motifs": [
+   "뱃속 깊은 곳에 들어찬 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "뱃속 깊은 곳",
+    "link": "뱃속 깊은 데서 나오는 뚝심"
+   }
+  ],
+  "confidence": "높음",
+  "note": "우리말 '배짱'과 같은 확장이라 한 줄로 이었다"
+ },
+ {
+  "word": "hardware",
+  "status": "checked",
+  "motifs": [
+   "손에 잡히는 단단한 쇠붙이 물건"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "손에 잡히는 단단한",
+    "link": "프로그램과 달리 손에 잡히는 기계"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "integrity",
+  "status": "checked",
+  "motifs": [
+   "겉과 속이 금 간 데 없이 한 덩어리임"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "금 간 데 없이 한 덩어리임"
+   }
+  ],
+  "confidence": "높음",
+  "note": "① linkRoom 7이라 '겉과 속'을 문장에 넣어 link 없이 닿게 했다"
+ },
+ {
+  "word": "korean",
+  "status": "checked",
+  "motifs": [
+   "한국 땅과 그 사람들에게 딸린"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 사람들에게 딸린",
+    "link": "그 사람들이 쓰는 말"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "그 사람들에게 딸린",
+    "link": "그 사람들 가운데 한 사람"
+   }
+  ],
+  "confidence": "중간",
+  "note": "나라 이름 형용사라 그림이 약하다. 말·사람은 link로 갈랐다(greek과 짝)",
+  "check": "머레이 12-10 나라 이름 형용사 한 틀('○○ 땅과 그 사람들에게 딸린')로 맞췄다. 말·사람 카드 hi '그 사람들에게 딸린', link는 어느 쪽인지 가르는 짧은 줄. 사람 카드는 hi '그 사람들'이 더 바로 읽힐 수 있다"
+ },
+ {
+  "word": "mate",
+  "status": "checked",
+  "motifs": [
+   "늘 곁에서 함께하는 짝"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "늘 곁에서 함께하는"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "medium",
+  "status": "checked",
+  "motifs": [
+   "양쪽 사이 한가운데에 놓인 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "한가운데에 놓인"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "양쪽 사이",
+    "link": "둘 사이에 서서 전해 준다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "minimum",
+  "status": "checked",
+  "motifs": [
+   "더는 줄일 수 없는 맨 아래 선"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "myth",
+  "status": "checked",
+  "motifs": [
+   "오래 전해져 다들 믿어 온 이야기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "다들 믿어 온 이야기",
+    "link": "다들 믿지만 사실은 아니다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "nonprofit",
+  "status": "checked",
+  "motifs": [
+   "돈벌이가 아니라 뜻을 위해 꾸리는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "operator",
+  "status": "checked",
+  "motifs": [
+   "손을 대어 제 일을 하게 하는 쪽"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "전화선에 손을 대어 이어 주던 사람"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "제 일을 하게 하는 쪽",
+    "link": "버스 노선을 맡아 굴리는 회사"
+   }
+  ],
+  "confidence": "높음",
+  "note": "operate(손을 대어 제 일을 하게 하다)와 짝을 맞췄다"
+ },
+ {
+  "word": "ounce",
+  "status": "checked",
+  "motifs": [
+   "두어 숟갈쯤 되는 적은 양을 재는 단위"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "무게(약 28g)·부피(약 30mL, 큰술 둘)는 재는 대상만 달라 굵게 없음"
+ },
+ {
+  "word": "rail",
+  "status": "checked",
+  "motifs": [
+   "죽 따라가도록 길게 이어 놓은 막대"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 막대 두 줄을 따라 기차가 달린다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "bar(가로로 길게 놓인 단단한 막대)와는 '따라가도록'으로 갈린다"
+ },
+ {
+  "word": "rebel",
+  "status": "checked",
+  "motifs": [
+   "위에서 누르는 힘에 맞서 들고일어나다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "resign",
+  "status": "checked",
+  "motifs": [
+   "쥐고 있던 것을 스스로 내려놓다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "스스로 내려놓다",
+    "link": "버티던 마음을 내려놓고 받아들인다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "server",
+  "status": "checked",
+  "motifs": [
+   "필요한 사람 앞에 내어 주는 쪽"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "serve와 짝. 컴퓨터냐 사람이냐만 달라 굵게 없음"
+ },
+ {
+  "word": "skip",
+  "status": "checked",
+  "motifs": [
+   "가볍게 폴짝 뛰어 넘어가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "넘어가다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "가볍게 폴짝 뛰어"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "summit",
+  "status": "checked",
+  "motifs": [
+   "더 오를 데 없는 맨 꼭대기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "꼭대기에 선 지도자들의 만남"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "till",
+  "status": "checked",
+  "motifs": [
+   "그때에 닿기 전까지 죽 이어서"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "uncomfortable",
+  "status": "checked",
+  "motifs": [
+   "어딘가 배겨서 편히 있지 못하는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "편히 있지 못하는"
+   }
+  ],
+  "confidence": "높음",
+  "check": "② link '마음이 배겨'는 우리말에 없는 짝(배기다는 몸에만 쓴다). hi '편히 있지 못하는'만으로 닿아 link를 뺐다"
+ },
+ {
+  "word": "workshop",
+  "status": "checked",
+  "motifs": [
+   "손으로 직접 만들며 일하는 곳"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "손으로 직접 만들며",
+    "link": "모여서 직접 해 보며 배우는 자리"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ }
+]

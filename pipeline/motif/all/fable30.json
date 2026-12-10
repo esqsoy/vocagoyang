@@ -1,0 +1,720 @@
+[
+ {
+  "word": "bat",
+  "status": "checked",
+  "motifs": [
+   "공을 치는 굵고 긴 방망이",
+   "밤에 날개막을 펴고 나는 짐승"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어라 갈래"
+ },
+ {
+  "word": "beef",
+  "status": "checked",
+  "motifs": [
+   "먹으려고 잡은 소의 살",
+   "상대에게 맺혀 따지고 드는 불만"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "불만 뜻은 유래가 흐린 속어라 고기 그림으로 잇지 않았다",
+  "check": "② 불만은 What's your beef with…처럼 홀로 쓰는 속어라 굳은 표현이 아니다. 뜻 둘에서 예외로 빼면 MOTIF가 한 장에만 남으므로 갈래 Ⅱ로 나눴다(유래가 흐려 고기 그림으로는 못 이음)"
+ },
+ {
+  "word": "cave",
+  "status": "checked",
+  "motifs": [
+   "속이 비어 안으로 푹 꺼지다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "속이 비어",
+    "link": "땅속이 비어 푹 들어간 곳"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 2,
+    "hi": "안으로 푹 꺼지다",
+    "link": "③ 무너짐을 거쳐: 버티던 마음이 무너진다",
+    "c": "보통 cave in (to ~)로 쓴다."
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1,
+    "hi": "안으로 푹 꺼지다"
+   }
+  ],
+  "confidence": "높음",
+  "note": "② linkRoom 16이라 경유 link를 짧게. hi와 해설(cave in)로 닿는다",
+  "check": "② link '③ 무너지다를 거쳐: 꺾인다'는 주어 없는 토막말이라 한 줄로 서지 않는다. 해설의 '압력에 못 이겨 뜻을 꺾는 것'을 link로 옮겨 자리를 냈다"
+ },
+ {
+  "word": "civilian",
+  "status": "checked",
+  "motifs": [
+   "군복을 입지 않은 보통 사람"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "cluster",
+  "status": "checked",
+  "motifs": [
+   "다닥다닥 붙어 한 덩이를 이루다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "combat",
+  "status": "checked",
+  "motifs": [
+   "맞붙어 싸워서 물리치려 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "맞붙어 싸워서"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "compose",
+  "status": "checked",
+  "motifs": [
+   "조각들을 한데 놓아 하나로 짜다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "음과 낱말을 놓아 한 편으로 짠다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "convict",
+  "status": "checked",
+  "motifs": [
+   "죄가 있다고 법정에서 못 박다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "그렇게 못 박혀 갇힌 사람"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "counsel",
+  "status": "checked",
+  "motifs": [
+   "곁에서 듣고 갈 길을 일러 주다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "곁에서",
+    "link": "법정에서 곁에 서서 일러 주는 사람"
+   },
+   {
+    "fable": 3,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "driving",
+  "status": "checked",
+  "motifs": [
+   "뒤에서 밀어붙여 나아가게 하는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "나아가게 하는",
+    "link": "차를 나아가게 하는 일"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "drive(뒤에서 밀어붙여 나아가게 하다)와 짝을 맞췄다"
+ },
+ {
+  "word": "ease",
+  "status": "checked",
+  "motifs": [
+   "조이던 것을 풀어 편하게 하다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "편하게",
+    "link": "조이는 데 없이 술술"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "exit",
+  "status": "checked",
+  "motifs": [
+   "안에 있다가 문을 지나 밖으로 나가다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "franchise",
+  "status": "checked",
+  "motifs": [
+   "이름을 쓸 권리를 얻어 벌이는 사업"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "이름을 쓸 권리",
+    "link": "한 이름 아래 이어 가는 작품 사업"
+   }
+  ],
+  "confidence": "중간",
+  "note": "② 시리즈는 '한 이름으로 벌이는 사업'으로 이었다. 멀 수 있다"
+ },
+ {
+  "word": "gulf",
+  "status": "checked",
+  "motifs": [
+   "육지를 깊고 넓게 파고든 바다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "깊고 넓게",
+    "link": "둘 사이가 바다만큼 깊고 넓게 벌어짐"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "input",
+  "status": "checked",
+  "motifs": [
+   "밖에서 안으로 넣어 주는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "link": "계획 안에 넣어 주는 내 생각"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "lap",
+  "status": "checked",
+  "motifs": [
+   "앉으면 허벅지 위에 생기는 자리",
+   "트랙을 처음 자리까지 한 번 도는 길"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "'감다·겹치다'로 이어진 말이지만 학생이 못 잇는다고 보고 갈래"
+ },
+ {
+  "word": "occupation",
+  "status": "checked",
+  "motifs": [
+   "들어가 자리를 다 차지하는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "차지하는 일",
+    "link": "내 하루를 차지하는 일"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "pit",
+  "status": "checked",
+  "motifs": [
+   "땅을 깊게 파서 움푹 꺼진 자리",
+   "과일 살 한가운데 든 단단한 알맹이"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "뿌리가 다른 동음이의어라 갈래"
+ },
+ {
+  "word": "plead",
+  "status": "checked",
+  "motifs": [
+   "제 사정을 내놓고 들어 달라 매달리다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "제 사정을 내놓고",
+    "link": "판사 앞에 내 쪽 답을 내놓는다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "practically",
+  "status": "checked",
+  "motifs": [
+   "말로만이 아니라 실제로 따지면"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "실제로 따지면",
+    "link": "실제로 따지면 다 된 셈"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "pro",
+  "status": "checked",
+  "motifs": [
+   "그 일로 돈을 받고 뛰는 사람",
+   "저울에서 '하자' 쪽에 올리는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "professional 줄임말과 라틴어 pro(찬성)는 다른 말이라 갈래"
+ },
+ {
+  "word": "prosecution",
+  "status": "checked",
+  "motifs": [
+   "죄를 물으려고 법정으로 끌고 가는 일"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "link": "그 일을 맡은 쪽"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "provided",
+  "status": "checked",
+  "motifs": [
+   "필요한 것을 미리 갖추어 놓은"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 2,
+    "hi": "미리 갖추어 놓은",
+    "link": "① '제공된'을 거쳐: 그게 갖춰진다면",
+    "c": "providing (that)도 같은 뜻. if보다 조건을 딱 잘라 말한다. 접속사다."
+   }
+  ],
+  "confidence": "중간",
+  "note": "② linkRoom 4라 link 없음. '그것이 갖춰지면'으로 hi만으로 닿는다고 봤다",
+  "check": "② 접속사 '~라는 조건으로'는 hi만으로는 형용사 '갖추어 놓은'에서 건너가기 어렵다. 2층 경유 줄을 달고, 해설의 'provided (that)은 '을 덜어 자리를 냈다"
+ },
+ {
+  "word": "ruling",
+  "status": "checked",
+  "motifs": [
+   "선을 그어 놓고 따르게 하는"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "선을 그어 놓고",
+    "link": "판사가 이렇게 하라고 그은 선"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "따르게 하는"
+   }
+  ],
+  "confidence": "높음",
+  "note": "rule((자를 대듯) 그어 놓은 선을 따르게 하다)과 짝을 맞췄다"
+ },
+ {
+  "word": "scout",
+  "status": "checked",
+  "motifs": [
+   "남보다 앞서 가서 살펴 찾아내다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "ski",
+  "status": "checked",
+  "motifs": [
+   "긴 판을 신고 눈 위를 미끄러지다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "긴 판"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "slam",
+  "status": "checked",
+  "motifs": [
+   "쾅 소리가 나게 세게 내리치다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1,
+    "hi": "세게 내리치다",
+    "link": "말로 쾅 하고 세게 친다"
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "spill",
+  "status": "checked",
+  "motifs": [
+   "그릇 밖으로 넘쳐 흘러나오다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "starter",
+  "status": "checked",
+  "motifs": [
+   "맨 처음에 나와 시작을 여는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "선수냐 요리냐만 달라 굵게 없음"
+ },
+ {
+  "word": "strain",
+  "status": "checked",
+  "motifs": [
+   "버티기 힘들 만큼 팽팽히 잡아당기다",
+   "한 조상에서 갈라져 내려온 줄기"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   },
+   {
+    "fable": 3,
+    "motif": 1,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음",
+  "note": "③ 계통은 뿌리가 다른 말(옛 영어 '낳다')이라 갈래"
+ },
+ {
+  "word": "tackle",
+  "status": "checked",
+  "motifs": [
+   "달려들어 몸으로 꽉 붙잡다"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "motif": 0,
+    "tier": 1,
+    "hi": "달려들어",
+    "link": "문제를 꽉 붙잡고 덤빈다"
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "높음"
+ },
+ {
+  "word": "trailer",
+  "status": "checked",
+  "motifs": [
+   "앞의 것에 매달려 뒤에 끌려가는 것"
+  ],
+  "cards": [
+   {
+    "fable": 1,
+    "out": true,
+    "type": "역사 지식",
+    "link": "옛날엔 본편 뒤에 붙여 틀었다",
+    "c": "trail(끌다)+-er. 이 문장에는 preview도 들어간다."
+   },
+   {
+    "fable": 2,
+    "motif": 0,
+    "tier": 1
+   }
+  ],
+  "confidence": "중간",
+  "note": "① linkRoom 2. 해설이 '본편 뒤에 틀었다'로 이어 줘 안에 뒀다. 예외(역사 지식)도 가능",
+  "check": "① 예고편은 지금 본편 앞에 나와 '뒤에 끌려가는'과 어긋나고 옛이야기로만 닿는다(공통 기준: 역사 지식은 예외). 해설에서 '옛날엔 본편 뒤에 틀었다'를 덜어 예외 줄 자리를 냈다"
+ }
+]
