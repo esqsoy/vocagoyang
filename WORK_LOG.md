@@ -2,6 +2,12 @@
 
 의미 있는 작업과 사용자 결정을 날짜별로 추가한다. 현재 상태는 [HANDOFF.md](HANDOFF.md), 표시 원칙은 [UI_STANDARD.md](UI_STANDARD.md), 교육적 합의는 [WORK_PLAN.md](WORK_PLAN.md)에 유지한다. 과거 보고서 전문을 이 문서에 복사하지 않는다.
 
+## 2026-12-14 · MOTIF 구동사 7~14세트 검수본
+
+- codex/motif-20261214 브랜치에 구동사 85개와 불변화사 도입 카드를 더했다. 17연습 122장 추가로 60세트 522연습 3,690장이다. [검수 기록](reviews/codex-motif-20261214/README.md)과 [카드 전체](reviews/codex-motif-20261214/CARDS.md).
+- pipeline/motif/particles.json, book.py, 시험 단어장 원본과 게임, 인덱스, 꼬리줄 테스트를 갱신했다. 크롬 전 카드 완주와 종전 기록 505개 대조 통과. 공개 배포 전이다.
+- 다음은 영신 플레이 검수다. up의 새 갈래, 보류한 화면 변경, FABLE 통합은 그대로 남겨 두었다.
+
 ## 2026-12-11 · MOTIF 직검수 교정본
 
 - `codex/motif-review-20261211`에서 main `f5f07cc` 기준 135개 표제어·표현 239장 교정. 공개 배포 전이다. [판정·검증과 전후 대조표](reviews/codex-motif-20261211/README.md).

@@ -45,6 +45,184 @@
     }
    ],
    "status": "checked"
+  },
+  {
+   "word": "down",
+   "motifs": [
+    "위에서 아래로 더 낮게"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1,
+     "hi": "위에서 아래로"
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "word": "out",
+   "motifs": [
+    "안에 있던 것이 밖으로 다 나와"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1,
+     "hi": "밖으로"
+    },
+    {
+     "fable": 2,
+     "motif": 0,
+     "tier": 1,
+     "hi": "다 나와"
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "word": "in",
+   "motifs": [
+    "경계가 있는 범위 안에"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1
+    },
+    {
+     "fable": 2,
+     "motif": 0,
+     "tier": 1,
+     "hi": "범위 안에",
+     "link": "달력에서 3월이 차지하는 범위 안에 개학일이 든다",
+     "c": "월·연도·계절엔 in, 요일엔 on, 시각엔 at."
+    },
+    {
+     "fable": 3,
+     "motif": 0,
+     "tier": 2,
+     "hi": "범위",
+     "link": "② 기간을 거쳐: 지금부터 잰 10분의 끝에 전화한다",
+     "c": "지금부터 10분 뒤는 in ten minutes."
+    },
+    {
+     "fable": 4,
+     "motif": 0,
+     "tier": 2,
+     "hi": "범위",
+     "link": "② 기간을 거쳐: 시작부터 끝까지 잰 구간이 20분이다",
+     "c": "for twenty minutes는 20분 동안 계속했다는 뜻이야."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "word": "into",
+   "motifs": [
+    "경계를 넘어 새 영역 안으로"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1
+    },
+    {
+     "fable": 2,
+     "motif": 0,
+     "tier": 2,
+     "hi": "새 영역 안으로",
+     "link": "① 안으로를 거쳐: 옷이 가방이라는 새 모습으로 바뀐다",
+     "c": "turn into, change into도 변화를 나타내."
+    },
+    {
+     "fable": 3,
+     "motif": 0,
+     "tier": 2,
+     "hi": "안으로",
+     "link": "① 안으로를 거쳐: 마음이 한 분야에 빠져든다",
+     "c": "be into는 구어에서 즐겨 써."
+    }
+   ],
+   "status": "checked",
+   "startExercise": true
+  },
+  {
+   "word": "on",
+   "motifs": [
+    "맞닿아 끊기지 않고 이어져"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1,
+     "hi": "맞닿아"
+    },
+    {
+     "fable": 2,
+     "motif": 0,
+     "tier": 2,
+     "hi": "맞닿아",
+     "link": "① 접촉을 거쳐: 달력의 한 칸에 약속을 붙인다",
+     "c": "요일·날짜엔 on, 시각은 at."
+    },
+    {
+     "fable": 3,
+     "motif": 0,
+     "tier": 1,
+     "hi": "끊기지 않고 이어져",
+     "link": "전기가 이어져 불이 켜져 있다",
+     "c": "반대는 off."
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "word": "away",
+   "motifs": [
+    "있던 자리에서 멀리 떨어져"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1,
+     "hi": "멀리 떨어져"
+    },
+    {
+     "fable": 2,
+     "motif": 0,
+     "tier": 1,
+     "hi": "있던 자리에서"
+    }
+   ],
+   "status": "checked"
+  },
+  {
+   "word": "back",
+   "motifs": [
+    "뒤쪽으로 되돌아"
+   ],
+   "cards": [
+    {
+     "fable": 1,
+     "motif": 0,
+     "tier": 1
+    },
+    {
+     "fable": 2,
+     "motif": 0,
+     "tier": 1,
+     "hi": "뒤쪽",
+     "link": "앞쪽에 가슴이 있고 뒤쪽에 등이 있다"
+    }
+   ],
+   "status": "checked"
   }
  ],
  "sets": [
@@ -873,6 +1051,2077 @@
      "status": "checked"
     }
    ]
+  },
+  {
+   "particle": "down",
+   "verbs": [
+    {
+     "word": "sit down",
+     "motifs": [
+      "몸을 낮춰 자리에 앉다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "자리에 앉다",
+        "ex": "Please {{BLANK}} before the bus starts moving.",
+        "tr": "버스가 출발하기 전에 자리에 앉아 주세요.",
+        "pos": "v.phr.",
+        "c": "sit은 앉아 있는 상태도 나타낸다.",
+        "en": "sit down",
+        "ipa": "ˌsɪt ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "위에서 아래로"
+      }
+     ],
+     "status": "checked",
+     "phave": "22위"
+    },
+    {
+     "word": "look down",
+     "motifs": [
+      "눈길을 아래로 내리다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "내려다보다",
+        "ex": "From the bridge, you can {{BLANK}} at the river.",
+        "tr": "다리 위에서 강을 내려다볼 수 있어.",
+        "pos": "v.phr.",
+        "c": "look down at은 내려다보다, look down on은 얕보다.",
+        "en": "look down",
+        "ipa": "ˌlʊk ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "위에서 아래로"
+      }
+     ],
+     "status": "checked",
+     "phave": "42위"
+    },
+    {
+     "word": "put down",
+     "motifs": [
+      "들고 있던 것을 낮은 곳에 놓다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "내려놓다",
+        "ex": "You can {{BLANK}} your bags here and rest.",
+        "tr": "여기에 가방을 내려놓고 쉬어도 돼.",
+        "pos": "v.phr.",
+        "c": "set down으로도 쓴다. 대명사는 put it down.",
+        "en": "put down",
+        "ipa": "ˌpʊt ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "위에서 아래로"
+      }
+     ],
+     "status": "checked",
+     "phave": "58위"
+    },
+    {
+     "word": "go down",
+     "motifs": [
+      "낮은 데로 내려가다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "아래로 내려가다",
+        "ex": "To reach the subway, {{BLANK}} these stairs.",
+        "tr": "지하철을 타려면 이 계단을 내려가.",
+        "pos": "v.phr.",
+        "en": "go down",
+        "ipa": "ˌɡoʊ ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "위에서 아래로"
+      },
+      {
+       "new": {
+        "ko": "(값·수치가) 내려가다",
+        "ex": "When the harvest is good, rice prices often {{BLANK}}.",
+        "tr": "풍년이 들면 쌀값이 흔히 내려가.",
+        "pos": "v.phr.",
+        "c": "반대는 go up.",
+        "en": "go down",
+        "ipa": "ˌɡoʊ ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "더 낮게"
+      }
+     ],
+     "status": "checked",
+     "phave": "26위"
+    },
+    {
+     "word": "bring down",
+     "motifs": [
+      "위에 있던 것을 끌어내리다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "쓰러뜨리다",
+        "ex": "A strong wind can {{BLANK}} a tree.",
+        "tr": "거센 바람은 나무 한 그루도 쓰러뜨릴 수 있어.",
+        "pos": "v.phr.",
+        "c": "여기서는 blow down도 쓸 수 있다.",
+        "en": "bring down",
+        "ipa": "ˌbrɪŋ ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "위에서 아래로"
+      },
+      {
+       "new": {
+        "ko": "(값·수치를) 낮추다",
+        "ex": "Thick curtains can {{BLANK}} heating costs.",
+        "tr": "두꺼운 커튼을 달면 난방비를 낮출 수 있어.",
+        "pos": "v.phr.",
+        "c": "비용이 내려가면 costs go down. 낮추면 bring down costs.",
+        "en": "bring down",
+        "ipa": "ˌbrɪŋ ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "끌어내리다",
+       "tailHi": "더 낮게"
+      }
+     ],
+     "status": "checked",
+     "phave": "110위"
+    },
+    {
+     "word": "slow down",
+     "motifs": [
+      "나아가는 속도를 낮추다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "속도를 늦추다",
+        "ex": "Drivers must {{BLANK}} near a school.",
+        "tr": "운전자들은 학교 근처에서 속도를 줄여야 해.",
+        "pos": "v.phr.",
+        "c": "말이 너무 빠를 때도 Could you slow down?",
+        "en": "slow down",
+        "ipa": "ˌsloʊ ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "더 낮게"
+      }
+     ],
+     "status": "checked",
+     "phave": "68위",
+     "startExercise": true
+    },
+    {
+     "word": "cut down on",
+     "motifs": [
+      "쓰던 양에서 일부를 잘라 내다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "더 낮게"
+      }
+     ],
+     "status": "checked",
+     "phave": "PHaVE 150 밖. FABLE 50세트 구동사"
+    },
+    {
+     "word": "turn down",
+     "motifs": [
+      "돌려서 세기를 낮추다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "out": true,
+       "type": "굳은 표현",
+       "link": "제안에는 낮출 세기가 없다",
+       "c": "대명사는 turn it down 순서다."
+      },
+      {
+       "new": {
+        "ko": "(소리·세기 등을) 줄이다",
+        "ex": "Could you {{BLANK}} the music? The baby is asleep.",
+        "tr": "음악 소리 좀 줄여 줄래? 아기가 자고 있어.",
+        "pos": "v.phr.",
+        "c": "turn off는 아예 끄다.",
+        "en": "turn down",
+        "ipa": "ˌtɝn ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "더 낮게"
+      }
+     ],
+     "status": "checked",
+     "phave": "94위"
+    },
+    {
+     "word": "shut down",
+     "motifs": [
+      "돌아가던 장치를 완전히 멈춰 세우다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "작동을 중지하다",
+        "ex": "Save your work before you {{BLANK}} the computer.",
+        "tr": "컴퓨터를 종료하기 전에 작업한 내용을 저장해.",
+        "pos": "v.phr.",
+        "c": "명사는 한 단어로 shutdown.",
+        "en": "shut down",
+        "ipa": "ˌʃʌt ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 2,
+       "link": "돌아가던 장치가 멎으면 가동률도 0이 된다",
+       "tailHi": "더 낮게"
+      }
+     ],
+     "status": "checked",
+     "phave": "66위"
+    },
+    {
+     "word": "break down",
+     "motifs": [
+      "짜인 틀을 깨서 작은 단위로 나누다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 2,
+       "hi": "짜인 틀을 깨서",
+       "link": "② 나누다를 거쳐: 하나로 맞물려 돌아가던 틀이 깨진다",
+       "tailHi": "더 낮게",
+       "ipa": "ˌbreɪk ˈdaʊn"
+      },
+      {
+       "fable": 2,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "더 낮게"
+      }
+     ],
+     "status": "checked",
+     "phave": "55위"
+    },
+    {
+     "word": "take down",
+     "motifs": [
+      "붙여 둔 것을 떼어 내리다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "(걸거나 붙인 것을) 떼어 내다",
+        "ex": "After the election, we had to {{BLANK}} the posters.",
+        "tr": "선거가 끝나고 우리는 포스터를 떼어 내야 했어.",
+        "pos": "v.phr.",
+        "c": "pull down도 이 장면에 쓸 수 있다. 반대는 put up(내붙이다).",
+        "en": "take down",
+        "ipa": "ˌteɪk ˈdaʊn"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "위에서 아래로"
+      }
+     ],
+     "status": "checked",
+     "phave": "126위"
+    }
+   ]
+  },
+  {
+   "particle": "out",
+   "verbs": [
+    {
+     "word": "go out",
+     "motifs": [
+      "있던 곳을 나서 밖으로 가다"
+     ],
+     "phave": "8위",
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로",
+       "new": {
+        "ko": "외출하다, 나가다",
+        "pos": "v.phr.",
+        "ipa": "ˌɡoʊ ˈaʊt",
+        "ex": "Shall we {{BLANK}} for dinner or eat at home?",
+        "tr": "저녁 먹으러 나갈까, 집에서 먹을까?",
+        "why": "집에서 먹는 쪽과 대비시켜 go out for dinner 결합을 보여 준다.",
+        "c": "eat out은 밖에서 식사하다. go out for dinner는 저녁을 먹으러 나가다.",
+        "en": "go out"
+       }
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "get out",
+     "motifs": [
+      "막힌 데서 몸을 빼내다"
+     ],
+     "phave": "13위",
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로",
+       "new": {
+        "ko": "빠져나오다",
+        "pos": "v.phr.",
+        "ipa": "ˌɡɛt ˈaʊt",
+        "ex": "How did the cat {{BLANK}} of its locked cage?",
+        "tr": "고양이가 잠긴 우리에서 어떻게 빠져나왔지?",
+        "why": "locked가 단순한 이동과 탈출을 가른다.",
+        "c": "get out of 뒤에 빠져나온 장소를 놓는다.",
+        "en": "get out"
+       }
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "take out",
+     "motifs": [
+      "안에 든 것을 집어 밖으로 빼다"
+     ],
+     "phave": "24위",
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로",
+       "new": {
+        "ko": "꺼내다",
+        "pos": "v.phr.",
+        "ipa": "ˌteɪk ˈaʊt",
+        "ex": "Open your bags and {{BLANK}} your books.",
+        "tr": "가방을 열고 책을 꺼내세요.",
+        "why": "가방에서 물건을 꺼내는 동작. 같은 칸 수의 pull out도 성립한다.",
+        "c": "pull out도 가능하다. 대명사는 take it out 순서로 쓴다.",
+        "en": "take out"
+       }
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "come out",
+     "motifs": [
+      "안에 있던 것이 밖으로 모습을 드러내다"
+     ],
+     "phave": "7위",
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로",
+       "new": {
+        "ko": "모습을 드러내다",
+        "pos": "v.phr.",
+        "ipa": "ˌkʌm ˈaʊt",
+        "ex": "The sun may {{BLANK}} when the clouds clear.",
+        "tr": "구름이 걷히면 해가 모습을 드러낼지도 몰라.",
+        "why": "구름에 가린 해로 보이지 않던 것이 드러나는 장면을 잡는다.",
+        "en": "come out"
+       }
+      },
+      {
+       "motif": 0,
+       "tier": 2,
+       "hi": "모습을 드러내다",
+       "tailHi": "밖으로",
+       "link": "① 모습을 드러내다를 거쳐: 독자 앞에 첫선을 보인다",
+       "new": {
+        "ko": "(책·영화 등이) 나오다, 발표되다",
+        "pos": "v.phr.",
+        "ipa": "ˌkʌm ˈaʊt",
+        "ex": "When will the next book in the series {{BLANK}}?",
+        "tr": "이 시리즈의 다음 책은 언제 나와?",
+        "why": "첫 장면의 해와 독자 앞에 나오는 신간을 짝지었다.",
+        "c": "책을 주어로 쓰면 be published로도 표현한다.",
+        "en": "come out"
+       }
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "break out",
+     "motifs": [
+      "막혀 있던 것이 갑자기 터져 나오다"
+     ],
+     "phave": "114위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로",
+       "hi": "갑자기 터져 나오다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "point out",
+     "motifs": [
+      "하나를 콕 짚어 드러내다"
+     ],
+     "phave": "9위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "stand out",
+     "motifs": [
+      "여럿 사이에서 도드라져 보이다"
+     ],
+     "phave": "111위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "look out",
+     "motifs": [],
+     "phave": "46위",
+     "cards": [
+      {
+       "new": {
+        "ko": "조심하다, 주의하다",
+        "pos": "v.phr.",
+        "ipa": "ˌlʊk ˈaʊt",
+        "ex": "“Sam, {{BLANK}}!” she shouted as the ladder fell.",
+        "tr": "사다리가 넘어지자 그 애가 “샘, 조심해!” 하고 외쳤어.",
+        "why": "갑작스러운 위험을 알리는 외침. 밖을 내다보라는 말과 구별한다.",
+        "c": "위험을 알릴 때 Watch out!과 바꿔 쓸 수 있다.",
+        "en": "look out"
+       },
+       "out": true,
+       "type": "굳은 표현",
+       "link": "밖을 내다보라는 말과 다른 경고 표현"
+      }
+     ],
+     "status": "checked",
+     "startExercise": true
+    },
+    {
+     "word": "find out",
+     "motifs": [
+      "몰랐던 사실을 찾아내다"
+     ],
+     "phave": "6위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "figure out",
+     "motifs": [
+      "숫자나 단서를 따져 답을 내다"
+     ],
+     "phave": "21위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "make out",
+     "motifs": [
+      "희미한 것에서 윤곽을 짚어 내다"
+     ],
+     "phave": "104위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "ipa": "ˌmeɪk ˈaʊt",
+       "tailHi": "밖으로"
+      },
+      {
+       "fable": 2,
+       "motif": 0,
+       "tier": 2,
+       "hi": "윤곽을 짚어 내다",
+       "tailHi": "밖으로",
+       "link": "① 식별을 거쳐: 말에서 속뜻을 읽는다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "work out",
+     "motifs": [
+      "애쓴 끝에 일이 잘 풀리다"
+     ],
+     "phave": "29위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "ipa": "ˌwɝk ˈaʊt",
+       "hi": "애쓴 끝에",
+       "tailHi": "밖으로",
+       "link": "문제를 붙들고 씨름한 끝에 답이 나온다"
+      },
+      {
+       "fable": 2,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로",
+       "hi": "일이 잘 풀리다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "sort out",
+     "motifs": [
+      "뒤섞인 것을 갈라 정리하다"
+     ],
+     "phave": "136위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "set out",
+     "motifs": [
+      "차례대로 펼쳐 보이다"
+     ],
+     "phave": "64위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "carry out",
+     "motifs": [
+      "계획을 행동으로 옮겨 해내다"
+     ],
+     "phave": "36위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "turn out",
+     "motifs": [
+      "과정을 거쳐 결과가 밖으로 나오다"
+     ],
+     "phave": "12위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "ipa": "ˌtɝn ˈaʊt",
+       "hi": "결과가 밖으로 나오다",
+       "tailHi": "밖으로"
+      },
+      {
+       "fable": 2,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "rule out",
+     "motifs": [
+      "따져 보고 가능성의 범위 밖으로 밀어내다"
+     ],
+     "phave": "123위",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked",
+     "startExercise": true
+    },
+    {
+     "word": "opt out of",
+     "motifs": [
+      "스스로 선택해 참여 대상에서 빠지다"
+     ],
+     "phave": "PHaVE 밖. FABLE 50세트 구동사",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "밖으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "run out of",
+     "motifs": [
+      "쓰던 것이 다 빠져나가 바닥나다"
+     ],
+     "phave": "103위 run out. FABLE 50세트는 run out of.",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "다 나와"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "wear out",
+     "motifs": [
+      "닳고 닳아 쓸모가 다하다"
+     ],
+     "phave": "PHaVE 밖. FABLE 50세트 구동사",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "다 나와"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "phase out",
+     "motifs": [
+      "여러 단계에 걸쳐 하나씩 없애 나가다"
+     ],
+     "phave": "PHaVE 밖. FABLE 50세트 구동사",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "다 나와"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "die out",
+     "motifs": [
+      "마지막 하나까지 사라져 맥이 끊기다"
+     ],
+     "phave": "PHaVE 밖. FABLE 50세트 구동사",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "다 나와"
+      }
+     ],
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "particle": "in",
+   "verbs": [
+    {
+     "word": "come in",
+     "motifs": [
+      "안에 있는 사람 쪽으로 오다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "new": {
+        "ko": "안으로 들어오다",
+        "pos": "v.phr.",
+        "ipa": "ˌkʌm ˈɪn",
+        "ex": "The door is open. Please {{BLANK}}!",
+        "tr": "문 열려 있어. 들어와!",
+        "why": "방 안에서 손님을 맞는 말. go in과 시점이 다르다.",
+        "c": "들어가도 되는지 물을 때는 May I come in?",
+        "en": "come in"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "14위"
+    },
+    {
+     "word": "bring in",
+     "motifs": [
+      "밖에 있는 사람을 안으로 불러들이다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "new": {
+        "ko": "외부에서 사람을 불러오다",
+        "pos": "v.phr.",
+        "ipa": "ˌbrɪŋ ˈɪn",
+        "ex": "We had to {{BLANK}} an expert to repair the old clock.",
+        "tr": "그 오래된 시계를 고치려고 외부 전문가를 불러와야 했어.",
+        "why": "외부 인력을 들이는 쓰임. call in과 칸 수가 다르다.",
+        "c": "call in an expert도 같은 뜻이야.",
+        "en": "bring in"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "47위"
+    },
+    {
+     "word": "move in",
+     "motifs": [
+      "새집 안으로 살림을 옮기다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "new": {
+        "ko": "이사 들어오다, 입주하다",
+        "pos": "v.phr.",
+        "ipa": "ˌmuv ˈɪn",
+        "ex": "Our new apartment is ready. We can {{BLANK}} tomorrow.",
+        "tr": "새 아파트가 준비됐어. 내일 입주할 수 있어.",
+        "why": "새 입주라는 상황으로 발을 들이는 동작과 구별한다.",
+        "c": "반대는 move out(이사 나가다).",
+        "en": "move in"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "90위"
+    },
+    {
+     "word": "fill in",
+     "motifs": [
+      "빈칸 안을 채워 넣다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "new": {
+        "ko": "빈칸에 기입하다",
+        "pos": "v.phr.",
+        "ipa": "ˌfɪl ˈɪn",
+        "ex": "Please {{BLANK}} the blanks with the missing words.",
+        "tr": "빠진 단어로 빈칸을 채워 줘.",
+        "why": "시험지 지시문에서 그대로 만나는 결합.",
+        "c": "서류 전체를 작성할 때는 fill out a form도 써.",
+        "en": "fill in"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "141위"
+    },
+    {
+     "word": "put in",
+     "motifs": [
+      "한 가지 일에 힘을 쏟아 넣다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "new": {
+        "ko": "시간·노력을 들이다",
+        "pos": "v.phr.",
+        "ipa": "ˌpʊt ˈɪn",
+        "ex": "A pianist has to {{BLANK}} hours of practice every day.",
+        "tr": "피아니스트는 매일 몇 시간씩 연습해야 해.",
+        "why": "hours of practice와 결합하는 시간 투자 용법.",
+        "c": "put in the hours는 필요한 만큼 시간을 들인다는 말이야.",
+        "en": "put in"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "149위"
+    },
+    {
+     "word": "take in",
+     "motifs": [
+      "받아서 머릿속에 담다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked",
+     "phave": "134위"
+    },
+    {
+     "word": "fit in with",
+     "motifs": [
+      "큰 틀 안에 꼭 들어맞다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    },
+    {
+     "word": "give in",
+     "motifs": [],
+     "cards": [
+      {
+       "new": {
+        "ko": "마지못해 굴복하다, 양보하다",
+        "pos": "v.phr.",
+        "ipa": "ˌɡɪv ˈɪn",
+        "ex": "The kids kept asking for a puppy until their parents had to {{BLANK}}.",
+        "tr": "아이들이 강아지를 키우자고 조르자 부모님이 결국 두 손을 들었어.",
+        "why": "졸라서 양보하는 장면. give up은 포기할 행동이 중심이다.",
+        "c": "cave in도 같은 뜻이다.",
+        "en": "give in"
+       },
+       "out": true,
+       "type": "굳은 표현",
+       "link": "주는 물건도 받는 사람도 없다"
+      }
+     ],
+     "status": "checked",
+     "phave": "143위"
+    }
+   ]
+  },
+  {
+   "particle": "into",
+   "verbs": [
+    {
+     "word": "look into",
+     "motifs": [
+      "겉으로 안 보이는 속까지 살피다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    },
+    {
+     "word": "run into",
+     "motifs": [
+      "나아가다 뜻밖의 벽에 부딪히다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    },
+    {
+     "word": "turn into",
+     "motifs": [
+      "한 상태에서 다른 상태로 넘어가다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    },
+    {
+     "word": "come into play",
+     "motifs": [
+      "판에 들어와 흐름에 영향을 주다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    },
+    {
+     "word": "take into account",
+     "motifs": [
+      "판단할 때 셈에 넣다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    }
+   ]
+  },
+  {
+   "particle": "on",
+   "verbs": [
+    {
+     "word": "put on",
+     "motifs": [
+      "몸에 걸쳐 자리를 잡게 하다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "맞닿아",
+       "new": {
+        "ko": "옷을 입다, 몸에 걸치다",
+        "pos": "v.phr.",
+        "ipa": "ˌpʊt ˈɑn",
+        "ex": "It's cold outside. Remember to {{BLANK}} your coat.",
+        "tr": "밖이 추워. 외투 입는 거 잊지 마.",
+        "why": "추위와 외투로 착용 동작을 고정한다.",
+        "c": "put on은 입는 동작, wear는 입은 상태야.",
+        "en": "put on"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "87위"
+    },
+    {
+     "word": "get on",
+     "motifs": [
+      "탈것에 올라 자리를 잡다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "맞닿아",
+       "new": {
+        "ko": "버스·기차 등에 타다",
+        "pos": "v.phr.",
+        "ipa": "ˌɡɛt ˈɑn",
+        "ex": "We'll {{BLANK}} the train here and get off at the next stop.",
+        "tr": "여기서 기차를 타고 다음 역에서 내릴 거야.",
+        "why": "get off와 한 문장 안에서 반대 동작을 대조한다.",
+        "c": "승용차나 택시를 탈 때는 get in을 써.",
+        "en": "get on"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "127위"
+    },
+    {
+     "word": "build on",
+     "motifs": [
+      "이미 놓인 바탕 위에 더 쌓다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "맞닿아"
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    },
+    {
+     "word": "draw on",
+     "motifs": [
+      "기댈 곳에서 힘을 끌어오다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "맞닿아"
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    },
+    {
+     "word": "take on",
+     "motifs": [
+      "새로운 몫을 제 어깨에 얹다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "맞닿아",
+       "ipa": "ˌteɪk ˈɑn"
+      },
+      {
+       "fable": 2,
+       "motif": 0,
+       "tier": 2,
+       "hi": "얹다",
+       "link": "① 일을 맡다를 거쳐: 단어에 새 뜻이 얹힌다",
+       "tailHi": "맞닿아",
+       "c": "assume a form처럼 성질을 갖게 되다."
+      }
+     ],
+     "status": "checked",
+     "phave": "15위"
+    },
+    {
+     "word": "count on",
+     "motifs": [],
+     "cards": [
+      {
+       "fable": 1,
+       "out": true,
+       "type": "굳은 표현",
+       "link": "수를 세는 그림에서 믿음까지 이어지지 않는다",
+       "c": "rely on도 같은 뜻이다."
+      }
+     ],
+     "status": "checked",
+     "phave": "FABLE 50세트"
+    },
+    {
+     "word": "go on",
+     "motifs": [
+      "하던 흐름을 따라 계속 나아가다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "끊기지 않고 이어져",
+       "new": {
+        "ko": "계속하다, 이어 가다",
+        "pos": "v.phr.",
+        "ipa": "ˌɡoʊ ˈɑn",
+        "ex": "Please {{BLANK}} with your story. What happened next?",
+        "tr": "이야기 계속해 줘. 다음에 무슨 일이 있었어?",
+        "why": "이야기의 다음 대목을 재촉하는 상황.",
+        "c": "go on with + 명사. carry on with로도 쓸 수 있어.",
+        "en": "go on"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "1위",
+     "startExercise": true
+    },
+    {
+     "word": "move on",
+     "motifs": [
+      "한 자리를 떠나 다음으로 나아가다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "이어져",
+       "new": {
+        "ko": "다음 단계로 넘어가다",
+        "pos": "v.phr.",
+        "ipa": "ˌmuv ˈɑn",
+        "ex": "Let's {{BLANK}} to the next question.",
+        "tr": "다음 문제로 넘어가자.",
+        "why": "수업 중 발표 정리 문장. go on은 칸 수가 다르다.",
+        "c": "go on to the next question도 같은 뜻이다.",
+        "en": "move on"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "50위"
+    },
+    {
+     "word": "carry on",
+     "motifs": [
+      "하던 일을 이어서 끌고 가다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "끊기지 않고 이어져"
+      }
+     ],
+     "status": "checked",
+     "phave": "100위"
+    },
+    {
+     "word": "keep on",
+     "motifs": [
+      "같은 행동을 거듭 이어 가다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "끊기지 않고 이어져",
+       "new": {
+        "ko": "계속해서 ~하다",
+        "pos": "v.phr.",
+        "ipa": "ˌkip ˈɑn",
+        "ex": "Why do you {{BLANK}} calling me by my brother's name?",
+        "tr": "왜 자꾸 나를 우리 형 이름으로 불러?",
+        "why": "계속해서 반복하는 행동으로 한 번의 연속 동작과 구별한다.",
+        "c": "keep calling도 같은 뜻이야. on을 넣으면 반복이 더 두드러져.",
+        "en": "keep on"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "102위"
+    },
+    {
+     "word": "pass on",
+     "motifs": [
+      "받은 것을 다음 사람에게 넘기다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "이어져",
+       "new": {
+        "ko": "전해 주다, 전달하다",
+        "pos": "v.phr.",
+        "ipa": "ˌpæs ˈɑn",
+        "ex": "Could you {{BLANK}} this message to the rest of the team?",
+        "tr": "이 메시지를 나머지 팀원들에게 전해 줄래?",
+        "why": "한 사람을 거쳐 다음에게 전하는 연쇄를 보여 준다.",
+        "c": "대명사는 pass it on처럼 사이에 둬.",
+        "en": "pass on"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "133위"
+    },
+    {
+     "word": "hold on",
+     "motifs": [
+      "붙든 손을 놓지 않다"
+     ],
+     "cards": [
+      {
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "맞닿아",
+       "new": {
+        "ko": "꽉 붙잡다",
+        "pos": "v.phr.",
+        "ipa": "ˌhoʊld ˈɑn",
+        "ex": "You need to {{BLANK}} tight when the boat turns.",
+        "tr": "배가 방향을 틀 때는 꽉 붙잡아야 해.",
+        "why": "부사 tight로 붙잡는 용법을 고정한다.",
+        "c": "hang on tight도 같은 뜻이다. 손잡이를 붙잡을 때는 hold on to the rail.",
+        "en": "hold on"
+       }
+      },
+      {
+       "motif": 0,
+       "tier": 2,
+       "hi": "놓지 않다",
+       "link": "① 꽉 붙잡다를 거쳐: 전화 연결을 놓지 않고 기다린다",
+       "tailHi": "끊기지 않고 이어져",
+       "new": {
+        "ko": "전화 끊지 않고 기다리다",
+        "pos": "v.phr.",
+        "ipa": "ˌhoʊld ˈɑn",
+        "ex": "Can you {{BLANK}} while I transfer your call?",
+        "tr": "전화를 연결해 드리는 동안 잠시 기다려 주시겠어요?",
+        "why": "같은 칸 hang on을 해설에 명시한다.",
+        "c": "전화에서는 hang on도 쓸 수 있어.",
+        "en": "hold on"
+       }
+      }
+     ],
+     "status": "checked",
+     "phave": "77위"
+    }
+   ]
+  },
+  {
+   "particle": "away",
+   "verbs": [
+    {
+     "word": "go away",
+     "motifs": [
+      "곁을 떠나 자취를 감추다"
+     ],
+     "phave": "FABLE away ②와 technological 예문",
+     "cards": [
+      {
+       "new": {
+        "ko": "떠나다, 자리를 뜨다",
+        "ex": "Please don't {{BLANK}}. I need you here.",
+        "tr": "가지 마. 네가 여기 있어 줘야 해.",
+        "pos": "v.phr.",
+        "en": "go away",
+        "ipa": "ˌɡoʊ əˈweɪ"
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "곁을 떠나",
+       "tailHi": "있던 자리에서"
+      },
+      {
+       "new": {
+        "ko": "(통증·문제 등이) 사라지다",
+        "ex": "The pain won't {{BLANK}} even when I rest.",
+        "tr": "쉬어도 통증이 사라지지 않아.",
+        "pos": "v.phr.",
+        "c": "통증이 사라질 때는 disappear도 쓴다.",
+        "en": "go away",
+        "ipa": "ˌɡoʊ əˈweɪ"
+       },
+       "motif": 0,
+       "tier": 2,
+       "hi": "자취를 감추다",
+       "tailHi": "멀리 떨어져",
+       "link": "① 떠나다를 거쳐: 통증도 내 곁을 떠날 수 있다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "stay away",
+     "motifs": [
+      "거리를 둔 채 그대로 있다"
+     ],
+     "phave": "FABLE catch 예문",
+     "cards": [
+      {
+       "new": {
+        "ko": "가까이 가지 않다",
+        "ex": "The sign says to {{BLANK}} from the edge.",
+        "tr": "표지판에 가장자리로 다가가지 말라고 적혀 있어.",
+        "pos": "v.phr.",
+        "c": "keep away from도 같은 뜻이다.",
+        "en": "stay away",
+        "ipa": "ˌsteɪ əˈweɪ"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "멀리 떨어져"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "run away",
+     "motifs": [
+      "재빨리 달려 자리를 벗어나다"
+     ],
+     "phave": "FABLE thief 예문",
+     "cards": [
+      {
+       "new": {
+        "ko": "달아나다, 도망치다",
+        "ex": "My cat tries to {{BLANK}} whenever she sees the vet.",
+        "tr": "우리 고양이는 수의사만 보면 도망치려고 해.",
+        "pos": "v.phr.",
+        "c": "이 장면에서는 run off도 자연스럽다.",
+        "en": "run away",
+        "ipa": "ˌrʌn əˈweɪ"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "멀리 떨어져"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "walk away",
+     "motifs": [
+      "등을 돌려 걸음을 옮기다"
+     ],
+     "phave": "FABLE sniff 예문",
+     "cards": [
+      {
+       "new": {
+        "ko": "걸어서 자리를 떠나다",
+        "ex": "We watched him {{BLANK}} until he was out of sight.",
+        "tr": "우리는 그가 걸어가는 뒷모습이 보이지 않을 때까지 지켜봤어.",
+        "pos": "v.phr.",
+        "en": "walk away",
+        "ipa": "ˌwɔk əˈweɪ"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "있던 자리에서"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "throw away",
+     "motifs": [
+      "손에서 내던져 없애다"
+     ],
+     "phave": "FABLE throw·discard 해설",
+     "cards": [
+      {
+       "new": {
+        "ko": "(쓸모없는 물건을) 버리다",
+        "ex": "Don't {{BLANK}} the box. The cat still sleeps in it.",
+        "tr": "상자 버리지 마. 고양이가 아직 그 안에서 자잖아.",
+        "pos": "v.phr.",
+        "c": "throw it away처럼 대명사는 가운데 둔다. throw out도 같은 뜻이다.",
+        "en": "throw away",
+        "ipa": "ˌθroʊ əˈweɪ"
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "fade away",
+     "motifs": [
+      "점점 옅어져 자취를 감추다"
+     ],
+     "phave": "FABLE fade 해설",
+     "cards": [
+      {
+       "new": {
+        "ko": "서서히 사라지다",
+        "ex": "We listened to the last note {{BLANK}} into silence.",
+        "tr": "마지막 음이 서서히 사라져 조용해질 때까지 귀를 기울였어.",
+        "pos": "v.phr.",
+        "c": "listen to 뒤에 대상과 동사원형을 이어 쓸 수 있다.",
+        "en": "fade away",
+        "ipa": "ˌfeɪd əˈweɪ"
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "particle": "back",
+   "verbs": [
+    {
+     "word": "come back",
+     "motifs": [
+      "떠났던 곳으로 다시 오다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "돌아오다",
+        "ex": "I'll be here all day. When will you {{BLANK}}?",
+        "tr": "난 종일 여기 있을 거야. 너는 언제 돌아올 거야?",
+        "pos": "v.phr.",
+        "c": "기다리는 쪽으로 돌아오면 come back. 도착에 초점을 두면 get back.",
+        "en": "come back",
+        "ipa": "ˌkʌm ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "되돌아"
+      }
+     ],
+     "status": "checked",
+     "phave": "3위"
+    },
+    {
+     "word": "go back",
+     "motifs": [
+      "지나온 곳으로 다시 가다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "돌아가다",
+        "ex": "I left my keys at home. I have to {{BLANK}}.",
+        "tr": "집에 열쇠를 놓고 왔어. 다시 가야 해.",
+        "pos": "v.phr.",
+        "c": "돌아가는 방향은 go back, 돌아오는 방향은 come back.",
+        "en": "go back",
+        "ipa": "ˌɡoʊ ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "되돌아"
+      },
+      {
+       "new": {
+        "ko": "(이전 상태·활동으로) 돌아가다",
+        "ex": "Once I wake up, I can't {{BLANK}} to sleep.",
+        "tr": "난 한번 깨면 다시 잠들 수 없어.",
+        "pos": "v.phr.",
+        "c": "go back to sleep은 잠에서 깼다가 다시 자는 것.",
+        "en": "go back",
+        "ipa": "ˌɡoʊ ˈbæk"
+       },
+       "motif": 0,
+       "tier": 2,
+       "hi": "다시 가다",
+       "link": "① 돌아가다를 거쳐: 벗어났던 상태로 다시 들어간다",
+       "tailHi": "되돌아"
+      }
+     ],
+     "status": "checked",
+     "phave": "5위"
+    },
+    {
+     "word": "get back",
+     "motifs": [
+      "출발했던 곳에 다시 닿다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "(다시) 돌아오다",
+        "ex": "What time did you {{BLANK}} from your trip?",
+        "tr": "여행에서 몇 시에 돌아왔어?",
+        "pos": "v.phr.",
+        "c": "come back도 가능하다. get back은 도착에 초점이 있다.",
+        "en": "get back",
+        "ipa": "ˌɡɛt ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "되돌아"
+      }
+     ],
+     "status": "checked",
+     "phave": "19위"
+    },
+    {
+     "word": "turn back",
+     "motifs": [
+      "오던 길로 발길을 돌리다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "가던 길을 되돌아가다",
+        "ex": "The bridge was gone, so we had to {{BLANK}}.",
+        "tr": "다리가 없어져서 오던 길로 되돌아가야 했어.",
+        "pos": "v.phr.",
+        "c": "go back도 가능하다. turn back은 가던 방향을 돌리는 순간이 두드러진다.",
+        "en": "turn back",
+        "ipa": "ˌtɝn ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ],
+     "status": "checked",
+     "phave": "62위"
+    },
+    {
+     "word": "look back",
+     "motifs": [
+      "눈길을 돌려 지나온 길을 보다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "뒤를 돌아보다",
+        "ex": "Keep running and don't {{BLANK}}!",
+        "tr": "계속 달려. 뒤돌아보지 마!",
+        "pos": "v.phr.",
+        "en": "look back",
+        "ipa": "ˌlʊk ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "뒤쪽으로"
+      },
+      {
+       "new": {
+        "ko": "지난 일을 돌이켜보다",
+        "ex": "When I {{BLANK}} on that day, I still smile.",
+        "tr": "그날을 돌이켜 보면 아직도 웃음이 나.",
+        "pos": "v.phr.",
+        "c": "look back on 뒤에 회상하는 일이 온다.",
+        "en": "look back",
+        "ipa": "ˌlʊk ˈbæk"
+       },
+       "motif": 0,
+       "tier": 2,
+       "link": "① 뒤를 돌아보다를 거쳐: 지나온 시간에 눈길을 돌린다",
+       "hi": "지나온 길을 보다",
+       "tailHi": "되돌아"
+      }
+     ],
+     "status": "checked",
+     "phave": "34위"
+    },
+    {
+     "word": "bring back",
+     "motifs": [
+      "멀어진 것을 다시 이리로 가져오다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "다시 가져오다",
+        "ex": "Please {{BLANK}} the books you borrowed from me.",
+        "tr": "나한테 빌려 간 책들을 다시 가져와 줘.",
+        "pos": "v.phr.",
+        "c": "give back은 돌려주는 데, bring back은 가져오는 데 초점이 있다.",
+        "en": "bring back",
+        "ipa": "ˌbrɪŋ ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "되돌아"
+      },
+      {
+       "new": {
+        "ko": "(옛 기억을) 되살리다",
+        "ex": "Familiar smells can {{BLANK}} old memories.",
+        "tr": "익숙한 냄새는 옛 기억을 되살릴 수 있어.",
+        "pos": "v.phr.",
+        "en": "bring back",
+        "ipa": "ˌbrɪŋ ˈbæk"
+       },
+       "motif": 0,
+       "tier": 2,
+       "hi": "다시 이리로",
+       "link": "① 다시 가져오다를 거쳐: 옛 기억을 지금 눈앞에 불러온다",
+       "tailHi": "되돌아"
+      }
+     ],
+     "status": "checked",
+     "phave": "44위"
+    },
+    {
+     "word": "give back",
+     "motifs": [
+      "받은 것을 주인에게 도로 건네다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "주인에게 돌려주다",
+        "ex": "Please {{BLANK}} the pen you borrowed from me.",
+        "tr": "나한테 빌린 펜을 돌려줘.",
+        "pos": "v.phr.",
+        "c": "hand back도 쓸 수 있다. 대명사는 give it back 순서다.",
+        "en": "give back",
+        "ipa": "ˌɡɪv ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "되돌아"
+      }
+     ],
+     "status": "checked",
+     "phave": "128위",
+     "startExercise": true
+    },
+    {
+     "word": "put back",
+     "motifs": [
+      "꺼낸 것을 제자리에 놓다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "제자리에 도로 놓다",
+        "ex": "Please {{BLANK}} each tool exactly where you found it.",
+        "tr": "도구마다 처음 있던 자리에 그대로 놓아 줘.",
+        "pos": "v.phr.",
+        "c": "put it back처럼 대명사는 사이에 넣는다.",
+        "en": "put back",
+        "ipa": "ˌpʊt ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "되돌아"
+      }
+     ],
+     "status": "checked",
+     "phave": "96위"
+    },
+    {
+     "word": "step back",
+     "motifs": [
+      "한 걸음 뒤로 물러서다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "뒤로 물러나다",
+        "ex": "Please {{BLANK}} from the edge of the platform.",
+        "tr": "승강장 가장자리에서 한 걸음 물러서 주세요.",
+        "pos": "v.phr.",
+        "c": "여기서는 move back도 쓸 수 있다.",
+        "en": "step back",
+        "ipa": "ˌstɛp ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "뒤쪽으로"
+      },
+      {
+       "new": {
+        "ko": "한발 물러나 생각하다",
+        "ex": "Let's {{BLANK}} and ask what problem we're trying to solve.",
+        "tr": "한발 물러서서 우리가 무슨 문제를 풀려는 건지 생각해 보자.",
+        "pos": "v.phr.",
+        "en": "step back",
+        "ipa": "ˌstɛp ˈbæk"
+       },
+       "motif": 0,
+       "tier": 2,
+       "link": "① 물러서다를 거쳐: 눈앞의 일과 거리를 두고 전체를 본다",
+       "hi": "뒤로 물러서다",
+       "tailHi": "뒤쪽으로"
+      }
+     ],
+     "status": "checked",
+     "phave": "108위"
+    },
+    {
+     "word": "hold back",
+     "motifs": [
+      "앞으로 나가려는 것을 뒤에서 붙잡다"
+     ],
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 2,
+       "link": "② 붙잡다를 거쳐: 앞으로 나아가려는 힘을 붙잡아 막는다",
+       "tailHi": "뒤쪽으로",
+       "c": "대명사는 hold it back 순서다."
+      },
+      {
+       "new": {
+        "ko": "(나아가지 못하게) 막다",
+        "ex": "A low fence won't {{BLANK}} a crowd.",
+        "tr": "낮은 울타리로는 인파를 막을 수 없어.",
+        "pos": "v.phr.",
+        "en": "hold back",
+        "ipa": "ˌhoʊld ˈbæk",
+        "c": "keep back도 쓸 수 있다."
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "뒤쪽으로"
+      }
+     ],
+     "status": "checked",
+     "phave": "118위"
+    },
+    {
+     "word": "sit back",
+     "motifs": [
+      "등을 뒤로 기대고 앉다"
+     ],
+     "cards": [
+      {
+       "new": {
+        "ko": "등을 기대고 편히 앉다",
+        "ex": "Now {{BLANK}} and enjoy the show.",
+        "tr": "이제 편히 앉아서 공연을 즐겨.",
+        "pos": "v.phr.",
+        "c": "Sit back and relax. 편히 앉아서 쉬어.",
+        "en": "sit back",
+        "ipa": "ˌsɪt ˈbæk"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "뒤쪽으로"
+      },
+      {
+       "new": {
+        "ko": "팔짱 끼고 지켜만 보다",
+        "ex": "We can't just {{BLANK}} and let this happen.",
+        "tr": "이런 일이 벌어지도록 가만히 보고만 있을 순 없어.",
+        "pos": "v.phr.",
+        "en": "sit back",
+        "ipa": "ˌsɪt ˈbæk"
+       },
+       "motif": 0,
+       "tier": 2,
+       "link": "① 기대앉다를 거쳐: 앉은 채로 남이 하는 일만 지켜본다",
+       "hi": "뒤로 기대고",
+       "tailHi": "뒤쪽으로"
+      }
+     ],
+     "status": "checked",
+     "phave": "122위"
+    }
+   ]
+  },
+  {
+   "particle": "over",
+   "verbs": [
+    {
+     "word": "come over",
+     "motifs": [
+      "거리를 건너 이쪽으로 오다"
+     ],
+     "phave": "89위",
+     "cards": [
+      {
+       "new": {
+        "ko": "집에 놀러 오다",
+        "ex": "Would you like to {{BLANK}} for dinner on Friday?",
+        "tr": "금요일에 우리 집에 저녁 먹으러 올래?",
+        "pos": "v.phr.",
+        "c": "my place는 여기서 우리 집. come by도 쓸 수 있다.",
+        "en": "come over",
+        "ipa": "ˌkʌm ˈoʊvɚ"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "넘어"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "turn over",
+     "motifs": [
+      "돌려서 반대쪽으로 넘기다"
+     ],
+     "phave": "67위",
+     "cards": [
+      {
+       "new": {
+        "ko": "뒤집다",
+        "ex": "Wait for the signal before you {{BLANK}} your exam paper.",
+        "tr": "신호가 있을 때까지 시험지를 뒤집지 마.",
+        "pos": "v.phr.",
+        "c": "turn it over처럼 대명사는 가운데 둔다. flip over도 가능하다.",
+        "en": "turn over",
+        "ipa": "ˌtɝn ˈoʊvɚ"
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "돌려서 반대쪽으로",
+       "tailHi": "위를 넘어"
+      },
+      {
+       "new": {
+        "ko": "(관리·통제권을) 넘기다",
+        "ex": "The founders will {{BLANK}} control to the workers.",
+        "tr": "창업자들은 노동자들에게 경영권을 넘길 거야.",
+        "pos": "v.phr.",
+        "c": "hand over도 이 뜻으로 쓴다.",
+        "en": "turn over",
+        "ipa": "ˌtɝn ˈoʊvɚ"
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "반대쪽으로 넘기다",
+       "tailHi": "넘어 저쪽으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "hand over",
+     "motifs": [
+      "내 손에서 상대 손으로 넘겨주다"
+     ],
+     "phave": "129위",
+     "cards": [
+      {
+       "new": {
+        "ko": "건네주다, 넘겨주다",
+        "ex": "Please {{BLANK}} the keys to the new owner.",
+        "tr": "새 주인에게 열쇠를 넘겨줘.",
+        "pos": "v.phr.",
+        "c": "hand them over처럼 대명사는 가운데 둔다. turn over도 가능하다.",
+        "en": "hand over",
+        "ipa": "ˌhænd ˈoʊvɚ"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "넘어 저쪽으로"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "take over",
+     "motifs": [
+      "상대에게서 내 쪽으로 넘겨받다"
+     ],
+     "phave": "37위 · FABLE",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "넘어"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "get over",
+     "motifs": [
+      "앞을 가로막은 고비를 넘다"
+     ],
+     "phave": "FABLE",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "위를 넘어"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "go over",
+     "motifs": [
+      "빠진 데가 없게 전체를 훑다"
+     ],
+     "phave": "74위 · FABLE",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "덮듯 그 위를"
+      }
+     ],
+     "status": "checked"
+    }
+   ]
+  },
+  {
+   "particle": "through",
+   "verbs": [
+    {
+     "word": "break through",
+     "motifs": [
+      "가로막은 것을 뚫고 나가다"
+     ],
+     "phave": "FABLE breakthrough 해설",
+     "status": "checked",
+     "cards": [
+      {
+       "new": {
+        "ko": "장벽을 뚫고 나가다",
+        "en": "break through",
+        "pos": "v.phr.",
+        "ipa": "ˌbreɪk ˈθru",
+        "ex": "The ship can {{BLANK}} thick ice.",
+        "tr": "그 배는 두꺼운 얼음을 깨고 나아갈 수 있어.",
+        "c": "연구의 벽을 뚫는 획기적인 성과는 한 단어로 breakthrough."
+       },
+       "motif": 0,
+       "tier": 1
+      }
+     ]
+    },
+    {
+     "word": "go through",
+     "motifs": [
+      "한가운데를 지나 반대편에 이르다"
+     ],
+     "phave": "76위 · FABLE",
+     "cards": [
+      {
+       "fable": 1,
+       "motif": 0,
+       "tier": 1,
+       "hi": "한가운데를 지나",
+       "tailHi": "속을 지나"
+      },
+      {
+       "new": {
+        "ko": "(거래·계획이) 성사되다",
+        "ex": "Will the deal {{BLANK}} if the bank says no?",
+        "tr": "은행에서 거절하면 그 거래가 성사될까?",
+        "pos": "v.phr.",
+        "c": "거래가 무산되면 fall through.",
+        "en": "go through",
+        "ipa": "ˌɡoʊ ˈθru"
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "반대편에 이르다",
+       "tailHi": "저쪽 끝까지",
+       "link": "필요한 절차를 다 지나야 거래가 성사된다"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "get through",
+     "motifs": [
+      "막힌 길을 뚫고 끝에 닿다"
+     ],
+     "phave": "117위",
+     "cards": [
+      {
+       "new": {
+        "ko": "(힘든 시기를) 견뎌 내다",
+        "ex": "Your letters helped me {{BLANK}} a hard winter.",
+        "tr": "네 편지 덕분에 힘든 겨울을 견뎌 냈어.",
+        "pos": "v.phr.",
+        "c": "go through는 겪는 과정에, get through는 견뎌 낸 결과에 초점이 있다.",
+        "en": "get through",
+        "ipa": "ˌɡɛt ˈθru"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "저쪽 끝까지"
+      },
+      {
+       "new": {
+        "ko": "전화가 연결되다",
+        "ex": "The line was busy, so I couldn’t {{BLANK}} to the bank.",
+        "tr": "통화 중이라 은행에 전화가 연결되지 않았어.",
+        "pos": "v.phr.",
+        "c": "get through to 뒤에 통화 상대가 온다.",
+        "en": "get through",
+        "ipa": "ˌɡɛt ˈθru"
+       },
+       "motif": 0,
+       "tier": 1,
+       "hi": "끝에 닿다",
+       "tailHi": "저쪽 끝까지"
+      }
+     ],
+     "status": "checked"
+    },
+    {
+     "word": "come through",
+     "motifs": [
+      "속에 있던 것이 겉까지 전해지다"
+     ],
+     "phave": "138위",
+     "cards": [
+      {
+       "new": {
+        "ko": "(감정·성격이) 드러나다",
+        "ex": "Even in a short note, her warmth can {{BLANK}}.",
+        "tr": "짧은 쪽지에도 그 사람의 따뜻함이 드러날 수 있어.",
+        "pos": "v.phr.",
+        "c": "목소리나 글에 감정이 배어 나올 때 쓴다.",
+        "en": "come through",
+        "ipa": "ˌkʌm ˈθru"
+       },
+       "motif": 0,
+       "tier": 1,
+       "tailHi": "속을 지나"
+      }
+     ],
+     "status": "checked"
+    }
+   ]
   }
- ]
+ ],
+ "source2": "7~14세트. 기존 FABLE 표제어 및 예문·해설의 표현과 PHaVE를 대조했다. away는 150위 안에 없어 FABLE에서 이미 만난 표현으로만 구성했다. break through는 breakthrough 해설에서 가져왔다. 표제어별 선정 근거는 phave, 뜻과 예문은 FABLE 참조 또는 이 책에서 직접 쓴 글이다."
 }

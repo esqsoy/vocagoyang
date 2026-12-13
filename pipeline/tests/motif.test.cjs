@@ -38,6 +38,18 @@ console.log('PASS 빈칸 정답은 표제어 꼴, 부득이하면 빈칸 옆 꼴
  const lu=cards.find(w=>w.word==='look up'&&w.si===1);assert(lu&&lu.motifOut&&!lu.motifSub,'look up ① 찾아보다는 MOTIF 밖');
  const html=h.ctx.rvMotif({word:'give up',term:'give up',motif:'다 내주고 손을 떼다',motifSubWord:'up',motifSub:'아래에서 위로 끝까지',motifSubHi:'끝까지'});
  assert(html.includes('<span class="mt-sub"><b>up</b>아래에서 위로 <strong>끝까지</strong></span>'),'꼬리줄 굵게 그리기');}
+// 새 세트에서 앞서 배운 불변화사 문장을 그대로 되살리고, 도입 전에는 쓰지 않는다.
+{
+  const seen=new Map();
+  for(const w of cards){
+    if(!w.word.includes(' ') && w.motif)seen.set(w.word,w.motif);
+    if(w.motifSub)assert.equal(w.motifSub,seen.get(w.motifSubWord),w.word+' 앞에 불변화사의 원문이 없다');
+  }
+  for(const [name,part] of [['look into','into'],['come in','in'],['go over','over'],['break through','through']]){
+    assert(cards.some(w=>w.word===name&&w.motifSubWord===part),name+' 꼬리줄');
+  }
+  for(const part of ['over','through'])assert.equal(cards.filter(w=>w.word===part&&w.si===1).length,1,part+' 중복');
+}
 console.log('PASS 구동사 불변화사 꼬리줄');
 // 26.12.11 영신 "전부 추천대로"(팀 직검수 개선점): 갈래 카드는 다른 갈래 문장을 옅게, 같은 단어 앞 카드와 똑같은 MOTIF 줄은 옅게.
 {for(const w of cards){const g=/^([ⅠⅡⅢⅣ]) /.exec(w.motif||'');

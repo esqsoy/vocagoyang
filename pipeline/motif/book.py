@@ -69,14 +69,20 @@ def entries():
     pf = os.path.join(P, 'motif', 'particles.json')
     if os.path.exists(pf):
         pd = json.load(open(pf, encoding='utf-8'))
-        pm = {p['word']: p for p in pd.get('particles', [])}
+        pm = {p['word']: p for p in pd['particles']}
+        # over·through는 4세트에서 배운 문장을 참조하고 낱말 카드는 한 번만 싣는다.
+        pilot = {w['word']: w for _, _, _, w in out}
         for st in pd.get('sets', []):
-            lesson = 5 + PARTICLES.index(st['particle'])
-            p = pm.get(st['particle'])
-            if p:
-                out.append((lesson, f"구동사 {st['particle']}", 'group', dict(p, _particle=True)))
+            part = st['particle']
+            lesson = 5 + PARTICLES.index('in' if part == 'into' else part)
+            title = '구동사 in·into' if part in ('in', 'into') else f'구동사 {part}'
+            p = pm.get(part) or pilot.get(part)
+            if not p or not p.get('motifs'):
+                sys.exit(f'{part}: 꼬리줄에 쓸 불변화사 MOTIF가 없다')
+            if part in pm:
+                out.append((lesson, title, 'group', dict(p, _particle=True)))
             for v in st['verbs']:
-                out.append((lesson, f"구동사 {st['particle']}", 'group', dict(v, _sub=(st['particle'], (p or {}).get('motifs', [None])[0], (p or {}).get('status')))))
+                out.append((lesson, title, 'group', dict(v, _sub=(part, p['motifs'][0], p['status']))))
     for f in sorted(glob.glob(os.path.join(P, 'motif', 'all', 'fable*.json'))):
         n = int(re.search(r'fable(\d+)', f).group(1))
         for w in json.load(open(f, encoding='utf-8')):
@@ -176,13 +182,16 @@ def build(include_draft=False):
                 if sub and sub[1]:   # 화면 A: 구동사 MOTIF 밑에 불변화사 MOTIF 꼬리줄(26.12.10 영신 "모두 네 추천대로")
                     card['motifSubWord'], card['motifSub'] = sub[0], sub[1]
                     if c.get('tailHi'):   # 꼬리줄은 불변화사 MOTIF 그대로, 이 카드에서 켜지는 성분만 굵게(26.12.11)
+                        if c['tailHi'] not in sub[1]:
+                            problems.append(f"{word} {si}: 꼬리줄에 없는 강조 {c['tailHi']}")
                         card['motifSubHi'] = c['tailHi']
             cards.append(card)
         # 뜻 번호는 FABLE 번호 그대로라 새 뜻 번호가 sn을 넘지 않게 sn을 맞춘다.
         top = max(x['si'] for x in cards) if cards else 0
         for x in cards:
             x['sn'] = top
-        sets.setdefault(lesson, []).append({'name': word, 'words': cards, '_how': how})
+        sets.setdefault(lesson, []).append({'name': word, 'words': cards, '_how': how,
+                                            '_start': w.get('startExercise', False)})
     if problems:
         sys.exit('\n'.join(problems))
     # 묶는 법: 시범은 한 단어 = 한 연습. 나머지는 단어를 차례로 모아 한 연습 4~12장(뜻 셋 이상인 단어는 혼자 한 연습).
@@ -191,6 +200,8 @@ def build(include_draft=False):
         exs, cur = [], None
         for it in items:
             how = it.pop('_how')
+            if it.pop('_start'):  # 뜻 묶음 앞에서 끊는다. 이전 묶음으로 돌아가 붙이지 않는다.
+                cur = None
             if how == 'word' or len(it['words']) >= 3:   # 뜻 셋 이상은 혼자 한 연습(작은 단어 묶음은 끊지 않고 이어 모은다)
                 exs.append({'name': it['name'], 'words': it['words']})
                 continue

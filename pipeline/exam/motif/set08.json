@@ -1,0 +1,663 @@
+[
+  {
+    "ex": 1,
+    "name": "out · go out · get out 외 5",
+    "words": [
+      {
+        "en": "out",
+        "ko": "① 밖으로, 밖에서",
+        "ex": "Let's eat {{BLANK}} tonight.",
+        "tr": "오늘 저녁은 나가서 먹자.",
+        "c": "eat out 외식하다, go out 나가다: '집 밖으로'의 out.",
+        "ipa": "aʊt",
+        "pos": "adv.",
+        "word": "out",
+        "fableSrc": {
+          "set": 5,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "안에 있던 것이 밖으로 다 나와",
+        "motifHi": "밖으로"
+      },
+      {
+        "en": "out",
+        "ko": "② 다 떨어진, 바닥난",
+        "ex": "We are {{BLANK}} of milk again.",
+        "tr": "우유 또 다 떨어졌네.",
+        "c": "be out of ~ = ~이 바닥나다. 안에 있던 게 다 나가 버린 그림.",
+        "ipa": "aʊt",
+        "pos": "adv.",
+        "word": "out",
+        "fableSrc": {
+          "set": 5,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "안에 있던 것이 밖으로 다 나와",
+        "motifHi": "다 나와"
+      },
+      {
+        "en": "go out",
+        "ko": "① 외출하다, 나가다",
+        "ex": "Shall we {{BLANK}} for dinner or eat at home?",
+        "tr": "저녁 먹으러 나갈까, 집에서 먹을까?",
+        "ipa": "ˌɡoʊ ˈaʊt",
+        "pos": "v.phr.",
+        "word": "go out",
+        "c": "eat out은 밖에서 식사하다. go out for dinner는 저녁을 먹으러 나가다.",
+        "si": 1,
+        "sn": 1,
+        "motif": "있던 곳을 나서 밖으로 가다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "get out",
+        "ko": "① 빠져나오다",
+        "ex": "How did the cat {{BLANK}} of its locked cage?",
+        "tr": "고양이가 잠긴 우리에서 어떻게 빠져나왔지?",
+        "ipa": "ˌɡɛt ˈaʊt",
+        "pos": "v.phr.",
+        "word": "get out",
+        "c": "get out of 뒤에 빠져나온 장소를 놓는다.",
+        "si": 1,
+        "sn": 1,
+        "motif": "막힌 데서 몸을 빼내다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "take out",
+        "ko": "① 꺼내다",
+        "ex": "Open your bags and {{BLANK}} your books.",
+        "tr": "가방을 열고 책을 꺼내세요.",
+        "ipa": "ˌteɪk ˈaʊt",
+        "pos": "v.phr.",
+        "word": "take out",
+        "c": "pull out도 가능하다. 대명사는 take it out 순서로 쓴다.",
+        "si": 1,
+        "sn": 1,
+        "motif": "안에 든 것을 집어 밖으로 빼다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "come out",
+        "ko": "① 모습을 드러내다",
+        "ex": "The sun may {{BLANK}} when the clouds clear.",
+        "tr": "구름이 걷히면 해가 모습을 드러낼지도 몰라.",
+        "ipa": "ˌkʌm ˈaʊt",
+        "pos": "v.phr.",
+        "word": "come out",
+        "si": 1,
+        "sn": 2,
+        "motif": "안에 있던 것이 밖으로 모습을 드러내다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "come out",
+        "ko": "② (책·영화 등이) 나오다, 발표되다",
+        "ex": "When will the next book in the series {{BLANK}}?",
+        "tr": "이 시리즈의 다음 책은 언제 나와?",
+        "ipa": "ˌkʌm ˈaʊt",
+        "pos": "v.phr.",
+        "word": "come out",
+        "c": "책을 주어로 쓰면 be published로도 표현한다.",
+        "si": 2,
+        "sn": 2,
+        "motif": "안에 있던 것이 밖으로 모습을 드러내다",
+        "motifHi": "모습을 드러내다",
+        "motifLink": "① 모습을 드러내다를 거쳐: 독자 앞에 첫선을 보인다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "break out",
+        "ko": "① 전쟁·질병 등이 갑자기 발생하다",
+        "ex": "A war could {{BLANK}} at any time.",
+        "tr": "전쟁은 언제든 갑자기 일어날 수 있어.",
+        "c": "outbreak는 발생이라는 명사. break out은 전쟁·병 등이 발생하는 동사야.",
+        "ipa": "breɪk aʊt",
+        "pos": "v.phr.",
+        "word": "break out",
+        "acceptedAnswers": [
+          "erupt",
+          "start",
+          "begin"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "막혀 있던 것이 갑자기 터져 나오다",
+        "motifHi": "갑자기 터져 나오다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "point out",
+        "ko": "① ~을 지적하여 알리다",
+        "ex": "Please {{BLANK}} any errors in my report.",
+        "tr": "내 보고서에 오류가 있으면 지적해 줘.",
+        "c": "point out a fact: 사실을 짚어 알리다. 대명사 목적어는 point it out.",
+        "ipa": "pɔɪnt aʊt",
+        "pos": "v.phr.",
+        "word": "point out",
+        "acceptedAnswers": [
+          "highlight",
+          "draw attention to"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "하나를 콕 짚어 드러내다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "stand out",
+        "ko": "① 다른 것보다 눈에 띄다",
+        "ex": "Bright flowers can {{BLANK}} against the dark wall.",
+        "tr": "밝은 꽃은 어두운 벽을 배경으로 눈에 띌 수 있어.",
+        "c": "눈에 띄다. stand out against+배경: 배경과 대비되어 두드러지다.",
+        "ipa": "ˌstænd ˈaʊt",
+        "pos": "v.phr.",
+        "word": "stand out",
+        "acceptedAnswers": [
+          "be noticeable",
+          "be conspicuous",
+          "show up"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "여럿 사이에서 도드라져 보이다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      }
+    ]
+  },
+  {
+    "ex": 2,
+    "name": "look out · find out · figure out 외 6",
+    "words": [
+      {
+        "en": "look out",
+        "ko": "① 조심하다, 주의하다",
+        "ex": "“Sam, {{BLANK}}!” she shouted as the ladder fell.",
+        "tr": "사다리가 넘어지자 그 애가 “샘, 조심해!” 하고 외쳤어.",
+        "ipa": "ˌlʊk ˈaʊt",
+        "pos": "v.phr.",
+        "word": "look out",
+        "c": "위험을 알릴 때 Watch out!과 바꿔 쓸 수 있다.",
+        "si": 1,
+        "sn": 1,
+        "motifOut": true,
+        "motifOutType": "굳은 표현",
+        "motifLink": "밖을 내다보라는 말과 다른 경고 표현"
+      },
+      {
+        "en": "find out",
+        "ko": "① 사실·정보를 알아내다",
+        "ex": "We need to {{BLANK}} who sent this letter.",
+        "tr": "누가 이 편지를 보냈는지 알아내야 해.",
+        "c": "새 사실·정보를 알아내다.",
+        "ipa": "faɪnd aʊt",
+        "pos": "v.phr.",
+        "word": "find out",
+        "acceptedAnswers": [
+          "discover",
+          "learn",
+          "determine"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "몰랐던 사실을 찾아내다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "figure out",
+        "ko": "① 생각하여 알아내다",
+        "ex": "Can you {{BLANK}} how this lock works?",
+        "tr": "이 자물쇠가 어떻게 작동하는지 알아낼 수 있니?",
+        "c": "figure out: 생각하여 답을 찾다. find out: 새 사실·정보를 알아내다.",
+        "ipa": "ˈfɪɡjɚ aʊt",
+        "pos": "v.phr.",
+        "word": "figure out",
+        "acceptedAnswers": [
+          "work out",
+          "understand"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "숫자나 단서를 따져 답을 내다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "make out",
+        "ko": "① 희미한 것을 알아보거나 소리를 식별하다",
+        "ex": "I can barely {{BLANK}} her voice.",
+        "tr": "그녀의 목소리를 겨우 알아들을 수 있어.",
+        "c": "희미한 모습·소리를 식별한다는 뜻에서 discern과 바꿔 쓸 수 있어.",
+        "ipa": "ˌmeɪk ˈaʊt",
+        "pos": "v.phr.",
+        "word": "make out",
+        "acceptedAnswers": [
+          "discern",
+          "distinguish",
+          "hear"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "희미한 것에서 윤곽을 짚어 내다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "make out",
+        "ko": "② 이유·의도를 어렵게 이해하다",
+        "ex": "I cannot {{BLANK}} why he refused our help.",
+        "tr": "그가 왜 우리 도움을 거절했는지 도무지 이해할 수 없어.",
+        "c": "이유·뜻을 이해하다. 흐린 글자나 소리를 식별하다는 뜻도 있다.",
+        "ipa": "ˌmeɪk ˈaʊt",
+        "pos": "v.phr.",
+        "word": "make out",
+        "acceptedAnswers": [
+          "understand",
+          "figure out",
+          "fathom",
+          "see",
+          "work out",
+          "comprehend"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "희미한 것에서 윤곽을 짚어 내다",
+        "motifHi": "윤곽을 짚어 내다",
+        "motifLink": "① 식별을 거쳐: 말에서 속뜻을 읽는다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "work out",
+        "ko": "① 문제의 답을 생각해 내다",
+        "ex": "Can you {{BLANK}} the answer without help?",
+        "tr": "도움 없이 답을 생각해 낼 수 있니?",
+        "c": "work out a problem: 생각하여 문제를 풀다.",
+        "ipa": "ˌwɝk ˈaʊt",
+        "pos": "v.phr.",
+        "word": "work out",
+        "acceptedAnswers": [
+          "figure out",
+          "find"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "애쓴 끝에 일이 잘 풀리다",
+        "motifHi": "애쓴 끝에",
+        "motifLink": "문제를 붙들고 씨름한 끝에 답이 나온다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "work out",
+        "ko": "② 일·계획이 잘 풀리다",
+        "ex": "I hope our new plan will {{BLANK}}.",
+        "tr": "우리 새 계획이 잘 풀리면 좋겠어.",
+        "c": "계획·일+work out: 잘 풀리다. work out a problem은 문제를 풀다.",
+        "ipa": "ˌwɝk ˈaʊt",
+        "pos": "v.phr.",
+        "word": "work out",
+        "acceptedAnswers": [
+          "succeed",
+          "work",
+          "be successful",
+          "go well",
+          "pay off"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "애쓴 끝에 일이 잘 풀리다",
+        "motifHi": "일이 잘 풀리다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "sort out",
+        "ko": "① 문제·혼란을 정리해 해결하다",
+        "ex": "We must {{BLANK}} this problem before it grows.",
+        "tr": "우리는 이 문제가 커지기 전에 해결해야 해.",
+        "c": "문제·어려움을 해결하다.",
+        "ipa": "ˌsɔrt ˈaʊt",
+        "pos": "v.phr.",
+        "word": "sort out",
+        "acceptedAnswers": [
+          "solve",
+          "resolve",
+          "fix",
+          "clear up",
+          "settle"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "뒤섞인 것을 갈라 정리하다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "set out",
+        "ko": "① 내용을 체계적으로 제시하다",
+        "ex": "Please {{BLANK}} your reasons clearly in the report.",
+        "tr": "보고서에 네 이유를 분명하고 체계적으로 제시해 줘.",
+        "c": "이유·계획 등의 내용을 분명하게 제시하다.",
+        "ipa": "ˌsɛt ˈaʊt",
+        "pos": "v.phr.",
+        "word": "set out",
+        "acceptedAnswers": [
+          "explain",
+          "present",
+          "state",
+          "lay out",
+          "spell out",
+          "outline"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "차례대로 펼쳐 보이다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "carry out",
+        "ko": "① 계획·실험 등을 수행하다",
+        "ex": "We must {{BLANK}} the experiment again.",
+        "tr": "우리는 그 실험을 다시 수행해야 해.",
+        "c": "carry out a plan/experiment: 계획을 실행하다/실험을 수행하다.",
+        "ipa": "ˈkæri aʊt",
+        "pos": "v.phr.",
+        "word": "carry out",
+        "acceptedAnswers": [
+          "conduct",
+          "perform",
+          "do"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "계획을 행동으로 옮겨 해내다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "turn out",
+        "ko": "① 결국 ~임이 밝혀지다",
+        "ex": "That story may {{BLANK}} to be true.",
+        "tr": "그 이야기가 결국 사실로 밝혀질 수도 있어.",
+        "c": "turn out to be true는 사실로 밝혀지다. It turns out that 뒤에는 절이 와.",
+        "ipa": "ˌtɝn ˈaʊt",
+        "pos": "v.phr.",
+        "word": "turn out",
+        "acceptedAnswers": [
+          "prove"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 2,
+        "motif": "과정을 거쳐 결과가 밖으로 나오다",
+        "motifHi": "결과가 밖으로 나오다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "turn out",
+        "ko": "② 제품 등을 생산해 내다",
+        "ex": "This factory can {{BLANK}} hundreds of bikes daily.",
+        "tr": "이 공장은 매일 자전거 수백 대를 생산해 낼 수 있어.",
+        "c": "뒤에 생산물을 목적어로 받으면 생산하다는 뜻.",
+        "ipa": "ˌtɝn ˈaʊt",
+        "pos": "v.phr.",
+        "word": "turn out",
+        "acceptedAnswers": [
+          "produce",
+          "manufacture",
+          "make",
+          "build"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 2
+        },
+        "si": 2,
+        "sn": 2,
+        "motif": "과정을 거쳐 결과가 밖으로 나오다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      }
+    ]
+  },
+  {
+    "ex": 3,
+    "name": "rule out · opt out of · run out of 외 3",
+    "words": [
+      {
+        "en": "rule out",
+        "ko": "① 가능성에서 ~을 제외하다",
+        "ex": "The lights work, so we can {{BLANK}} a blackout.",
+        "tr": "불이 들어오니까 정전일 가능성은 배제할 수 있어.",
+        "c": "rule out은 배제하다. exclude도 같은 뜻이야.",
+        "ipa": "rul aʊt",
+        "pos": "v.phr.",
+        "word": "rule out",
+        "acceptedAnswers": [
+          "exclude",
+          "eliminate"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "따져 보고 가능성의 범위 밖으로 밀어내다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "opt out of",
+        "ko": "① 참여하지 않기로 선택하다",
+        "ex": "Students can {{BLANK}} the trip without giving reasons.",
+        "tr": "학생들은 이유를 말하지 않고 그 여행에 참여하지 않기로 할 수 있어.",
+        "c": "opt for는 선택하다. opt out of는 그 활동·제도에 참여하지 않기로 선택하다.",
+        "ipa": "ˌɑpt ˈaʊt əv",
+        "pos": "v.phr.",
+        "word": "opt out of",
+        "acceptedAnswers": [
+          "choose not to join",
+          "choose not to take part in",
+          "decline to join",
+          "skip",
+          "withdraw from",
+          "pull out of"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "스스로 선택해 참여 대상에서 빠지다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "밖으로"
+      },
+      {
+        "en": "run out of",
+        "ko": "① 가지고 있던 것을 다 써서 없게 되다",
+        "ex": "We may {{BLANK}} water before the trip ends.",
+        "tr": "여행이 끝나기 전에 우리 물이 다 떨어질 수도 있어.",
+        "c": "물을 주어로 쓰면 Water runs out.",
+        "ipa": "ˌrʌn ˈaʊt əv",
+        "pos": "v.phr.",
+        "word": "run out of",
+        "acceptedAnswers": [
+          "exhaust our supply of",
+          "use up all our"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "쓰던 것이 다 빠져나가 바닥나다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "다 나와"
+      },
+      {
+        "en": "wear out",
+        "ko": "① 쓰다가 닳아 못 쓰게 되다",
+        "ex": "Shoes can {{BLANK}} after years of use.",
+        "tr": "신발은 여러 해 쓰다 보면 닳아 못 쓰게 될 수 있어.",
+        "c": "오래 써서 닳는 뜻. wear someone out은 tire someone out처럼 사람을 지치게 해.",
+        "ipa": "wɛr aʊt",
+        "pos": "v.phr.",
+        "word": "wear out",
+        "acceptedAnswers": [
+          "become unusable"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "닳고 닳아 쓸모가 다하다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "다 나와"
+      },
+      {
+        "en": "phase out",
+        "ko": "① 단계적으로 사용을 중단하다",
+        "ex": "We will {{BLANK}} paper forms step by step.",
+        "tr": "우리는 종이 서식 사용을 단계적으로 중단할 거야.",
+        "c": "phase out: 단계적으로 없애다. call off: 예정된 일을 취소하다.",
+        "ipa": "feɪz aʊt",
+        "pos": "v.phr.",
+        "word": "phase out",
+        "acceptedAnswers": [
+          "discontinue",
+          "stop using"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "여러 단계에 걸쳐 하나씩 없애 나가다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "다 나와"
+      },
+      {
+        "en": "die out",
+        "ko": "① 점차 사라져 없어지다",
+        "ex": "Old customs may {{BLANK}} over time.",
+        "tr": "옛 풍습은 시간이 지나며 사라질 수 있어.",
+        "c": "종·풍습 등이 더 이상 이어지지 못하고 사라지다.",
+        "ipa": "daɪ aʊt",
+        "pos": "v.phr.",
+        "word": "die out",
+        "acceptedAnswers": [
+          "disappear",
+          "vanish",
+          "fade away"
+        ],
+        "fableSrc": {
+          "set": 50,
+          "si": 1
+        },
+        "si": 1,
+        "sn": 1,
+        "motif": "마지막 하나까지 사라져 맥이 끊기다",
+        "motifSubWord": "out",
+        "motifSub": "안에 있던 것이 밖으로 다 나와",
+        "motifSubHi": "다 나와"
+      }
+    ]
+  }
+]
