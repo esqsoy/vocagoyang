@@ -2,11 +2,11 @@
 
 고양 시리즈 전체를 한 표로 본다. **보카고양(이 저장소)이 본가이고 시리즈 총괄을 맡는다**(26.11.28 영신, [PRINCIPLES 0](PRINCIPLES.md#0-목적)). 각 고양의 지금 상태는 그 저장소 HANDOFF가 정본이다. 이 표는 한 줄 요약과 길잡이다.
 
-갱신: 2026-12-08
+보카고양 항목 갱신 2026-12-18 · 다른 과정은 2026-12-08 기록
 
 | 고양 | 무엇 | 저장소 | 맡은 대화 | 공개 | 팀(주 세션·쓰기·검토/검산) |
 |---|---|---|---|---|---|
-| 보카고양 | 영어 단어장(FABLE·마더텅·EBS·토익·토플·GRE). **본가·총괄** | [esqsoy/vocagoyang](https://github.com/esqsoy/vocagoyang) | 보카고양 | https://esqsoy.github.io/vocagoyang/ | 머레이·이솝·톨킨 |
+| 보카고양 | 영어 단어장(FABLE·MOTIF·마더텅·EBS·토익·토플·GRE). **본가·총괄** | [esqsoy/vocagoyang](https://github.com/esqsoy/vocagoyang) | 보카고양 | https://esqsoy.github.io/vocagoyang/ | 머레이·이솝·톨킨 |
 | 탄고고양 | 일본어 단어장(五十音·JLPT·읽기) | [esqsoy/tangogoyang](https://github.com/esqsoy/tangogoyang) | 탄고고양 | https://esqsoy.github.io/tangogoyang/ | 겐보·이솝·야마다(기계적 일 이즈루) |
 | 빨라고양 | 스페인어 단어장(Sonidos y letras). 제2외국어 '고양공유' 폴더를 둔다 | [esqsoy/palagoyang](https://github.com/esqsoy/palagoyang) | 빨라고양 | https://esqsoy.github.io/palagoyang/ | – |
 | 발음고양 | IPA로 여러 언어의 소리 익히기 | [esqsoy/ipagoyang](https://github.com/esqsoy/ipagoyang) | 발음고양(아스트라) | https://esqsoy.github.io/ipagoyang/ | – |
