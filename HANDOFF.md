@@ -1,19 +1,21 @@
 # 보카고양 현재 상태
 
-기준일 2026-12-18 KST · [신장부](PRINCIPLES.md) · [원본과 검사](WORK_PLAN.md#원본과-검사)
+기준일 2026-12-20 KST · [신장부](PRINCIPLES.md) · [원본과 검사](WORK_PLAN.md#원본과-검사)
 
 ## 공개본과 검수본
 
 | 구분 | 기준 | MOTIF |
 |---|---|---|
 | 마지막 공개 확인 | [12월 11일 배포](DEPLOYMENT.md) 게임 `7a8a458`, 기록 `380b2ce` | 52세트 · 3,568장 |
-| 최신 검수본 | `codex/fable-motif-20261218`, 콘텐츠 `c4570e8` | 60세트 · 522연습 · 1,677표제어 · 3,690장 |
+| 최신 검수본 | `codex/motif-meaning-20261220`, 콘텐츠 `06d0135` | 60세트 · 522연습 · 1,677표제어 · 3,690장 |
 
-검수본은 **미배포**다. [구동사 122장 추가](reviews/codex-motif-20261214/README.md), [12월 17일 교정](reviews/codex-motif-20261217/README.md), [두 책 직검수](reviews/codex-fable-motif-20261218/README.md)를 포함한다. [이번 전후 비교](reviews/codex-fable-motif-20261218/CHANGES.md)는 직전 검수본 대비 FABLE 61장, MOTIF 37장이다.
+검수본은 **미배포**다. [MOTIF 의미꼴 전수 검수](reviews/codex-motif-meaning-20261220/README.md)에서 191표제어 340장을 고쳤다. [전후 비교](reviews/codex-motif-meaning-20261220/CHANGES.md) · [전체 목록](reviews/codex-motif-meaning-20261220/ALL.md)
+
+[구동사 122장 추가](reviews/codex-motif-20261214/README.md), [12월 17일 교정](reviews/codex-motif-20261217/README.md), [두 책 직검수](reviews/codex-fable-motif-20261218/README.md)도 포함한다.
 
 ## 다음 작업
 
-- 영신의 플레이 의견을 받으면 해당 원본에서 고친다. 공개 요청이 오면 최신 main과 비교해 위 세 작업과 복원 기록을 모두 포함하고 두 책을 함께 검증한다.
+- 영신의 플레이 의견을 받으면 해당 원본에서 고친다. 공개 요청이 오면 최신 main과 비교해 누적된 검수 작업과 복원 기록을 모두 포함하고 두 책을 함께 검증한다.
 - 플레이 후 정할 사항은 up의 ‘드러남’ 갈래, 모든 성분이 켜졌을 때의 표시, 예외 카드의 옅은 의미꼴 표시, FABLE 통합 시점과 방법이다. 현재는 별도 책을 유지한다.
 - 실제 iPhone Safari에서 제보한 IPA 위치는 해당 기기 확인이 남았다.
 
