@@ -112,19 +112,20 @@
   "word": "deduction",
   "status": "checked",
   "motifs": [
-   "큰 덩어리에서 일부를 끌어내는 일"
+   "주어진 것에서 하나를 끌어내다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "끌어내다"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "link": "급여에서 세금 몫을 끌어내 뺀다"
+    "link": "급여에서 세금 몫을 빼낸다"
    }
   ],
   "confidence": "중간",
@@ -156,7 +157,7 @@
   "word": "dispute",
   "status": "checked",
   "motifs": [
-   "무엇이 맞느냐를 두고 말로 다투다"
+   "어느 쪽이 옳은지 서로 다투다"
   ],
   "cards": [
    {
@@ -176,7 +177,7 @@
   "word": "friction",
   "status": "checked",
   "motifs": [
-   "맞닿은 둘이 비벼지며 서로 걸림"
+   "맞닿은 두 면이 미끄러지려다 걸리다"
   ],
   "cards": [
    {
@@ -294,7 +295,7 @@
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "link": "가장자리 것이라 있으나 마나 작다"
+    "link": "눈에 겨우 띌 만큼 작은 차이"
    },
    {
     "fable": 2,
@@ -309,8 +310,7 @@
   "status": "checked",
   "motifs": [
    "살갗에 박힌 작고 짙은 점",
-   "땅속에 굴을 파고 사는 작은 짐승",
-   "작디작은 알갱이를 큰 묶음으로 세는 단위"
+   "땅속에 굴을 파고 사는 작은 짐승"
   ],
   "cards": [
    {
@@ -325,12 +325,13 @@
    },
    {
     "fable": 3,
-    "motif": 2,
-    "tier": 1
+    "out": true,
+    "type": "과학 용어",
+    "link": "화학에서 단위로 따로 쓰는 말"
    }
   ],
   "confidence": "높음",
-  "note": "뿌리가 다른 세 낱말이라 갈래 셋"
+  "note": "화학의 몰은 점이나 두더지로 짐작할 수 없는 전문 단위다."
  },
  {
   "word": "notebook",
@@ -749,7 +750,7 @@
   "word": "viral",
   "status": "checked",
   "motifs": [
-   "바이러스가 옮듯 번져 가는"
+   "바이러스가 널리 퍼지는"
   ],
   "cards": [
    {
@@ -761,7 +762,9 @@
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "널리 퍼지는",
+    "link": "영상이 사람을 타고 순식간에 퍼진다"
    }
   ],
   "confidence": "높음"

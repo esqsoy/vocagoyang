@@ -372,19 +372,20 @@
   "word": "hurt",
   "status": "checked",
   "motifs": [
-   "상처가 나서 아픔을 느끼게 하다"
+   "몸이나 마음에 아픔이 생기다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "link": "내 말이나 행동으로 상대가 아파진다"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "아픔을 느끼게 하다"
+    "hi": "아픔이 생기다"
    }
   ],
   "confidence": "높음"
@@ -393,7 +394,7 @@
   "word": "lay",
   "status": "checked",
   "motifs": [
-   "바닥에 평평하게 내려놓다"
+   "받칠 곳에 살며시 내려놓다"
   ],
   "cards": [
    {
@@ -518,7 +519,7 @@
     "motif": 0,
     "tier": 1,
     "hi": "알게 되다",
-    "link": "모두 알게 되라고 써 붙인 글"
+    "link": "변경 사항이 생기면 따로 알려 준다"
    }
   ],
   "confidence": "높음"
@@ -534,7 +535,7 @@
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "link": "몸을 열어 순서대로 하는 일"
+    "link": "의사가 정해진 절차에 따라 치료한다"
    },
    {
     "fable": 2,
@@ -635,20 +636,22 @@
   "word": "recognize",
   "status": "checked",
   "motifs": [
-   "보자마자 그것이 맞다고 알아주다"
+   "맞는지 살펴보고 알아주다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "보자마자 그것이 맞다고"
+    "hi": "맞는지 살펴보고",
+    "link": "기억 속 얼굴과 맞춰 본다"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "맞다고 알아주다"
+    "hi": "알아주다",
+    "link": "상대의 말이 옳다고 받아들인다"
    }
   ],
   "confidence": "높음",
@@ -658,14 +661,14 @@
   "word": "religious",
   "status": "checked",
   "motifs": [
-   "신을 믿고 따르는 일과 이어진"
+   "신앙을 지키는 일과 이어진"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "신을 믿고 따르는"
+    "hi": "신앙을 지키는"
    },
    {
     "fable": 2,

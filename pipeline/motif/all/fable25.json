@@ -302,20 +302,22 @@
   "word": "estate",
   "status": "checked",
   "motifs": [
-   "한 사람 앞으로 된 땅과 재산 전부"
+   "누군가의 소유인 땅과 재산"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "한 사람 앞으로 된 땅"
+    "hi": "땅",
+    "link": "토지와 그 위의 건물"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "재산 전부"
+    "hi": "재산",
+    "link": "한 사람이 남긴 재산 전체"
    }
   ],
   "confidence": "중간",
@@ -498,7 +500,7 @@
   "word": "motion",
   "status": "checked",
   "motifs": [
-   "가만있던 것이 움직여 가는 것",
+   "물체가 자리를 옮겨 가는 것",
    "회의에 정식으로 올려놓는 안"
   ],
   "cards": [

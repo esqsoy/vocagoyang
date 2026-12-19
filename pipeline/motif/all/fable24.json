@@ -3,7 +3,7 @@
   "word": "abuse",
   "status": "checked",
   "motifs": [
-   "아껴야 할 것을 함부로 다루다"
+   "지켜야 할 선을 넘어 함부로 다루다"
   ],
   "cards": [
    {
@@ -282,7 +282,7 @@
   "word": "honey",
   "status": "checked",
   "motifs": [
-   "벌이 꽃에서 모은 달콤한 것",
+   "벌이 꽃에서 모은 꿀물로 만든 것",
    "아끼는 사람을 달콤하게 부르는 말"
   ],
   "cards": [
@@ -435,7 +435,7 @@
   "word": "plus",
   "status": "checked",
   "motifs": [
-   "있는 것 위에 하나 더 얹어"
+   "있는 것 위에 더 얹어"
   ],
   "cards": [
    {
@@ -578,28 +578,29 @@
   "word": "used",
   "status": "checked",
   "motifs": [
-   "여러 번 써서 손에 익은"
+   "전에 쓰던 것이 몸에 밴"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "여러 번 써서"
+    "hi": "쓰던",
+    "link": "남이 타던 자전거"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "여러 번",
-    "link": "늘 하던 지난 버릇",
+    "hi": "전에",
+    "link": "걸어서 등교하던 습관",
     "c": "used to+동사원형은 과거의 습관·상태로, 지금은 아니라는 뜻. [유스트]로 읽는다."
    },
    {
     "fable": 3,
     "motif": 0,
     "tier": 1,
-    "hi": "손에 익은"
+    "hi": "몸에 밴"
    }
   ],
   "confidence": "중간",

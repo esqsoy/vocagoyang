@@ -3,7 +3,7 @@
   "word": "adapt",
   "status": "checked",
   "motifs": [
-   "새 자리에 맞게 꼴을 고치다"
+   "달라진 여건에 맞춰 바꾸다"
   ],
   "cards": [
    {
@@ -233,7 +233,7 @@
   "word": "compromise",
   "status": "checked",
   "motifs": [
-   "제 것을 조금 내주고 가운데서 만나다"
+   "지키던 것을 내주며 한발 물러서다"
   ],
   "cards": [
    {
@@ -250,8 +250,8 @@
     "fable": 3,
     "motif": 0,
     "tier": 1,
-    "hi": "제 것을 조금 내주고",
-    "link": "지킬 것을 내주다"
+    "hi": "지키던 것을 내주며",
+    "link": "비용을 아끼느라 안전을 양보한다"
    }
   ],
   "confidence": "높음",
@@ -261,7 +261,7 @@
   "word": "consequence",
   "status": "checked",
   "motifs": [
-   "벌인 일 뒤에 어김없이 따라붙는 것"
+   "어떤 일에서 뒤따라 나오는 것"
   ],
   "cards": [
    {
@@ -273,7 +273,7 @@
     "fable": 2,
     "motif": 0,
     "tier": 2,
-    "hi": "따라붙는 것",
+    "hi": "뒤따라 나오는 것",
     "link": "① 결과를 거쳐: 따라올 일이 크면 중요하다"
    }
   ],
@@ -356,20 +356,20 @@
   "word": "diet",
   "status": "checked",
   "motifs": [
-   "정해 놓고 날마다 먹는 것"
+   "평소에 먹는 음식을 골라 짜다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "정해 놓고"
+    "hi": "골라 짜다"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "날마다 먹는 것"
+    "hi": "평소에 먹는 음식"
    }
   ],
   "confidence": "높음"
@@ -582,7 +582,7 @@
     "motif": 0,
     "tier": 1,
     "hi": "속에 말려 든",
-    "link": "그 일 속에 말려 들어 있음"
+    "link": "범죄에 얽혔다는 사실"
    }
   ],
   "confidence": "중간",
@@ -696,7 +696,7 @@
   "word": "necessarily",
   "status": "checked",
   "motifs": [
-   "비켜 갈 길 없이 꼭 그렇게"
+   "다른 가능성이 끼어들 틈 없이"
   ],
   "cards": [
    {
@@ -785,26 +785,26 @@
   "word": "perception",
   "status": "checked",
   "motifs": [
-   "눈에 든 것을 붙잡아 속까지 읽는 눈"
+   "감각으로 받아들여 속까지 읽다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "눈에 든 것을 붙잡아"
+    "hi": "감각으로 받아들여"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "읽는 눈"
+    "hi": "읽다"
    },
    {
     "fable": 3,
     "motif": 0,
     "tier": 1,
-    "hi": "속까지 읽는 눈"
+    "hi": "속까지 읽다"
    }
   ],
   "confidence": "중간",
@@ -896,7 +896,7 @@
     "motif": 0,
     "tier": 1,
     "hi": "내거는 조건",
-    "link": "내건 조건을 채웠다는 증서"
+    "link": "교사가 될 조건을 갖췄다고 인정받는다"
    },
    {
     "fable": 2,
@@ -917,19 +917,21 @@
   "word": "realize",
   "status": "checked",
   "motifs": [
-   "흐릿하던 것이 진짜가 되게 하다"
+   "눈앞에 뚜렷한 현실로 나타나다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "link": "그 사실이 머릿속에서 진짜가 된다"
+    "link": "이미 일어난 일이 이제야 뚜렷이 보인다",
+    "hi": "뚜렷한 현실로 나타나다"
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "link": "머릿속 꿈이 실제 삶에 나타난다"
    }
   ],
   "confidence": "중간",

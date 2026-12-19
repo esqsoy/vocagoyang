@@ -3,7 +3,7 @@
   "word": "accessible",
   "status": "checked",
   "motifs": [
-   "막힌 데 없이 다가가 닿을 수 있는"
+   "길이 있어 다가가 닿을 수 있는"
   ],
   "cards": [
    {
@@ -87,7 +87,7 @@
   "word": "charter",
   "status": "checked",
   "motifs": [
-   "권리를 적어 도장 찍어 내준 문서",
+   "함께 지킬 큰 원칙을 적어 둔 문서",
    "탈것을 우리끼리 쓰려고 통째로 빌리다"
   ],
   "cards": [
@@ -461,20 +461,20 @@
   "word": "mill",
   "status": "checked",
   "motifs": [
-   "기계를 돌려 원료를 갈고 빻는 곳"
+   "기계를 돌려 원료를 가공하는 곳"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "link": "곡식을 갈아 가루를 낸다"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "기계를 돌려 원료를",
-    "link": "원료를 기계로 다루는 큰 공장"
+    "link": "쇠를 가공하는 제철소"
    }
   ],
   "confidence": "높음"
@@ -531,7 +531,7 @@
   "word": "organic",
   "status": "checked",
   "motifs": [
-   "살아 있는 것에서 나온 그대로의"
+   "생물에서 나온 것을 땅에 돌려주는"
   ],
   "cards": [
    {
@@ -539,14 +539,13 @@
     "motif": 0,
     "tier": 1,
     "c": "organic farming은 유기 농업.",
-    "hi": "그대로의",
-    "link": "합성 비료·농약 대신 자연 그대로 길렀다"
+    "link": "퇴비로 땅을 기름지게 하는 농사"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "살아 있는 것에서 나온"
+    "hi": "생물에서 나온 것"
    }
   ],
   "confidence": "높음"

@@ -25,7 +25,7 @@
   "word": "attack",
   "status": "checked",
   "motifs": [
-   "먼저 덤벼들어 세게 치다"
+   "상대를 향해 덤벼들다"
   ],
   "cards": [
    {
@@ -321,7 +321,7 @@
   "word": "letter",
   "status": "checked",
   "motifs": [
-   "말소리를 하나하나 적어 내는 꼴"
+   "말을 적는 낱낱의 글자"
   ],
   "cards": [
    {
@@ -343,7 +343,7 @@
   "word": "lie",
   "status": "checked",
   "motifs": [
-   "몸을 뉘어 바닥에 길게 놓여 있다",
+   "몸을 뉘어 한자리에 놓여 있다",
    "속이려고 사실과 다른 말을 하다"
   ],
   "cards": [
@@ -366,7 +366,7 @@
     "fable": 4,
     "motif": 0,
     "tier": 1,
-    "hi": "바닥에 길게 놓여 있다"
+    "hi": "한자리에 놓여 있다"
    }
   ],
   "confidence": "높음",
@@ -548,7 +548,7 @@
   "status": "checked",
   "motifs": [
    "누가 먼저 닿나 빠르기를 겨루다",
-   "겉모습으로 크게 나눈 사람의 갈래"
+   "외모나 조상 등을 기준으로 사람을 나눈 범주"
   ],
   "cards": [
    {
@@ -655,18 +655,20 @@
   "word": "score",
   "status": "checked",
   "motifs": [
-   "잘해서 따낸 점을 쌓아 올리다"
+   "하나씩 따내어 기록한 점수"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "기록한 점수"
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "하나씩 따내어"
    }
   ],
   "confidence": "높음"
@@ -742,7 +744,7 @@
     "motif": 0,
     "tier": 1,
     "hi": "표",
-    "link": "내가 했다고 알리는 표를 남기다"
+    "link": "내 이름을 적어 내 뜻을 확인해 준다"
    }
   ],
   "confidence": "높음"

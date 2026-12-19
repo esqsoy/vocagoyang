@@ -216,7 +216,7 @@
   "status": "checked",
   "motifs": [
    "속에 든 것을 밖으로 짜내 보이다",
-   "서는 곳 없이 곧장 내달리는"
+   "중간을 덜 거치고 빠르게 가는"
   ],
   "cards": [
    {
@@ -289,26 +289,27 @@
   "word": "fix",
   "status": "checked",
   "motifs": [
-   "단단히 박아 움직이지 않게 하다"
+   "어긋나지 않게 제자리에 잡아 두다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "단단히 박아",
-    "link": "덜컹대던 것을 다시 단단히 박는다"
+    "hi": "어긋나지 않게",
+    "link": "틀어진 기능을 바로잡아 다시 작동시킨다"
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "제자리에 잡아 두다"
    },
    {
     "fable": 3,
     "motif": 0,
     "tier": 1,
-    "hi": "움직이지 않게 하다"
+    "hi": "잡아 두다"
    }
   ],
   "confidence": "높음",
@@ -423,19 +424,21 @@
   "word": "master",
   "status": "checked",
   "motifs": [
-   "위에 서서 마음대로 다스리다"
+   "제 손안에 두고 뜻대로 다루다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "제 손안에 두고",
+    "link": "요리를 뜻대로 해내는 달인"
    },
    {
     "fable": 2,
     "motif": 0,
     "tier": 1,
-    "hi": "마음대로 다스리다"
+    "hi": "뜻대로 다루다"
    }
   ],
   "confidence": "높음"
@@ -617,14 +620,15 @@
   "word": "strength",
   "status": "checked",
   "motifs": [
-   "밀고 버텨 내는 센 기운"
+   "무게를 버티고 밀어 올리는 힘"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
     "tier": 1,
-    "hi": "센"
+    "hi": "밀어 올리는 힘",
+    "link": "빠른 발이 성적을 끌어올린다"
    },
    {
     "fable": 2,

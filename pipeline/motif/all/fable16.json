@@ -23,18 +23,20 @@
   "word": "chemical",
   "status": "checked",
   "motifs": [
-   "서로 반응해 아예 딴 물질로 바뀌는"
+   "물질이 반응해 성질이 달라지다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "물질"
    },
    {
     "fable": 2,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "반응해 성질이 달라지다"
    }
   ],
   "confidence": "낮음",
@@ -450,7 +452,7 @@
   "word": "screw",
   "status": "checked",
   "motifs": [
-   "빙빙 돌려 깊이 박아 조이다"
+   "나선 모양을 따라 돌려 맞물리다"
   ],
   "cards": [
    {
@@ -498,13 +500,14 @@
   "word": "shelter",
   "status": "checked",
   "motifs": [
-   "지붕 아래 들여 비바람을 막아 주다"
+   "비바람을 막아 줄 곳에 몸을 두다"
   ],
   "cards": [
    {
     "fable": 1,
     "motif": 0,
-    "tier": 1
+    "tier": 1,
+    "hi": "비바람을 막아 줄 곳"
    },
    {
     "fable": 2,
