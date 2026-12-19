@@ -20,7 +20,7 @@ HTML = ROOT / 'vocagoyangfable.html'
 FIELDS = [('ko', '뜻'), ('ex', '예문'), ('tr', '해석'), ('c', '해설'), ('meow', '고양'), ('ipa', '발음'), ('pos', '품사'),
           # 26.12.11 MOTIF 단어장(--course motif): MOTIF 칸도 바뀜 표시·전 내용을 보인다. 다른 책 카드에는 이 칸이 없어 영향이 없다.
           ('motif', 'MOTIF'), ('motifHi', '굵게'), ('motifLink', '이어 주는 줄'), ('motifOut', 'MOTIF 밖'), ('motifOutType', 'MOTIF 밖 유형'),
-          ('motifSub', '꼬리줄'), ('motifSubHi', '꼬리줄 굵게')]
+          ('motifOther', '다른 갈래'), ('motifSubWord', '불변화사'), ('motifSub', '꼬리줄'), ('motifSubHi', '꼬리줄 굵게')]
 e = html.escape
 
 
@@ -53,6 +53,8 @@ def motif_html(w):
         out.append(f'<p class="mt sub ln"><b>{e(w.get("motifSubWord") or "")}</b>{sb}</p>')
     if w.get('motifLink'):
         out.append(f'<p class="mt link ln">↳ {e(w["motifLink"])}</p>')
+    if w.get('motifOther'):
+        out.append(f'<p class="mt sub ln"><b>다른 갈래</b>{e(w["motifOther"])}</p>')
     return out
 
 
