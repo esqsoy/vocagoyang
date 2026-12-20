@@ -232,6 +232,15 @@ body .grid,body .exgrid{grid-template-columns:repeat(2,minmax(0,1fr));}
 .trow{display:flex;align-items:center;gap:10px;}
 .time-slot{flex:1;min-width:0;display:grid;align-items:center;}
 .time-slot>*{grid-area:1/1;}
+/* 해설을 읽는 동안 이 카드만 고정한다. 긴 대사는 공개 전부터 같은 폭을 확보한다. */
+#readPause{justify-self:start;z-index:2;display:grid;place-items:center;width:44px;height:44px;
+  background:var(--panel2);color:var(--muted);border:1px solid var(--line);border-radius:13px;
+  padding:0;cursor:pointer;touch-action:manipulation;}
+#readPause[hidden],#readPause .resume-icon,#readPause[aria-pressed="true"] .pause-icon{display:none;}
+#readPause[aria-pressed="true"]{background:var(--gold,#ffda72);color:#281538;border-color:transparent;}
+#readPause[aria-pressed="true"] .resume-icon{display:block;}
+#readPause:focus-visible{outline:2px solid var(--gold,#ffda72);outline-offset:2px;}
+#readPause:not([hidden])~#catSpeech,#catSpeechReserve{margin-left:50px;}
 .trow .timewrap{width:100%;min-width:0;}
 .cat-speech{position:relative;z-index:1;margin:0;padding:7px 9px;
   border:1px solid var(--pink2);border-radius:10px;background:var(--panel2);
@@ -1594,6 +1603,12 @@ html{scrollbar-gutter:stable;background:var(--bg1);}
         <div class="trow">
           <div class="time-slot">
             <div class="timewrap" id="timeWrap" aria-hidden="true"><i id="timeFill"></i></div>
+            <button type="button" id="readPause" aria-label="자동 넘김 멈춤" aria-pressed="false" aria-keyshortcuts="P" title="자동 넘김 멈추기 (P)" hidden>
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                <path class="pause-icon" d="M5 5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1zM14 5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1z"/>
+                <path class="resume-icon" d="M7 4.8Q7 3 8.6 4L20 11Q21.5 12 20 13L8.6 20Q7 21 7 19.2Z"/>
+              </svg>
+            </button>
             <p class="cat-speech speech-reserve" id="catSpeechReserve" aria-hidden="true"></p>
             <p class="cat-speech" id="catSpeech" role="status" aria-live="polite" aria-atomic="true" hidden></p>
           </div>
@@ -2547,6 +2562,8 @@ function startRound(n){
 }
 
 function nextCard(){if(typeof fixReport!=="undefined"&&fixReport){if(fixReport.isOpen())return;fixReport.offReveal();} /* 고칠 점 창이 열려 있으면 넘어가지 않는다 */
+  const pause=$("#readPause");pause.hidden=true;pause.setAttribute("aria-pressed","false");pause.title="자동 넘김 멈추기 (P)";
+  if(state.session)state.session.readPaused=false;
   stopFablePronunciation();ipaEffectCancelAdvance();
   const s=state.session;if(!s)return;
   while(s.queue.length){
@@ -2729,14 +2746,16 @@ function hoeMid(w){let h="";if(w.ex)h+=`<div class="ov-ex">${fillBlank(w.ex,w.te
    0세트 가운데 카드가 4.8초였다(예문·해석을 읽을 시간이 빠져 있었다). 지금은 약 9.7초. */
 function revealDelay(w){var words=(w.ex||"").split(/\s+/).filter(Boolean).length,ko=(w.tr||"").length+(w.c||"").length+(w.motifLink||"").length; /* MOTIF 문장은 셈에서 뺀다(26.12.09 영신), 카드마다 다른 이어 주는 줄은 센다 */
   var d=Math.min(20000,Math.round(2000+words*250+ko*110));var s=state.session;if(s&&s.round>=2)d=Math.min(d,5000);return d;}
-function onRevealKey(e){if(composingKey(e)||e.target?.closest?.(".answer-replay,#catSubmit"))return;if(e.key==="Enter"||e.key===" "||e.code==="Space"){const s=state.session;if(s&&s.answered&&!s.copyMode){e.preventDefault();doNext();}}}
+function onRevealKey(e){if(composingKey(e)||e.target?.closest?.(".answer-replay,#catSubmit,#readPause"))return;if(e.key==="Enter"||e.key===" "||e.code==="Space"){const s=state.session;if(s&&s.answered&&!s.copyMode){e.preventDefault();doNext();}}}
 function onRevealTap(e){const s=state.session;if(!s||!s.answered||s.copyMode)return;if(s.revealAt&&(Date.now()-s.revealAt)<280)return;if(e.target&&e.target.closest&&e.target.closest("button,a,textarea,select")||(e.target.closest("input")&&e.target.id!=="ainput"))return;doNext();}
 function doNext(){const s=state.session;if(!s||!s.answered||s.copyMode)return;if(s.revealTimer){clearTimeout(s.revealTimer);s.revealTimer=null;}document.removeEventListener("keydown",onRevealKey);document.removeEventListener("click",onRevealTap);nextCard();}
 function armReveal(w){
   const s=state.session,id=s.currentId;
-  const valid=()=>state.session===s&&s.currentId===id&&s.answered&&!s.copyMode&&screens.game.classList.contains("active");
-  s.revealAt=Date.now();s.revealTimer=setTimeout(()=>{s.revealTimer=null;if(valid())ipaEffectAdvance(doNext,valid);},revealDelay(w));
+  const valid=()=>state.session===s&&s.currentId===id&&s.answered&&!s.readPaused&&!s.copyMode&&screens.game.classList.contains("active");
+  $("#readPause").hidden=false;
   document.addEventListener("keydown",onRevealKey);document.addEventListener("click",onRevealTap);
+  if(s.readPaused)return;
+  s.revealAt=Date.now();s.revealTimer=setTimeout(()=>{s.revealTimer=null;if(valid())ipaEffectAdvance(doNext,valid);},revealDelay(w));
 }
 function fmtIpa(ipa){return ipaEffectStressMarkup(ipa);}
 
@@ -4247,6 +4266,23 @@ window.addEventListener("focus",()=>requestAnimationFrame(focusAnswerInput));
 window.addEventListener("blur",updateInputNotice);
 $("#catSubmit").addEventListener("click",e=>{e.preventDefault();e.stopPropagation();savedToggleCurrent();});
 $("#catSubmit").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" ")e.stopPropagation();});
+// 발음·저장·직접 넘기기는 그대로 두고 현재 카드의 자동 진행만 멈춘다.
+function toggleReadPause(e){
+  const s=state.session,b=$("#readPause");
+  if(!s||b.hidden||!s.answered||s.copyMode||!screens.game.classList.contains("active")||fixReport.isOpen())return;
+  e.preventDefault();e.stopPropagation();
+  s.readPaused=!s.readPaused;
+  b.setAttribute("aria-pressed",String(s.readPaused));
+  b.title=s.readPaused?"자동 넘김 다시 시작 (P)":"자동 넘김 멈추기 (P)";
+  if(s.readPaused){clearTimeout(s.revealTimer);s.revealTimer=null;ipaEffectCancelAdvance();}
+  else armReveal(s.words[s.currentId]);
+}
+$("#readPause").addEventListener("click",toggleReadPause);
+document.addEventListener("keydown",e=>{
+  if(e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.key?.toLowerCase()!=="p"||composingKey(e))return;
+  if(e.target!==$("#ainput")&&e.target?.closest?.("input,textarea,select,[contenteditable]"))return;
+  toggleReadPause(e);
+});
 /* 결과 화면에서 Enter·Space = 다음 연습(26.10.14 영신: "연습클리어 화면에서 키보드 엔터나 스페이스로 바로 다음연습으로 넘어가게").
    마지막 답을 친 Enter를 이어서 누르다 결과를 건너뛰지 않게 결과가 뜬 뒤 0.7초와 키 반복은 받지 않는다.
    돌파 축하·포효·엔딩이 떠 있거나 결과 화면의 버튼에 초점이 있으면(Tab으로 고른 경우) 그쪽에 맡긴다. */
