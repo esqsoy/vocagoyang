@@ -7,16 +7,18 @@
 | 구분 | 기준 | MOTIF |
 |---|---|---|
 | 마지막 공개 확인 | [12월 11일 배포](DEPLOYMENT.md) 게임 `7a8a458`, 기록 `380b2ce` | 52세트 · 3,568장 |
-| 최신 검수본 | `codex/motif-by-20261221`, 콘텐츠 `06d0135` | 60세트 · 522연습 · 1,677표제어 · 3,690장 |
+| 최신 검수본 | `codex/prepositions-20261221`, 콘텐츠 `bd68d85` | 60세트 · 522연습 · 1,677표제어 · 3,690장 |
 
-검수본은 **미배포**다. [MOTIF 의미꼴 전수 검수](reviews/codex-motif-meaning-20261220/README.md)에서 191표제어 340장을 고쳤다. [전후 비교](reviews/codex-motif-meaning-20261220/CHANGES.md) · [전체 목록](reviews/codex-motif-meaning-20261220/ALL.md)
+검수본은 **미배포**다. [전치사 24개와 시간 대조어](reviews/codex-prepositions-20261221/README.md)를 검토하고 MOTIF 20세트 by·for·with 9장의 의미꼴과 연결을 바꿨다. [수업용 36쌍](reviews/codex-prepositions-20261221/pairs.html)은 별도 자료다.
+
+[MOTIF 의미꼴 전수 검수](reviews/codex-motif-meaning-20261220/README.md)에서 191표제어 340장을 고쳤다. [전후 비교](reviews/codex-motif-meaning-20261220/CHANGES.md) · [전체 목록](reviews/codex-motif-meaning-20261220/ALL.md)
 
 [구동사 122장 추가](reviews/codex-motif-20261214/README.md), [12월 17일 교정](reviews/codex-motif-20261217/README.md), [두 책 직검수](reviews/codex-fable-motif-20261218/README.md)도 포함한다.
 
 ## 다음 작업
 
-- [by 시범 연구](reviews/codex-motif-by-20261221/README.md)를 바탕으로 전치사 연구를 이어 간다. 의미꼴 갈래와 수업용 대조 문장은 시안이다. 실제 카드와 화면은 유지했다.
-- 영신이 정한 순서대로 전치사 작업을 마친 뒤 [FABLE 편집 회의안](reviews/codex-motif-by-20261221/FABLE.md)을 함께 검토하고 어휘 풀과 예문 전체를 점검한다. 회의 전에 FABLE 개정을 시작하지 않는다.
+- 영신과 [FABLE 편집 회의안](reviews/codex-prepositions-20261221/FABLE.md)을 논의한다. 뜻·결합 보강 순서, 남길 생활 문장, 지식 소재와 반복 기준을 맞춘 뒤 전량 검수를 시작한다. FABLE 5·23·49세트 해설 다섯 건은 제안 단계다.
+- MOTIF 20세트에서 by의 수단과 주체, for의 수혜자와 이유가 구별되는지 플레이로 확인한다. 학습 효과는 아직 측정하지 않았다.
 - 영신의 플레이 의견을 받으면 해당 원본에서 고친다. 공개 요청이 오면 최신 main과 비교해 누적된 검수 작업과 복원 기록을 모두 포함하고 두 책을 함께 검증한다.
 - 플레이 후 정할 사항은 up의 ‘드러남’ 갈래, 모든 성분이 켜졌을 때의 표시, 예외 카드의 옅은 의미꼴 표시, FABLE 통합 시점과 방법이다. 현재는 별도 책을 유지한다.
 - 실제 iPhone Safari에서 제보한 IPA 위치는 해당 기기 확인이 남았다.
