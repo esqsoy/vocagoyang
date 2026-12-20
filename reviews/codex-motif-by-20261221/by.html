@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>by · 한 단어의 거리 | 보카고양 MOTIF</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#201932;color:#fffdf9;font:16px/1.6 system-ui,sans-serif;word-break:keep-all}main{width:min(100%,630px);margin:auto;padding:clamp(16px,5vw,36px)}header,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}header{font-size:13px;color:#cabbee;letter-spacing:.08em}strong,mark{color:#ffda72;background:none;font-weight:760}h1{font-size:23px;margin:28px 0 8px}p{margin:7px 0 13px}section{background:#34284d;border:1px solid #5f4c82;border-radius:19px;padding:20px;margin:21px 0 16px}article{font:600 clamp(20px,5.5vw,27px)/1.42 Georgia,serif;word-break:normal}article+article{margin-top:15px;padding-top:15px;border-top:1px solid #584774}article span{font:600 13px system-ui;display:block;color:#baabda;letter-spacing:.12em;margin-bottom:4px}button{border:1px solid #6f5b94;border-radius:13px;background:#392c53;color:inherit;font:650 16px system-ui;padding:13px;cursor:pointer;min-height:50px}button:disabled{opacity:.4}button:focus-visible{outline:3px solid #ffda72}#show{background:#ffdc7f;color:#2c1f44;width:100%;border:0}nav button{flex:1}#answer{border-left:3px solid #ffdc7f;padding-left:15px;margin:21px 0}#answer b{font-size:19px;color:#ffdc7f}small{color:#cabbe0}progress{width:100%;height:5px;accent-color:#d2acff}footer{margin-top:23px;text-align:center}
+</style>
+<main><header><b>MOTIF　/　<strong>BY</strong></b><span id="pos"></span></header><progress id="bar" max="10"></progress>
+<div aria-live="polite"><h1 id="question"></h1><small>먼저 두 문장을 소리 내어 읽고, 차이를 말해 봐.</small>
+<section id="pair"></section><button id="show" aria-controls="answer" aria-expanded="false">해석과 단서 보기</button>
+<div id="answer" hidden></div></div>
+<nav><button id="prev">← 이전</button><button id="next">다음 →</button></nav>
+<footer><small>보카고양 · 수업용 시안　/　응답은 저장하지 않아.</small></footer></main>
+<script>
+const pairs=[
+["다섯 시에 와도 약속을 지킨 걸까?", "I'll get there *by* six.", "I'll get there *at* six.", "도착 기한과 도착 시각", "A는 늦어도 여섯 시까지 도착한다는 말이야. 다섯 시도 괜찮아. B는 여섯 시에 도착한다는 말이야."],
+["여섯 시는 도착할 때일까, 머무는 끝일까?", "I'll be at the library *by* six.", "I'll be at the library *until* six.", "이미 와 있다  /  계속 있다", "A는 늦어도 여섯 시에는 도서관에 가 있을게. B는 여섯 시까지 도서관에 머물게. B에서는 도착 시각을 알 수 없어."],
+["원래 10달러였다면 지금은 얼마야?", "The price fell *by* three dollars.", "The price fell *to* three dollars.", "두 눈금 사이  /  마지막 눈금", "A는 3달러만큼 내려서 지금 7달러야. B는 3달러까지 내려서 지금 3달러야."],
+["두 시간은 회의 시간일까, 늦어진 시간일까?", "The meeting was delayed *by* two hours.", "The meeting lasted *for* two hours.", "시작이 밀린 폭  /  회의가 이어진 길이", "A는 회의 시작이 예정보다 두 시간 늦춰졌어. B는 회의 자체가 두 시간 걸렸어. 단위만 보고 결정할 수 없어."],
+["책과 민아는 각각 어떤 관계야?", "The book was written *by* Mina.", "The book was lying *by* Mina.", "만든 사람  /  바로 곁", "A에서는 민아가 썼어. B에서는 책이 민아 옆에 놓여 있었어. by 뒤는 같아도 앞의 동사가 달라."],
+["문을 어떻게 열었어?", "I opened the door *by* turning the key.", "I opened the door *with* the key.", "어떤 행동으로  /  무엇을 써서", "A는 열쇠를 돌리는 동작을, B는 사용한 도구를 말해. 여기서 by 다음에는 행동이 와."],
+["파일을 정리한 기준과 찾은 방법은?", "We sorted the files *by* name.", "We found the file *by* checking every folder.", "분류 기준  /  찾아낸 방법", "A는 이름을 기준으로 파일을 정리했어. B는 폴더를 하나씩 확인해서 파일을 찾았어."],
+["일한 시간이 한 시간이라고 말한 쪽은?", "She's paid *by* the hour.", "She worked *for* an hour.", "계산 단위  /  실제 시간", "A는 시급으로 돈을 받는다는 말이야. 몇 시간 일하는지는 몰라. B는 한 시간 동안 일했어."],
+["낮이 마감 시각일까?", "These birds hunt *by* day.", "These birds return *by* noon.", "낮에  /  늦어도 정오까지", "by day는 낮에 활동한다는 표현이야. B는 정오가 되면 이미 돌아와 있다는 뜻이야."],
+["어느 by가 능동태에서도 남을까?", "The flight was delayed *by* fog.", "The flight was delayed *by* two hours.", "원인  /  시간 차이", "안개 때문에 두 시간 늦어졌다면 둘 다 맞아. Fog delayed the flight by two hours. 능동태로 바꿔도 두 시간의 차이는 그대로 남아."]];
+const el=id=>document.getElementById(id);
+let i=0;
+function paint(){
+ let [q,a,b,title,desc]=pairs[i];
+ el('pos').textContent=(i+1)+' / '+pairs.length;el('bar').value=i+1;
+ el('question').textContent=q;
+ el('pair').innerHTML=[a,b].map((s,k)=>'<article lang="en"><span>'+('AB'[k])+'</span>'+s.replace(/\*([^*]+)\*/g,'<mark>$1</mark>')+'</article>').join('');
+ el('answer').innerHTML='<b>'+title+'</b><p>'+desc+'</p>'; toggle(false);
+ el('prev').disabled=!i; el('next').textContent=i===pairs.length-1?'처음부터 ↺':'다음 →';
+}
+function toggle(open){el('answer').hidden=!open;el('show').textContent=open?'해석 가리기':'해석과 단서 보기';el('show').setAttribute('aria-expanded',String(open))}
+el('show').onclick=()=>toggle(el('answer').hidden);el('next').onclick=()=>{i=(i+1)%pairs.length;paint()};el('prev').onclick=()=>{if(i){i--;paint()}};paint();
+</script></html>
