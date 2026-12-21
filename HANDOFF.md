@@ -1,15 +1,15 @@
 # 보카고양 현재 상태
 
-기준일 2026-12-21 KST · [신장부](PRINCIPLES.md) · [원본과 검사](WORK_PLAN.md#원본과-검사)
+기준일 2026-12-22 KST · [신장부](PRINCIPLES.md) · [원본과 검사](WORK_PLAN.md#원본과-검사)
 
 ## 공개본과 검수본
 
 | 구분 | 기준 | MOTIF |
 |---|---|---|
 | 마지막 공개 확인 | [12월 11일 배포](DEPLOYMENT.md) 게임 `7a8a458`, 기록 `380b2ce` | 52세트 · 3,568장 |
-| 최신 검수본 | `codex/fable-reading-20261221`, 화면 `59433a4`, 콘텐츠 `ee3bdc2` | 60세트 · 522연습 · 1,677표제어 · 3,690장 |
+| 최신 검수본 | `codex/fable-merge-20261222`, 화면 `59433a4`, 콘텐츠 `07ffd08` | 60세트 · 522연습 · 1,677표제어 · 3,689장 |
 
-검수본은 **미배포**다. [45세트 마지막 연습](reviews/codex-fable-reading-20261221/README.md)에 9장을 추가한 FABLE은 51세트 · 781연습 · 6,203표제어 · 8,506장이다. MOTIF 1세트의 draw ④도 같은 예문을 쓴다.
+검수본은 **미배포**다. FABLE 51세트 · 781연습 · 6,202표제어 · 8,504장. [독해 보강 9장](reviews/codex-fable-reading-20261221/README.md)에 이어 [중복 통합과 용례 교체](reviews/codex-fable-merge-20261222/README.md)를 반영했다. 두 책의 pant는 동사만 남고 FABLE의 backwards는 backward 부사로 이어진다.
 
 [FABLE 전권 편집 검수](reviews/codex-fable-editorial-20261221/README.md)에서 FABLE 188장과 MOTIF 공유 45장을 교정했다. [전후 비교](reviews/codex-fable-editorial-20261221/CHANGES.md) · [반복과 문형](reviews/codex-fable-editorial-20261221/MAP.md)
 
@@ -21,7 +21,6 @@
 
 ## 다음 작업
 
-- [통합 후보와 다음 검산](reviews/codex-fable-reading-20261221/README.md)을 영신과 논의한다. pant의 명사와 backwards 부사 통합, towards·upwards의 새 용례는 제안만 했다. 삭제는 없었다.
 - 새 카드의 독립 검산, MOTIF interest·objective의 의미꼴 검토, 시험 책에서 같은 뜻이 ‘새 뜻만’에 남은 항목의 대조가 남았다.
 - MOTIF 20세트에서 by의 수단과 주체, for의 수혜자와 이유가 구별되는지 플레이로 확인한다. 학습 효과는 아직 측정하지 않았다.
 - 영신의 플레이 의견을 받으면 해당 원본에서 고친다. 공개 요청이 오면 최신 main과 비교해 누적된 검수 작업과 복원 기록을 모두 포함하고 두 책을 함께 검증한다.
