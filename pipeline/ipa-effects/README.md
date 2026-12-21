@@ -70,6 +70,7 @@ node pipeline/ipa-effects/tests/completion.test.cjs
 node pipeline/ipa-effects/tests/stress.test.cjs
 node pipeline/ipa-effects/tests/layout.test.cjs
 node pipeline/ipa-effects/tests/host-hooks.test.cjs
+node pipeline/ipa-effects/tests/audio-resume.test.cjs
 node pipeline/test-mother-tongue-layout.cjs
 node pipeline/test-mother-tongue-pronunciation-data.cjs
 node pipeline/test-mother-tongue-pronunciation.cjs
