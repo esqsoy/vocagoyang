@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-21",
+ "name": "codex-fable-reading-20261221",
+ "status": "applied_locally_verified",
+ "authorization": "영신이 제안한 표제어와 뜻 보강 승인. 삭제는 검토만.",
+ "summary": "45세트 독해의 기준과 관계 9장. 새 표제어 다섯 개와 기존 표제어의 추가 뜻 네 개.",
+ "snapshots": {
+  "DATA": {
+   "beforeHash": "1fe89e5704bbbc217aff2291bd092ebefef5a994ef5e194d3d2b2dd7a1f37f57",
+   "afterHash": "df0c661c148ea0dcc250520e5983d30c9ccfed3fcc8198718868775327dda5ee",
+   "changes": [
+    {
+     "path": [
+      4,
+      "exercises",
+      7,
+      "words",
+      4,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 3,
+     "new": 4
+    },
+    {
+     "path": [
+      4,
+      "exercises",
+      7,
+      "words",
+      5,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 3,
+     "new": 4
+    },
+    {
+     "path": [
+      4,
+      "exercises",
+      7,
+      "words",
+      6,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 3,
+     "new": 4
+    },
+    {
+     "path": [
+      7,
+      "exercises",
+      2,
+      "words",
+      9,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 3,
+     "new": 4
+    },
+    {
+     "path": [
+      7,
+      "exercises",
+      2,
+      "words",
+      10,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 3,
+     "new": 4
+    },
+    {
+     "path": [
+      7,
+      "exercises",
+      2,
+      "words",
+      11,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 3,
+     "new": 4
+    },
+    {
+     "path": [
+      38,
+      "exercises",
+      10,
+      "words",
+      0,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 1,
+     "new": 2
+    },
+    {
+     "path": [
+      45,
+      "exercises",
+      19
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": {
+      "ex": 21,
+      "name": "독해의 기준과 관계",
+      "words": [
+       {
+        "en": "draw",
+        "ko": "④ (결론·교훈을) 끌어내다",
+        "ex": "Are we {{BLANK}}ing conclusions from just one case?",
+        "tr": "우리가 단 한 사례만 보고 결론을 내리고 있는 걸까?",
+        "c": "draw conclusions from은 ~에서 결론을 끌어내다. draw a lesson은 교훈을 얻다.",
+        "ipa": "drɔ",
+        "pos": "v.",
+        "word": "draw",
+        "si": 4,
+        "sn": 4
+       },
+       {
+        "en": "objective",
+        "ko": "② 객관적인",
+        "ex": "A runner's time is an {{BLANK}} measure of performance.",
+        "tr": "달리기 기록은 실력을 보여 주는 객관적인 지표야.",
+        "c": "개인의 느낌과 관계없이 측정할 수 있다. 반대는 subjective.",
+        "ipa": "əbˈdʒɛktɪv",
+        "pos": "adj.",
+        "word": "objective",
+        "si": 2,
+        "sn": 2
+       },
+       {
+        "en": "subjective",
+        "ko": "① 주관적인",
+        "ex": "Judging a dancer's style can be {{BLANK}}.",
+        "tr": "무용수의 춤 스타일에 대한 평가는 주관적일 수 있어.",
+        "c": "보는 사람의 판단에 따라 달라진다. 반대는 objective.",
+        "ipa": "səbˈdʒɛktɪv",
+        "pos": "adj.",
+        "word": "subjective",
+        "si": 1,
+        "sn": 1
+       },
+       {
+        "en": "spatial",
+        "ko": "① 공간의, 공간적인",
+        "ex": "The map shows the {{BLANK}} distribution of rainfall.",
+        "tr": "이 지도는 강우량의 공간적 분포를 보여 줘.",
+        "c": "space(공간)의 형용사. 주로 t를 써서 spatial이라고 쓴다.",
+        "ipa": "ˈspeɪʃəl",
+        "pos": "adj.",
+        "word": "spatial",
+        "si": 1,
+        "sn": 1,
+        "acceptedAnswers": [
+         "spacial"
+        ]
+       },
+       {
+        "en": "temporal",
+        "ko": "① 시간의, 시간적인",
+        "ex": "A timeline shows the {{BLANK}} order of events.",
+        "tr": "연표는 사건이 일어난 시간 순서를 보여 줘.",
+        "c": "temporal은 시간과 관련된, temporary는 잠시만 지속되는.",
+        "ipa": "ˈtɛmpɚəl",
+        "pos": "adj.",
+        "word": "temporal",
+        "si": 1,
+        "sn": 1
+       },
+       {
+        "en": "sensory",
+        "ko": "① 감각의",
+        "ex": "Your skin sends {{BLANK}} signals to your brain.",
+        "tr": "피부는 뇌로 감각 신호를 보내.",
+        "c": "sensory는 감각의, sensitive는 민감한, sensible은 분별 있는.",
+        "ipa": "ˈsɛnsəri",
+        "pos": "adj.",
+        "word": "sensory",
+        "si": 1,
+        "sn": 1
+       },
+       {
+        "en": "overlap",
+        "ko": "① (시간이) 겹치다",
+        "ex": "Our classes {{BLANK}} by ten minutes.",
+        "tr": "우리 수업은 시간이 10분 겹쳐.",
+        "c": "by 뒤에 겹치는 시간이 온다. 내용도 겹칠 수 있다. 동사는 뒤, 명사는 앞에 강세.",
+        "ipa": "ˌoʊvɚˈlæp",
+        "pos": "v.",
+        "word": "overlap",
+        "si": 1,
+        "sn": 1
+       },
+       {
+        "en": "agent",
+        "ko": "① 대리인, 중개인",
+        "ex": "The travel {{BLANK}} booked our flights for us.",
+        "tr": "여행사 직원이 우리 대신 항공편을 예약했어.",
+        "c": "다른 사람을 대신해 일을 맡는 사람. real estate agent는 부동산 중개인.",
+        "ipa": "ˈeɪdʒənt",
+        "pos": "n.",
+        "word": "agent",
+        "si": 1,
+        "sn": 1
+       },
+       {
+        "en": "interest",
+        "ko": "④ 이익, 이해관계",
+        "ex": "A mayor should put the public {{BLANK}} before personal gain.",
+        "tr": "시장은 개인의 이득보다 공익을 앞세워야 해.",
+        "c": "the public interest는 공익. a conflict of interest는 이해충돌.",
+        "ipa": "ˈɪntrəst",
+        "pos": "n.",
+        "word": "interest",
+        "si": 4,
+        "sn": 4
+       }
+      ]
+     }
+    }
+   ],
+   "keyOrders": []
+  }
+ },
+ "sourceSnapshots": {
+  "pipeline/out/lesson04.json": {
+   "beforeHash": "af3f7ee2aef678d1b011f59ee99ab4713849fbc8cb42d96dc227f12c6e9f230d",
+   "afterHash": "6ff28295d403532b04725fba6cc3f441be819c5d81e5876e0c62ffc8e42c191a"
+  },
+  "pipeline/out/set07.json": {
+   "beforeHash": "9320bc12e9e6c0dca8708fb6bf139da3325182092c9a139b6e60f0447798e957",
+   "afterHash": "1a19ac04d1905510b59bce78fb089bf7d9893601898fc4915ed090264e83e178"
+  },
+  "pipeline/out/set38.json": {
+   "beforeHash": "1f5554be4fe0bca0687c92ea0389d14a1110307463f17b4cf4284f5a4067b670",
+   "afterHash": "3b76496bc00af512825bd8a51185c881b4d99a211860233590fb9fafb68bb07f"
+  },
+  "pipeline/out/set45.json": {
+   "beforeHash": "d8d5b9e2cb93949398409a0d6b847f10e550e9c39146c447e360531821c0ec36",
+   "afterHash": "3f7c8ad5d55460301cc1840ba93bb97b92b6055fac00e314c1db64e438477820"
+  }
+ },
+ "sourceChanges": {
+  "pipeline/out/lesson04.json": [
+   {
+    "path": [
+     "exercises",
+     7,
+     "words",
+     4,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 3,
+    "new": 4
+   },
+   {
+    "path": [
+     "exercises",
+     7,
+     "words",
+     5,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 3,
+    "new": 4
+   },
+   {
+    "path": [
+     "exercises",
+     7,
+     "words",
+     6,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 3,
+    "new": 4
+   }
+  ],
+  "pipeline/out/set07.json": [
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 3,
+    "new": 4
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 3,
+    "new": 4
+   },
+   {
+    "path": [
+     2,
+     "words",
+     11,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 3,
+    "new": 4
+   }
+  ],
+  "pipeline/out/set38.json": [
+   {
+    "path": [
+     10,
+     "words",
+     0,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 1,
+    "new": 2
+   }
+  ],
+  "pipeline/out/set45.json": [
+   {
+    "path": [
+     14
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": {
+     "ex": 21,
+     "name": "독해의 기준과 관계",
+     "afterRelocation": true,
+     "words": [
+      {
+       "en": "draw",
+       "ko": "④ (결론·교훈을) 끌어내다",
+       "ex": "Are we {{BLANK}}ing conclusions from just one case?",
+       "tr": "우리가 단 한 사례만 보고 결론을 내리고 있는 걸까?",
+       "c": "draw conclusions from은 ~에서 결론을 끌어내다. draw a lesson은 교훈을 얻다.",
+       "ipa": "drɔ",
+       "pos": "v.",
+       "word": "draw",
+       "si": 4,
+       "sn": 4
+      },
+      {
+       "en": "objective",
+       "ko": "② 객관적인",
+       "ex": "A runner's time is an {{BLANK}} measure of performance.",
+       "tr": "달리기 기록은 실력을 보여 주는 객관적인 지표야.",
+       "c": "개인의 느낌과 관계없이 측정할 수 있다. 반대는 subjective.",
+       "ipa": "əbˈdʒɛktɪv",
+       "pos": "adj.",
+       "word": "objective",
+       "si": 2,
+       "sn": 2
+      },
+      {
+       "en": "subjective",
+       "ko": "① 주관적인",
+       "ex": "Judging a dancer's style can be {{BLANK}}.",
+       "tr": "무용수의 춤 스타일에 대한 평가는 주관적일 수 있어.",
+       "c": "보는 사람의 판단에 따라 달라진다. 반대는 objective.",
+       "ipa": "səbˈdʒɛktɪv",
+       "pos": "adj.",
+       "word": "subjective",
+       "si": 1,
+       "sn": 1
+      },
+      {
+       "en": "spatial",
+       "ko": "① 공간의, 공간적인",
+       "ex": "The map shows the {{BLANK}} distribution of rainfall.",
+       "tr": "이 지도는 강우량의 공간적 분포를 보여 줘.",
+       "c": "space(공간)의 형용사. 주로 t를 써서 spatial이라고 쓴다.",
+       "ipa": "ˈspeɪʃəl",
+       "pos": "adj.",
+       "word": "spatial",
+       "si": 1,
+       "sn": 1,
+       "acceptedAnswers": [
+        "spacial"
+       ]
+      },
+      {
+       "en": "temporal",
+       "ko": "① 시간의, 시간적인",
+       "ex": "A timeline shows the {{BLANK}} order of events.",
+       "tr": "연표는 사건이 일어난 시간 순서를 보여 줘.",
+       "c": "temporal은 시간과 관련된, temporary는 잠시만 지속되는.",
+       "ipa": "ˈtɛmpɚəl",
+       "pos": "adj.",
+       "word": "temporal",
+       "si": 1,
+       "sn": 1
+      },
+      {
+       "en": "sensory",
+       "ko": "① 감각의",
+       "ex": "Your skin sends {{BLANK}} signals to your brain.",
+       "tr": "피부는 뇌로 감각 신호를 보내.",
+       "c": "sensory는 감각의, sensitive는 민감한, sensible은 분별 있는.",
+       "ipa": "ˈsɛnsəri",
+       "pos": "adj.",
+       "word": "sensory",
+       "si": 1,
+       "sn": 1
+      },
+      {
+       "en": "overlap",
+       "ko": "① (시간이) 겹치다",
+       "ex": "Our classes {{BLANK}} by ten minutes.",
+       "tr": "우리 수업은 시간이 10분 겹쳐.",
+       "c": "by 뒤에 겹치는 시간이 온다. 내용도 겹칠 수 있다. 동사는 뒤, 명사는 앞에 강세.",
+       "ipa": "ˌoʊvɚˈlæp",
+       "pos": "v.",
+       "word": "overlap",
+       "si": 1,
+       "sn": 1
+      },
+      {
+       "en": "agent",
+       "ko": "① 대리인, 중개인",
+       "ex": "The travel {{BLANK}} booked our flights for us.",
+       "tr": "여행사 직원이 우리 대신 항공편을 예약했어.",
+       "c": "다른 사람을 대신해 일을 맡는 사람. real estate agent는 부동산 중개인.",
+       "ipa": "ˈeɪdʒənt",
+       "pos": "n.",
+       "word": "agent",
+       "si": 1,
+       "sn": 1
+      },
+      {
+       "en": "interest",
+       "ko": "④ 이익, 이해관계",
+       "ex": "A mayor should put the public {{BLANK}} before personal gain.",
+       "tr": "시장은 개인의 이득보다 공익을 앞세워야 해.",
+       "c": "the public interest는 공익. a conflict of interest는 이해충돌.",
+       "ipa": "ˈɪntrəst",
+       "pos": "n.",
+       "word": "interest",
+       "si": 4,
+       "sn": 4
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "sourceKeyOrders": {
+  "pipeline/out/lesson04.json": [],
+  "pipeline/out/set07.json": [],
+  "pipeline/out/set38.json": [],
+  "pipeline/out/set45.json": []
+ }
+}

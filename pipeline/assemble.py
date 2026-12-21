@@ -154,6 +154,10 @@ for change in placement['titleChanges']:
         raise ValueError('Unexpected lesson title before relocation')
     lesson['name'] = change['new']
 
+# Keep new end-of-set drills behind relocated groups so their old positions stay stable.
+for lesson in data:
+    lesson['exercises'].sort(key=lambda e: e.pop('afterRelocation', False))
+
 from placement_regrouping import apply_regrouping
 data = apply_regrouping(data)
 
