@@ -1,0 +1,140 @@
+<title>FABLE 45세트 · 독해의 기준과 관계</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* 직검수 페이지: 세트 하나를 연습 순서대로 읽는 목록. 카드 한 장이 한 블록이라 댓글이 카드에 붙는다. 보카고양 읽기 페이지와 같은 색·글꼴. */
+:root{--bg:#f6f5fa;--surface:#ffffff;--ink:#211a30;--muted:#686079;--line:#e2deec;--accent:#5b36a6;--accent-soft:#ece5f8;
+--answer:#8a5a00;--answer-bg:#fff3cf;--chg:#a3431f;--chg-bg:#fbe9df;
+--font-display:"Gowun Batang","Noto Serif KR",serif;--font-body:"IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+--font-en:"Source Serif 4",Georgia,"Times New Roman",serif;--font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141019;--surface:#1b1623;--ink:#ebe6f4;--muted:#a199b5;--line:#2d2639;
+--accent:#b99cff;--accent-soft:#2a2140;--answer:#ffd34d;--answer-bg:#3a2e0b;--chg:#ffad8a;--chg-bg:#3b2219;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141019;--surface:#1b1623;--ink:#ebe6f4;--muted:#a199b5;--line:#2d2639;
+--accent:#b99cff;--accent-soft:#2a2140;--answer:#ffd34d;--answer-bg:#3a2e0b;--chg:#ffad8a;--chg-bg:#3b2219;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.6;margin:0;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:820px;margin:0 auto;padding-inline:16px;padding-block:28px 72px;display:grid;gap:26px}
+h1{font-family:var(--font-display);font-weight:700;font-size:clamp(1.6rem,4.6vw,2.2rem);line-height:1.2;margin:0;text-wrap:balance}
+h2{font-family:var(--font-display);font-size:1.2rem;margin:0;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;text-wrap:balance}
+p{margin:0}
+.lede{color:var(--muted);margin-top:6px;max-width:66ch}
+.num{font-family:var(--font-mono);font-size:.78rem;color:var(--accent);font-weight:500}
+.count{font-family:var(--font-mono);font-size:.8rem;color:var(--muted);font-weight:400}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{font-size:.8rem;color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 9px;background:var(--surface)}
+.tools{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.seg button{font:inherit;font-size:.84rem;border:0;background:transparent;color:var(--muted);padding:6px 10px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section.ex{display:grid;gap:4px}
+ol.cards{list-style:none;margin:0;padding:0}
+ol.cards li{display:grid;gap:3px;padding:12px 0;border-bottom:1px solid var(--line);min-width:0}
+.head{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.hw{font-family:var(--font-en);font-weight:600;font-size:1.08rem}
+.ko{font-size:.92rem}
+.pos{font-family:var(--font-mono);font-size:.72rem;color:var(--muted)}
+.tag{font-size:.72rem;color:var(--chg);background:var(--chg-bg);padding:0 7px;border-radius:5px}
+.sen{font-family:var(--font-en);font-size:1.04rem}
+mark{background:var(--answer-bg);color:var(--answer);padding:0 2px;border-radius:3px;font-weight:600}
+.tr{color:var(--muted);font-size:.92rem}
+.c{font-size:.9rem}
+.mt{font-size:.9rem}.mt b{font-size:.72rem;color:var(--accent);margin-right:6px}.mt strong{color:var(--accent)}
+.mt.sub,.mt.link{color:var(--muted);font-size:.86rem}.mt-type{font-size:.72rem;border:1px solid var(--line);border-radius:5px;padding:0 6px;margin-right:6px}
+.meow{font-size:.86rem;color:var(--muted)}
+.meow b,.alt b{font-weight:500;font-size:.72rem;letter-spacing:.03em;margin-right:6px;color:var(--accent)}
+.alt{font-size:.84rem;color:var(--muted)}
+.old{font-size:.82rem;color:var(--muted);border-left:2px solid var(--chg-bg);padding-left:8px}
+.old b{font-weight:500;font-size:.72rem;margin-right:6px;color:var(--chg)}
+.none{color:var(--muted)}
+.hide{display:none}
+/* 줄 댓글: 줄을 누르면 입력칸이 열리고 Enter로 바로 Claude에게 보낸다(comments 권한의 sendToClaude). */
+.hint{font-size:.84rem;color:var(--accent);background:var(--accent-soft);border-radius:10px;padding:8px 12px}
+body.cm-on .ln{cursor:text;border-radius:6px;margin-inline:-6px;padding-inline:6px}
+@media (hover:hover){body.cm-on .ln:hover{background:var(--accent-soft)}}
+.ln.on{background:var(--accent-soft)}
+.ln.sent{box-shadow:inset 3px 0 0 var(--accent)}
+.cbox{display:grid;gap:6px;margin:2px 0 6px;padding:8px;border:1px solid var(--accent);border-radius:10px;background:var(--surface)}
+.cbox textarea{font:inherit;font-size:16px;line-height:1.5;width:100%;min-height:44px;resize:none;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink)}
+.cbox textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.cbox .row{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:space-between}
+.cbox .st{font-size:.78rem;color:var(--muted);min-width:0}
+.cbox .st.ok{color:var(--accent)}
+.cbox .st.err{color:var(--chg)}
+.cbox .go{font:inherit;font-size:.84rem;border:0;border-radius:8px;background:var(--accent);color:var(--surface);padding:6px 14px;min-height:36px;cursor:pointer}
+.cbox .go:disabled{opacity:.5;cursor:default}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<div class="wrap">
+<header><h1>FABLE 45세트 · 독해의 기준과 관계</h1><p class="lede">b61e774 뒤로 바뀐 카드 9장을 세트·연습 순서대로 모았어. 노란 글자가 학생이 치는 정답이야. 바뀐 칸은 전 내용을 아래에 같이 보여. 의견은 줄을 눌러 바로 달아 줘(카드 번호 세트-연습-카드). 기준 b61e774, 2026-12-21.</p></header>
+<p class="hint" id="cmhint" role="status">줄 댓글을 준비하는 중이야.</p>
+<nav class="toc" aria-label="연습"><a href="#s45ex20">45세트 21 · 독해의 기준과 관계</a></nav>
+
+<section class="ex" id="s45ex20"><h2><span class="num">45세트 · Exercise 21</span>독해의 기준과 관계<span class="count">9장</span></h2><ol class="cards"><li id="c45-20-01" data-state="chg"><div class="head ln"><span class="num">45-20-01</span><span class="hw">draw</span><span class="ko">④ (결론·교훈을) 끌어내다</span><span class="pos">v. /drɔ/</span><span class="tag">새 카드</span></div><p class="sen ln">Are we <mark>draw</mark>ing conclusions from just one case?</p><p class="tr ln">우리가 단 한 사례만 보고 결론을 내리고 있는 걸까?</p><p class="c ln">draw conclusions from은 ~에서 결론을 끌어내다. draw a lesson은 교훈을 얻다.</p></li><li id="c45-20-02" data-state="chg"><div class="head ln"><span class="num">45-20-02</span><span class="hw">objective</span><span class="ko">② 객관적인</span><span class="pos">adj. /əbˈdʒɛktɪv/</span><span class="tag">새 카드</span></div><p class="sen ln">A runner&#x27;s time is an <mark>objective</mark> measure of performance.</p><p class="tr ln">달리기 기록은 실력을 보여 주는 객관적인 지표야.</p><p class="c ln">개인의 느낌과 관계없이 측정할 수 있다. 반대는 subjective.</p></li><li id="c45-20-03" data-state="chg"><div class="head ln"><span class="num">45-20-03</span><span class="hw">subjective</span><span class="ko">① 주관적인</span><span class="pos">adj. /səbˈdʒɛktɪv/</span><span class="tag">새 카드</span></div><p class="sen ln">Judging a dancer&#x27;s style can be <mark>subjective</mark>.</p><p class="tr ln">무용수의 춤 스타일에 대한 평가는 주관적일 수 있어.</p><p class="c ln">보는 사람의 판단에 따라 달라진다. 반대는 objective.</p></li><li id="c45-20-04" data-state="chg"><div class="head ln"><span class="num">45-20-04</span><span class="hw">spatial</span><span class="ko">① 공간의, 공간적인</span><span class="pos">adj. /ˈspeɪʃəl/</span><span class="tag">새 카드</span></div><p class="sen ln">The map shows the <mark>spatial</mark> distribution of rainfall.</p><p class="tr ln">이 지도는 강우량의 공간적 분포를 보여 줘.</p><p class="c ln">space(공간)의 형용사. 주로 t를 써서 spatial이라고 쓴다.</p></li><li id="c45-20-05" data-state="chg"><div class="head ln"><span class="num">45-20-05</span><span class="hw">temporal</span><span class="ko">① 시간의, 시간적인</span><span class="pos">adj. /ˈtɛmpɚəl/</span><span class="tag">새 카드</span></div><p class="sen ln">A timeline shows the <mark>temporal</mark> order of events.</p><p class="tr ln">연표는 사건이 일어난 시간 순서를 보여 줘.</p><p class="c ln">temporal은 시간과 관련된, temporary는 잠시만 지속되는.</p></li><li id="c45-20-06" data-state="chg"><div class="head ln"><span class="num">45-20-06</span><span class="hw">sensory</span><span class="ko">① 감각의</span><span class="pos">adj. /ˈsɛnsəri/</span><span class="tag">새 카드</span></div><p class="sen ln">Your skin sends <mark>sensory</mark> signals to your brain.</p><p class="tr ln">피부는 뇌로 감각 신호를 보내.</p><p class="c ln">sensory는 감각의, sensitive는 민감한, sensible은 분별 있는.</p></li><li id="c45-20-07" data-state="chg"><div class="head ln"><span class="num">45-20-07</span><span class="hw">overlap</span><span class="ko">① (시간이) 겹치다</span><span class="pos">v. /ˌoʊvɚˈlæp/</span><span class="tag">새 카드</span></div><p class="sen ln">Our classes <mark>overlap</mark> by ten minutes.</p><p class="tr ln">우리 수업은 시간이 10분 겹쳐.</p><p class="c ln">by 뒤에 겹치는 시간이 온다. 내용도 겹칠 수 있다. 동사는 뒤, 명사는 앞에 강세.</p></li><li id="c45-20-08" data-state="chg"><div class="head ln"><span class="num">45-20-08</span><span class="hw">agent</span><span class="ko">① 대리인, 중개인</span><span class="pos">n. /ˈeɪdʒənt/</span><span class="tag">새 카드</span></div><p class="sen ln">The travel <mark>agent</mark> booked our flights for us.</p><p class="tr ln">여행사 직원이 우리 대신 항공편을 예약했어.</p><p class="c ln">다른 사람을 대신해 일을 맡는 사람. real estate agent는 부동산 중개인.</p></li><li id="c45-20-09" data-state="chg"><div class="head ln"><span class="num">45-20-09</span><span class="hw">interest</span><span class="ko">④ 이익, 이해관계</span><span class="pos">n. /ˈɪntrəst/</span><span class="tag">새 카드</span></div><p class="sen ln">A mayor should put the public <mark>interest</mark> before personal gain.</p><p class="tr ln">시장은 개인의 이득보다 공익을 앞세워야 해.</p><p class="c ln">the public interest는 공익. a conflict of interest는 이해충돌.</p></li></ol></section>
+</div>
+
+<script>(function(){
+const hint=document.getElementById('cmhint');
+const LABEL={head:'뜻',sen:'예문',tr:'해석',c:'해설',meow:'고양 대사',alt:'다른 정답'};
+const ERR={consent_required:'허락 창에서 허용해야 보낼 수 있어. 쓴 글은 그대로 뒀어.',
+forbidden:'이 화면에선 페이지에서 댓글 달기가 꺼져 있어. 범위를 지정하는 기존 댓글로 달아 줘.',
+rate_limited:'너무 빨리 보냈어. 잠깐 뒤에 Enter를 다시 눌러 줘.',
+claude_unavailable:'Claude에게 바로 보내기가 지금 안 돼. 쓴 글은 그대로 뒀어.',
+invalid:'글이 너무 길거나 쓸 수 없는 글자가 있어.'};
+let cm=null,open=null,shift=false;
+function say(box,msg,cls){const s=box.querySelector('.st');s.textContent=msg;s.className='st'+(cls?' '+cls:'');}
+function closeBox(){if(!open)return;open.box.remove();open.line.classList.remove('on');open=null;}
+function off(msg){document.body.classList.remove('cm-on');closeBox();hint.textContent=msg;}
+async function send(o){
+  const ta=o.box.querySelector('textarea'),go=o.box.querySelector('.go'),text=ta.value.trim();
+  if(!text||o.busy)return;
+  o.busy=true;ta.readOnly=true;go.disabled=true;say(o.box,'보내는 중…');
+  try{
+    const anchor=await cm.anchorFor(o.line);
+    let can='off';try{can=await cm.canSendToClaude();}catch(_){}
+    if(can==='available'){await cm.sendToClaude({anchor,text});say(o.box,'Claude에게 보냈어.','ok');}
+    else{await cm.create({anchor,text});say(o.box,'댓글로 남겼어. 바로 보내기가 지금 안 돼서, 대화창에 "댓글 봐줘"라고 해 줘.','err');}
+    o.line.classList.add('sent');ta.value='';
+    setTimeout(()=>{if(open===o)closeBox();},1500);
+  }catch(err){
+    const c=err&&err.code;
+    say(o.box,ERR[c]||'못 보냈어. 쓴 글은 그대로 뒀어. 잠깐 뒤에 Enter를 다시 눌러 줘.','err');
+    if(c==='forbidden'||c==='not_granted'||c==='capability_disabled'||c==='capability_removed')setTimeout(()=>off('이 화면에선 줄 댓글이 꺼져 있어. 범위를 지정하는 기존 댓글로 달아 줘.'),2500);
+  }finally{o.busy=false;ta.readOnly=false;go.disabled=false;}
+}
+function openBox(line){
+  if(open&&open.line===line){open.box.querySelector('textarea').focus();return;}
+  if(open&&open.box.querySelector('textarea').value.trim()){open.box.querySelector('textarea').focus();say(open.box,'쓰던 글이 있어. 보내거나 Esc로 닫고 옮겨 줘.','err');return;}
+  closeBox();
+  const kind=Object.keys(LABEL).find(k=>line.classList.contains(k))||'';
+  const name=LABEL[kind]||'이 줄';
+  const box=document.createElement('div');box.className='cbox';box.setAttribute('data-uncommentable','');
+  box.innerHTML='<textarea rows="1" enterkeyhint="send" maxlength="1300"></textarea><div class="row"><span class="st">Enter로 바로 보내기 · 줄바꿈은 Shift+Enter · Esc 닫기</span><button type="button" class="go">보내기</button></div>';
+  const ta=box.querySelector('textarea');ta.setAttribute('aria-label',name+'에 댓글');ta.placeholder=name+'에 대한 의견';
+  line.after(box);line.classList.add('on');
+  const o={line,box,busy:false};open=o;
+  ta.addEventListener('keydown',ev=>{
+    if(ev.key==='Shift')shift=true;
+    if(ev.key==='Escape'){ev.preventDefault();closeBox();return;}
+    if(ev.key==='Enter'&&!ev.shiftKey){if(ev.isComposing||ev.keyCode===229)return;ev.preventDefault();send(o);}
+  });
+  ta.addEventListener('keyup',ev=>{if(ev.key==='Shift')shift=false;});
+  ta.addEventListener('beforeinput',ev=>{if((ev.inputType==='insertLineBreak'||ev.inputType==='insertParagraph')&&!shift){ev.preventDefault();send(o);}});
+  ta.addEventListener('input',()=>{ta.style.height='auto';ta.style.height=ta.scrollHeight+'px';});
+  box.querySelector('.go').addEventListener('click',()=>send(o));
+  ta.focus();
+}
+document.addEventListener('click',ev=>{
+  if(!document.body.classList.contains('cm-on'))return;
+  if(ev.target.closest('.cbox,a,button'))return;
+  const line=ev.target.closest('.ln');if(!line)return;
+  const sel=window.getSelection();if(sel&&!sel.isCollapsed)return;
+  openBox(line);
+});
+(async()=>{
+  try{cm=await window.claude.use('comments');}catch(_){cm=null;}
+  if(!cm){hint.textContent='이 화면에선 줄 댓글을 쓸 수 없어. 범위를 지정하는 기존 댓글로 달아 줘.';return;}
+  document.body.classList.add('cm-on');
+  hint.textContent='줄을 누르면 입력칸이 열려. 쓰고 Enter를 누르면 바로 Claude에게 가. 줄바꿈은 Shift+Enter.';
+})();
+})();</script>
