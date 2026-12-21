@@ -129,6 +129,8 @@ def build(include_draft=False):
                 si = c['fable']
                 card = {k: fw[k] for k in ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word') if fw.get(k) not in (None, '')}
                 card['word'] = word
+                if 'savedSi' in c:
+                    card['savedId'] = json.dumps([word, c['savedSi']], ensure_ascii=False, separators=(',', ':'))
                 meow = c.get('meow', fw.get('meow'))
                 if meow:
                     card['meow'] = meow

@@ -4220,10 +4220,23 @@ const SAVED_COURSE="EBS";
 var savedStoreKey=STORAGE+'-saved-cards-v1';
 var savedCatalog=new Map(),savedRecords=[];
 var savedSearchIndex=null,savedSearchQuery='',savedSearchUI=null,savedSearchTimer=null;
+// Merged cards resolve to a live ID before deduplication, including imports and other tabs.
+const savedMerges=SAVED_COURSE==='FABLE'?new Map([
+  ['["20세트","Exercise 3 · 1921~1930","backwards",1,""]','["21세트","Exercise 3 · 2021~2030","backward",1,""]'],
+  ['["26세트","Exercise 6 · 2534~2543","pant",1,""]','["36세트","Exercise 1 · 3484~3493","pants",1,""]']
+]):null;
 function savedRead(){
   try{const rows=JSON.parse(localStorage.getItem(savedStoreKey)||'[]');
     if(!Array.isArray(rows))return [];
-    const seen=new Set();return rows.filter(r=>r&&typeof r.id==='string'&&!seen.has(r.id)&&seen.add(r.id)).map(r=>({id:r.id,addedAt:Number(r.addedAt)||0}));
+    const seen=new Set(),records=[];
+    for(const r of rows){
+      if(typeof r?.id!=='string')continue;
+      const merged=savedMerges?.get(r.id);
+      const id=merged&&!savedCatalog.has(r.id)&&savedCatalog.has(merged)?merged:r.id;
+      if(seen.has(id))continue;
+      seen.add(id);records.push({id,addedAt:Number(r.addedAt)||0});
+    }
+    return records;
   }catch{return [];}
 }
 function savedInit(){

@@ -34,8 +34,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳'
 REQUIRED = ('en', 'ko', 'ex', 'tr', 'ipa', 'pos', 'word', 'si', 'sn')
-OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifOutType', 'motifSub', 'motifSubWord', 'motifSubHi', 'motifOther', 'fableSrc')
-CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifOutType', 'motifSub', 'motifSubWord', 'motifSubHi', 'motifOther', 'fableSrc')
+OPTIONAL = ('c', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifOutType', 'motifSub', 'motifSubWord', 'motifSubHi', 'motifOther', 'fableSrc', 'savedId')
+CARD_ORDER = ('en', 'ko', 'ex', 'tr', 'c', 'ipa', 'pos', 'word', 'si', 'sn', 'meow', 'meowKo', 'acceptedAnswers', 'form', 'fable', 'motif', 'motifHi', 'motifLink', 'motifOut', 'motifOutType', 'motifSub', 'motifSubWord', 'motifSubHi', 'motifOther', 'fableSrc', 'savedId')
 EX_KEYS = {'ex', 'name', 'scope', 'words'}
 FORMS = ('과거형', '과거분사', '복수형', '-ing형', '3인칭 -s', '비교급', '최상급')
 
@@ -103,6 +103,7 @@ def check_course(lessons, fable_cards, book_id=None):
     """카드 꼴·FABLE 연결·scope 검사. (문제, 알림)."""
     problems, notes = [], []
     heads = {}
+    saved_keys = set()
     for L in lessons:
         tag0 = L['file']
         titles, fable_started = set(), False
@@ -195,6 +196,19 @@ def check_course(lessons, fable_cards, book_id=None):
                     problems.append(f'{where}: sn이 {sn}인데 ko 앞에 번호(①…)가 없다')
                 if isinstance(w.get('word'), str) and isinstance(si, int):
                     heads.setdefault(w['word'], []).append((si, sn, where))
+                    # 뜻 삭제 후 남은 카드의 예전 저장 번호를 보존한다. 다른 뜻의 ID를 재사용하지 않는다.
+                    key = (w['word'], si)
+                    if 'savedId' in w:
+                        try:
+                            head, prior = json.loads(w['savedId'])
+                            if head != w['word'] or type(prior) is not int or prior < 1:
+                                raise ValueError
+                            key = (head, prior)
+                        except (TypeError, ValueError):
+                            problems.append(f'{where}: savedId는 같은 표제어와 양의 정수 뜻 번호 쌍이어야 한다')
+                    if key in saved_keys:
+                        problems.append(f'{where}: 저장 ID {key}가 겹친다')
+                    saved_keys.add(key)
                 link = w.get('fable')
                 if 'fable' in w:
                     if (not isinstance(link, dict) or set(link) != {'set', 'si'}

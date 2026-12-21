@@ -304,6 +304,12 @@ if len(pull_cards) != len(pull_moving):
 for deployed in pull['deployed']:
     exercise = next(e for e in lessons[deployed['set']]['exercises'] if e['ex'] == deployed['ex'])
     now = [{'word': w.get('word') or w['en'], 'si': w.get('si') or 1} for w in exercise['words']]
+    # 26-6의 명사 pant는 pants로 통합했다. 옛 배치 확인에만 두 뜻의 자리를 복원한다.
+    pant_merge = (deployed['set'], deployed['ex']) == (26, 6)
+    if pant_merge:
+        for layout in (now, exercise['preDeletion']):
+            at = layout.index({'word': 'pant', 'si': 1})
+            layout.insert(at + 1, {'word': 'pant', 'si': 2})
     if now != deployed['words'] or exercise.get('practiceParts') != deployed['parts']:
         raise ValueError(f"Set {deployed['set']} exercise {deployed['ex']} differs from the deployed layout")
     if 'deployedWords' in exercise or ('preDeletion' in exercise) != deployed['earlierRemoval']:
@@ -313,6 +319,10 @@ for deployed in pull['deployed']:
         raise ValueError('Pulling would empty an exercise')
     exercise.setdefault('preDeletion', now)
     exercise['deployedWords'], exercise['deployedLayout'] = now, pull['layout']
+    if pant_merge:
+        # legacyWords가 있는 판은 장수가 기록 키에 들어간다. 7장일 때의 완료도 인정한다.
+        for w in keep:
+            w.setdefault('priorKeys', []).append(['26세트', 'Exercise 6 · 2534~2543 :: editorial-20260925 1-7'])
     exercise['words'] = keep
 for move in pull['moves']:
     target = lessons[move['to']]

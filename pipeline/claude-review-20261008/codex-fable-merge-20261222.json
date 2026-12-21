@@ -1,0 +1,3519 @@
+{
+ "date": "2026-12-22",
+ "name": "codex-fable-merge-20261222",
+ "status": "applied_locally_verified",
+ "authorization": "영신이 중복 두 장의 통합과 용례 세 건을 승인함",
+ "summary": "pant 명사는 pants에, backwards는 backward 부사에 통합. towards, upwards, ad 예문 변경.",
+ "snapshots": {
+  "DATA": {
+   "beforeHash": "df0c661c148ea0dcc250520e5983d30c9ccfed3fcc8198718868775327dda5ee",
+   "afterHash": "bf81bd2435eaa4725a8b648924c3a4ee7332d1565fc185b23e9e293d206fe3a1",
+   "changes": [
+    {
+     "path": [
+      11,
+      "exercises",
+      5,
+      "words",
+      6,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① ~쪽으로",
+     "new": "① ~을 사는 데, ~에 보태어"
+    },
+    {
+     "path": [
+      11,
+      "exercises",
+      5,
+      "words",
+      6,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "The boat sailed {{BLANK}} the island.",
+     "new": "The money will go {{BLANK}} new books."
+    },
+    {
+     "path": [
+      11,
+      "exercises",
+      5,
+      "words",
+      6,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "배는 섬 쪽으로 나아갔어.",
+     "new": "그 돈은 새 책을 사는 데 쓰일 거야."
+    },
+    {
+     "path": [
+      11,
+      "exercises",
+      5,
+      "words",
+      6,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "to는 목적지, toward(s)는 그쪽 방향을 나타내. 미국은 toward, 영국은 towards가 더 흔해.",
+     "new": "go towards는 돈이 어디에 쓰이는지 나타낸다. toward로도 쓴다."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      9,
+      "en"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "backwards",
+     "new": "wool"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      9,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① 뒤로, 거꾸로",
+     "new": "① 양털, 모직"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      9,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Don't walk {{BLANK}} on the stairs.",
+     "new": "This warm coat is made of {{BLANK}}."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      9,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "계단에서 뒤로 걷지 마.",
+     "new": "이 따뜻한 코트는 모직이야."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      9,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "back(뒤)+wards(~쪽으로)=뒤쪽으로. 미국에선 보통 -s 없는 backward.",
+     "new": ""
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      9,
+      "ipa"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "ˈbækwɚdz",
+     "new": "wʊl"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      9,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "adv.",
+     "new": "n."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      9,
+      "word"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "backwards",
+     "new": "wool"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      10,
+      "en"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "wool",
+     "new": "pity"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      10,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① 양털, 모직",
+     "new": "① 유감스러운 일"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      10,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "This warm coat is made of {{BLANK}}.",
+     "new": "What a {{BLANK}} you missed the party!"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      10,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "이 따뜻한 코트는 모직이야.",
+     "new": "네가 파티에 못 오다니 아쉽다!"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      10,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "",
+     "new": "It's a pity (that)~로도 쓴다."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      10,
+      "ipa"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "wʊl",
+     "new": "ˈpɪti"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      10,
+      "word"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "wool",
+     "new": "pity"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      10,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 1,
+     "new": 3
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      11,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① 유감스러운 일",
+     "new": "② 동정, 연민"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      11,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "What a {{BLANK}} you missed the party!",
+     "new": "Take {{BLANK}} on the poor cat and feed it."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      11,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "네가 파티에 못 오다니 아쉽다!",
+     "new": "불쌍한 고양이 가엾게 여겨서 밥 좀 줘."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      11,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "It's a pity (that)~로도 쓴다.",
+     "new": "take pity on, feel pity for: ~를 불쌍히 여기다."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      11,
+      "si"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 1,
+     "new": 2
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      11,
+      "meow"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": "불쌍한 척은 고양이 필살기라고양. 또 넘어갔다고양."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      12,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "② 동정, 연민",
+     "new": "③ 불쌍히 여기다, 동정하다"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      12,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Take {{BLANK}} on the poor cat and feed it.",
+     "new": "I {{BLANK}} anyone who has no friends."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      12,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "불쌍한 고양이 가엾게 여겨서 밥 좀 줘.",
+     "new": "친구가 하나도 없는 사람은 안타까워."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      12,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "take pity on, feel pity for: ~를 불쌍히 여기다.",
+     "new": "동사로는 전치사 없이 바로 사람을 목적어로 쓴다."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      12,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "n.",
+     "new": "v."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      12,
+      "si"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 2,
+     "new": 3
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      12,
+      "meow"
+     ],
+     "oldExists": true,
+     "newExists": false,
+     "old": "불쌍한 척은 고양이 필살기라고양. 또 넘어갔다고양."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "en"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "pity",
+     "new": "parallel"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "word"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "pity",
+     "new": "parallel"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "③ 불쌍히 여기다, 동정하다",
+     "new": "① 평행한, 나란한"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "I {{BLANK}} anyone who has no friends.",
+     "new": "The road runs {{BLANK}} to the river."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "친구가 하나도 없는 사람은 안타까워.",
+     "new": "그 길은 강과 나란히 뻗어 있어."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "동사로는 전치사 없이 바로 사람을 목적어로 쓴다.",
+     "new": "철자 주의: l이 세 개(para-ll-el). 기찻길처럼 안 만나는 두 줄."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "ipa"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "ˈpɪti",
+     "new": "ˈpærəˌlɛl"
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "v.",
+     "new": "adj."
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "si"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 3,
+     "new": 1
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 3,
+     "new": 1
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      14
+     ],
+     "oldExists": true,
+     "newExists": false,
+     "old": {
+      "en": "parallel",
+      "ko": "① 평행한, 나란한",
+      "ex": "The road runs {{BLANK}} to the river.",
+      "tr": "그 길은 강과 나란히 뻗어 있어.",
+      "c": "철자 주의: l이 세 개(para-ll-el). 기찻길처럼 안 만나는 두 줄.",
+      "ipa": "ˈpærəˌlɛl",
+      "pos": "adj.",
+      "word": "parallel",
+      "si": 1,
+      "sn": 1
+     }
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "preDeletion"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": [
+      {
+       "word": "breed",
+       "si": 1
+      },
+      {
+       "word": "breed",
+       "si": 2
+      },
+      {
+       "word": "cupboard",
+       "si": 1
+      },
+      {
+       "word": "faint",
+       "si": 1
+      },
+      {
+       "word": "faint",
+       "si": 2
+      },
+      {
+       "word": "copper",
+       "si": 1
+      },
+      {
+       "word": "dull",
+       "si": 1
+      },
+      {
+       "word": "dull",
+       "si": 2
+      },
+      {
+       "word": "neat",
+       "si": 1
+      },
+      {
+       "word": "backwards",
+       "si": 1
+      },
+      {
+       "word": "wool",
+       "si": 1
+      },
+      {
+       "word": "pity",
+       "si": 1
+      },
+      {
+       "word": "pity",
+       "si": 2
+      },
+      {
+       "word": "pity",
+       "si": 3
+      },
+      {
+       "word": "parallel",
+       "si": 1
+      }
+     ]
+    },
+    {
+     "path": [
+      21,
+      "exercises",
+      2,
+      "words",
+      7,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "backwards로도 쓴다(영국에서 더 흔하다).",
+     "new": "부사는 backwards로도 쓴다. 명사 앞에서는 a backward step처럼 s를 붙이지 않는다."
+    },
+    {
+     "path": [
+      24,
+      "exercises",
+      4,
+      "words",
+      8,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "That {{BLANK}} for the new phone is everywhere.",
+     "new": "You can skip the {{BLANK}} after five seconds."
+    },
+    {
+     "path": [
+      24,
+      "exercises",
+      4,
+      "words",
+      8,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그 새 폰 광고가 어디에나 있어.",
+     "new": "5초 후에 광고를 건너뛸 수 있어."
+    },
+    {
+     "path": [
+      24,
+      "exercises",
+      4,
+      "words",
+      8,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "advertisement의 줄임말. informal이고 복수는 ads.",
+     "new": "advertisement의 줄임말. 복수는 ads."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① (복수로) 바지",
+     "new": "① 헐떡이다"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "These {{BLANK}}s are too short for me now.",
+     "new": "In the heat, dogs {{BLANK}} with their tongues out."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "이 바지는 이제 나한테 너무 짧아.",
+     "new": "더우면 개들은 혀를 내밀고 헐떡여."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": false,
+     "old": "늘 복수 pants로 쓴다. a pair of pants로 세고 (영)trousers."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "n.",
+     "new": "v."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 2,
+     "new": 1
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0,
+      "savedId"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": "[\"26세트\",\"Exercise 6 · 2534~2543\",\"pant\",2,\"\"]"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0,
+      "priorKeys"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": [
+      [
+       "26세트",
+       "Exercise 6 · 2534~2543 :: editorial-20260925 1-7"
+      ]
+     ]
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "en"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "pant",
+     "new": "criteria"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "② 헐떡이다",
+     "new": "① 기준"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "In the heat, dogs {{BLANK}} with their tongues out.",
+     "new": "The judges used three {{BLANK}} to pick winners."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "더우면 개들은 혀를 내밀고 헐떡여.",
+     "new": "심사 위원들이 우승자를 뽑는 데 기준 세 가지를 썼어."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "ipa"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "pænt",
+     "new": "kraɪˈtɪriə"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "v.",
+     "new": "n."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "word"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "pant",
+     "new": "criteria"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "si"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 2,
+     "new": 1
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 2,
+     "new": 1
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "c"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": "단수는 criterion. criteria는 복수라 are와 함께 쓴다."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      1,
+      "priorKeys"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": [
+      [
+       "26세트",
+       "Exercise 6 · 2534~2543 :: editorial-20260925 1-7"
+      ]
+     ]
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "en"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "criteria",
+     "new": "Arab"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① 기준",
+     "new": "① 아랍의, 아랍인의"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "The judges used three {{BLANK}} to pick winners.",
+     "new": "Egypt and Jordan are both {{BLANK}} countries."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "심사 위원들이 우승자를 뽑는 데 기준 세 가지를 썼어.",
+     "new": "이집트와 요르단은 둘 다 아랍 국가야."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "단수는 criterion. criteria는 복수라 are와 함께 쓴다.",
+     "new": "대문자로 씀. 사람은 Arab, 언어는 Arabic이라 한다."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "ipa"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "kraɪˈtɪriə",
+     "new": "ˈærəb"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "n.",
+     "new": "adj."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "word"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "criteria",
+     "new": "arab"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      2,
+      "priorKeys"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": [
+      [
+       "26세트",
+       "Exercise 6 · 2534~2543 :: editorial-20260925 1-7"
+      ]
+     ]
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "en"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Arab",
+     "new": "potentially"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① 아랍의, 아랍인의",
+     "new": "① 잠재적으로"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "Egypt and Jordan are both {{BLANK}} countries.",
+     "new": "That habit is {{BLANK}} dangerous for your health."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "이집트와 요르단은 둘 다 아랍 국가야.",
+     "new": "그 습관은 잠재적으로 네 건강에 위험해."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "대문자로 씀. 사람은 Arab, 언어는 Arabic이라 한다.",
+     "new": "potential(잠재적인)+-ly."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "ipa"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "ˈærəb",
+     "new": "pəˈtɛnʃəli"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "adj.",
+     "new": "adv."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "word"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "arab",
+     "new": "potentially"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      3,
+      "priorKeys"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": [
+      [
+       "26세트",
+       "Exercise 6 · 2534~2543 :: editorial-20260925 1-7"
+      ]
+     ]
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "en"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "potentially",
+     "new": "assault"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① 잠재적으로",
+     "new": "① 폭행, 공격"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "That habit is {{BLANK}} dangerous for your health.",
+     "new": "The man was arrested for {{BLANK}} last night."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그 습관은 잠재적으로 네 건강에 위험해.",
+     "new": "그 남자는 어젯밤 폭행으로 체포됐어."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "potential(잠재적인)+-ly.",
+     "new": "an assault on ~ = ~에 대한 공격."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "ipa"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "pəˈtɛnʃəli",
+     "new": "əˈsɔlt"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "adv.",
+     "new": "n."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "word"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "potentially",
+     "new": "assault"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "sn"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 1,
+     "new": 2
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      4,
+      "priorKeys"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": [
+      [
+       "26세트",
+       "Exercise 6 · 2534~2543 :: editorial-20260925 1-7"
+      ]
+     ]
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      5,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① 폭행, 공격",
+     "new": "② 폭행하다, 공격하다"
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      5,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "The man was arrested for {{BLANK}} last night.",
+     "new": "It is a crime to {{BLANK}} a police officer."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      5,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "그 남자는 어젯밤 폭행으로 체포됐어.",
+     "new": "경찰관을 폭행하는 건 범죄야."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      5,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": false,
+     "old": "an assault on ~ = ~에 대한 공격."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      5,
+      "pos"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "n.",
+     "new": "v."
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      5,
+      "si"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": 1,
+     "new": 2
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      5,
+      "priorKeys"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": [
+      [
+       "26세트",
+       "Exercise 6 · 2534~2543 :: editorial-20260925 1-7"
+      ]
+     ]
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      6
+     ],
+     "oldExists": true,
+     "newExists": false,
+     "old": {
+      "en": "assault",
+      "word": "assault",
+      "ko": "② 폭행하다, 공격하다",
+      "ex": "It is a crime to {{BLANK}} a police officer.",
+      "tr": "경찰관을 폭행하는 건 범죄야.",
+      "ipa": "əˈsɔlt",
+      "pos": "v.",
+      "si": 2,
+      "sn": 2
+     }
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      9,
+      "words",
+      3,
+      "ko"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "① 위쪽으로",
+     "new": "① (수량이) ~ 이상"
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      9,
+      "words",
+      3,
+      "ex"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "The smoke went {{BLANK}} into the gray sky.",
+     "new": "The repairs cost {{BLANK}} of $500."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      9,
+      "words",
+      3,
+      "tr"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "연기가 잿빛 하늘로 위쪽을 향해 올라갔어.",
+     "new": "수리비가 500달러 이상 들었어."
+    },
+    {
+     "path": [
+      40,
+      "exercises",
+      9,
+      "words",
+      3,
+      "c"
+     ],
+     "oldExists": true,
+     "newExists": true,
+     "old": "upward+s. 미국은 upward, 영국은 upwards를 더 쓴다.",
+     "new": "upwards of 뒤에 금액이나 수량이 온다. upward of로도 쓴다."
+    },
+    {
+     "path": [
+      47,
+      "exercises",
+      11,
+      "words",
+      10,
+      "acceptedAnswers"
+     ],
+     "oldExists": false,
+     "newExists": true,
+     "new": [
+      "backwards"
+     ]
+    }
+   ],
+   "keyOrders": [
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      12
+     ],
+     "keys": [
+      "en",
+      "ko",
+      "ex",
+      "tr",
+      "c",
+      "ipa",
+      "pos",
+      "word",
+      "si",
+      "sn",
+      "meow"
+     ]
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      0
+     ],
+     "keys": [
+      "en",
+      "ko",
+      "ex",
+      "tr",
+      "c",
+      "ipa",
+      "pos",
+      "word",
+      "si",
+      "sn"
+     ]
+    },
+    {
+     "path": [
+      26,
+      "exercises",
+      5,
+      "words",
+      5
+     ],
+     "keys": [
+      "en",
+      "ko",
+      "ex",
+      "tr",
+      "c",
+      "ipa",
+      "pos",
+      "word",
+      "si",
+      "sn"
+     ]
+    },
+    {
+     "path": [
+      20,
+      "exercises",
+      2,
+      "words",
+      13
+     ],
+     "keys": [
+      "en",
+      "word",
+      "ko",
+      "ex",
+      "tr",
+      "c",
+      "ipa",
+      "pos",
+      "si",
+      "sn"
+     ]
+    }
+   ]
+  }
+ },
+ "sourceSnapshots": {
+  "pipeline/out/set11.json": {
+   "beforeHash": "b2c58fdc94d6c29678b26197ec997d36354d3ba770d35a4faaa9e6b7e3a36acb",
+   "afterHash": "c46239930f709e318dd910066e45e1abd3c189fc4fb2c97823ae733b5b01b2fa"
+  },
+  "pipeline/out/set20.json": {
+   "beforeHash": "0a337f1aa3fc649a6b2ba11d45104ba2670796119cb1739f807d3fc358627647",
+   "afterHash": "dd4d068373c814d65e7724d953c5e3ce8702b4431b4ce8c6b3c7470c7d7668d2"
+  },
+  "pipeline/out/set21.json": {
+   "beforeHash": "1cc52ed6bc3894ab42cac87018de01b594c287913c6e349984d46393e0bd0f9a",
+   "afterHash": "0063e33c6049d2c0451ff89ac6e9b44767f3ebfc4cb36e3bcaca8834d09c0421"
+  },
+  "pipeline/out/set24.json": {
+   "beforeHash": "205204986b1d642351ffcaa858f5106e220ed3aae2f4f8776b054da35ed3f02a",
+   "afterHash": "8cc811e861c02b43725abc736eb3c1ad787fdeb1b4d7200b0e3c5a09369469a2"
+  },
+  "pipeline/out/set26.json": {
+   "beforeHash": "aabc5f06fe0ef52afc03db30d5bb8d3ad78d8522bbc4014403ffdd2ab6f0d9f4",
+   "afterHash": "c4115ce66acb2d69c7f7c5c60c327f2c9de5660a5446233224d47f3a4dbf9d76"
+  },
+  "pipeline/out/set40.json": {
+   "beforeHash": "e51558bd1c89be581558b77014720e39be37e162212bd25a92d41ec6bec1d2b9",
+   "afterHash": "6bbb07d497ebc9eab7a33b584361d16b47278a7363d24aefd4fa6cc28c9865fd"
+  },
+  "pipeline/out/set47.json": {
+   "beforeHash": "a874a0708f86f007e64eab9cf995eaae50f0b76e0add10575cb0e5877f12f0b9",
+   "afterHash": "fe8a56ff2fce3b39034ea8f79768c723e47081f0648366b67cfc163e74097772"
+  },
+  "pipeline/morphology.json": {
+   "beforeHash": "d98ade1c00dafc75d125cec139463ae9058a21533db7d35684aa2299184483ac",
+   "afterHash": "9f0093311263a607ea7c56b8b105a61586b98ddf542c9081aa5a1d2f0b976104"
+  }
+ },
+ "sourceChanges": {
+  "pipeline/out/set11.json": [
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① ~쪽으로",
+    "new": "① ~을 사는 데, ~에 보태어"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "The boat sailed {{BLANK}} the island.",
+    "new": "The money will go {{BLANK}} new books."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "배는 섬 쪽으로 나아갔어.",
+    "new": "그 돈은 새 책을 사는 데 쓰일 거야."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "to는 목적지, toward(s)는 그쪽 방향을 나타내. 미국은 toward, 영국은 towards가 더 흔해.",
+    "new": "go towards는 돈이 어디에 쓰이는지 나타낸다. toward로도 쓴다."
+   }
+  ],
+  "pipeline/out/set20.json": [
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "backwards",
+    "new": "wool"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 뒤로, 거꾸로",
+    "new": "① 양털, 모직"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Don't walk {{BLANK}} on the stairs.",
+    "new": "This warm coat is made of {{BLANK}}."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "계단에서 뒤로 걷지 마.",
+    "new": "이 따뜻한 코트는 모직이야."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "back(뒤)+wards(~쪽으로)=뒤쪽으로. 미국에선 보통 -s 없는 backward.",
+    "new": ""
+   },
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "ˈbækwɚdz",
+    "new": "wʊl"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "adv.",
+    "new": "n."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     9,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "backwards",
+    "new": "wool"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "wool",
+    "new": "pity"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 양털, 모직",
+    "new": "① 유감스러운 일"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "This warm coat is made of {{BLANK}}.",
+    "new": "What a {{BLANK}} you missed the party!"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "이 따뜻한 코트는 모직이야.",
+    "new": "네가 파티에 못 오다니 아쉽다!"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "",
+    "new": "It's a pity (that)~로도 쓴다."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "wʊl",
+    "new": "ˈpɪti"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "wool",
+    "new": "pity"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     10,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 1,
+    "new": 3
+   },
+   {
+    "path": [
+     2,
+     "words",
+     11,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 유감스러운 일",
+    "new": "② 동정, 연민"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     11,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "What a {{BLANK}} you missed the party!",
+    "new": "Take {{BLANK}} on the poor cat and feed it."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     11,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "네가 파티에 못 오다니 아쉽다!",
+    "new": "불쌍한 고양이 가엾게 여겨서 밥 좀 줘."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     11,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "It's a pity (that)~로도 쓴다.",
+    "new": "take pity on, feel pity for: ~를 불쌍히 여기다."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     11,
+     "si"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 1,
+    "new": 2
+   },
+   {
+    "path": [
+     2,
+     "words",
+     11,
+     "meow"
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": "불쌍한 척은 고양이 필살기라고양. 또 넘어갔다고양."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     12,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "② 동정, 연민",
+    "new": "③ 불쌍히 여기다, 동정하다"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     12,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Take {{BLANK}} on the poor cat and feed it.",
+    "new": "I {{BLANK}} anyone who has no friends."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     12,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "불쌍한 고양이 가엾게 여겨서 밥 좀 줘.",
+    "new": "친구가 하나도 없는 사람은 안타까워."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     12,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "take pity on, feel pity for: ~를 불쌍히 여기다.",
+    "new": "동사로는 전치사 없이 바로 사람을 목적어로 쓴다."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     12,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "n.",
+    "new": "v."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     12,
+     "si"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 2,
+    "new": 3
+   },
+   {
+    "path": [
+     2,
+     "words",
+     12,
+     "meow"
+    ],
+    "oldExists": true,
+    "newExists": false,
+    "old": "불쌍한 척은 고양이 필살기라고양. 또 넘어갔다고양."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "pity",
+    "new": "parallel"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "pity",
+    "new": "parallel"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "③ 불쌍히 여기다, 동정하다",
+    "new": "① 평행한, 나란한"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "I {{BLANK}} anyone who has no friends.",
+    "new": "The road runs {{BLANK}} to the river."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "친구가 하나도 없는 사람은 안타까워.",
+    "new": "그 길은 강과 나란히 뻗어 있어."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "동사로는 전치사 없이 바로 사람을 목적어로 쓴다.",
+    "new": "철자 주의: l이 세 개(para-ll-el). 기찻길처럼 안 만나는 두 줄."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "ˈpɪti",
+    "new": "ˈpærəˌlɛl"
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "v.",
+    "new": "adj."
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "si"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 3,
+    "new": 1
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 3,
+    "new": 1
+   },
+   {
+    "path": [
+     2,
+     "words",
+     14
+    ],
+    "oldExists": true,
+    "newExists": false,
+    "old": {
+     "en": "parallel",
+     "ko": "① 평행한, 나란한",
+     "ex": "The road runs {{BLANK}} to the river.",
+     "tr": "그 길은 강과 나란히 뻗어 있어.",
+     "c": "철자 주의: l이 세 개(para-ll-el). 기찻길처럼 안 만나는 두 줄.",
+     "ipa": "ˈpærəˌlɛl",
+     "pos": "adj.",
+     "word": "parallel",
+     "si": 1,
+     "sn": 1
+    }
+   },
+   {
+    "path": [
+     2,
+     "preDeletion"
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": [
+     {
+      "word": "breed",
+      "si": 1
+     },
+     {
+      "word": "breed",
+      "si": 2
+     },
+     {
+      "word": "cupboard",
+      "si": 1
+     },
+     {
+      "word": "faint",
+      "si": 1
+     },
+     {
+      "word": "faint",
+      "si": 2
+     },
+     {
+      "word": "copper",
+      "si": 1
+     },
+     {
+      "word": "dull",
+      "si": 1
+     },
+     {
+      "word": "dull",
+      "si": 2
+     },
+     {
+      "word": "neat",
+      "si": 1
+     },
+     {
+      "word": "backwards",
+      "si": 1
+     },
+     {
+      "word": "wool",
+      "si": 1
+     },
+     {
+      "word": "pity",
+      "si": 1
+     },
+     {
+      "word": "pity",
+      "si": 2
+     },
+     {
+      "word": "pity",
+      "si": 3
+     },
+     {
+      "word": "parallel",
+      "si": 1
+     }
+    ]
+   }
+  ],
+  "pipeline/out/set21.json": [
+   {
+    "path": [
+     2,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "backwards로도 쓴다(영국에서 더 흔하다).",
+    "new": "부사는 backwards로도 쓴다. 명사 앞에서는 a backward step처럼 s를 붙이지 않는다."
+   }
+  ],
+  "pipeline/out/set24.json": [
+   {
+    "path": [
+     4,
+     "words",
+     8,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "That {{BLANK}} for the new phone is everywhere.",
+    "new": "You can skip the {{BLANK}} after five seconds."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     8,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그 새 폰 광고가 어디에나 있어.",
+    "new": "5초 후에 광고를 건너뛸 수 있어."
+   },
+   {
+    "path": [
+     4,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "advertisement의 줄임말. informal이고 복수는 ads.",
+    "new": "advertisement의 줄임말. 복수는 ads."
+   }
+  ],
+  "pipeline/out/set26.json": [
+   {
+    "path": [
+     5,
+     "words",
+     3,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① (복수로) 바지",
+    "new": "① 헐떡이다"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     3,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "These {{BLANK}}s are too short for me now.",
+    "new": "In the heat, dogs {{BLANK}} with their tongues out."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     3,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "이 바지는 이제 나한테 너무 짧아.",
+    "new": "더우면 개들은 혀를 내밀고 헐떡여."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     3,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": false,
+    "old": "늘 복수 pants로 쓴다. a pair of pants로 세고 (영)trousers."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     3,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "n.",
+    "new": "v."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     3,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 2,
+    "new": 1
+   },
+   {
+    "path": [
+     5,
+     "words",
+     3,
+     "savedId"
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": "[\"26세트\",\"Exercise 6 · 2534~2543\",\"pant\",2,\"\"]"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "pant",
+    "new": "criteria"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "② 헐떡이다",
+    "new": "① 기준"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "In the heat, dogs {{BLANK}} with their tongues out.",
+    "new": "The judges used three {{BLANK}} to pick winners."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "더우면 개들은 혀를 내밀고 헐떡여.",
+    "new": "심사 위원들이 우승자를 뽑는 데 기준 세 가지를 썼어."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "pænt",
+    "new": "kraɪˈtɪriə"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "v.",
+    "new": "n."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "pant",
+    "new": "criteria"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "si"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 2,
+    "new": 1
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 2,
+    "new": 1
+   },
+   {
+    "path": [
+     5,
+     "words",
+     4,
+     "c"
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": "단수는 criterion. criteria는 복수라 are와 함께 쓴다."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     5,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "criteria",
+    "new": "Arab"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     5,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 기준",
+    "new": "① 아랍의, 아랍인의"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     5,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "The judges used three {{BLANK}} to pick winners.",
+    "new": "Egypt and Jordan are both {{BLANK}} countries."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     5,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "심사 위원들이 우승자를 뽑는 데 기준 세 가지를 썼어.",
+    "new": "이집트와 요르단은 둘 다 아랍 국가야."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     5,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "단수는 criterion. criteria는 복수라 are와 함께 쓴다.",
+    "new": "대문자로 씀. 사람은 Arab, 언어는 Arabic이라 한다."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     5,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "kraɪˈtɪriə",
+    "new": "ˈærəb"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     5,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "n.",
+    "new": "adj."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     5,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "criteria",
+    "new": "arab"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Arab",
+    "new": "potentially"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 아랍의, 아랍인의",
+    "new": "① 잠재적으로"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Egypt and Jordan are both {{BLANK}} countries.",
+    "new": "That habit is {{BLANK}} dangerous for your health."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "이집트와 요르단은 둘 다 아랍 국가야.",
+    "new": "그 습관은 잠재적으로 네 건강에 위험해."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "대문자로 씀. 사람은 Arab, 언어는 Arabic이라 한다.",
+    "new": "potential(잠재적인)+-ly."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "ˈærəb",
+    "new": "pəˈtɛnʃəli"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "adj.",
+    "new": "adv."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     6,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "arab",
+    "new": "potentially"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "potentially",
+    "new": "assault"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 잠재적으로",
+    "new": "① 폭행, 공격"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "That habit is {{BLANK}} dangerous for your health.",
+    "new": "The man was arrested for {{BLANK}} last night."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그 습관은 잠재적으로 네 건강에 위험해.",
+    "new": "그 남자는 어젯밤 폭행으로 체포됐어."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "potential(잠재적인)+-ly.",
+    "new": "an assault on ~ = ~에 대한 공격."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "pəˈtɛnʃəli",
+    "new": "əˈsɔlt"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "adv.",
+    "new": "n."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "potentially",
+    "new": "assault"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     7,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 1,
+    "new": 2
+   },
+   {
+    "path": [
+     5,
+     "words",
+     8,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 폭행, 공격",
+    "new": "② 폭행하다, 공격하다"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     8,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "The man was arrested for {{BLANK}} last night.",
+    "new": "It is a crime to {{BLANK}} a police officer."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     8,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "그 남자는 어젯밤 폭행으로 체포됐어.",
+    "new": "경찰관을 폭행하는 건 범죄야."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     8,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": false,
+    "old": "an assault on ~ = ~에 대한 공격."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     8,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "n.",
+    "new": "v."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     8,
+     "si"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 1,
+    "new": 2
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "assault",
+    "new": "math"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "assault",
+    "new": "math"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "② 폭행하다, 공격하다",
+    "new": "① 수학"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "It is a crime to {{BLANK}} a police officer.",
+    "new": "Do the {{BLANK}}. Three tickets at $4 each cost $12."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "경찰관을 폭행하는 건 범죄야.",
+    "new": "계산해 봐. 4달러짜리 표 세 장이면 12달러야."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "əˈsɔlt",
+    "new": "mæθ"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "pos"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "v.",
+    "new": "n."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "si"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 2,
+    "new": 1
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 2,
+    "new": 1
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "c"
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": "do the math는 직접 따져 보라는 말."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9,
+     "meow"
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": "math, 수학보다 단어가 쉽다고양. 진짜라고양."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "en"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "math",
+    "new": "mood"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 수학",
+    "new": "① 기분"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Do the {{BLANK}}. Three tickets at $4 each cost $12.",
+    "new": "Mom is in a good {{BLANK}} this morning."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "계산해 봐. 4달러짜리 표 세 장이면 12달러야.",
+    "new": "엄마는 오늘 아침 기분이 좋으셔."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "do the math는 직접 따져 보라는 말.",
+    "new": "in a good/bad mood."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "ipa"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "mæθ",
+    "new": "mud"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "word"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "math",
+    "new": "mood"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "sn"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 1,
+    "new": 2
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10,
+     "meow"
+    ],
+    "oldExists": true,
+    "newExists": false,
+    "old": "math, 수학보다 단어가 쉽다고양. 진짜라고양."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     11,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 기분",
+    "new": "② 분위기"
+   },
+   {
+    "path": [
+     5,
+     "words",
+     11,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "Mom is in a good {{BLANK}} this morning.",
+    "new": "The music changed the {{BLANK}} of the whole room."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     11,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "엄마는 오늘 아침 기분이 좋으셔.",
+    "new": "그 음악이 방 전체의 분위기를 바꿨어."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     11,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "in a good/bad mood.",
+    "new": "be in the mood for = ~할 기분인. 이 문장에는 vibe·feel도 들어간다."
+   },
+   {
+    "path": [
+     5,
+     "words",
+     11,
+     "si"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": 1,
+    "new": 2
+   },
+   {
+    "path": [
+     5,
+     "words",
+     12
+    ],
+    "oldExists": true,
+    "newExists": false,
+    "old": {
+     "en": "mood",
+     "ko": "② 분위기",
+     "ex": "The music changed the {{BLANK}} of the whole room.",
+     "tr": "그 음악이 방 전체의 분위기를 바꿨어.",
+     "c": "be in the mood for = ~할 기분인. 이 문장에는 vibe·feel도 들어간다.",
+     "ipa": "mud",
+     "pos": "n.",
+     "word": "mood",
+     "si": 2,
+     "sn": 2
+    }
+   }
+  ],
+  "pipeline/out/set40.json": [
+   {
+    "path": [
+     9,
+     "words",
+     3,
+     "ko"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "① 위쪽으로",
+    "new": "① (수량이) ~ 이상"
+   },
+   {
+    "path": [
+     9,
+     "words",
+     3,
+     "ex"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "The smoke went {{BLANK}} into the gray sky.",
+    "new": "The repairs cost {{BLANK}} of $500."
+   },
+   {
+    "path": [
+     9,
+     "words",
+     3,
+     "tr"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "연기가 잿빛 하늘로 위쪽을 향해 올라갔어.",
+    "new": "수리비가 500달러 이상 들었어."
+   },
+   {
+    "path": [
+     9,
+     "words",
+     3,
+     "c"
+    ],
+    "oldExists": true,
+    "newExists": true,
+    "old": "upward+s. 미국은 upward, 영국은 upwards를 더 쓴다.",
+    "new": "upwards of 뒤에 금액이나 수량이 온다. upward of로도 쓴다."
+   }
+  ],
+  "pipeline/out/set47.json": [
+   {
+    "path": [
+     11,
+     "words",
+     10,
+     "acceptedAnswers"
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": [
+     "backwards"
+    ]
+   }
+  ],
+  "pipeline/morphology.json": [
+   {
+    "path": [
+     "units",
+     38,
+     "cards",
+     2,
+     "acceptedAnswers"
+    ],
+    "oldExists": false,
+    "newExists": true,
+    "new": [
+     "backwards"
+    ]
+   }
+  ]
+ },
+ "sourceKeyOrders": {
+  "pipeline/out/set11.json": [],
+  "pipeline/out/set20.json": [
+   {
+    "path": [
+     2,
+     "words",
+     12
+    ],
+    "keys": [
+     "en",
+     "ko",
+     "ex",
+     "tr",
+     "c",
+     "ipa",
+     "pos",
+     "word",
+     "si",
+     "sn",
+     "meow"
+    ]
+   },
+   {
+    "path": [
+     2,
+     "words",
+     13
+    ],
+    "keys": [
+     "en",
+     "word",
+     "ko",
+     "ex",
+     "tr",
+     "c",
+     "ipa",
+     "pos",
+     "si",
+     "sn"
+    ]
+   }
+  ],
+  "pipeline/out/set21.json": [],
+  "pipeline/out/set24.json": [],
+  "pipeline/out/set26.json": [
+   {
+    "path": [
+     5,
+     "words",
+     3
+    ],
+    "keys": [
+     "en",
+     "ko",
+     "ex",
+     "tr",
+     "c",
+     "ipa",
+     "pos",
+     "word",
+     "si",
+     "sn"
+    ]
+   },
+   {
+    "path": [
+     5,
+     "words",
+     8
+    ],
+    "keys": [
+     "en",
+     "ko",
+     "ex",
+     "tr",
+     "c",
+     "ipa",
+     "pos",
+     "word",
+     "si",
+     "sn"
+    ]
+   },
+   {
+    "path": [
+     5,
+     "words",
+     10
+    ],
+    "keys": [
+     "en",
+     "ko",
+     "ex",
+     "tr",
+     "c",
+     "ipa",
+     "pos",
+     "word",
+     "si",
+     "sn",
+     "meow"
+    ]
+   },
+   {
+    "path": [
+     5,
+     "words",
+     9
+    ],
+    "keys": [
+     "en",
+     "word",
+     "ko",
+     "ex",
+     "tr",
+     "ipa",
+     "pos",
+     "si",
+     "sn"
+    ]
+   }
+  ],
+  "pipeline/out/set40.json": [],
+  "pipeline/out/set47.json": [],
+  "pipeline/morphology.json": []
+ }
+}

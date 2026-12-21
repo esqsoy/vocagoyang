@@ -71,7 +71,11 @@ for(const file of files){
  assert(allWords.every(w=>typeof w.savedCardId==='string'&&w.savedCardId),'Every original card has a stable ID');
  assert.equal(new Set(allWords.map(w=>w.savedCardId)).size,allWords.length,'Distinct card occurrences must not merge by headword');
  // 시험 단어장 카드 ID는 [표제어, 뜻 번호]다(책 안에서 하나, 카드를 옮겨도 그대로).
- if(isExam(file))assert(allWords.every(w=>w.savedCardId===JSON.stringify([w.word,w.si])),file+': exam card IDs are [headword, sense]');
+ if(isExam(file))for(const w of allWords){
+   // 41세트 pant는 명사 삭제 전 동사의 저장 ID를 지켜야 한다.
+   const priorSi=file==='vocagoyangmotif.html'&&w.word==='pant'?2:w.si;
+   assert.equal(w.savedCardId,JSON.stringify([w.word,priorSi]),file+': '+w.word);
+ }
  const originalCount=h.ctx.totalExercises(),originalCards=allWords.length;
  h.start();let w=current(h),before=quizSnapshot(h);const id=w.savedCardId;
  clickCat(h);assert.equal(quizSnapshot(h),before,'Saving a question must neither submit nor advance');assert(selected(h,w));
